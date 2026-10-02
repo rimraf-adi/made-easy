@@ -1,0 +1,461 @@
+{
+  "num": 44,
+  "title": "Topicwise Test-18 Part Syllabus GATE 2026 EC Digital circuits-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/070_Topicwise Test-18 Part Syllabus GATE 2026 EC Digital circuits-2.html",
+  "question_count": 17,
+  "image_count": 39,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 5-bit binary counter starts with 00000. If 144 input clock pulses are applied, the number of times counter will be reset is ________.",
+      "question_latex": "A 5-bit binary counter starts with 00000. If 144 input clock pulses are applied, the number of times counter will be reset is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A shift register is operating/connected with 25 kHz clock. The time taken to feed the 2 nibbles of data serially into shift register is,",
+      "question_latex": "A shift register is operating/connected with 25 kHz clock. The time taken to feed the 2 nibbles of data serially into shift register is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.2 msec",
+          "latex": "3.2 msec"
+        },
+        {
+          "option": "B",
+          "text": "B.32 msec",
+          "latex": "32 msec"
+        },
+        {
+          "option": "C",
+          "text": "C.0.32 msec",
+          "latex": "0.32 msec"
+        },
+        {
+          "option": "D",
+          "text": "D.32 μsec",
+          "latex": "32 $\\mu$sec"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The final values ofQ1andQ0respectively after 4 clock pulses, if initial values are 00 in the sequential circuit shown below is:",
+      "question_latex": "The final values of \\textit{Q}\\textsubscript{1} and \\textit{Q}\\textsubscript{0} respectively after 4 clock pulses, if initial values are 00 in the sequential circuit shown below is:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10",
+          "latex": "10"
+        },
+        {
+          "option": "B",
+          "text": "B.11",
+          "latex": "11"
+        },
+        {
+          "option": "C",
+          "text": "C.00",
+          "latex": "00"
+        },
+        {
+          "option": "D",
+          "text": "D.01",
+          "latex": "01"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "All the logic gates in the circuit shown below have finite propagation delay. The circuit can be used as a clock generator, if",
+      "question_latex": "All the logic gates in the circuit shown below have finite propagation delay. The circuit can be used as a clock generator, if\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.X= 0",
+          "latex": "\\textit{X} = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.X= 1",
+          "latex": "\\textit{X} = 1"
+        },
+        {
+          "option": "C",
+          "text": "C.X= Y",
+          "latex": "\\textit{X} = Y"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The integrated output waveform for a dual slopeADCis shown in the figure. If the ADC uses 16 bit counter with 8 MHz clock, then the time ‘T’ will be",
+      "question_latex": "The integrated output waveform for a dual slope \\textit{ADC} is shown in the figure. If the ADC uses 16 bit counter with 8 MHz clock, then the time `\\textit{T}' will be\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.64 msec",
+          "latex": "0.64 msec"
+        },
+        {
+          "option": "B",
+          "text": "B.8.192 msec",
+          "latex": "8.192 msec"
+        },
+        {
+          "option": "C",
+          "text": "C.0.128 msec",
+          "latex": "0.128 msec"
+        },
+        {
+          "option": "D",
+          "text": "D.0.064 msec",
+          "latex": "0.064 msec"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Given below is a synchronous sequential circuit with two T flip-flopsTAandTBwith their outputs denoted asAandBrespectively, withStarting from initial state (AB= 00), the sequence of states visited by the circuit is",
+      "question_latex": "Given below is a synchronous sequential circuit with two T flip-flops \\textit{T\\textsubscript{A}} and \\textit{T\\textsubscript{B}} with their outputs denoted as \\textit{A} and \\textit{B} respectively, with \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nStarting from initial state (\\textit{AB} = 00), the sequence of states visited by the circuit is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.00 → 10 → 01 → 11 → 00",
+          "latex": "00 $\\to$ 10 $\\to$ 01 $\\to$ 11 $\\to$ 00"
+        },
+        {
+          "option": "B",
+          "text": "B.00 → 10 → 01 → 11 → 10",
+          "latex": "00 $\\to$ 10 $\\to$ 01 $\\to$ 11 $\\to$ 10"
+        },
+        {
+          "option": "C",
+          "text": "C.00 → 01 → 11 → 00",
+          "latex": "00 $\\to$ 01 $\\to$ 11 $\\to$ 00"
+        },
+        {
+          "option": "D",
+          "text": "D.00 → 01 → 10 → 11 → 00",
+          "latex": "00 $\\to$ 01 $\\to$ 10 $\\to$ 11 $\\to$ 00"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A logic circuit implements the boolean functionIt is found that the input combination Z = 1, Y = 1 can never occur. Taking this into account, a simplified expression forFis given by:",
+      "question_latex": "A logic circuit implements the boolean function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}} It is found that the input combination Z = 1, Y = 1 can never occur. Taking this into account, a simplified expression for \\textit{F} is given by:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A 4-bit synchronous series carry counter has flip-flops having propagation delay of 40ns each and AND gates having propagation delay of 10 ns each. The minimum time period of clock pulses can be:",
+      "question_latex": "A 4-bit synchronous series carry counter has flip-flops having propagation delay of 40ns each and AND gates having propagation delay of 10 ns each. The minimum time period of clock pulses can be:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.100 nsec",
+          "latex": "100 nsec"
+        },
+        {
+          "option": "B",
+          "text": "B.90 nsec",
+          "latex": "90 nsec"
+        },
+        {
+          "option": "C",
+          "text": "C.50 nsec",
+          "latex": "50 nsec"
+        },
+        {
+          "option": "D",
+          "text": "D.60 nsec",
+          "latex": "60 nsec"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The circuit shown below is a ring oscillator made up of identical inverters. If the output waveform has frequency of 20 MHz, then propagation delay of each inverter is",
+      "question_latex": "The circuit shown below is a ring oscillator made up of identical inverters. If the output waveform has frequency of 20 MHz, then propagation delay of each inverter is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10 nsec",
+          "latex": "10 nsec"
+        },
+        {
+          "option": "B",
+          "text": "B.20 nsec",
+          "latex": "20 nsec"
+        },
+        {
+          "option": "C",
+          "text": "C.15 nsec",
+          "latex": "15 nsec"
+        },
+        {
+          "option": "D",
+          "text": "D.5 nsec",
+          "latex": "5 nsec"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In the circuit shown belowA,B,Care the inputs andP,Qare the two outputs. The circuit is a",
+      "question_latex": "In the circuit shown below \\textit{A}, \\textit{B}, \\textit{C} are the inputs and \\textit{P}, \\textit{Q} are the two outputs. The circuit is a\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Half subtractor whereQis the subtracted value andPis the borrow.",
+          "latex": "Half subtractor where \\textit{Q} is the subtracted value and \\textit{P} is the borrow."
+        },
+        {
+          "option": "B",
+          "text": "B.Full subtractor whereQis the borrow andPis the subtracted value.",
+          "latex": "Full subtractor where \\textit{Q} is the borrow and \\textit{P} is the subtracted value."
+        },
+        {
+          "option": "C",
+          "text": "C.Full adder whereQis the sum andPis the carry.",
+          "latex": "Full adder where \\textit{Q} is the sum and \\textit{P} is the carry."
+        },
+        {
+          "option": "D",
+          "text": "D.Full adder wherePis the sum andQis the carry.",
+          "latex": "Full adder where \\textit{P} is the sum and \\textit{Q} is the carry."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the circuit below, which of the following options correctly represents",
+      "question_latex": "For the circuit below, which of the following options correctly represents \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}}"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A 5-bit ripple carry adder is made using 5 identical full adders such that the worst case delay of the 5-bit ripple carry adder is 125 ns. If the carry propagation delay [tpd(carry)] is more than [tpd(sum)], then the value oftpd(carry)is _______ (in nsec).",
+      "question_latex": "A 5-bit ripple carry adder is made using 5 identical full adders such that the worst case delay of the 5-bit ripple carry adder is 125 ns. If the carry propagation delay [\\textit{t}\\textsubscript{\\textit{pd}(carry)}] is more than [\\textit{t}\\textsubscript{\\textit{pd}(sum)}], then the value of \\textit{t}\\textsubscript{\\textit{pd} (carry)} is \\_\\_\\_\\_\\_\\_\\_ (in nsec).",
+      "options": [],
+      "answer": "25",
+      "solution_text": "25 (25 - 25)",
+      "solution_latex": "25 (25 - 25)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the combinational circuit below,The duration for which the output Y will be high is ________ (in nsec).",
+      "question_latex": "Consider the combinational circuit below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\n\n\nThe duration for which the output Y will be high is \\_\\_\\_\\_\\_\\_\\_\\_ (in nsec).",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A 4-bit serial-in-parallel-out right shift register with initial content as 1010 is shown in the figure below. The content of the shift register will be 1111 after ________ clock pulses.",
+      "question_latex": "A 4-bit serial-in-parallel-out right shift register with initial content as 1010 is shown in the figure below. The content of the shift register will be 1111 after \\_\\_\\_\\_\\_\\_\\_\\_ clock pulses.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3 (3 - 3)",
+      "solution_latex": "3 (3 - 3)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 4-bit MOD-6 ripple counter uses J-K flip-flops. If propagation delay of each flip-flop is 20 nsec, then the maximum clock frequency that can be used is ________ MHz.",
+      "question_latex": "A 4-bit MOD-6 ripple counter uses J-K flip-flops. If propagation delay of each flip-flop is 20 nsec, then the maximum clock frequency that can be used is \\_\\_\\_\\_\\_\\_\\_\\_ MHz.",
+      "options": [],
+      "answer": "12.5",
+      "solution_text": "12.5 (12.0 - 13.0)",
+      "solution_latex": "12.5 (12.0 - 13.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the latch circuit shown, the NAND gates have non-zero, but unequal propagation delays. The present input condition is ;P=Q= ‘0’. If the input condition is changed simultaneously toP=Q= ‘1’, the possible outputsXandYare",
+      "question_latex": "In the latch circuit shown, the NAND gates have non-zero, but unequal propagation delays. The present input condition is ; \\textit{P} = \\textit{Q} = `0'. If the input condition is changed simultaneously to \\textit{P} = \\textit{Q} = `1', the possible outputs \\textit{X} and \\textit{Y} are\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.X= 1,Y= 1",
+          "latex": "\\textit{X} = 1, \\textit{Y} = 1"
+        },
+        {
+          "option": "B",
+          "text": "B.X= 1,Y= 0",
+          "latex": "\\textit{X} = 1, \\textit{Y} = 0"
+        },
+        {
+          "option": "C",
+          "text": "C.X= 0,Y= 1",
+          "latex": "\\textit{X} = 0, \\textit{Y} = 1"
+        },
+        {
+          "option": "D",
+          "text": "D.X= 0,Y= 0",
+          "latex": "\\textit{X} = 0, \\textit{Y} = 0"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "An 8-bit binary DAC produces output voltage of 2 V for a binary input (01100100). The output voltage for the binary input (10100010) is _________ V.",
+      "question_latex": "An 8-bit binary DAC produces output voltage of 2 V for a binary input (01100100). The output voltage for the binary input (10100010) is \\_\\_\\_\\_\\_\\_\\_\\_\\_ V.",
+      "options": [],
+      "answer": "3.24",
+      "solution_text": "3.24 (3.00 - 3.50)",
+      "solution_latex": "3.24 (3.00 - 3.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    }
+  ]
+}

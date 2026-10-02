@@ -1,0 +1,461 @@
+{
+  "num": 40,
+  "title": "Topicwise Test-16 Part Syllabus GATE 2025 EC Computer Organisation",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/065_Topicwise Test-16 Part Syllabus GATE 2025 EC Computer Organisation.html",
+  "question_count": 17,
+  "image_count": 15,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A computer system has cache memory with access time 10 ns and average memory access time of 18 ns. If access time for physical memory is 50 nsec then the hit ratio of cache memory is",
+      "question_latex": "A computer system has cache memory with access time 10 ns and average memory access time of 18 ns. If access time for physical memory is 50 nsec then the hit ratio of cache memory is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.80",
+          "latex": "0.80"
+        },
+        {
+          "option": "B",
+          "text": "B.0.84",
+          "latex": "0.84"
+        },
+        {
+          "option": "C",
+          "text": "C.0.90",
+          "latex": "0.90"
+        },
+        {
+          "option": "D",
+          "text": "D.0.62",
+          "latex": "0.62"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A memory system of 16 kB has a total of 8 memory chips. If each memory chip has 8 data lines, then each memory chip has _______ number of address lines.",
+      "question_latex": "A memory system of 16 kB has a total of 8 memory chips. If each memory chip has 8 data lines, then each memory chip has \\_\\_\\_\\_\\_\\_\\_ number of address lines.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10",
+          "latex": "10"
+        },
+        {
+          "option": "B",
+          "text": "B.11",
+          "latex": "11"
+        },
+        {
+          "option": "C",
+          "text": "C.12",
+          "latex": "12"
+        },
+        {
+          "option": "D",
+          "text": "D.14",
+          "latex": "14"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Pipelining improves CPU performance due to",
+      "question_latex": "Pipelining improves CPU performance due to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.reduced memory access time",
+          "latex": "reduced memory access time"
+        },
+        {
+          "option": "B",
+          "text": "B.increased clock speed",
+          "latex": "increased clock speed"
+        },
+        {
+          "option": "C",
+          "text": "C.the introduction of parallelism",
+          "latex": "the introduction of parallelism"
+        },
+        {
+          "option": "D",
+          "text": "D.additional functional units",
+          "latex": "additional functional units"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)In pipelining, a number of functional units are employed that allows multiple instructions to be executed simultaneously i.e. in parallel.",
+      "solution_latex": "(c)\n\\newline\n\n\tIn pipelining, a number of functional units are employed that allows multiple instructions to be executed simultaneously i.e. in parallel."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A hardware interrupt can be for",
+      "question_latex": "A hardware interrupt can be for",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.invalid output",
+          "latex": "invalid output"
+        },
+        {
+          "option": "B",
+          "text": "B.external interrupt",
+          "latex": "external interrupt"
+        },
+        {
+          "option": "C",
+          "text": "C.software interrupt",
+          "latex": "software interrupt"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of a register?",
+      "question_latex": "In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of a register?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Absolute mode",
+          "latex": "Absolute mode"
+        },
+        {
+          "option": "B",
+          "text": "B.Indirect mode",
+          "latex": "Indirect mode"
+        },
+        {
+          "option": "C",
+          "text": "C.Immediate mode",
+          "latex": "Immediate mode"
+        },
+        {
+          "option": "D",
+          "text": "D.Index mode",
+          "latex": "Index mode"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "If the memory chip size is 512 × 1 bits, then the number of chips required to make up 1 kB of memory is _______.",
+      "question_latex": "If the memory chip size is 512 $\\times$ 1 bits, then the number of chips required to make up 1 kB of memory is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "16",
+      "solution_text": "16 (16 - 16)",
+      "solution_latex": "16 (16 - 16)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 4-stage pipeline has the stage delays as 100, 150, 120 and 110 nano seconds respectively. Registers that are used between the stages have negligible delay. Assuming constant clocking rate, the total time taken to process 100 data items on this pipelined system will be _______ μsec.(Rounded off to three decimal places)",
+      "question_latex": "A 4-stage pipeline has the stage delays as 100, 150, 120 and 110 nano seconds respectively. Registers that are used between the stages have negligible delay. Assuming constant clocking rate, the total time taken to process 100 data items on this pipelined system will be \\_\\_\\_\\_\\_\\_\\_ $\\mu$sec.\n\\newline\n\n\t(Rounded off to three decimal places)",
+      "options": [],
+      "answer": "15.4 to 15.5",
+      "solution_text": "15.450 (15.400 - 15.500)",
+      "solution_latex": "15.450 (15.400 - 15.500)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "It is required to construct a memory of 1024 words with 4-bytes per word, organized in a matrix having 16 rows and 16 columns, each intersection of row and column stores bit. Then the number of matrices required are ________.",
+      "question_latex": "It is required to construct a memory of 1024 words with 4-bytes per word, organized in a matrix having 16 rows and 16 columns, each intersection of row and column stores bit. Then the number of matrices required are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "128",
+      "solution_text": "128",
+      "solution_latex": "128\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following is/are the characteristics of Von Neumann architecture?",
+      "question_latex": "Which of the following is/are the characteristics of Von Neumann architecture?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Program execution is essentially sequential in nature.",
+          "latex": "Program execution is essentially sequential in nature."
+        },
+        {
+          "option": "B",
+          "text": "B.Program and data are stored in same memory.",
+          "latex": "Program and data are stored in same memory."
+        },
+        {
+          "option": "C",
+          "text": "C.Program and data are stored in different memories.",
+          "latex": "Program and data are stored in different memories."
+        },
+        {
+          "option": "D",
+          "text": "D.Pipelining is possible.",
+          "latex": "Pipelining is possible."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)Program and data are stored in same memory. There is shared bus between programs and data.",
+      "solution_latex": "(a, b)\n\\newline\n\n\tProgram and data are stored in same memory. There is shared bus between programs and data."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Locality of reference implies that the page reference being made by a process",
+      "question_latex": "Locality of reference implies that the page reference being made by a process",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.will always be to the page used in the previous page reference.",
+          "latex": "will always be to the page used in the previous page reference."
+        },
+        {
+          "option": "B",
+          "text": "B.is likely to be one of the pages used in the last few page references.",
+          "latex": "is likely to be one of the pages used in the last few page references."
+        },
+        {
+          "option": "C",
+          "text": "C.will always be one of the page existing in memory.",
+          "latex": "will always be one of the page existing in memory."
+        },
+        {
+          "option": "D",
+          "text": "D.will always leads to a page fault.",
+          "latex": "will always leads to a page fault."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Locality of reference is based on the fact that a page that is referred is likely to be referred again in the near future.",
+      "solution_latex": "(b)\n\\newline\n\n\tLocality of reference is based on the fact that a page that is referred is likely to be referred again in the near future."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the following sequence of micro-operations:MBR ← PCMAR ← XPC ← YMemory ← MBRWhich one of the followings is a possible operation performed by this sequence?",
+      "question_latex": "Consider the following sequence of micro-operations:\n\\newline\n\n\tMBR $\\leftarrow$ PC\n\\newline\n\n\tMAR $\\leftarrow$ X\n\\newline\n\n\tPC $\\leftarrow$ Y\n\\newline\n\n\tMemory $\\leftarrow$ MBR\n\\newline\n\n\tWhich one of the followings is a possible operation performed by this sequence?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Instruction fetch",
+          "latex": "Instruction fetch"
+        },
+        {
+          "option": "B",
+          "text": "B.Operand fetch",
+          "latex": "Operand fetch"
+        },
+        {
+          "option": "C",
+          "text": "C.Conditional branch",
+          "latex": "Conditional branch"
+        },
+        {
+          "option": "D",
+          "text": "D.Initiation of interrupt service",
+          "latex": "Initiation of interrupt service"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)It can be seen from 1st and 4th instructions that the control flow is not sequential and the value of PC was stored in the memory, so that the control can again come back to the address where it left the execution. This behaviour is seen in case of interrupt handling.",
+      "solution_latex": "(d)\n\\newline\n\n\tIt can be seen from 1st and 4th instructions that the control flow is not sequential and the value of PC was stored in the memory, so that the control can again come back to the address where it left the execution. This behaviour is seen in case of interrupt handling."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Bootstrap loader is always stored in",
+      "question_latex": "Bootstrap loader is always stored in",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.cache",
+          "latex": "cache"
+        },
+        {
+          "option": "B",
+          "text": "B.ROM",
+          "latex": "ROM"
+        },
+        {
+          "option": "C",
+          "text": "C.RAM",
+          "latex": "RAM"
+        },
+        {
+          "option": "D",
+          "text": "D.disk",
+          "latex": "disk"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)A bootstrap loader is a program that resides in the computer’s ROM or other non-volatile memory. It is automatically executed by the processor when turning on the computer.",
+      "solution_latex": "(b)\n\\newline\n\n\tA bootstrap loader is a program that resides in the computer's ROM or other non-volatile memory. It is automatically executed by the processor when turning on the computer."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following service is not supported by the operating system?",
+      "question_latex": "Which of the following service is not supported by the operating system?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Protecting",
+          "latex": "Protecting"
+        },
+        {
+          "option": "B",
+          "text": "B.Accounting",
+          "latex": "Accounting"
+        },
+        {
+          "option": "C",
+          "text": "C.Compilation",
+          "latex": "Compilation"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Code compilation is done by compiler and not by operating system, since it is language specific.",
+      "solution_latex": "(c)\n\\newline\n\n\tCode compilation is done by compiler and not by operating system, since it is language specific."
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A processor has 32-bit architecture. Each instruction is 1 word long (32-bits). It supports 56 instructions, which have 2 register operands +1 immediate operand. If the value of immediate operand is in between 0 to 4095, then the number of registers supported by the processor is ____.",
+      "question_latex": "A processor has 32-bit architecture. Each instruction is 1 word long (32-bits). It supports 56 instructions, which have 2 register operands +1 immediate operand. If the value of immediate operand is in between 0 to 4095, then the number of registers supported by the processor is \\_\\_\\_\\_.",
+      "options": [],
+      "answer": "128",
+      "solution_text": "128 (128 - 128)",
+      "solution_latex": "128 (128 - 128)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The speed gained by an ‘16’ segment pipeline executing ‘50’ tasks is _______.(Rounded off to two decimal places)",
+      "question_latex": "The speed gained by an `16' segment pipeline executing `50' tasks is \\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n\t(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "12.3 to 12.32",
+      "solution_text": "12.31 (12.30 - 12.32)",
+      "solution_latex": "12.31 (12.30 - 12.32)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The minimum number of processors required to get the parallelism are _____.",
+      "question_latex": "The minimum number of processors required to get the parallelism are \\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)A single processor can handle multiple threads at the same time, creating the illusion of parallelism.",
+      "solution_latex": "1 (1 - 1)\n\\newline\n\n\tA single processor can handle multiple threads at the same time, creating the illusion of parallelism."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The general configuration of the microprogrammed control unit is given below:What are the blocks B and C in the diagram respectively?",
+      "question_latex": "The general configuration of the microprogrammed control unit is given below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\nWhat are the blocks B and C in the diagram respectively?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    }
+  ]
+}

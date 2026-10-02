@@ -1,0 +1,440 @@
+{
+  "num": 50,
+  "title": "Topicwise Test-24 Part Syllabus GATE 2026 EC Electromagnetics-3",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/084_Topicwise Test-24 Part Syllabus GATE 2026 EC Electromagnetics-3.html",
+  "question_count": 17,
+  "image_count": 29,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A lossless line of length 100 m has inductance of 28 μH and capacitance of 20 nF. Then the propagation velocity of 100 MHz wave is equal to",
+      "question_latex": "A lossless line of length 100 m has inductance of 28 $\\mu$H and capacitance of 20 nF. Then the propagation velocity of 100 MHz wave is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4.23 × 106m/s",
+          "latex": "4.23 $\\times$ 10\\textsuperscript{6} m/s"
+        },
+        {
+          "option": "B",
+          "text": "B.13.36 × 107m/s",
+          "latex": "13.36 $\\times$ 10\\textsuperscript{7} m/s"
+        },
+        {
+          "option": "C",
+          "text": "C.3 × 106m/s",
+          "latex": "3 $\\times$ 10\\textsuperscript{6} m/s"
+        },
+        {
+          "option": "D",
+          "text": "D.3 × 108m/s",
+          "latex": "3 $\\times$ 10\\textsuperscript{8} m/s"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If the frequency of operation of a waveguide is increased above the cut off frequency for a TM mode, then the guide impedance for TM mode",
+      "question_latex": "If the frequency of operation of a waveguide is increased above the cut off frequency for a TM mode, then the guide impedance for TM mode",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.increases",
+          "latex": "increases"
+        },
+        {
+          "option": "B",
+          "text": "B.decreases",
+          "latex": "decreases"
+        },
+        {
+          "option": "C",
+          "text": "C.increases upto one point and then decreases",
+          "latex": "increases upto one point and then decreases"
+        },
+        {
+          "option": "D",
+          "text": "D.remains same",
+          "latex": "remains same"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The phase velocity of a particular mode in an air-filled rectangular waveguide is 3.5 × 108m/s.The group velocity of the same mode is",
+      "question_latex": "The phase velocity of a particular mode in an air-filled rectangular waveguide is 3.5 $\\times$ 10\\textsuperscript{8} m/s.\n\\newline\n\nThe group velocity of the same mode is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.5 × 108m/s",
+          "latex": "3.5 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "B",
+          "text": "B.3 × 108m/s",
+          "latex": "3 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "C",
+          "text": "C.2.81 × 108m/s",
+          "latex": "2.81 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "D",
+          "text": "D.2.57 × 108m/s",
+          "latex": "2.57 $\\times$ 10\\textsuperscript{8} m/s"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The input impedance of a short circuited lossless transmission line oflength and characteristic impedance of 50 Ω is",
+      "question_latex": "The input impedance of a short circuited lossless transmission line of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n length and characteristic impedance of 50 $\\Omega$ is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.inductive",
+          "latex": "inductive"
+        },
+        {
+          "option": "B",
+          "text": "B.capacitive",
+          "latex": "capacitive"
+        },
+        {
+          "option": "C",
+          "text": "C.resistive",
+          "latex": "resistive"
+        },
+        {
+          "option": "D",
+          "text": "D.complex impedance",
+          "latex": "complex impedance"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The cross section of an air-filled rectangular waveguide is shown in the figure below.The cut-off frequency of the waveguide for TE01mode is _________ GHz.",
+      "question_latex": "The cross section of an air-filled rectangular waveguide is shown in the figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n\n\n\n\n\n\nThe cut-off frequency of the waveguide for TE\\textsubscript{01} mode is \\_\\_\\_\\_\\_\\_\\_\\_\\_ GHz.",
+      "options": [],
+      "answer": "7.5",
+      "solution_text": "7.50 (7.40 - 7.60)",
+      "solution_latex": "7.50 (7.40 - 7.60)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A lossless line of length 250 m has L = 10 μH/m and C = 0.1 pF/m at 1 MHz. The electrical length (θ) of the line is (0 < θ ≤ 360°) ___________ degrees.",
+      "question_latex": "A lossless line of length 250 m has L = 10 $\\mu$H/m and C = 0.1 pF/m at 1 MHz. The electrical length ($\\theta$) of the line is (0 < $\\theta$ $\\le$ 360$^\\circ$) \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ degrees.",
+      "options": [],
+      "answer": "90",
+      "solution_text": "90 (89 - 91)",
+      "solution_latex": "90 (89 - 91)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The radiation resistance of the dipole antenna of lengthis _________ Ω. (correct to two decimal places)",
+      "question_latex": "The radiation resistance of the dipole antenna of length \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$. (correct to two decimal places)",
+      "options": [],
+      "answer": "1.97",
+      "solution_text": "1.97 (1.85 - 2.10)",
+      "solution_latex": "1.97 (1.85 - 2.10)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An air-filled rectangular waveguide has dimensions a = 2 cm and b = 1.5 cm. If the waveguide is operating at 15 GHz with TE01mode, then the corresponding phase velocity will be",
+      "question_latex": "An air-filled rectangular waveguide has dimensions a = 2 cm and b = 1.5 cm. If the waveguide is operating at 15 GHz with TE\\textsubscript{01} mode, then the corresponding phase velocity will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4 × 108m/s",
+          "latex": "4 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "B",
+          "text": "B.5 × 108m/s",
+          "latex": "5 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "C",
+          "text": "C.3 × 108m/s",
+          "latex": "3 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "D",
+          "text": "D.2.24 × 108m/s",
+          "latex": "2.24 $\\times$ 10\\textsuperscript{8} m/s"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A lossless transmission line has a characteristic impedance of 100 Ω and a phase constant of 6 rad/m at a frequency of 200 MHz. The capacitance for one meter length of the line is",
+      "question_latex": "A lossless transmission line has a characteristic impedance of 100 $\\Omega$ and a phase constant of 6 rad/m at a frequency of 200 MHz. The capacitance for one meter length of the line is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.47 pF",
+          "latex": "0.47 pF"
+        },
+        {
+          "option": "B",
+          "text": "B.4.7 nF",
+          "latex": "4.7 nF"
+        },
+        {
+          "option": "C",
+          "text": "C.47.75 nF",
+          "latex": "47.75 nF"
+        },
+        {
+          "option": "D",
+          "text": "D.47.75 pF",
+          "latex": "47.75 pF"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The radiation pattern of a single element antenna is given by U(θ) = cos θ for 0 ≤ θ ≤ π. Consider a two element array that has currents ratio 1 : 1 as shown in the figure below:The normalized field pattern of this two element array is",
+      "question_latex": "The radiation pattern of a single element antenna is given by U($\\theta$) = cos $\\theta$ for 0 $\\le$ $\\theta$ $\\le$ $\\pi$. Consider a two element array that has currents ratio 1 : 1 as shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\nThe normalized field pattern of this two element array is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A distortionless line has characteristic impedance Z0= 100 Ω, attenuation constant α = 10 mNp/m and phase velocityv= 2 × 108m/s. The primary constants of the line,RandLare respectively",
+      "question_latex": "A distortionless line has characteristic impedance Z\\textsubscript{0} = 100 $\\Omega$, attenuation constant $\\alpha$ = 10 mNp/m and phase velocity \\textit{v} = 2 $\\times$ 10\\textsuperscript{8} m/s. The primary constants of the line, \\textit{R} and \\textit{L} are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10 Ω/m, 0.5 μH/m",
+          "latex": "10 $\\Omega$/m, 0.5 $\\mu$H/m"
+        },
+        {
+          "option": "B",
+          "text": "B.1 Ω/m, 5 μH/m",
+          "latex": "1 $\\Omega$/m, 5 $\\mu$H/m"
+        },
+        {
+          "option": "C",
+          "text": "C.1 Ω/m, 50 μH/m",
+          "latex": "1 $\\Omega$/m, 50 $\\mu$H/m"
+        },
+        {
+          "option": "D",
+          "text": "D.1 Ω/m, 0.5 μH/m",
+          "latex": "1 $\\Omega$/m, 0.5 $\\mu$H/m"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "An air-filled rectangular waveguide with dimensions 4 cm × 2 cm is operating in TE10mode. If the waveguide is excited by 10 GHz, then the guide wavelength will be _________ cm. (rounded off to two decimal places)",
+      "question_latex": "An air-filled rectangular waveguide with dimensions 4 cm $\\times$ 2 cm is operating in TE\\textsubscript{10} mode. If the waveguide is excited by 10 GHz, then the guide wavelength will be \\_\\_\\_\\_\\_\\_\\_\\_\\_ cm. (rounded off to two decimal places)",
+      "options": [],
+      "answer": "3.24",
+      "solution_text": "3.24 (3.20 - 3.30)",
+      "solution_latex": "3.24 (3.20 - 3.30)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the transmission line circuit shown in the figure below:If all the line segments in the circuit are lossless, then the input impedance Zinwill be _________ Ω.(rounded off to two decimal places)",
+      "question_latex": "Consider the transmission line circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\n\n\nIf all the line segments in the circuit are lossless, then the input impedance Z\\textsubscript{in} will be \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$.\n\\newline\n\n(rounded off to two decimal places)",
+      "options": [],
+      "answer": "22.22",
+      "solution_text": "22.22 (22.00 - 22.50)",
+      "solution_latex": "22.22 (22.00 - 22.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Two identical antennas have directive gain of 30 dB. One antenna is used for transmitting and the other one is used for receiving. If the receiving antenna receives 10 mW at a frequency of 300 MHz, then the power transmitted is _________ mW. (rounded off to two decimal places)(Assume antennas are separated by a distance of 500 m)",
+      "question_latex": "Two identical antennas have directive gain of 30 dB. One antenna is used for transmitting and the other one is used for receiving. If the receiving antenna receives 10 mW at a frequency of 300 MHz, then the power transmitted is \\_\\_\\_\\_\\_\\_\\_\\_\\_ mW. (rounded off to two decimal places)\n\\newline\n\n(Assume antennas are separated by a distance of 500 m)",
+      "options": [],
+      "answer": "394.78",
+      "solution_text": "394.78 (390.00 - 400.00)",
+      "solution_latex": "394.78 (390.00 - 400.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following conditions will guarantee a distortionless transmission line?",
+      "question_latex": "Which of the following conditions will guarantee a distortionless transmission line?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.R=G= 0",
+          "latex": "\\textit{R} = \\textit{G} = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.RC=GL",
+          "latex": "\\textit{RC} = \\textit{GL}"
+        },
+        {
+          "option": "C",
+          "text": "C.Very low frequency range (R>> ωL,G>> ωC)",
+          "latex": "Very low frequency range (\\textit{R} >> $\\omega$\\textit{L}, \\textit{G} >> $\\omega$\\textit{C})"
+        },
+        {
+          "option": "D",
+          "text": "D.Very high frequency range (R<< ωL,G<< ωC)",
+          "latex": "Very high frequency range (\\textit{R} << $\\omega$\\textit{L}, \\textit{G} << $\\omega$\\textit{C})"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In an impedance Smith chart, a clockwise movement along a constant resistance circle gives rise to",
+      "question_latex": "In an impedance Smith chart, a clockwise movement along a constant resistance circle gives rise to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a decrease in the value of reactance",
+          "latex": "a decrease in the value of reactance"
+        },
+        {
+          "option": "B",
+          "text": "B.an increase in the value of reactance",
+          "latex": "an increase in the value of reactance"
+        },
+        {
+          "option": "C",
+          "text": "C.no change in reactance value",
+          "latex": "no change in reactance value"
+        },
+        {
+          "option": "D",
+          "text": "D.no change in resistance value",
+          "latex": "no change in resistance value"
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)",
+      "solution_latex": "(b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An end fire array consisting of several half wavelength long isotropic radiators is to have a directive gain of 60. Then the Beam Width between First Null (BWFN) is _______ (in degrees). (Rounded off to two decimal places)",
+      "question_latex": "An end fire array consisting of several half wavelength long isotropic radiators is to have a directive gain of 60. Then the Beam Width between First Null (BWFN) is \\_\\_\\_\\_\\_\\_\\_ (in degrees). (Rounded off to two decimal places)",
+      "options": [],
+      "answer": "41.84",
+      "solution_text": "41.84 (40.00 - 43.00)",
+      "solution_latex": "41.84 (40.00 - 43.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    }
+  ]
+}

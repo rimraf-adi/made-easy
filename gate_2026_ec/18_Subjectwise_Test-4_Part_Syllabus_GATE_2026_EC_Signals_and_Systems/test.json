@@ -1,0 +1,858 @@
+{
+  "num": 18,
+  "title": "Subjectwise Test-4 Part Syllabus GATE 2026 EC Signals and Systems",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/040_Subjectwise Test-4 Part Syllabus GATE 2026 EC Signals and Systems.html",
+  "question_count": 33,
+  "image_count": 125,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Two independent signalsx1(t) andx2(t) are periodic with period ‘T0’. The product of the two periodic signals is,",
+      "question_latex": "Two independent signals \\textit{x}\\textsubscript{1}(\\textit{t}) and \\textit{x}\\textsubscript{2}(\\textit{t}) are periodic with period `\\textit{T}\\textsubscript{0}'. The product of the two periodic signals is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Periodic with periodT0.",
+          "latex": "Periodic with period \\textit{T}\\textsubscript{0}."
+        },
+        {
+          "option": "B",
+          "text": "B.Periodic with period 2T0.",
+          "latex": "Periodic with period 2\\textit{T}\\textsubscript{0}."
+        },
+        {
+          "option": "C",
+          "text": "C.Aperiodic.",
+          "latex": "Aperiodic."
+        },
+        {
+          "option": "D",
+          "text": "D.Periodic with periodT0/2.",
+          "latex": "Periodic with period \\textit{T}\\textsubscript{0}/2."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A discrete time system described byy[n] =n2x[n] (wherey[n] andx[n] are the output and the input sequences) is,",
+      "question_latex": "A discrete time system described by \\textit{y}[\\textit{n}] = \\textit{n}\\textsuperscript{2}\\textit{x}[\\textit{n}] (where \\textit{y}[\\textit{n}] and \\textit{x}[\\textit{n}] are the output and the input sequences) is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Linear",
+          "latex": "Linear"
+        },
+        {
+          "option": "B",
+          "text": "B.Causal",
+          "latex": "Causal"
+        },
+        {
+          "option": "C",
+          "text": "C.Stable",
+          "latex": "Stable"
+        },
+        {
+          "option": "D",
+          "text": "D.Time-invariant",
+          "latex": "Time-invariant"
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A stable LTI system has impulse responseChoose the correct range for ‘p’ and ‘q’.",
+      "question_latex": "A stable LTI system has impulse response\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\nChoose the correct range for `\\textit{p}' and `\\textit{q}'.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a discrete time system with impulse responseThe value of constant ‘k’ such thatis ________.",
+      "question_latex": "Consider a discrete time system with impulse response \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n The value of constant `\\textit{k}' such that \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The Fourier transform of the signal shown in the following figure is,",
+      "question_latex": "The Fourier transform of the signal shown in the following figure is,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A stable signalhas Discrete Time Fourier TransformX(ejω). The value ofis,",
+      "question_latex": "A stable signal \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}} has Discrete Time Fourier Transform \\textit{X}(\\textit{e}\\textsuperscript{j$\\omega$}). The value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The z-transform of the given signal isX(z).The value ofX(5) is __________ (Rounded off to one-decimal place).",
+      "question_latex": "The z-transform of the given signal is \\textit{X}(\\textit{z}).\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nThe value of \\textit{X}(5) is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (Rounded off to one-decimal place).",
+      "options": [],
+      "answer": "1.6",
+      "solution_text": "1.6 (1.4 - 1.8)",
+      "solution_latex": "1.6 (1.4 - 1.8)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The signalis,",
+      "question_latex": "The signal \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Power signal with power of 1 unit.",
+          "latex": "Power signal with power of 1 unit."
+        },
+        {
+          "option": "B",
+          "text": "B.Energy signal with energy of 1 unit.",
+          "latex": "Energy signal with energy of 1 unit."
+        },
+        {
+          "option": "C",
+          "text": "C.Neither a power nor an energy signal.",
+          "latex": "Neither a power nor an energy signal."
+        },
+        {
+          "option": "D",
+          "text": "D.Power signal with power ofunit.",
+          "latex": "Power signal with power of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n unit."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A signalx1(t) is transformed into signalx2(t) as shown in below figures.Ifx2(t) =x1(3t– 6), then the value of (a+b) is __________.(Rounded off to two decimal places)",
+      "question_latex": "A signal \\textit{x}\\textsubscript{1}(\\textit{t}) is transformed into signal \\textit{x}\\textsubscript{2}(\\textit{t}) as shown in below figures.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n\n\nIf \\textit{x}\\textsubscript{2}(\\textit{t}) = \\textit{x}\\textsubscript{1}(3\\textit{t} -- 6), then the value of (\\textit{a} + \\textit{b}) is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "4.33",
+      "solution_text": "4.33 (4.30 - 4.50)",
+      "solution_latex": "4.33 (4.30 - 4.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Letx(t) andy(t) are the input and output of an LTI system described as,Ifh(t) is the impulse response of the system, the value ofis _________. (Rounded off to one decimal place)",
+      "question_latex": "Let \\textit{x}(\\textit{t}) and \\textit{y}(\\textit{t}) are the input and output of an LTI system described as,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\nIf \\textit{h}(\\textit{t}) is the impulse response of the system, the value of  \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded off to one decimal place)",
+      "options": [],
+      "answer": "0.5",
+      "solution_text": "0.5 (0.5 - 0.5)",
+      "solution_latex": "0.5 (0.5 - 0.5)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A discrete time signal is described asThe conjugate anti-symmetric part ofx[n] isxas[n]. The plot of signalis,",
+      "question_latex": "A discrete time signal is described as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n The conjugate anti-symmetric part of \\textit{x}[\\textit{n}] is\n\\newline\n\n\\textit{x}\\textsubscript{as}[\\textit{n}]. The plot of signal \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}} is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following properties is incorrect with respect to the system described by",
+      "question_latex": "Which of the following properties is incorrect with respect to the system described by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.System is linear",
+          "latex": "System is linear"
+        },
+        {
+          "option": "B",
+          "text": "B.System is time invariant",
+          "latex": "System is time invariant"
+        },
+        {
+          "option": "C",
+          "text": "C.System is causal",
+          "latex": "System is causal"
+        },
+        {
+          "option": "D",
+          "text": "D.System is stable",
+          "latex": "System is stable"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The 8-point DFT of the sequencex[n] =u[n] –u[n– 8] isX[k]. The value ofis __________.",
+      "question_latex": "The 8-point DFT of the sequence \\textit{x}[\\textit{n}] = \\textit{u}[\\textit{n}] -- \\textit{u}[\\textit{n} -- 8] is \\textit{X}[\\textit{k}]. The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "8",
+      "solution_text": "8 (8 - 8)",
+      "solution_latex": "8 (8 - 8)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "If a continuous-time signalx(t) is periodic with period ‘T’, then which of the following options is/are correct for any real α, β and a?",
+      "question_latex": "If a continuous-time signal \\textit{x}(\\textit{t}) is periodic with period `\\textit{T}', then which of the following options is/are correct for any real $\\alpha$, $\\beta$ and a?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0048.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The step responses[n] of a discrete-time LTI system is given by,The impulse responseh[n] of the system atn= 0 and β = 0.5 is __________.",
+      "question_latex": "The step response \\textit{s}[\\textit{n}] of a discrete-time LTI system is given by,\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0053.png}}\n\n\n\n\n\n\nThe impulse response \\textit{h}[\\textit{n}] of the system at \\textit{n} = 0 and $\\beta$ = 0.5 is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An A/D and D/A converter is interfaced with discrete time filter having frequency response:If the sampling frequency for A/D and D/A converters are same,fs= 500 Hz, then the output y(n) of Discrete filter if input to A/D converter isx(t) = sin125πtis,",
+      "question_latex": "An A/D and D/A converter is interfaced with discrete time filter having frequency response:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\n\n\nIf the sampling frequency for A/D and D/A converters are same, \\textit{f\\textsubscript{s}} = 500 Hz, then the output y(n) of Discrete filter if input to A/D converter is \\textit{x}(\\textit{t}) = sin125$\\pi$\\textit{t} is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The complex exponential Fourier series coefficients forThe coefficientCkfor k = 2 is _________.",
+      "question_latex": "The complex exponential Fourier series coefficients for \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0061.png}} The coefficient \\textit{C\\textsubscript{k }}for k = 2 is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0)",
+      "solution_latex": "0 (0 - 0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The Fourier transform of the signalThe value of spectrum at origin i.e.X(0) is,",
+      "question_latex": "The Fourier transform of the signal \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}\n The value of spectrum at origin i.e. \\textit{X}(0) is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0064.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0065.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a continuous-time LTI system described byIf the inputx(t) is the periodic square waveform shown in figure below, the magnitude of 3rd-harmonic in the exponential Fourier-series of the output y(t) is __________. (Rounded off to three decimal places)",
+      "question_latex": "Consider a continuous-time LTI system described by\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}\n\n\n\n\n\n\nIf the input \\textit{x}(\\textit{t}) is the periodic square waveform shown in figure below, the magnitude of 3\\textsuperscript{rd}-harmonic in the exponential Fourier-series of the output y(t) is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded off to three decimal places)\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}",
+      "options": [],
+      "answer": "0.011",
+      "solution_text": "0.011 (0.001 - 0.015)",
+      "solution_latex": "0.011 (0.001 - 0.015)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "IfX[k] is the DFT of the sequence x[n], then which of the following relations is true? (where ∗ denotes the complex conjugate)",
+      "question_latex": "If \\textit{X}[\\textit{k}] is the DFT of the sequence x[n], then which of the following relations is true? (where ∗ denotes the complex conjugate)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The system functionH(z) of a causal discrete-time LTI system is given by,where ‘q’ is real number and |q| < 1. The value of ‘p’ so that the frequency response H(Ω) of thesystem satisfies the conditions to be an all-pass filter is,",
+      "question_latex": "The system function \\textit{H}(\\textit{z}) of a causal discrete-time LTI system is given by,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}\n\n\n\n\n\n\nwhere `\\textit{q}' is real number and |\\textit{q}| < 1. The value of `\\textit{p}' so that the frequency response H($\\Omega$) of the\n\\newline\n\nsystem satisfies the conditions to be an all-pass filter is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0079.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0080.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Letx[n] be a periodic signal with period N = 4 and Fourier series coefficientsXk= –Xk – 2. A signalwith periodN= 4 is generated.Denoting the Fourier series coefficients ofy[n] byYk, the functiong(k) such thatYk=g(k) ×Xkis,",
+      "question_latex": "Let \\textit{x}[\\textit{n}] be a periodic signal with period N = 4 and Fourier series coefficients \\textit{X\\textsubscript{k}} = --\\textit{X}\\textsubscript{k -- 2}. A signal \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}\n with period \\textit{N} = 4 is generated.\n\n\n\n\nDenoting the Fourier series coefficients of \\textit{y}[\\textit{n}] by \\textit{Y\\textsubscript{k}}, the function \\textit{g}(\\textit{k}) such that \\textit{Y\\textsubscript{k}} = \\textit{g}(\\textit{k}) $\\times$ \\textit{X\\textsubscript{k}} is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The total area under the functionis __________.",
+      "question_latex": "The total area under the function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "125",
+      "solution_text": "125 (125 - 125)",
+      "solution_latex": "125 (125 - 125)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The step response for the LTI system represented by the impulse response,h[n] = (–1)n[u(n+ 2) –u(n– 3)] is,",
+      "question_latex": "The step response for the LTI system represented by the impulse response, \\textit{h}[\\textit{n}] = (--1)\\textit{\\textsuperscript{n}}[\\textit{u}(\\textit{n} + 2) -- \\textit{u}(\\textit{n} -- 3)] is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0093.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0094.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0095.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0096.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a continuous-time system whose frequency response is,When the input to this system is a signalx(t) with the fundamental period T = π/6 and Fourier series coefficientXn, it is found that y(t) =x(t).The largest value of |n| for whichXn≠ 0 is _________.",
+      "question_latex": "Consider a continuous-time system whose frequency response is,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}\n\n\n\n\n\n\nWhen the input to this system is a signal \\textit{x}(t) with the fundamental period T = $\\pi$/6 and Fourier series coefficient \\textit{X\\textsubscript{n}}, it is found that y(t) = \\textit{x}(\\textit{t}).\n\\newline\n\nThe largest value of |\\textit{n}| for which \\textit{X\\textsubscript{n}} $\\ne$ 0 is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "8",
+      "solution_text": "8 (8 - 8)",
+      "solution_latex": "8 (8 - 8)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0099.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "It is given that",
+      "question_latex": "It is given that\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.20j",
+          "latex": "20\\textit{j}"
+        },
+        {
+          "option": "B",
+          "text": "B.16j",
+          "latex": "16\\textit{j}"
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the following frequency response for a causal and stable LTI system:Which of the following statements is true about group delay, τg(ω)?",
+      "question_latex": "Consider the following frequency response for a causal and stable LTI system:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0102.png}\\end{center}\n\n\n\n\nWhich of the following statements is true about group delay, $\\tau$\\textsubscript{g}($\\omega$)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0103.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0104.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0105.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0106.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0107.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider an RC LPF with cut-off frequency,If the input voltage has the PSDthen the power at the output of filter is",
+      "question_latex": "Consider an RC LPF with cut-off frequency, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0108.png}\\end{center}\n If the input voltage has the PSD \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0109.png}} then the power at the output of filter is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.0.5",
+          "latex": "0.5"
+        },
+        {
+          "option": "D",
+          "text": "D.0.25",
+          "latex": "0.25"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0110.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider an LTI-system with impulse-response “h(n)”:then the output of system atn= 2 is _________.",
+      "question_latex": "Consider an LTI-system with impulse-response ``\\textit{h}(\\textit{n})'':\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0111.png}\\end{center}\n\n\n\n\nthen the output of system at \\textit{n} = 2 is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0",
+      "solution_latex": "0"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider a signalx[n] whose real and imaginary parts of the spectrum are as shown below:The value ofis __________.",
+      "question_latex": "Consider a signal \\textit{x}[\\textit{n}] whose real and imaginary parts of the spectrum are as shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0112.png}\\end{center}\n\n\n\n\n\n\nThe value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0113.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0114.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The Nyquist rate of the signalg(t) = sinc(Gt) + sinc2(Gt) forG= 80 is __________ Hz.",
+      "question_latex": "The Nyquist rate of the signal \\textit{g}(\\textit{t}) = sinc(\\textit{Gt}) + sinc\\textsuperscript{2}(\\textit{Gt}) for \\textit{G} = 80 is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ Hz.",
+      "options": [],
+      "answer": "160",
+      "solution_text": "160 (160 - 160)",
+      "solution_latex": "160 (160 - 160)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0115.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The z-transform of the step-response of an LTI system whose impulse response is given by",
+      "question_latex": "The z-transform of the step-response of an LTI system whose impulse response is given by\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0116.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0117.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0118.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0119.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0120.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0121.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Which of the following statement(s) is/are true for the signal",
+      "question_latex": "Which of the following statement(s) is/are true for the signal \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0122.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0123.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0124.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.The ROC of the signal is Re{s} > –2.",
+          "latex": "The ROC of the signal is Re\\{s\\} > --2."
+        },
+        {
+          "option": "D",
+          "text": "D.The ROC of the signal is 0 < Re{s} < 2.",
+          "latex": "The ROC of the signal is 0 < Re\\{s\\} < 2."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)",
+      "solution_latex": "(b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0125.png}\\end{center}"
+    }
+  ]
+}

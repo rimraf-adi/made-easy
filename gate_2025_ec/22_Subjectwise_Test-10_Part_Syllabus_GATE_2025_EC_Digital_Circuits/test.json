@@ -1,0 +1,858 @@
+{
+  "num": 22,
+  "title": "Subjectwise Test-10 Part Syllabus GATE 2025 EC Digital Circuits",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/029_Subjectwise Test-10 Part Syllabus GATE 2025 EC Digital Circuits.html",
+  "question_count": 33,
+  "image_count": 90,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the combinational circuit shown below:Which of the following outputs of 2 × 4 decoder becomes active for a given input?",
+      "question_latex": "Consider the combinational circuit shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nWhich of the following outputs of 2 $\\times$ 4 decoder becomes active for a given input?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Assume the following values for the counter type or digital ramp ADC: clock frequency is 1 MHz,VT= 0.1 mV; DAC has full scale output = 10.23 V and 10 bit input. The decimal equivalent of the digital output obtained forVA= 3.728 V is ___________.",
+      "question_latex": "Assume the following values for the counter type or digital ramp ADC: clock frequency is 1 MHz, \\textit{V\\textsubscript{T}} = 0.1 mV; DAC has full scale output = 10.23 V and 10 bit input. The decimal equivalent of the digital output obtained for \\textit{V\\textsubscript{A}} = 3.728 V is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "372 to 374",
+      "solution_text": "373 (372 - 374)",
+      "solution_latex": "373 (372 - 374)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The largest value of output from an 8 bit DAC that produces 1 V for a digital input of 00110010 is",
+      "question_latex": "The largest value of output from an 8 bit DAC that produces 1 V for a digital input of 00110010 is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.9 V",
+          "latex": "9 V"
+        },
+        {
+          "option": "B",
+          "text": "B.5.10 V",
+          "latex": "5.10 V"
+        },
+        {
+          "option": "C",
+          "text": "C.2.5 V",
+          "latex": "2.5 V"
+        },
+        {
+          "option": "D",
+          "text": "D.10 V",
+          "latex": "10 V"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the logic circuit shown in the figure below:If all the logic gates are constructed using TTL withmA and bothAandBare kept at logic low, then the magnitude of maximum current into the output of driving gate (X) is equal to _________ × 10–6A.",
+      "question_latex": "Consider the logic circuit shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\nIf all the logic gates are constructed using TTL with \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}} mA and both \\textit{A} and \\textit{B} are kept at logic low, then the magnitude of maximum current into the output of driving gate (\\textit{X}) is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--6} A.",
+      "options": [],
+      "answer": "59 to 61",
+      "solution_text": "60 (59 - 61)",
+      "solution_latex": "60 (59 - 61)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A lawn-sprinkling system is controlled automatically by certain combination of following variables:Season (S= 1, if summer ; 0, otherwise)Moisture content of the soil (M= 1, if high ; 0, if low)Outside temperature (T= 1, if high ; 0, if low)Outside humidity (H= 1, if high ; 0, if low)The sprinkler is turned ‘ON’ under any of the following conditions:1. The moisture content is low in winter.2. The temperature is high and moisture content is low in summer.3. The temperature and humidity is high in summer.4. The temperature and moisture content is low in summer.5. The temperature is high and the humidity is low.Then the minimum number of two input NAND gates required to implement this function is ______.",
+      "question_latex": "A lawn-sprinkling system is controlled automatically by certain combination of following variables:\n\\newline\n\n\tSeason (\\textit{S} = 1, if summer ; 0, otherwise)\n\\newline\n\n\tMoisture content of the soil (\\textit{M} = 1, if high ; 0, if low)\n\\newline\n\n\tOutside temperature (\\textit{T} = 1, if high ; 0, if low)\n\\newline\n\n\tOutside humidity (\\textit{H} = 1, if high ; 0, if low)\n\\newline\n\n\tThe sprinkler is turned `ON' under any of the following conditions:\n\\newline\n\n\t1. The moisture content is low in winter.\n\\newline\n\n\t2. The temperature is high and moisture content is low in summer.\n\\newline\n\n\t3. The temperature and humidity is high in summer.\n\\newline\n\n\t4. The temperature and moisture content is low in summer.\n\\newline\n\n\t5. The temperature is high and the humidity is low.\n\\newline\n\n\tThen the minimum number of two input NAND gates required to implement this function is \\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "EPROM contents can be erased by exposing it to",
+      "question_latex": "EPROM contents can be erased by exposing it to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ultraviolet rays",
+          "latex": "Ultraviolet rays"
+        },
+        {
+          "option": "B",
+          "text": "B.Infrared rays",
+          "latex": "Infrared rays"
+        },
+        {
+          "option": "C",
+          "text": "C.Burst of microwaves",
+          "latex": "Burst of microwaves"
+        },
+        {
+          "option": "D",
+          "text": "D.Intense heat radiations",
+          "latex": "Intense heat radiations"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)EPROM contents can be erased by exposing it to ultraviolet rays.The ultraviolet light passes through a window in the IC package to the EPROM chip where it releases stored charges. Photons of the UV light cause ionization within the silicon oxide, which allows the stored charge on the floating gate to dissipate. Thus, the stored contents are erased.",
+      "solution_latex": "(a)\n\\newline\n\n\tEPROM contents can be erased by exposing it to ultraviolet rays.\n\\newline\n\n\tThe ultraviolet light passes through a window in the IC package to the EPROM chip where it releases stored charges. Photons of the UV light cause ionization within the silicon oxide, which allows the stored charge on the floating gate to dissipate. Thus, the stored contents are erased."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider an 8-bit DAC using binary-weighted resistors withVref= 5 V.The values ofRwhich will limit the maximum current drawn from the supply (Vref) to be not more than 10 mA is/are",
+      "question_latex": "Consider an 8-bit DAC using binary-weighted resistors with \\textit{V}\\textsubscript{ref }= 5 V.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\nThe values of \\textit{R} which will limit the maximum current drawn from the supply (\\textit{V}\\textsubscript{ref}) to be not more than 10 mA is/are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.650 Ω",
+          "latex": "650 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.996 Ω",
+          "latex": "996 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.1000 Ω",
+          "latex": "1000 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.1020 Ω",
+          "latex": "1020 $\\Omega$"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If the input to T flip-flop is 100 Hz signal, the final output of the three T flip flops in cascade is",
+      "question_latex": "If the input to T flip-flop is 100 Hz signal, the final output of the three T flip flops in cascade is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1000 Hz",
+          "latex": "1000 Hz"
+        },
+        {
+          "option": "B",
+          "text": "B.500 Hz",
+          "latex": "500 Hz"
+        },
+        {
+          "option": "C",
+          "text": "C.333 Hz",
+          "latex": "333 Hz"
+        },
+        {
+          "option": "D",
+          "text": "D.12.5 Hz",
+          "latex": "12.5 Hz"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the following series, the same integer is expressed in different number system. The missing number of the series 10000, 121, 100, ?, 24, 22, 20 is ___________.",
+      "question_latex": "In the following series, the same integer is expressed in different number system. The missing number of the series 10000, 121, 100, ?, 24, 22, 20 is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "31",
+      "solution_text": "31 (31 - 31)",
+      "solution_latex": "31 (31 - 31)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In successive approximation A/D converter, offset voltage equal tois added to the D/A converter’s output. This is done to",
+      "question_latex": "In successive approximation A/D converter, offset voltage equal to \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n is added to the D/A converter's output. This is done to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Improve the speed of operation.",
+          "latex": "Improve the speed of operation."
+        },
+        {
+          "option": "B",
+          "text": "B.Reduce the maximum quantization error.",
+          "latex": "Reduce the maximum quantization error."
+        },
+        {
+          "option": "C",
+          "text": "C.Increase the number of bits at the output.",
+          "latex": "Increase the number of bits at the output."
+        },
+        {
+          "option": "D",
+          "text": "D.Increase the range of input voltage that can be converted.",
+          "latex": "Increase the range of input voltage that can be converted."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)It is done to reduce the maximum quantization error to ±LSB/2.",
+      "solution_latex": "(b)\n\\newline\n\n\tIt is done to reduce the maximum quantization error to $\\pm$LSB/2."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A chemical plant needs a microprocessor driven alarm system to warn for critical conditions in one of its chemical tanks. The tank has four high/lowswitches that monitor temperature (T), pressure (P), fluid level (L) and weight (W). Design a system that will notify the microprocessor to activate an alarm when any one of the following conditions arise:1. High fluid level with high temperature and high pressure.2. Low fluid level with high temperature and high weight.3. Low fluid level with low temperature and high pressure.4. Low fluid level with high temperature and low weight.",
+      "question_latex": "A chemical plant needs a microprocessor driven alarm system to warn for critical conditions in one of its chemical tanks. The tank has four high/low \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} switches that monitor temperature (T), pressure (P), fluid level (L) and weight (W). Design a system that will notify the microprocessor to activate an alarm when any one of the following conditions arise:\n\\newline\n\n\t1. High fluid level with high temperature and high pressure.\n\\newline\n\n\t2. Low fluid level with high temperature and high weight.\n\\newline\n\n\t3. Low fluid level with low temperature and high pressure.\n\\newline\n\n\t4. Low fluid level with high temperature and low weight.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following statements are correct regarding flash type ADC?1. Flash type ADC also called as the parallel comparator type ADC or simultaneous ADC is the fastest ADC.2. All comparator outputs are connected to a priority encoder, which produces a digital output corresponding to the input having highest priority.",
+      "question_latex": "Which of the following statements are correct regarding flash type ADC?\n\\newline\n\n\t1. Flash type ADC also called as the parallel comparator type ADC or simultaneous ADC is the fastest ADC.\n\\newline\n\n\t2. All comparator outputs are connected to a priority encoder, which produces a digital output corresponding to the input having highest priority.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 only",
+          "latex": "1 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 only",
+          "latex": "2 only"
+        },
+        {
+          "option": "C",
+          "text": "C.Both 1 and 2",
+          "latex": "Both 1 and 2"
+        },
+        {
+          "option": "D",
+          "text": "D.Neither 1 nor 2",
+          "latex": "Neither 1 nor 2"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)A flash ADC (also known as a direct-conversion ADC) uses a linear voltage ladder with a comparator at each “rung” of the ladder to compare the input voltage to successive reference voltages. The output of these comparators is generally fed into a priority encoder, giving the digital output. Due to simultaneous comaprisons, they can carry out the conversion in a single step, and hence is the fastest among all ADCs.",
+      "solution_latex": "(c)\n\\newline\n\n\tA flash ADC (also known as a direct-conversion ADC) uses a linear voltage ladder with a comparator at each ``rung'' of the ladder to compare the input voltage to successive reference voltages. The output of these comparators is generally fed into a priority encoder, giving the digital output. Due to simultaneous comaprisons, they can carry out the conversion in a single step, and hence is the fastest among all ADCs."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The decimal number 3.248 × 104is represented in a single precision floating point binary number as",
+      "question_latex": "The decimal number 3.248 $\\times$ 10\\textsuperscript{4} is represented in a single precision floating point binary number as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 01101011 11110110100100000000000",
+          "latex": "1 01101011 11110110100100000000000"
+        },
+        {
+          "option": "B",
+          "text": "B.0 01100010 00001000001000100111111",
+          "latex": "0 01100010 00001000001000100111111"
+        },
+        {
+          "option": "C",
+          "text": "C.0 10001101 11111011100000000000000",
+          "latex": "0 10001101 11111011100000000000000"
+        },
+        {
+          "option": "D",
+          "text": "D.1 10001101 111110111000000000000000",
+          "latex": "1 10001101 111110111000000000000000"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a particular number system, the cubic equationthen the base of the number system is __________.",
+      "question_latex": "In a particular number system, the cubic equation \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n then the base of the number system is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "15",
+      "solution_text": "15 (15 - 15)",
+      "solution_latex": "15 (15 - 15)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider 4 : 1 MUX based circuit shown below:AandBare two periodic signals with duty cycles 25% and 50% respectively as given in the figure below:If +5V and +0V are used to represent logic 1 and logic 0 respectively, then the duty cycle of the output is",
+      "question_latex": "Consider 4 : 1 MUX based circuit shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\n\\textit{A} and \\textit{B} are two periodic signals with duty cycles 25\\% and 50\\% respectively as given in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\nIf +5V and +0V are used to represent logic 1 and logic 0 respectively, then the duty cycle of the output is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.25%",
+          "latex": "25\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.50%",
+          "latex": "50\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.66%",
+          "latex": "66\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.33%",
+          "latex": "33\\%"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the register circuit shown in figure below:Regarding the operation of above given register, which of the following options is/are correct?",
+      "question_latex": "Consider the register circuit shown in figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\n\n\nRegarding the operation of above given register, which of the following options is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a, b, c, d)",
+      "solution_latex": "(a, b, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following Boolean expressions represents the output of a 4 bit even parity generator with inputsA,B,CandD?",
+      "question_latex": "Which of the following Boolean expressions represents the output of a 4 bit even parity generator with inputs \\textit{A}, \\textit{B}, \\textit{C} and \\textit{D}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0039.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0041.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A bank has 3 locks with 1 key for each lock. Each key is owned by a different person. In order to open the vault, atleast two people must insert their keys into the assigned locks. If the system is to be designed with only two input NAND gates, then the minimum number of two-input NAND gates required are __________.",
+      "question_latex": "A bank has 3 locks with 1 key for each lock. Each key is owned by a different person. In order to open the vault, atleast two people must insert their keys into the assigned locks. If the system is to be designed with only two input NAND gates, then the minimum number of two-input NAND gates required are \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "6",
+      "solution_text": "6 (6 - 6)",
+      "solution_latex": "6 (6 - 6)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A combinational circuit has four-bit input number (A,B,C,D) withAas MSB and the output is the 2’s complement of the input number (F4,F3,F2,F1) with F4 as MSB. Then the logic function forF2is equivalent to",
+      "question_latex": "A combinational circuit has four-bit input number (\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}) with \\textit{A} as MSB and the output is the 2's complement of the input number (\\textit{F}\\textsubscript{4}, \\textit{F}\\textsubscript{3}, \\textit{F}\\textsubscript{2}, \\textit{F}\\textsubscript{1}) with F4 as MSB. Then the logic function for \\textit{F}\\textsubscript{2 }is equivalent to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "You are designing a 5 to 32 decoder using 3 to 8 decoders and a single 2 to 4 decoder. How would you connect the enable inputs of the 3 to 8 decoders?",
+      "question_latex": "You are designing a 5 to 32 decoder using 3 to 8 decoders and a single 2 to 4 decoder. How would you connect the enable inputs of the 3 to 8 decoders?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Connect the enable inputs of 3 to 8 decoders to a common ground.",
+          "latex": "Connect the enable inputs of 3 to 8 decoders to a common ground."
+        },
+        {
+          "option": "B",
+          "text": "B.Connect the enable inputs of the 3 to 8 decoders to the outputs of the 2 to 4 decoder.",
+          "latex": "Connect the enable inputs of the 3 to 8 decoders to the outputs of the 2 to 4 decoder."
+        },
+        {
+          "option": "C",
+          "text": "C.Connect the enable inputs of the 3 to 8 decoders to the least significant bit (LSB) of the input.",
+          "latex": "Connect the enable inputs of the 3 to 8 decoders to the least significant bit (LSB) of the input."
+        },
+        {
+          "option": "D",
+          "text": "D.Connect the enable inputs of the 3 to 8 decoders to the most significant bit (MSB) of the input.",
+          "latex": "Connect the enable inputs of the 3 to 8 decoders to the most significant bit (MSB) of the input."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)A 5-to-32 decoder can be built using a 2-to-4 decoder and four 3-to-8 decoders. Using the two MSB inputs, Lthe 2 to 4 decoder generates 4 outputs which are connected to the enable inputs of four 3 to 8 decoders to generate 32 outputs. The remaining three input bits are connected to the input lines of all four 3-to-8 decoders to determine the specific output within the enabled group.",
+      "solution_latex": "(b)\n\\newline\n\n\tA 5-to-32 decoder can be built using a 2-to-4 decoder and four 3-to-8 decoders. Using the two MSB inputs, Lthe 2 to 4 decoder generates 4 outputs which are connected to the enable inputs of four 3 to 8 decoders to generate 32 outputs. The remaining three input bits are connected to the input lines of all four 3-to-8 decoders to determine the specific output within the enabled group."
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A dual slope A/D converter has a resolution of 8-bits. The clock rate is 51.2 kHz. Then the maximum rate of sample conversion is _____________ samples per sec.",
+      "question_latex": "A dual slope A/D converter has a resolution of 8-bits. The clock rate is 51.2 kHz. Then the maximum rate of sample conversion is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ samples per sec.",
+      "options": [],
+      "answer": "95 to 105",
+      "solution_text": "100 (95 - 105)",
+      "solution_latex": "100 (95 - 105)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the following sequential circuit shown in figure below:The above sequential circuit acts as a [AssumeR1,R2: RESET inputs]",
+      "question_latex": "Consider the following sequential circuit shown in figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n\n\n\n\nThe above sequential circuit acts as a [Assume \\textit{R}\\textsubscript{1}, \\textit{R}\\textsubscript{2}: RESET inputs]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.MOD-3 counter",
+          "latex": "MOD-3 counter"
+        },
+        {
+          "option": "B",
+          "text": "B.MOD-10 counter",
+          "latex": "MOD-10 counter"
+        },
+        {
+          "option": "C",
+          "text": "C.MOD-5 counter",
+          "latex": "MOD-5 counter"
+        },
+        {
+          "option": "D",
+          "text": "D.MOD-6 counter",
+          "latex": "MOD-6 counter"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A Boolean function is given as,Then the minimum number of two input NAND gates required to implement this function is ________.",
+      "question_latex": "A Boolean function is given as,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}\n\n\n\n\nThen the minimum number of two input NAND gates required to implement this function is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "6",
+      "solution_text": "6 (6 - 6)",
+      "solution_latex": "6 (6 - 6)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the logic circuit given below:The minimized expression forF(X,Y,Z) is",
+      "question_latex": "Consider the logic circuit given below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}\n\n\n\n\nThe minimized expression for \\textit{F}(\\textit{X}, \\textit{Y}, \\textit{Z}) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0058.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0059.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0061.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the below circuit:The duty cycle of the outputY1is ____________ (in %)",
+      "question_latex": "Consider the below circuit:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}\n\n\n\n\nThe duty cycle of the output \\textit{Y}\\textsubscript{1} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (in \\%)",
+      "options": [],
+      "answer": "19 to 21",
+      "solution_text": "20 (19 - 21)",
+      "solution_latex": "20 (19 - 21)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the combinational circuit shown below:The output expression ‘Y’ is",
+      "question_latex": "For the combinational circuit shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}\n\n\n\n\nThe output expression `\\textit{Y}' is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0066.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0067.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0069.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the logic circuit consisting of tristate buffers shown below:Then the output (Y) of the logic circuit is equal to",
+      "question_latex": "Consider the logic circuit consisting of tristate buffers shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}\n\n\n\n\nThen the output (\\textit{Y}) of the logic circuit is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.C",
+          "latex": "\\textit{C}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0073.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.ABC",
+          "latex": "\\textit{ABC\n\\newline\n\n}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0074.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A MOD-8 gray up-counter is constructed using T-flip-flops only. If the initial state of the counter is S0= 110, then the minimum number of clock cycles required to reach a state of (101) will be _________.",
+      "question_latex": "A MOD-8 gray up-counter is constructed using T-flip-flops only. If the initial state of the counter is S\\textsubscript{0} = 110, then the minimum number of clock cycles required to reach a state of (101) will be \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider a 4 × 1 MUX circuit as shown below:Then the output, ‘F’ is equal to",
+      "question_latex": "Consider a 4 $\\times$ 1 MUX circuit as shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}\n\n\n\n\nThen the output, `\\textit{F} ' is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0078.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0079.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "AnR-2Rladder type DAC is as shown below:IfR= 10 kΩ, with binary input 010, then the output voltageVois _______ V.",
+      "question_latex": "An \\textit{R}-2\\textit{R} ladder type DAC is as shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}\n\n\n\n\nIf \\textit{R} = 10 k$\\Omega$, with binary input 010, then the output voltage \\textit{V\\textsubscript{o}} is \\_\\_\\_\\_\\_\\_\\_ V.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5 (5 - 5)",
+      "solution_latex": "5 (5 - 5)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the following sequential circuit:After applying 4 clock pulses, which input sequence(s) for ABC will always generate logic 1 at the output Z? (Assume initially all flip-flops are cleared)",
+      "question_latex": "Consider the following sequential circuit:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}\n\n\n\n\nAfter applying 4 clock pulses, which input sequence(s) for ABC will always generate logic 1 at the output Z? (Assume initially all flip-flops are cleared)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.111",
+          "latex": "111"
+        },
+        {
+          "option": "B",
+          "text": "B.101",
+          "latex": "101"
+        },
+        {
+          "option": "C",
+          "text": "C.001",
+          "latex": "001"
+        },
+        {
+          "option": "D",
+          "text": "D.110",
+          "latex": "110"
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a, b, c, d)",
+      "solution_latex": "(a, b, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the Boolean expression,The minimum number of NAND-gates required to implement this function ‘f’ will be ______.",
+      "question_latex": "Consider the Boolean expression,\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0087.png}}\n\n\n\n\nThe minimum number of NAND-gates required to implement this function `\\textit{f} ' will be \\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0",
+      "solution_latex": "0\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the combinational circuit below,The duration for which the output Y will be high is ________ (in nsec).",
+      "question_latex": "Consider the combinational circuit below,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}\n\n\n\n\nThe duration for which the output Y will be high is \\_\\_\\_\\_\\_\\_\\_\\_ (in nsec).",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}"
+    }
+  ]
+}

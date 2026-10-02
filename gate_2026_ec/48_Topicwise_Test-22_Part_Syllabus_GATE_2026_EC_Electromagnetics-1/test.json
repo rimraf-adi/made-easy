@@ -1,0 +1,461 @@
+{
+  "num": 48,
+  "title": "Topicwise Test-22 Part Syllabus GATE 2026 EC Electromagnetics-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/080_Topicwise Test-22 Part Syllabus GATE 2026 EC Electromagnetics-1.html",
+  "question_count": 17,
+  "image_count": 56,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "At the bottom of a microwave oven,E= 2.5 kV/m. If this value is found uniformly over the entire area of the oven, which is 500 cm2, the power delivered by the oven is ________ W.(Assume μ = μ0, ε = ε0)",
+      "question_latex": "At the bottom of a microwave oven, \\textit{E} = 2.5 kV/m. If this value is found uniformly over the entire area of the oven, which is 500 cm\\textsuperscript{2}, the power delivered by the oven is \\_\\_\\_\\_\\_\\_\\_\\_ W.\n\\newline\n\n(Assume $\\mu$ = $\\mu$\\textsubscript{0}, $\\epsilon$ = $\\epsilon$\\textsubscript{0})",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.414.46",
+          "latex": "414.46"
+        },
+        {
+          "option": "B",
+          "text": "B.207.23",
+          "latex": "207.23"
+        },
+        {
+          "option": "C",
+          "text": "C.8289.13",
+          "latex": "8289.13"
+        },
+        {
+          "option": "D",
+          "text": "D.4144.56",
+          "latex": "4144.56"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following conditions is true for Lossy dielectrics?",
+      "question_latex": "Which of the following conditions is true for Lossy dielectrics?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the codes given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the codes given below the lists:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A vector in spherical coordinates is given byThe divergence ofis",
+      "question_latex": "A vector in spherical coordinates is given by\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\n\n\nThe divergence of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.zero",
+          "latex": "zero"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.zero except atr= 0",
+          "latex": "zero except at \\textit{r} = 0"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The electrostatic potential due to a certain charge distribution isV= 2 (x2+ y2+ z2). The charge density giving rise to above potential is",
+      "question_latex": "The electrostatic potential due to a certain charge distribution is \\textit{V} = 2 (x\\textsuperscript{2}+ y\\textsuperscript{2}+ z\\textsuperscript{2}). The charge density giving rise to above potential is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A material has σ = 5 × 10–2siemens/meter and ε = 2.5 ε0. The frequency at which magnitude of the displacement current density is equal to the conduction current density is _________ MHz. (Rounded off to the nearest integer)",
+      "question_latex": "A material has $\\sigma$ = 5 $\\times$ 10\\textsuperscript{--2} siemens/meter and $\\epsilon$ = 2.5 $\\epsilon$\\textsubscript{0}. The frequency at which magnitude of the displacement current density is equal to the conduction current density is \\_\\_\\_\\_\\_\\_\\_\\_\\_ MHz. (Rounded off to the nearest integer)",
+      "options": [],
+      "answer": "360",
+      "solution_text": "360 (359 - 361)",
+      "solution_latex": "360 (359 - 361)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The electric field in a region of space is given by,The value of derivative of the magnetic flux densityis ________.",
+      "question_latex": "The electric field in a region of space is given by,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\n\n\nThe value of derivative of the magnetic flux density \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0)",
+      "solution_latex": "0 (0 - 0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Human exposure to the electromagnetic radiation in air is regarded as safe if the power density is less than 8 mW/m2. The corresponding magnitude of electric field intensity is ________ V/m. (Rounded-off to three decimal places)",
+      "question_latex": "Human exposure to the electromagnetic radiation in air is regarded as safe if the power density is less than 8 mW/m\\textsuperscript{2}. The corresponding magnitude of electric field intensity is \\_\\_\\_\\_\\_\\_\\_\\_ V/m. (Rounded-off to three decimal places)",
+      "options": [],
+      "answer": "2.456",
+      "solution_text": "2.456 (2.300 - 2.600)",
+      "solution_latex": "2.456 (2.300 - 2.600)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Select the correct statements for the boundary conditions at the interface of two different materials so as to obtain specific solution of Maxwell’s equation.",
+      "question_latex": "Select the correct statements for the boundary conditions at the interface of two different materials so as to obtain specific solution of Maxwell's equation.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The tangential components of electric field intensity are continuous across the boundary.",
+          "latex": "The tangential components of electric field intensity are continuous across the boundary."
+        },
+        {
+          "option": "B",
+          "text": "B.The normal components of electric flux density are discontinuous at the boundary by an amount equal to the surface-charge density on the boundary.",
+          "latex": "The normal components of electric flux density are discontinuous at the boundary by an amount equal to the surface-charge density on the boundary."
+        },
+        {
+          "option": "C",
+          "text": "C.The tangential components of magnetic field intensity are discontinuous at the boundary by an amount equal to the surface-current density on the boundary.",
+          "latex": "The tangential components of magnetic field intensity are discontinuous at the boundary by an amount equal to the surface-current density on the boundary."
+        },
+        {
+          "option": "D",
+          "text": "D.The normal components of magnetic flux density are discontinuous across the boundary.",
+          "latex": "The normal components of magnetic flux density are discontinuous across the boundary."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A square loop of 2 m side is placed inxy-plane with its centre at the origin and sides along the coordinate axes. If the magnetic flux density in the region is given by,The emf induced in the loop at t = 10 sec will be",
+      "question_latex": "A square loop of 2 m side is placed in \\textit{xy}-plane with its centre at the origin and sides along the coordinate axes. If the magnetic flux density in the region is given by,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\n\n\nThe emf induced in the loop at t = 10 sec will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.67.38 mV",
+          "latex": "67.38 mV"
+        },
+        {
+          "option": "B",
+          "text": "B.75.49 mV",
+          "latex": "75.49 mV"
+        },
+        {
+          "option": "C",
+          "text": "C.82.68 mV",
+          "latex": "82.68 mV"
+        },
+        {
+          "option": "D",
+          "text": "D.90.42 mV",
+          "latex": "90.42 mV"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Given thatThe corresponding magnetic field intensityis,",
+      "question_latex": "Given that \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}} The corresponding magnetic field intensity \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The electric fieldin a source-free, homogeneous, isotropic region are given as,The direction of power flow in the region is,",
+      "question_latex": "The electric field \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}} in a source-free, homogeneous, isotropic region are given as,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\n\n\nThe direction of power flow in the region is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The maximum potential-gradient that can be imposed in dielectric mediumis 30 kV/cm.The corresponding energy density is",
+      "question_latex": "The maximum potential-gradient that can be imposed in dielectric medium \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0041.png}} is 30 kV/cm.\n\\newline\n\nThe corresponding energy density is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.79.686 J/m3",
+          "latex": "79.686 J/m\\textsuperscript{3}"
+        },
+        {
+          "option": "B",
+          "text": "B.132.471 J/m3",
+          "latex": "132.471 J/m\\textsuperscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.159.372 J/m3",
+          "latex": "159.372 J/m\\textsuperscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.221.221 J/m3",
+          "latex": "221.221 J/m\\textsuperscript{3}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A plane wave in free space hasThe magnitude of Electricfield intensity is ________ kV/m.[Rounded-off to two decimal places]",
+      "question_latex": "A plane wave in free space has \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n The magnitude of Electricfield intensity is \\_\\_\\_\\_\\_\\_\\_\\_ kV/m.\n\n\n\n\n[Rounded-off to two decimal places]",
+      "options": [],
+      "answer": "5.33",
+      "solution_text": "5.33 (5.10 - 5.70)",
+      "solution_latex": "5.33 (5.10 - 5.70)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A steady-state magnetic field of 50 A/m is incident on an iron-air boundary as shown in figure below:The angle θ1at which the angle θ2= 5° assuming surface currents to be absent is ________ degrees.(Rounded-off to two decimal places)",
+      "question_latex": "A steady-state magnetic field of 50 A/m is incident on an iron-air boundary as shown in figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n\n\n\n\nThe angle $\\theta$\\textsubscript{1} at which the angle $\\theta$\\textsubscript{2} = 5$^\\circ$ assuming surface currents to be absent is \\_\\_\\_\\_\\_\\_\\_\\_ degrees.\n\\newline\n\n(Rounded-off to two decimal places)",
+      "options": [],
+      "answer": "89.97",
+      "solution_text": "89.97 (88.50 - 90.50)",
+      "solution_latex": "89.97 (88.50 - 90.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a certain region, the current density isand the charge density isthe value of constant ‘A’ is ________ [Rounded-off to one decimal place]",
+      "question_latex": "In a certain region, the current density is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n\n\n\n\n\n\nand the charge density is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n the value of constant `\\textit{A}' is \\_\\_\\_\\_\\_\\_\\_\\_ [Rounded-off to one decimal place]",
+      "options": [],
+      "answer": "0.3",
+      "solution_text": "0.3 (0.2 - 0.4)",
+      "solution_latex": "0.3 (0.2 - 0.4)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Select the correct point form of Maxwell’s equations in Cartesian coordinate system:",
+      "question_latex": "Select the correct point form of Maxwell's equations in Cartesian coordinate system:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    }
+  ]
+}

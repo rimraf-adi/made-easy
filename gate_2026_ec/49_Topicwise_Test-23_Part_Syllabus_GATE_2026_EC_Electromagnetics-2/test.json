@@ -1,0 +1,482 @@
+{
+  "num": 49,
+  "title": "Topicwise Test-23 Part Syllabus GATE 2026 EC Electromagnetics-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/082_Topicwise Test-23 Part Syllabus GATE 2026 EC Electromagnetics-2.html",
+  "question_count": 17,
+  "image_count": 52,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "An electromagnetic wave is propagated in an air-filled waveguide. If the phase velocity of wave inside waveguide is 5 × 108m/s, then the angle of wave with the waveguide axis is",
+      "question_latex": "An electromagnetic wave is propagated in an air-filled waveguide. If the phase velocity of wave inside waveguide is 5 $\\times$ 10\\textsuperscript{8} m/s, then the angle of wave with the waveguide axis is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.30°",
+          "latex": "30$^\\circ$"
+        },
+        {
+          "option": "B",
+          "text": "B.53°",
+          "latex": "53$^\\circ$"
+        },
+        {
+          "option": "C",
+          "text": "C.60°",
+          "latex": "60$^\\circ$"
+        },
+        {
+          "option": "D",
+          "text": "D.37°",
+          "latex": "37$^\\circ$"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A circular waveguide has an inner diameter of X = 6 cm and the guide contains an air dielectric.If the the cutoff wavelength of guide isYcm, then |X| + |Y| is(Assume dominant mode propagation)",
+      "question_latex": "A circular waveguide has an inner diameter of X = 6 cm and the guide contains an air dielectric.\n\\newline\n\nIf the the cutoff wavelength of guide is \\textit{Y} cm, then |\\textit{X}| + |\\textit{Y}| is\n\\newline\n\n(Assume dominant mode propagation)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6 cm",
+          "latex": "6 cm"
+        },
+        {
+          "option": "B",
+          "text": "B.16.38 cm",
+          "latex": "16.38 cm"
+        },
+        {
+          "option": "C",
+          "text": "C.12.32 cm",
+          "latex": "12.32 cm"
+        },
+        {
+          "option": "D",
+          "text": "D.10.38 cm",
+          "latex": "10.38 cm"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A rectangular air filled waveguide carries TM11mode whose electric field in axial direction is given byIf the cut-off frequency is 6.25 GHz andb= 0.75a, then the value of a is(Assume waveguide dimension are in cm)",
+      "question_latex": "A rectangular air filled waveguide carries TM\\textsubscript{11} mode whose electric field in axial direction is given by\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\n\n\nIf the cut-off frequency is 6.25 GHz and \\textit{b} = 0.75a, then the value of a is\n\\newline\n\n(Assume waveguide dimension are in cm)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3 cm",
+          "latex": "3 cm"
+        },
+        {
+          "option": "B",
+          "text": "B.2.2 cm",
+          "latex": "2.2 cm"
+        },
+        {
+          "option": "C",
+          "text": "C.1.5 cm",
+          "latex": "1.5 cm"
+        },
+        {
+          "option": "D",
+          "text": "D.4 cm",
+          "latex": "4 cm"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the electric field waveThe wave is",
+      "question_latex": "Consider the electric field wave \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n The wave is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Right-hand circularly polarized",
+          "latex": "Right-hand circularly polarized"
+        },
+        {
+          "option": "B",
+          "text": "B.Left-hand circularly polarized",
+          "latex": "Left-hand circularly polarized"
+        },
+        {
+          "option": "C",
+          "text": "C.Right-hand elliptically polarized",
+          "latex": "Right-hand elliptically polarized"
+        },
+        {
+          "option": "D",
+          "text": "D.Left-hand elliptically polarized",
+          "latex": "Left-hand elliptically polarized"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In free space, if electric flux densityand the magnetic flux densityis equal to −9× 1011tesla, then the value ofAis",
+      "question_latex": "In free space, if electric flux density \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}}  and the magnetic flux density \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} is equal to −9$\\times$ 10\\textsuperscript{11 }\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}} tesla, then the value of \\textit{A} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.10",
+          "latex": "10"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.5",
+          "latex": "5"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A copper wire has conductivity σ = 5.8 × 107S/m, μr= 1 and ∈r= 1, then the skin resistance of the wire at 50 MHz is ________ mΩ.(Rounded off to two decimal places)",
+      "question_latex": "A copper wire has conductivity $\\sigma$ = 5.8 $\\times$ 10\\textsuperscript{7} S/m, $\\mu$\\textsubscript{r} = 1 and $\\in$\\textsubscript{r} = 1, then the skin resistance of the wire at 50 MHz is \\_\\_\\_\\_\\_\\_\\_\\_ m$\\Omega$.\n\n\n\n\n(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "1.84",
+      "solution_text": "1.84 (1.50 - 2.00)",
+      "solution_latex": "1.84 (1.50 - 2.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In a certain region for which σ = 0, μ = 2μ0and ∈ = 10 ∈0, the current density isIf the value of propagation constant, β = 15 rad/m, then the value of ω is _________ ×109rad/sec.(Rounded off to three decimal places)",
+      "question_latex": "In a certain region for which $\\sigma$ = 0, $\\mu$ = 2$\\mu$\\textsubscript{0} and $\\in$ = 10 $\\in$\\textsubscript{0}, the current density is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}} If the value of propagation constant, $\\beta$ = 15 rad/m, then the value of $\\omega$ is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$10\\textsuperscript{9} rad/sec.\n\\newline\n\n(Rounded off to three decimal places)",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1.000 (0.900 - 1.200)",
+      "solution_latex": "1.000 (0.900 - 1.200)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "If the complex permittivity of a certain medium is 2–j, then the loss tangent of the medium is ____.(Rounded off to one decimal place)",
+      "question_latex": "If the complex permittivity of a certain medium is 2--\\textit{j}, then the loss tangent of the medium is \\_\\_\\_\\_.\n\\newline\n\n(Rounded off to one decimal place)",
+      "options": [],
+      "answer": "0.5",
+      "solution_text": "0.5 (0.4 - 0.6)",
+      "solution_latex": "0.5 (0.4 - 0.6)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following is/are not the advantages of circular waveguides over rectangular waveguides?",
+      "question_latex": "Which of the following is/are not the advantages of circular waveguides over rectangular waveguides?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Occupy less space for dominant mode",
+          "latex": "Occupy less space for dominant mode"
+        },
+        {
+          "option": "B",
+          "text": "B.Easy to manufacture",
+          "latex": "Easy to manufacture"
+        },
+        {
+          "option": "C",
+          "text": "C.Easy to join",
+          "latex": "Easy to join"
+        },
+        {
+          "option": "D",
+          "text": "D.Changes plane of polarization for dominant mode.",
+          "latex": "Changes plane of polarization for dominant mode."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)• The circular waveguide is easy to manufacture and join.• However, the cross-section of a circular waveguide is larger than that of a rectangularwaveguide for carrying the same signal and thus, occupy more space.• The dominant mode (TE11) in a circular waveguide can experience rotation of its plane of polarization.Thus, statements (a) and (d) are not the advantages of circular waveguide.",
+      "solution_latex": "(a, d)\n\\newline\n\n$\\bullet$ The circular waveguide is easy to manufacture and join.\n\\newline\n\n$\\bullet$ However, the cross-section of a circular waveguide is larger than that of a rectangular\n\\newline\n\nwaveguide for carrying the same signal and thus, occupy more space.\n\\newline\n\n$\\bullet$ The dominant mode (TE\\textsubscript{11}) in a circular waveguide can experience rotation of its plane of polarization.\n\\newline\n\nThus, statements (a) and (d) are not the advantages of circular waveguide."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The plane wavein air normally hits a lossless medium (μ = μ0, ∈ = 4∈0) at z = 0. The reflected magnetic field is",
+      "question_latex": "The plane wave \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} in air normally hits a lossless medium ($\\mu$ = $\\mu$\\textsubscript{0}, $\\in$ = 4$\\in$\\textsubscript{0}) at z = 0. The reflected magnetic field is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An EM wave travels in free space with the electric field componentThe time average Poynting vector of the wave is",
+      "question_latex": "An EM wave travels in free space with the electric field component \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n\n\n\n\nThe time average Poynting vector of the wave is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A standard air filled rectangular waveguide has dimensions such that a = 2.2b. If the cutoff frequency for TE02mode is 15 GHz, then the phase constant for TE10mode at 7.2 GHz is",
+      "question_latex": "A standard air filled rectangular waveguide has dimensions such that a = 2.2b. If the cutoff frequency for TE\\textsubscript{02} mode is 15 GHz, then the phase constant for TE\\textsubscript{10 }mode at 7.2 GHz is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.49.78 rad/m",
+          "latex": "49.78 rad/m"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.132.8 rad/m",
+          "latex": "132.8 rad/m"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider an electric field phasor of a uniform plane wave travelling downward in water given bywhereis the downward direction and z = 0 is the water surface. If σ = 4 S/m, then the average power density is",
+      "question_latex": "Consider an electric field phasor of a uniform plane wave travelling downward in water given by\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}}\n\n\n\n\n\n\nwhere \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}} is the downward direction and z = 0 is the water surface. If $\\sigma$ = 4 S/m, then the average power density is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The wave impedance of a waveguide operating in TE mode at frequencies below cutoff frequencies is",
+      "question_latex": "The wave impedance of a waveguide operating in TE mode at frequencies below cutoff frequencies is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.complex",
+          "latex": "complex"
+        },
+        {
+          "option": "B",
+          "text": "B.purely reactive (capacitive)",
+          "latex": "purely reactive (capacitive)"
+        },
+        {
+          "option": "C",
+          "text": "C.purely reactive (inductive)",
+          "latex": "purely reactive (inductive)"
+        },
+        {
+          "option": "D",
+          "text": "D.purely resistive",
+          "latex": "purely resistive"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "If a plane wave of 1.5 MHz progating in a medium has intrinsic impedanceΩ and skin depth is 2.5 m, then the conductivity of the medium is _________ × 10–2S/m.(Rounded off to two decimal places)",
+      "question_latex": "If a plane wave of 1.5 MHz progating in a medium has intrinsic impedance \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0044.png}} $\\Omega$ and skin depth is 2.5 m, then the conductivity of the medium is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--2} S/m.\n\\newline\n\n(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "2.09",
+      "solution_text": "2.09 (2.00 - 2.20)",
+      "solution_latex": "2.09 (2.00 - 2.20)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A TE10wave at 12 GHz propagates in a dielectric (∈r= 1.44, μr = 1) filled rectangular waveguide with inner dimensions a = 1.2 cm and b = 0.6 cm. Then the wave impedanceis _______ Ω. (Rounded off to one decimal place)",
+      "question_latex": "A TE\\textsubscript{10} wave at 12 GHz propagates in a dielectric ($\\in$\\textit{\\textsubscript{r}} = 1.44, $\\mu$r = 1) filled rectangular waveguide with inner dimensions a = 1.2 cm and b = 0.6 cm. Then the wave impedance \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}} is \\_\\_\\_\\_\\_\\_\\_ $\\Omega$. (Rounded off to one decimal place)",
+      "options": [],
+      "answer": "629.7",
+      "solution_text": "629.7 (620.0 - 635.0)",
+      "solution_latex": "629.7 (620.0 - 635.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The magnetic field of a plane EM wave propagating in certain medium isWhich of the following facts is/are incorrect?",
+      "question_latex": "The magnetic field of a plane EM wave propagating in certain medium is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n Which of the following facts is/are incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.EM wave propagates in free space.",
+          "latex": "EM wave propagates in free space."
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    }
+  ]
+}

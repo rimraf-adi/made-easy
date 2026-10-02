@@ -1,0 +1,461 @@
+{
+  "num": 29,
+  "title": "Topicwise Test-5 Part Syllabus GATE 2025 EC Electronic devices -1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/089_Topicwise Test-5 Part Syllabus GATE 2025 EC Electronic devices -1.html",
+  "question_count": 17,
+  "image_count": 44,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The probability that an energy level is empty of an electron, if the energy state is above the fermi level by 10kTis",
+      "question_latex": "The probability that an energy level is empty of an electron, if the energy state is above the fermi level by 10 \\textit{kT} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4.54 × 10–5",
+          "latex": "4.54 $\\times$ 10\\textsuperscript{--5}"
+        },
+        {
+          "option": "B",
+          "text": "B.6.25 × 10–6",
+          "latex": "6.25 $\\times$ 10\\textsuperscript{--6}"
+        },
+        {
+          "option": "C",
+          "text": "C.7.12 × 10–5",
+          "latex": "7.12 $\\times$ 10\\textsuperscript{--5}"
+        },
+        {
+          "option": "D",
+          "text": "D.None",
+          "latex": "None"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The ratio of the effective density of states in the conduction band atEC+kTto the density of states in the valence band atEV–kTis",
+      "question_latex": "The ratio of the effective density of states in the conduction band at \\textit{E\\textsubscript{C}} + \\textit{kT} to the density of states in the valence band at \\textit{E\\textsubscript{V}} -- \\textit{kT} is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The temperature at which there is a 10–6probability that an energy state 0.55 eV above the fermi level is occupied by an electron is",
+      "question_latex": "The temperature at which there is a 10\\textsuperscript{--6} probability that an energy state 0.55 eV above the fermi level is occupied by an electron is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.379 K",
+          "latex": "379 K"
+        },
+        {
+          "option": "B",
+          "text": "B.393 K",
+          "latex": "393 K"
+        },
+        {
+          "option": "C",
+          "text": "C.461 K",
+          "latex": "461 K"
+        },
+        {
+          "option": "D",
+          "text": "D.675 K",
+          "latex": "675 K"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A sample of silicon is doped with 1016 boron atoms per cm3. The Hall sample has the geometrical dimensions ofW= 10–2cm, L = 10–1cm,d= 10–3cm. The current flowing ismA with magnetic flux density,B= 3.5 × 10–2Wb/m2inside Hall sample. Then the Hall voltage is",
+      "question_latex": "A sample of silicon is doped with 1016 boron atoms per cm\\textsuperscript{3}. The Hall sample has the geometrical dimensions of \\textit{W} = 10\\textsuperscript{--2} cm, L = 10\\textsuperscript{--1} cm, \\textit{d} = 10\\textsuperscript{--3} cm. The current flowing is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}} mA with magnetic flux density, \\textit{B} = 3.5 $\\times$ 10\\textsuperscript{--2} Wb/m\\textsuperscript{2} inside Hall sample. Then the Hall voltage is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.63 mV",
+          "latex": "1.63 mV"
+        },
+        {
+          "option": "B",
+          "text": "B.1.98 mV",
+          "latex": "1.98 mV"
+        },
+        {
+          "option": "C",
+          "text": "C.2.12 mV",
+          "latex": "2.12 mV"
+        },
+        {
+          "option": "D",
+          "text": "D.2.19 mV",
+          "latex": "2.19 mV"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A silicon n+p junction atT= 300 K is biased at= 10 V. What is the change in built-in potential if the doping in the p-region increases by a factor of 2?",
+      "question_latex": "A silicon n\\textsuperscript{+}p junction at \\textit{T} = 300 K is biased at \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}} = 10 V. What is the change in built-in potential if the doping in the p-region increases by a factor of 2?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10.45 mV",
+          "latex": "10.45 mV"
+        },
+        {
+          "option": "B",
+          "text": "B.11.96 mV",
+          "latex": "11.96 mV"
+        },
+        {
+          "option": "C",
+          "text": "C.14.62 mV",
+          "latex": "14.62 mV"
+        },
+        {
+          "option": "D",
+          "text": "D.17.95 mV",
+          "latex": "17.95 mV"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The electron concentration in silicon atT= 300 K isn0= 5 × 104cm–3. Then the position of fermi level with respect to intrinsic fermi level is _______ eV.(upto three decimal places) (Assume,kT= 0.0259 eV,= 1.5 × 1010cm–3)",
+      "question_latex": "The electron concentration in silicon at \\textit{T} = 300 K is \\textit{n}\\textsubscript{0} = 5 $\\times$ 10\\textsuperscript{4} cm\\textsuperscript{--3}. Then the position of fermi level with respect to intrinsic fermi level is \\_\\_\\_\\_\\_\\_\\_ eV.\n\n\n\n\n(upto three decimal places) (Assume, \\textit{kT} = 0.0259 eV, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3})",
+      "options": [],
+      "answer": "0.327",
+      "solution_text": "0.327 (0.310 - 0.350)",
+      "solution_latex": "0.327 (0.310 - 0.350)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider a germanium semiconductor atT= 300 K withNd= 5 × 1015cm–3andNa= 0, then the thermal equilibrium hole concentrationp0is equal to _______ × 1011cm–3. (upto two decimal places)",
+      "question_latex": "Consider a germanium semiconductor at \\textit{T} = 300 K with \\textit{N\\textsubscript{d}} = 5 $\\times$ 10\\textsuperscript{15} cm\\textsuperscript{--3} and \\textit{N\\textsubscript{a}} = 0, then the thermal equilibrium hole concentration \\textit{p}\\textsubscript{0} is equal to \\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{11} cm\\textsuperscript{--3}. (upto two decimal places)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}",
+      "options": [],
+      "answer": "1.15",
+      "solution_text": "1.15 (1.00 - 1.30)",
+      "solution_latex": "1.15 (1.00 - 1.30)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "An n-type silicon sample has a resistivity of 5 Ω-cm atT= 300 K. The donor impurity concentration is equal to ________ × 1014cm–3. (upto two decimal places)(Assume, μn= 1350 cm2/V-s)",
+      "question_latex": "An n-type silicon sample has a resistivity of 5 $\\Omega$-cm at \\textit{T} = 300 K. The donor impurity concentration is equal to \\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{14} cm\\textsuperscript{--3}. (upto two decimal places)\n\\newline\n\n(Assume, $\\mu$\\textit{\\textsubscript{n}} = 1350 cm\\textsuperscript{2}/V-s)",
+      "options": [],
+      "answer": "9.26",
+      "solution_text": "9.26 (9.00 - 9.50)",
+      "solution_latex": "9.26 (9.00 - 9.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider thecharacteristics of zener diodes shown in figure below.LetV1is the Zener breakdown voltage andV2be the avalanche breakdown voltage. Then, which of the following options is/are correct?",
+      "question_latex": "Consider the \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}} characteristics of zener diodes shown in figure below.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\nLet \\textit{V}\\textsubscript{1} is the Zener breakdown voltage and \\textit{V}\\textsubscript{2} be the avalanche breakdown voltage. Then, which of the following options is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Point A represents the Zener breakdown voltage",
+          "latex": "Point A represents the Zener breakdown voltage"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.PointBrepresents the Avalanche breakdown voltage",
+          "latex": "Point \\textit{B} represents the Avalanche breakdown voltage"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\\newline"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Assume the Boltzmann approximation in a semiconductor is valid. Then the ratio ofis",
+      "question_latex": "Assume the Boltzmann approximation in a semiconductor is valid. Then the ratio of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.0652",
+          "latex": "0.0652"
+        },
+        {
+          "option": "B",
+          "text": "B.0.0789",
+          "latex": "0.0789"
+        },
+        {
+          "option": "C",
+          "text": "C.0.0854",
+          "latex": "0.0854"
+        },
+        {
+          "option": "D",
+          "text": "D.0.0993",
+          "latex": "0.0993"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a semiconductor in thermal equilibrium (no current). Assume that the donor concentration varies exponentially aswhere α > 0 andNd0is a constant. Then the potential difference betweenis equal to",
+      "question_latex": "Consider a semiconductor in thermal equilibrium (no current). Assume that the donor concentration varies exponentially as\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\nwhere $\\alpha$ > 0 and \\textit{N}\\textsubscript{\\textit{d}0} is a constant. Then the potential difference between \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.0",
+          "latex": "0"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An n-type GaAs semiconductor is doped withNd= 1016cm–3andNa= 0. The minority carrier life time is= 2 × 10–7sec. If a uniform generation rate of 2 × 1021cm–3s–1is incident on the semiconductor, the steady state increase in conductivity is(Assume μn= 8500 cm2/Vs and μp= 400 cm2/Vs)",
+      "question_latex": "An n-type GaAs semiconductor is doped with \\textit{N\\textsubscript{d}} = 10\\textsuperscript{16} cm\\textsuperscript{--3} and \\textit{N\\textsubscript{a}} = 0. The minority carrier life time is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}} = 2 $\\times$ 10\\textsuperscript{--7} sec. If a uniform generation rate of 2 $\\times$ 10\\textsuperscript{21} cm\\textsuperscript{--3}s\\textsuperscript{--1} is incident on the semiconductor, the steady state increase in conductivity is\n\\newline\n\n(Assume $\\mu$\\textit{\\textsubscript{n}} = 8500 cm\\textsuperscript{2}/Vs and $\\mu$\\textit{\\textsubscript{p}} = 400 cm\\textsuperscript{2}/Vs)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.08 (Ω-cm)–1",
+          "latex": "0.08 ($\\Omega$-cm)\\textsuperscript{--1}"
+        },
+        {
+          "option": "B",
+          "text": "B.0.57 (Ω-cm)–1",
+          "latex": "0.57 ($\\Omega$-cm)\\textsuperscript{--1}"
+        },
+        {
+          "option": "C",
+          "text": "C.1.29 (Ω-cm)–1",
+          "latex": "1.29 ($\\Omega$-cm)\\textsuperscript{--1}"
+        },
+        {
+          "option": "D",
+          "text": "D.2.25 (Ω-cm)–1",
+          "latex": "2.25 ($\\Omega$-cm)\\textsuperscript{--1}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A silicon abrupt pn junction has dopant concentration ofNa= 2 × 1016cm–3and Nd = 2 × 1015cm–3atT= 300 K. The maximum electric field in the space charge region at reverse bias voltage,VR= 8 V is",
+      "question_latex": "A silicon abrupt pn junction has dopant concentration of \\textit{N\\textsubscript{a}} = 2 $\\times$ 10\\textsuperscript{16} cm\\textsuperscript{--3} and Nd = 2 $\\times$ 10\\textsuperscript{15} cm\\textsuperscript{--3 }at \\textit{T} = 300 K. The maximum electric field in the space charge region at reverse bias voltage, \\textit{V\\textsubscript{R}} = 8 V is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.7 kV/cm",
+          "latex": "7 kV/cm"
+        },
+        {
+          "option": "B",
+          "text": "B.70 kV/cm",
+          "latex": "70 kV/cm"
+        },
+        {
+          "option": "C",
+          "text": "C.7 kV/m",
+          "latex": "7 kV/m"
+        },
+        {
+          "option": "D",
+          "text": "D.70 kV/m",
+          "latex": "70 kV/m"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider silicon atT= 300 K. Assume electron mobility is μn= 1350 cm2/V-s. Then the kinetic energy of an electron in the conduction band if the applied electric field is 10 V/cm is ________ × 10–11eV. (upto two decimal places)",
+      "question_latex": "Consider silicon at \\textit{T} = 300 K. Assume electron mobility is $\\mu$\\textit{\\textsubscript{n}} = 1350 cm\\textsuperscript{2}/V-s. Then the kinetic energy of an electron in the conduction band if the applied electric field is 10 V/cm is \\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--11} eV. (upto two decimal places)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}",
+      "options": [],
+      "answer": "5.19",
+      "solution_text": "5.19 (5.00 - 5.30)",
+      "solution_latex": "5.19 (5.00 - 5.30)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the electron concentration (Diffusion) profile in an n-type Si sample as shown below:The electron current density due to diffusion uptois –450 A/cm2. Assume the diffusion coefficient of electrons is 25 cm2/s. Then the value ofis ________ μm. (upto two decimal places)",
+      "question_latex": "Consider the electron concentration (Diffusion) profile in an n-type Si sample as shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}\n\n\n\n\nThe electron current density due to diffusion upto \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}} is --450 A/cm\\textsuperscript{2}. Assume the diffusion coefficient of electrons is 25 cm\\textsuperscript{2}/s. Then the value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0039.png}} is \\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$m. (upto two decimal places)",
+      "options": [],
+      "answer": "8.44",
+      "solution_text": "8.44 (8.00 - 8.80)",
+      "solution_latex": "8.44 (8.00 - 8.80)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A siliconpnjunction with zero bias consists of a two-sided step junction with ann-region of 1018donors/cm3andp-region of 1017 acceptors/cm3. The depletion region width on thep-side is 0.5 μm. Then the total width of the depletion region is _________ (in μm)",
+      "question_latex": "A silicon \\textit{pn} junction with zero bias consists of a two-sided step junction with an \\textit{n}-region of 10\\textsuperscript{18} donors/cm\\textsuperscript{3} and \\textit{p}-region of 1017 acceptors/cm\\textsuperscript{3}. The depletion region width on the \\textit{p}-side is 0.5 $\\mu$m. Then the total width of the depletion region is \\_\\_\\_\\_\\_\\_\\_\\_\\_ (in $\\mu$m)",
+      "options": [],
+      "answer": "0.55",
+      "solution_text": "0.55 (0.45 - 0.60)",
+      "solution_latex": "0.55 (0.45 - 0.60)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a siliconp-njunction diode, the equilibrium hole concentration NA = 1016cm–3, equilibrium electron concentrationND= 1015cm–3, the intrinsic carrier concentration= 1.5 × 1010cm–3. Then which of the following options is/are correct?",
+      "question_latex": "In a silicon \\textit{p}-\\textit{n} junction diode, the equilibrium hole concentration NA = 10\\textsuperscript{16} cm\\textsuperscript{--3}, equilibrium electron concentration \\textit{N\\textsubscript{D}} = 10\\textsuperscript{15} cm\\textsuperscript{--3}, the intrinsic carrier concentration \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0042.png}} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3}. Then which of the following options is/are correct?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\\newline",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The built-in junction potential is equal to 0.637 V.",
+          "latex": "The built-in junction potential is equal to 0.637 V."
+        },
+        {
+          "option": "B",
+          "text": "B.The built-in space charge width is equal to 96.4 μm.",
+          "latex": "The built-in space charge width is equal to 96.4 $\\mu$m."
+        },
+        {
+          "option": "C",
+          "text": "C.The built-in junction potential is equal to 0.717 V",
+          "latex": "The built-in junction potential is equal to 0.717 V"
+        },
+        {
+          "option": "D",
+          "text": "D.The built-in space charge width is equal to 964 nm.",
+          "latex": "The built-in space charge width is equal to 964 nm."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    }
+  ]
+}

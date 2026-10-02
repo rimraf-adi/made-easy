@@ -1,0 +1,461 @@
+{
+  "num": 25,
+  "title": "Topicwise Test-1 Part Syllabus GATE 2025 EC Network -1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/052_Topicwise Test-1 Part Syllabus GATE 2025 EC Network -1.html",
+  "question_count": 17,
+  "image_count": 48,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit shown in the figure, the value of currentis",
+      "question_latex": "For the circuit shown in the figure, the value of current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.43 A",
+          "latex": "1.43 A"
+        },
+        {
+          "option": "B",
+          "text": "B.1.48 A",
+          "latex": "1.48 A"
+        },
+        {
+          "option": "C",
+          "text": "C.1.37 A",
+          "latex": "1.37 A"
+        },
+        {
+          "option": "D",
+          "text": "D.1.67 A",
+          "latex": "1.67 A"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The capacitors (C) are arranged as shown in figure below, to obtain a capacitance value of 4 μF rated for 900 V.The maximum charge stored by a capacitor is",
+      "question_latex": "The capacitors (C) are arranged as shown in figure below, to obtain a capacitance value of 4 $\\mu$F rated for 900 V.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\n\n\nThe maximum charge stored by a capacitor is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.6 mC",
+          "latex": "3.6 mC"
+        },
+        {
+          "option": "B",
+          "text": "B.1.2 mC",
+          "latex": "1.2 mC"
+        },
+        {
+          "option": "C",
+          "text": "C.2.2 mC",
+          "latex": "2.2 mC"
+        },
+        {
+          "option": "D",
+          "text": "D.2.4 mC",
+          "latex": "2.4 mC"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit shown below, choose which of the following KCL equations is correct for nodeA?",
+      "question_latex": "For the circuit shown below, choose which of the following KCL equations is correct for node \\textit{A}?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In the interconnection of ideal sources shown in the figure, it is known that the 90 V source is absorbing power.Which of the following can be the value of current sourceand resistance ‘R’?",
+      "question_latex": "In the interconnection of ideal sources shown in the figure, it is known that the 90 V source is absorbing power.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\nWhich of the following can be the value of current source \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}} and resistance `R'?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.12 A; 15.625 Ω",
+          "latex": "12 A; 15.625 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.18 A; 10 Ω",
+          "latex": "18 A; 10 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.12 A; 10 Ω",
+          "latex": "12 A; 10 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.21 A; 15.625 Ω",
+          "latex": "21 A; 15.625 $\\Omega$"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit shown below, what should be the value of resistance ‘Rs’ so that loadRL= 2 kΩ will get maximum power?",
+      "question_latex": "For the circuit shown below, what should be the value of resistance `\\textit{R\\textsubscript{s}}' so that load \\textit{R\\textsubscript{L}} = 2 k$\\Omega$ will get maximum power?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 kΩ",
+          "latex": "2 k$\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.4 kΩ",
+          "latex": "4 k$\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.8 kΩ",
+          "latex": "8 k$\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.0 kΩ",
+          "latex": "0 k$\\Omega$"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)To get maximum power to load resistance (RL), ‘Rs’ should be as minimum as possible. Hence, option (d) is most suitable answer.",
+      "solution_latex": "(d)\n\\newline\n\nTo get maximum power to load resistance (\\textit{R\\textsubscript{L}}), `\\textit{R\\textsubscript{s}}' should be as minimum as possible. Hence, option (d) is most suitable answer."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below:The Thevenin’s equivalent resistance seen across the terminalAandBis ________ Ω.",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\nThe Thevenin's equivalent resistance seen across the terminal \\textit{A} and \\textit{B} is \\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$.",
+      "options": [],
+      "answer": "10.4",
+      "solution_text": "10.4 (10.1 - 10.7)",
+      "solution_latex": "10.4 (10.1 - 10.7)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In a series RLC circuit,L= 40 mH is given. If the instantaneous voltage and current are 50 cosand 20 cos(628t– 25°) A respectively, the quality factor of the circuit is ________. (correct to two decimal places)",
+      "question_latex": "In a series RLC circuit, \\textit{L} = 40 mH is given. If the instantaneous voltage and current are 50 cos \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} and 20 cos(628\\textit{t} -- 25$^\\circ$) A respectively, the quality factor of the circuit is \\_\\_\\_\\_\\_\\_\\_\\_. (correct to two decimal places)",
+      "options": [],
+      "answer": "10.29",
+      "solution_text": "10.29 (10.00 - 11.05)",
+      "solution_latex": "10.29 (10.00 - 11.05)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the circuit shown in the figure below, the Norton’s current across the loadRLis 10 A. Then, the value ofRis ________ Ω.",
+      "question_latex": "For the circuit shown in the figure below, the Norton's current across the load \\textit{R\\textsubscript{L}} is 10 A. Then, the value of \\textit{R} is \\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}",
+      "options": [],
+      "answer": "0.6",
+      "solution_text": "0.6 (0.6 - 0.6)",
+      "solution_latex": "0.6 (0.6 - 0.6)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the circuit shown below:Which of the following option(s) is/are correct?",
+      "question_latex": "For the circuit shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\nWhich of the following option(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The current through 10 Ω resistance is 7 A.",
+          "latex": "The current through 10 $\\Omega$ resistance is 7 A."
+        },
+        {
+          "option": "B",
+          "text": "B.The Norton’s current (Short circuit current)across 10 Ω is 14.92 A.",
+          "latex": "The Norton's current (Short circuit current) \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}} across 10 $\\Omega$ is 14.92 A."
+        },
+        {
+          "option": "C",
+          "text": "C.The open circuit voltage (VO.C) across 10 Ω is approx. 85 V.",
+          "latex": "The open circuit voltage (\\textit{V}\\textsubscript{\\textit{O}.\\textit{C}}) across 10 $\\Omega$ is approx. 85 V."
+        },
+        {
+          "option": "D",
+          "text": "D.The Thevenin’s equivalent impedance (Zth) across 20 Ω is approx. 5.72 Ω.",
+          "latex": "The Thevenin's equivalent impedance (Z\\textsubscript{th}) across 20 $\\Omega$ is approx. 5.72 $\\Omega$."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the circuit shown in the figure below:The equivalent capacitance seen across the terminalaandbis _______ F.",
+      "question_latex": "For the circuit shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\nThe equivalent capacitance seen across the terminal \\textit{a} and \\textit{b} is \\_\\_\\_\\_\\_\\_\\_ F.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.7 F",
+          "latex": "7 F"
+        },
+        {
+          "option": "B",
+          "text": "B.3.34 F",
+          "latex": "3.34 F"
+        },
+        {
+          "option": "C",
+          "text": "C.2.34 F",
+          "latex": "2.34 F"
+        },
+        {
+          "option": "D",
+          "text": "D.6 F",
+          "latex": "6 F"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below:What should be the value of resistor ‘R’ such that the energy stored in the circuit is 512 J?",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\nWhat should be the value of resistor `\\textit{R}' such that the energy stored in the circuit is 512 J?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.25 Ω",
+          "latex": "25 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.50 Ω",
+          "latex": "50 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.8.33 Ω",
+          "latex": "8.33 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.12.33 Ω",
+          "latex": "12.33 $\\Omega$"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Two currents are represented byThese currents are fed into a common conductor. If the conductor has a resistance of 5 Ω, the energy loss in 24 hours will be",
+      "question_latex": "Two currents are represented by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n These currents are fed into a common conductor. If the conductor has a resistance of 5 $\\Omega$, the energy loss in 24 hours will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.91.4 × 106J",
+          "latex": "91.4 $\\times$ 10\\textsuperscript{6} J"
+        },
+        {
+          "option": "B",
+          "text": "B.9.14 mJ",
+          "latex": "9.14 mJ"
+        },
+        {
+          "option": "C",
+          "text": "C.914 Joule",
+          "latex": "914 Joule"
+        },
+        {
+          "option": "D",
+          "text": "D.9.14 × 108J",
+          "latex": "9.14 $\\times$ 10\\textsuperscript{8} J"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A resistorRin series with a capacitanceCis connected to a 240 V-50 Hz ac apply. The value ofCso thatRabsorbs 150 W at 50 V is",
+      "question_latex": "A resistor \\textit{R} in series with a capacitance \\textit{C} is connected to a 240 V-50 Hz ac apply. The value of \\textit{C }so that \\textit{R} absorbs 150 W at 50 V is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.80 μF",
+          "latex": "80 $\\mu$F"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.40.68 μF",
+          "latex": "40.68 $\\mu$F"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For the circuit shown below:The phase difference betweenandV2is _______ degree. (correct to two decimal places)",
+      "question_latex": "For the circuit shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\nThe phase difference between \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0040.png}} and \\textit{V}\\textsubscript{2} is \\_\\_\\_\\_\\_\\_\\_ degree. (correct to two decimal places)",
+      "options": [],
+      "answer": "65.05",
+      "solution_text": "65.05 (64.00 - 65.80)",
+      "solution_latex": "65.05 (64.00 - 65.80)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For the circuit shown below,The currentthrough 5 V voltage source is _________ A. (correct to two decimal places)",
+      "question_latex": "For the circuit shown below,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\nThe current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0043.png}} through 5 V voltage source is \\_\\_\\_\\_\\_\\_\\_\\_\\_ A. (correct to two decimal places)",
+      "options": [],
+      "answer": "4.28",
+      "solution_text": "4.28 (4.25 - 4.29)",
+      "solution_latex": "4.28 (4.25 - 4.29)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the series circuit shown in figure, for given V-I values, the value of the coupling coefficient K will be ________. (correct to two decimal places)",
+      "question_latex": "In the series circuit shown in figure, for given V-I values, the value of the coupling coefficient K will be \\_\\_\\_\\_\\_\\_\\_\\_. (correct to two decimal places)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}",
+      "options": [],
+      "answer": "0.43",
+      "solution_text": "0.43 (0.42 - 0.44)",
+      "solution_latex": "0.43 (0.42 - 0.44)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A RLC circuit having resistanceR= 10 Ω, inductanceL= 2 mH and capacitanceCis connected such that:Condition I:For getting quick oscillation free output for an ac input in series connect RLC circuit.Condition II:We get quality factor (Q) equal to 3 if the above elements are connected in parallel.Considering the above information, select the correct option(s).",
+      "question_latex": "A RLC circuit having resistance \\textit{R} = 10 $\\Omega$, inductance \\textit{L} = 2 mH and capacitance \\textit{C} is connected such that:\n\\newline\n\n\\textbf{Condition I:} For getting quick oscillation free output for an ac input in series connect RLC circuit.\n\\newline\n\n\\textbf{Condition II:} We get quality factor (Q) equal to 3 if the above elements are connected in parallel.\n\\newline\n\nConsidering the above information, select the correct option(s).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.For condition-I to satisfy;Cmust be 80 μF.",
+          "latex": "For condition-I to satisfy; \\textit{C} must be 80 $\\mu$F."
+        },
+        {
+          "option": "B",
+          "text": "B.For condition-I to satisfy;Cmust be 0.05 F.",
+          "latex": "For condition-I to satisfy; \\textit{C} must be 0.05 F."
+        },
+        {
+          "option": "C",
+          "text": "C.For condition-II to satisfy;Cmust be 0.18 mF.",
+          "latex": "For condition-II to satisfy; \\textit{C} must be 0.18 mF."
+        },
+        {
+          "option": "D",
+          "text": "D.Both the conditions can’t be satisfied at a time for any value ofC.",
+          "latex": "Both the conditions can't be satisfied at a time for any value of \\textit{C}."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    }
+  ]
+}

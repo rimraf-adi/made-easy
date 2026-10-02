@@ -1,0 +1,461 @@
+{
+  "num": 38,
+  "title": "Topicwise Test-14 Part Syllabus GATE 2025 EC Analog circuit-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/061_Topicwise Test-14 Part Syllabus GATE 2025 EC Analog circuit-2.html",
+  "question_count": 17,
+  "image_count": 65,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A CE amplifier is driven by a voltage source of internal resistanceRs= 800 Ω. The load impedance is a resistance of 2 kΩ. If theh-parameters arethen the current gain is",
+      "question_latex": "A CE amplifier is driven by a voltage source of internal resistance \\textit{R\\textsubscript{s}} = 800 $\\Omega$. The load impedance is a resistance of 2 k$\\Omega$. If the \\textit{h}-parameters are \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n then the current gain is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–90.91",
+          "latex": "--90.91"
+        },
+        {
+          "option": "B",
+          "text": "B.54.28",
+          "latex": "54.28"
+        },
+        {
+          "option": "C",
+          "text": "C.–47.62",
+          "latex": "--47.62"
+        },
+        {
+          "option": "D",
+          "text": "D.–88.46",
+          "latex": "--88.46"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In the transformer coupled amplifier stage shownVBE= 0.7 V, β = 50, and the quiescent voltage isVCB= 4 V. Then value ofReis",
+      "question_latex": "In the transformer coupled amplifier stage shown \\textit{V\\textsubscript{BE}} = 0.7 V, $\\beta$ = 50, and the quiescent voltage is \\textit{V\\textsubscript{CB}} = 4 V. Then value of \\textit{R\\textsubscript{e}} is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.57 kΩ",
+          "latex": "2.57 k$\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.10 kΩ",
+          "latex": "10 k$\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.5 kΩ",
+          "latex": "5 k$\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.2.04 Ω",
+          "latex": "2.04 $\\Omega$"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A transistor is biased at 5 mA, 10 V if= 600 Ω,hfe= 100,CC= 3 pF and current gain is 10 at a frequency of 10 MHz, then the beta cut-off frequency is",
+      "question_latex": "A transistor is biased at 5 mA, 10 V if \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}} = 600 $\\Omega$, \\textit{h\\textsubscript{fe}} = 100, \\textit{C\\textsubscript{C}} = 3 pF and current gain is 10 at a frequency of 10 MHz, then the beta cut-off frequency is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.2 MHz",
+          "latex": "1.2 MHz"
+        },
+        {
+          "option": "B",
+          "text": "B.0.2 MHz",
+          "latex": "0.2 MHz"
+        },
+        {
+          "option": "C",
+          "text": "C.0.159 MHz",
+          "latex": "0.159 MHz"
+        },
+        {
+          "option": "D",
+          "text": "D.1.005 MHz",
+          "latex": "1.005 MHz"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "When a Ge PNP transistor is biased at 2 mA, 15 V, it has a base width of 1 micron. The value of diffusion capacitance of emitter-base junction,Ceis ________ pF. (Given that,DB= 47 cm2/sec)",
+      "question_latex": "When a Ge PNP transistor is biased at 2 mA, 15 V, it has a base width of 1 micron. The value of diffusion capacitance of emitter-base junction, \\textit{C\\textsubscript{e}} is \\_\\_\\_\\_\\_\\_\\_\\_ pF. (Given that, \\textit{D\\textsubscript{B}} = 47 cm\\textsuperscript{2}/sec)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.8.18",
+          "latex": "8.18"
+        },
+        {
+          "option": "C",
+          "text": "C.7.2",
+          "latex": "7.2"
+        },
+        {
+          "option": "D",
+          "text": "D.20",
+          "latex": "20"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "What is the magnitude of voltage gain of the FET amplifier shown in figure assuming blocking capacitorCbto be large? Takegm= 2 mA/V andrd= 10 kΩ",
+      "question_latex": "What is the magnitude of voltage gain of the FET amplifier shown in figure assuming blocking capacitor \\textit{C\\textsubscript{b}} to be large? Take \\textit{g\\textsubscript{m}} = 2 mA/V and \\textit{r\\textsubscript{d}} = 10 k$\\Omega$\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10",
+          "latex": "10"
+        },
+        {
+          "option": "B",
+          "text": "B.14.28",
+          "latex": "14.28"
+        },
+        {
+          "option": "C",
+          "text": "C.20",
+          "latex": "20"
+        },
+        {
+          "option": "D",
+          "text": "D.22",
+          "latex": "22"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the network shown in figureThe value ofVGSis given by __________ V. (Rounded off to two decimal places)",
+      "question_latex": "For the network shown in figure\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nThe value of \\textit{V\\textsubscript{GS}} is given by \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ V. (Rounded off to two decimal places)",
+      "options": [],
+      "answer": "-2.5 to -2.45",
+      "solution_text": "-2.48 (-2.50 - -2.45)",
+      "solution_latex": "-2.48 (-2.50 - -2.45)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A FET is used as a simple CS amplifier. If the gain of the amplifier is found to be 40 and 30 with load resistance of 80 kΩ and 40 kΩ respectively, the value of transconductance is _______ mS.",
+      "question_latex": "A FET is used as a simple CS amplifier. If the gain of the amplifier is found to be 40 and 30 with load resistance of 80 k$\\Omega$ and 40 k$\\Omega$ respectively, the value of transconductance is \\_\\_\\_\\_\\_\\_\\_ mS.",
+      "options": [],
+      "answer": "1.4 to 1.6",
+      "solution_text": "1.5 (1.4 - 1.6)",
+      "solution_latex": "1.5 (1.4 - 1.6)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The value of currentthrough each of the transistorsQ2andQ3in the following circuit is approximately ___________ mA.",
+      "question_latex": "The value of current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}} through each of the transistors \\textit{Q}\\textsubscript{2} and \\textit{Q}\\textsubscript{3} in the following circuit is approximately \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ mA.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}",
+      "options": [],
+      "answer": "2.92",
+      "solution_text": "2.92",
+      "solution_latex": "2.92\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The DC bias values ofandVCfor the transistor circuit shown below is(Assume β to be very large)",
+      "question_latex": "The DC bias values of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}} and \\textit{V\\textsubscript{C}} for the transistor circuit shown below is\n\\newline\n\n\t(Assume $\\beta$ to be very large)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.VC= –0.7 V",
+          "latex": "\\textit{V\\textsubscript{C}} = --0.7 V"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.VC= 7.85 V",
+          "latex": "\\textit{V\\textsubscript{C}} = 7.85 V"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the circuit shown in figure, there are two identical transistorsT1andT2with current gain β. Another transistorT3has current gain β′. The relation betweenin terms of β and β′ is",
+      "question_latex": "In the circuit shown in figure, there are two identical transistors \\textit{T}\\textsubscript{1} and \\textit{T}\\textsubscript{2} with current gain $\\beta$. Another transistor \\textit{T}\\textsubscript{3} has current gain $\\beta$′. The relation between \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}} in terms of $\\beta$ and $\\beta$′ is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Two transistors are direct coupled with first transistor emitter connected to the second transistor base, and the two collectors are connected as indicated. For the circuit shown, α1= 0.99, α2= 0.98,VCC= 22 V,RC= 120 Ω and= +120 mA.Neglect reverse saturation current and assume both transistors in the active region. The current ratiois",
+      "question_latex": "Two transistors are direct coupled with first transistor emitter connected to the second transistor base, and the two collectors are connected as indicated. For the circuit shown, $\\alpha$\\textsubscript{1} = 0.99, $\\alpha$\\textsubscript{2} = 0.98, \\textit{V\\textsubscript{CC}} = 22 V, \\textit{R\\textsubscript{C}} = 120 $\\Omega$ and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}} = +120 mA.\n\\newline\n\n\tNeglect reverse saturation current and assume both transistors in the active region. The current ratio \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1500",
+          "latex": "1500"
+        },
+        {
+          "option": "B",
+          "text": "B.2000",
+          "latex": "2000"
+        },
+        {
+          "option": "C",
+          "text": "C.5000",
+          "latex": "5000"
+        },
+        {
+          "option": "D",
+          "text": "D.9900",
+          "latex": "9900"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The common mode input to a certain differential amplifier, having differential gain of 125 isV. Then the common mode output if CMRR is 60 dB is",
+      "question_latex": "The common mode input to a certain differential amplifier, having differential gain of 125 is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}} V. Then the common mode output if CMRR is 60 dB is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0039.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0040.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0041.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the circuit shown in figure, the transistor parameters areVTN= –2 V andAssume thatVDD= 5 V andRS= 5 kΩ. The value ofVDSis",
+      "question_latex": "For the circuit shown in figure, the transistor parameters are \\textit{V\\textsubscript{TN}} = --2 V and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n Assume that \\textit{V\\textsubscript{DD}} = 5 V and \\textit{R\\textsubscript{S}} = 5 k$\\Omega$. The value of \\textit{V\\textsubscript{DS}} is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 V",
+          "latex": "1 V"
+        },
+        {
+          "option": "B",
+          "text": "B.0 V",
+          "latex": "0 V"
+        },
+        {
+          "option": "C",
+          "text": "C.3 V",
+          "latex": "3 V"
+        },
+        {
+          "option": "D",
+          "text": "D.2 V",
+          "latex": "2 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown below,transistor parameters are:andThe value ofVoforis _________ V. (Rounded off to two decimal places)",
+      "question_latex": "Consider the circuit shown below,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n\n\n\n\ntransistor parameters are: \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n and\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\nThe value of \\textit{V\\textsubscript{o}} for \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0049.png}} is \\_\\_\\_\\_\\_\\_\\_\\_\\_ V. (Rounded off to two decimal places)",
+      "options": [],
+      "answer": "0.08 to 0.12",
+      "solution_text": "0.10 (0.08 - 0.12)",
+      "solution_latex": "0.10 (0.08 - 0.12)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The value of the corner frequency of a MOSFET amplifier shown below is _______ MHz.(Rounded off to two decimal places)For the circuit, the parameters are:Rs= 3.2 kΩ,RD= 10 kΩ,RL= 20 kΩ andCL= 10 pF.The transistor parameters are:VTP= –2 V,Kp= 0.25 mA/V2and",
+      "question_latex": "The value of the corner frequency of a MOSFET amplifier shown below is \\_\\_\\_\\_\\_\\_\\_ MHz.\n\\newline\n\n\t(Rounded off to two decimal places)\n\n\n\n\nFor the circuit, the parameters are: \\textit{R\\textsubscript{s}} = 3.2 k$\\Omega$, \\textit{R\\textsubscript{D}} = 10 k$\\Omega$, \\textit{R\\textsubscript{L}} = 20 k$\\Omega$ and \\textit{C\\textsubscript{L}} = 10 pF.\n\\newline\n\n\tThe transistor parameters are: \\textit{V\\textsubscript{TP}} = --2 V, \\textit{K\\textsubscript{p}} = 0.25 mA/V\\textsuperscript{2} and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0051.png}}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}",
+      "options": [],
+      "answer": "2.35 to 2.43",
+      "solution_text": "2.39 (2.35 - 2.43)",
+      "solution_latex": "2.39 (2.35 - 2.43)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a transistor that has parametersThe capacitanceCpof the transistor is ________ pF. (Rounded off to one decimal places)",
+      "question_latex": "Consider a transistor that has parameters\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}\n\n\n\n\nThe capacitance \\textit{C\\textsubscript{p}} of the transistor is \\_\\_\\_\\_\\_\\_\\_\\_ pF. (Rounded off to one decimal places)",
+      "options": [],
+      "answer": "11.5 to 12.5",
+      "solution_text": "11.9 (11.5 - 12.5)",
+      "solution_latex": "11.9 (11.5 - 12.5)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "What are the values of bias currentthe gate to source voltage of the transistors, and the drain to source voltage of M1? Assume circuit parameters of2.5 V. Assume transistor parameters of VTN = 0.4 V (all transistors),(all transistors),Kn1=0.25mA/V2,  andis _________.",
+      "question_latex": "What are the values of bias current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0056.png}} the gate to source voltage of the transistors, and the drain to source voltage of M1? Assume circuit parameters of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}\n 2.5 V. Assume transistor parameters of VTN = 0.4 V (all transistors), \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0058.png}}  (all transistors),\n\\newline\n\n\\textit{K}\\textsubscript{\\textit{n}1} =0.25mA/V\\textsuperscript{2} ,  and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0061.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0062.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0063.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+    }
+  ]
+}

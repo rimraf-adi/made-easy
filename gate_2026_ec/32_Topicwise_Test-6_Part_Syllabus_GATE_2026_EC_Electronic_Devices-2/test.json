@@ -1,0 +1,461 @@
+{
+  "num": 32,
+  "title": "Topicwise Test-6 Part Syllabus GATE 2026 EC Electronic Devices-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/092_Topicwise Test-6 Part Syllabus GATE 2026 EC Electronic Devices-2.html",
+  "question_count": 17,
+  "image_count": 36,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following statements regarding solar cell :(i) The short circuit currentis proportional to the light intensity.(ii) Increase in doping causes rise in open circuit voltage (VOC).(iii) The solar cell material should have a large carrier diffusion length.Which of the above statements are correct?",
+      "question_latex": "Consider the following statements regarding solar cell :\n\\newline\n\n(i) The short circuit current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} is proportional to the light intensity.\n\\newline\n\n(ii) Increase in doping causes rise in open circuit voltage (\\textit{V\\textsubscript{OC}}).\n\\newline\n\n(iii) The solar cell material should have a large carrier diffusion length.\n\\newline\n\nWhich of the above statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(i) and (ii) only",
+          "latex": "(i) and (ii) only"
+        },
+        {
+          "option": "B",
+          "text": "B.(ii) and (iii) only",
+          "latex": "(ii) and (iii) only"
+        },
+        {
+          "option": "C",
+          "text": "C.(i) and (iii) only",
+          "latex": "(i) and (iii) only"
+        },
+        {
+          "option": "D",
+          "text": "D.(i), (ii) and (iii)",
+          "latex": "(i), (ii) and (iii)"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The optical power incident on a photodiode is 2 μW and photocurrent generated is 5 μA. Then theresponsivity of photo diode is",
+      "question_latex": "The optical power incident on a photodiode is 2 $\\mu$W and photocurrent generated is 5 $\\mu$A. Then the\n\\newline\n\nresponsivity of photo diode is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.5 A/W",
+          "latex": "1.5 A/W"
+        },
+        {
+          "option": "B",
+          "text": "B.2 A/W",
+          "latex": "2 A/W"
+        },
+        {
+          "option": "C",
+          "text": "C.2.5 A/W",
+          "latex": "2.5 A/W"
+        },
+        {
+          "option": "D",
+          "text": "D.4 A/W",
+          "latex": "4 A/W"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For steady state optical excitation, the hole diffusion equation can be represented as(wheregop= optical generation rate, τp= hole life time andDp= diffusion coefficient of holes)",
+      "question_latex": "For steady state optical excitation, the hole diffusion equation can be represented as\n\\newline\n\n(where \\textit{g\\textsubscript{op}} = optical generation rate, $\\tau$\\textit{\\textsubscript{p}} = hole life time and \\textit{D\\textsubscript{p}} = diffusion coefficient of holes)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If a transistor has maximum allowed power dissipation of 3 W at an ambient temperature of 30°C and maximum allowed junction temperature is 120°C, then the thermal resistance of the junction is",
+      "question_latex": "If a transistor has maximum allowed power dissipation of 3 W at an ambient temperature of 30$^\\circ$C and maximum allowed junction temperature is 120$^\\circ$C, then the thermal resistance of the junction is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.20°C/W",
+          "latex": "20$^\\circ$C/W"
+        },
+        {
+          "option": "B",
+          "text": "B.30°C/W",
+          "latex": "30$^\\circ$C/W"
+        },
+        {
+          "option": "C",
+          "text": "C.25°C/W",
+          "latex": "25$^\\circ$C/W"
+        },
+        {
+          "option": "D",
+          "text": "D.40°C/W",
+          "latex": "40$^\\circ$C/W"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If the ratio of emitter doping to base doping in a transistor is 300. Then the emitter injection efficiency of the transistor is",
+      "question_latex": "If the ratio of emitter doping to base doping in a transistor is 300. Then the emitter injection efficiency of the transistor is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.899",
+          "latex": "0.899"
+        },
+        {
+          "option": "B",
+          "text": "B.0.935",
+          "latex": "0.935"
+        },
+        {
+          "option": "C",
+          "text": "C.0.942",
+          "latex": "0.942"
+        },
+        {
+          "option": "D",
+          "text": "D.0.997",
+          "latex": "0.997"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In a photodiode, the width of the depletion region W = 1 μm, generation rate of excess carriersG= 1020cm–3sec–1, the diffusion length of electron and hole is 20 μm and 10 μm respectively. Then the steady state photocurrent density of photodiode is ______ mA/cm2. (Rounded upto one decimal place)",
+      "question_latex": "In a photodiode, the width of the depletion region W = 1 $\\mu$m, generation rate of excess carriers \\textit{G} = 10\\textsuperscript{20} cm\\textsuperscript{--3} sec\\textsuperscript{--1}, the diffusion length of electron and hole is 20 $\\mu$m and 10 $\\mu$m respectively. Then the steady state photocurrent density of photodiode is \\_\\_\\_\\_\\_\\_ mA/cm\\textsuperscript{2}. (Rounded upto one decimal place)",
+      "options": [],
+      "answer": "49.6",
+      "solution_text": "49.6 (47.0 - 53.0)",
+      "solution_latex": "49.6 (47.0 - 53.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A MOSFET is operating in saturation region with= 3 mA andVDS= 2 V. If the channel length modulation is present (λ = 0.05 V–1), then the drain to source conductance (gds) is equal to",
+      "question_latex": "A MOSFET is operating in saturation region with \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}} = 3 mA and \\textit{V\\textsubscript{DS} }= 2 V. If the channel length modulation is present ($\\lambda$ = 0.05 V\\textsuperscript{--1}), then the drain to source conductance (\\textit{g\\textsubscript{ds}}) is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.081 mS",
+          "latex": "0.081 mS"
+        },
+        {
+          "option": "B",
+          "text": "B.0.136 mS",
+          "latex": "0.136 mS"
+        },
+        {
+          "option": "C",
+          "text": "C.1.384 mS",
+          "latex": "1.384 mS"
+        },
+        {
+          "option": "D",
+          "text": "D.2.242 mS",
+          "latex": "2.242 mS"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Ifn-channel andp-channel devices with μp= 0.4 μnare to have equal drain currents when operated  in the saturation mode with overdrive voltages of the same magnitude. Then the ratio of relative width ofp-channel ton-channel MOSFET is",
+      "question_latex": "If \\textit{n}-channel and \\textit{p}-channel devices with $\\mu$\\textit{\\textsubscript{p}} = 0.4 $\\mu$\\textit{\\textsubscript{n}} are to have equal drain currents when operated  in the saturation mode with overdrive voltages of the same magnitude. Then the ratio of relative width of \\textit{p}-channel to \\textit{n}-channel MOSFET is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.5",
+          "latex": "1.5"
+        },
+        {
+          "option": "B",
+          "text": "B.2.5",
+          "latex": "2.5"
+        },
+        {
+          "option": "C",
+          "text": "C.3.5",
+          "latex": "3.5"
+        },
+        {
+          "option": "D",
+          "text": "D.4.5",
+          "latex": "4.5"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An ideal MOS capacitor with p-type substrate has doping concentration ofNA=1.25 × 1015cm–3, εox= 0.36 × 10–12F/cm, εsi= 1.04 × 10–12F/cm and thickness of the oxide layertox= 1.8 μm. The gate voltage required to produce a surface potential of 0.035 V at the semiconductor-oxide layer interface is(Assume that the source and body terminals are grounded)",
+      "question_latex": "An ideal MOS capacitor with p-type substrate has doping concentration of \\textit{N\\textsubscript{A}} =1.25 $\\times$ 10\\textsuperscript{15} cm\\textsuperscript{--3}, $\\epsilon$\\textit{\\textsubscript{ox}} = 0.36 $\\times$ 10\\textsuperscript{--12} F/cm, $\\epsilon$\\textsubscript{si} = 1.04 $\\times$ 10\\textsuperscript{--12} F/cm and thickness of the oxide layer \\textit{t\\textsubscript{ox}} = 1.8 $\\mu$m. The gate voltage required to produce a surface potential of 0.035 V at the semiconductor-oxide layer interface is\n\\newline\n\n(Assume that the source and body terminals are grounded)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.943 V",
+          "latex": "1.943 V"
+        },
+        {
+          "option": "B",
+          "text": "B.3.553 V",
+          "latex": "3.553 V"
+        },
+        {
+          "option": "C",
+          "text": "C.4.983 V",
+          "latex": "4.983 V"
+        },
+        {
+          "option": "D",
+          "text": "D.5.498 V",
+          "latex": "5.498 V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An+polysilicon gate n-channel MOS transistor is made on ap-type Si substrate withNa= 5 × 1015cm–3. The SiO2thickness is 100in the gate region and the work-function difference between gate and the bulk semiconductor is –0.95 V. Choose the correct statement(s).",
+      "question_latex": "A \\textit{n}\\textsuperscript{+} polysilicon gate n-channel MOS transistor is made on a \\textit{p}-type Si substrate with \\textit{N\\textsubscript{a}} = 5 $\\times$ 10\\textsuperscript{15} cm\\textsuperscript{--3}. The SiO\\textsubscript{2} thickness is 100 \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}} in the gate region and the work-function difference between gate and the bulk semiconductor is --0.95 V. Choose the correct statement(s).\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Maximum depletion width is 0.413 μm",
+          "latex": "Maximum depletion width is 0.413 $\\mu$m"
+        },
+        {
+          "option": "B",
+          "text": "B.Flat band voltage is +0.95 V",
+          "latex": "Flat band voltage is +0.95 V"
+        },
+        {
+          "option": "C",
+          "text": "C.Threshold voltage is –0.196 V",
+          "latex": "Threshold voltage is --0.196 V"
+        },
+        {
+          "option": "D",
+          "text": "D.Maximum value of MOS capacitance per unit area is 2.5 × 10–8F/cm2.",
+          "latex": "Maximum value of MOS capacitance per unit area is 2.5 $\\times$ 10\\textsuperscript{--8} F/cm\\textsuperscript{2}."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "At 300 K, a solar cell has a reverse saturation current densityJo= 10–7A/m2and short circuit current density of 124 A/m2. Then the open-circuit voltage of the solar cell is ____ × 10–3V.",
+      "question_latex": "At 300 K, a solar cell has a reverse saturation current density \\textit{J\\textsubscript{o}} = 10\\textsuperscript{--7} A/m\\textsuperscript{2} and short circuit current density of 124 A/m\\textsuperscript{2}. Then the open-circuit voltage of the solar cell is \\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--3} V.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}",
+      "options": [],
+      "answer": "542",
+      "solution_text": "542 (541 - 543)",
+      "solution_latex": "542 (541 - 543)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Light is incident on a silicon sample starting at t = 0 s and generating excess carriers uniformly throughout the silicon fort> 0. The generation rate is g′ = 5 × 1021cm–3s–1atT= 300 K. The silicon is n-type withND= 5 × 1016cm–3. If ni = 1.5 × 1010cm–3, τno= 10–6sec, τpo= 10–7sec, μn= 1000 cm2/V-s and μp= 420 cm–2/V-s, then the value of conductivity att= τpois equal to ______(correct to one decimal place)",
+      "question_latex": "Light is incident on a silicon sample starting at t = 0 s and generating excess carriers uniformly throughout the silicon for \\textsuperscript{t} > 0. The generation rate is g′ = 5 $\\times$ 10\\textsuperscript{21} cm\\textsuperscript{--3} s\\textsuperscript{--1} at \\textsuperscript{T} = 300 K. The silicon is n-type with \\textit{N\\textsubscript{D}} = 5 $\\times$ 10\\textsuperscript{16} cm\\textsuperscript{--3}. If ni = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3}, $\\tau$\\textit{\\textsubscript{no}} = 10\\textsuperscript{--6} sec, $\\tau$\\textit{\\textsubscript{po}} = 10\\textsuperscript{--7} sec, $\\mu$\\textit{\\textsubscript{n}} = 1000 cm\\textsuperscript{2}/V-s and $\\mu$\\textsubscript{\\textit{p} }= 420 cm\\textsuperscript{--2}/V-s, then the value of conductivity at \\textit{t} = $\\tau$\\textit{\\textsubscript{po}} is equal to \\_\\_\\_\\_\\_\\_\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}} (correct to one decimal place)",
+      "options": [],
+      "answer": "8.072",
+      "solution_text": "8.072 (7.8 - 8.2)",
+      "solution_latex": "8.072 (7.8 - 8.2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider ap-type silicon substrate of an MOS capacitor using aluminium gate with acceptorconcentration of 1014cm–3. The value of oxide chargeQ′ss= 1010cm−2, oxide thicknessand= –0.83 V. The value of threshold voltage is equal to ______V.(AssumeVT= 26 mV,ni= 1.5 × 1010cm–3, ∈ox= 3.9∈0, ∈Si= 11.7∈0)",
+      "question_latex": "Consider a \\textit{p}-type silicon substrate of an MOS capacitor using aluminium gate with acceptor\n\\newline\n\nconcentration of 10\\textsuperscript{14} cm\\textsuperscript{--3}. The value of oxide charge \\textit{Q}′\\textit{\\textsubscript{ss}} = 10\\textsuperscript{10} cm\\textsuperscript{−2} , oxide thickness \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}}\n\\newline\n\nand \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}} = --0.83 V. The value of threshold voltage is equal to \\_\\_\\_\\_\\_\\_V.\n\n\n\n\n(Assume \\textit{V\\textsubscript{T}} = 26 mV, \\textit{n\\textsubscript{i}} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3}, $\\in$\\textit{\\textsubscript{ox}} = 3.9$\\in$\\textit{\\textsubscript{0}}, $\\in$\\textit{\\textsubscript{Si}} = 11.7$\\in$\\textsubscript{0})",
+      "options": [],
+      "answer": "-0.341",
+      "solution_text": "-0.341 (-0.31 - -0.36)",
+      "solution_latex": "-0.341 (-0.31 - -0.36)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An ideal n-channel MOSFET has the parametersW= 15 μm, μn= 1350 cm2/V-sec,L= 1.5 μm,andVTh= 0.8 V. If the transistor is operating in linear region atVDS= 1.5 V, the value of transconductance is given as(Assume εox= 4 ε0and ε0= 8.85 × 10–12F/m)",
+      "question_latex": "An ideal n-channel MOSFET has the parameters \\textit{W} = 15 $\\mu$m, $\\mu$\\textit{\\textsubscript{n}} = 1350 cm\\textsuperscript{2}/V-sec, \\textit{L} = 1.5 $\\mu$m, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}} and \\textit{V\\textsubscript{Th}} = 0.8 V. If the transistor is operating in linear region at \\textit{V\\textsubscript{DS}} = 1.5 V, the value of transconductance is given as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\n(Assume $\\epsilon$\\textit{\\textsubscript{ox}} = 4 $\\epsilon$\\textsubscript{0} and $\\epsilon$\\textsubscript{0} = 8.85 $\\times$ 10\\textsuperscript{--12} F/m)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.39 × 10–3S",
+          "latex": "2.39 $\\times$ 10\\textsuperscript{--3} S"
+        },
+        {
+          "option": "B",
+          "text": "B.23.9 × 10–3S",
+          "latex": "23.9 $\\times$ 10\\textsuperscript{--3} S"
+        },
+        {
+          "option": "C",
+          "text": "C.4.68 × 10–3S",
+          "latex": "4.68 $\\times$ 10\\textsuperscript{--3} S"
+        },
+        {
+          "option": "D",
+          "text": "D.46.8 × 10–3S",
+          "latex": "46.8 $\\times$ 10\\textsuperscript{--3} S"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A Bipolar junction transistor has α = 0.98, base currentThe emitter current is _________ mA (Rounded upto two decimal places)",
+      "question_latex": "A Bipolar junction transistor has $\\alpha$ = 0.98, base current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}} The emitter current is \\_\\_\\_\\_\\_\\_\\_\\_\\_ mA (Rounded upto two decimal places)",
+      "options": [],
+      "answer": "1.26",
+      "solution_text": "1.26 (1.00 - 1.50)",
+      "solution_latex": "1.26 (1.00 - 1.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider an approximate distribution of electrostatic potential in the ideal MOS capacitor in strong inversion mode of operation. The semiconductor is doped with 1.5 × 1015cm–3dopant atoms.Then the maximum width of the depletion region which is extended into semiconductor is ________ × 10–6m (Assume, ∈Si= 1.04 × 10–12F/cm). (rounded off to two decimal places)",
+      "question_latex": "Consider an approximate distribution of electrostatic potential in the ideal MOS capacitor in strong inversion mode of operation. The semiconductor is doped with 1.5 $\\times$ 10\\textsuperscript{15} cm\\textsuperscript{--3} dopant atoms.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\nThen the maximum width of the depletion region which is extended into semiconductor is \\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--6} m (Assume, $\\in$\\textsubscript{Si} = 1.04 $\\times$ 10\\textsuperscript{--12} F/cm). (rounded off to two decimal places)",
+      "options": [],
+      "answer": "0.72",
+      "solution_text": "0.72 (0.65 - 0.80)",
+      "solution_latex": "0.72 (0.65 - 0.80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the energy band diagram of an ideal MOS-capacitor shown below:Which of the following statement(s) is/are correct regarding the above given MOS capacitor?",
+      "question_latex": "Consider the energy band diagram of an ideal MOS-capacitor shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\nWhich of the following statement(s) is/are correct regarding the above given MOS capacitor?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.MOS-capacitor is in accumulation mode.",
+          "latex": "MOS-capacitor is in accumulation mode."
+        },
+        {
+          "option": "B",
+          "text": "B.The applied potential at gate terminal is positive.",
+          "latex": "The applied potential at gate terminal is positive."
+        },
+        {
+          "option": "C",
+          "text": "C.The substrate used in MOS-capacitor is ofn-type.",
+          "latex": "The substrate used in MOS-capacitor is of \\textit{n}-type."
+        },
+        {
+          "option": "D",
+          "text": "D.The potential drop across oxide layer is more than semiconductor substrate.",
+          "latex": "The potential drop across oxide layer is more than semiconductor substrate."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)In the given energy band diagram, since the fermi level is closer to the valence band, hence the semiconductor substrate is ofp-type. Also at the oxide semiconductor interface,Ei–EFis more, hence more number of holes are accumulated at interface. Thus, MOS capacitor is in accumulation mode.",
+      "solution_latex": "(a, d)\n\\newline\n\nIn the given energy band diagram, since the fermi level is closer to the valence band, hence the semiconductor substrate is of \\textit{p}-type. Also at the oxide semiconductor interface, \\textit{E\\textsubscript{i}} -- \\textit{E\\textsubscript{F}} is more, hence more number of holes are accumulated at interface. Thus, MOS capacitor is in accumulation mode."
+    }
+  ]
+}

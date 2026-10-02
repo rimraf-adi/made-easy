@@ -1,0 +1,461 @@
+{
+  "num": 30,
+  "title": "Topicwise Test-4 Part Syllabus GATE 2026 EC Control System-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/088_Topicwise Test-4 Part Syllabus GATE 2026 EC Control System-2.html",
+  "question_count": 17,
+  "image_count": 59,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The open-loop transfer function of a system isThe value of k so that the phase margin is 40° is __________. (Rounded upto two decimal places)",
+      "question_latex": "The open-loop transfer function of a system is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nThe value of k so that the phase margin is 40$^\\circ$ is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto two decimal places)",
+      "options": [],
+      "answer": "1.44",
+      "solution_text": "1.44 (1.30 - 1.70)",
+      "solution_latex": "1.44 (1.30 - 1.70)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A unity feedback control system has an amplifier with gainkA= 16 and gain ratioin the forward path. A derivative feedbackH(s) = sk0is introduced as a minor loop around G(s). The derivative feedback constantk0so that the system damping factor is 0.8 is ________. (Rounded upto one decimal place)",
+      "question_latex": "A unity feedback control system has an amplifier with gain \\textit{k\\textsubscript{A}} = 16 and gain ratio \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n in the forward path. A derivative feedback \\textit{H}(\\textit{s}) = sk\\textsubscript{0} is introduced as a minor loop around G(s). The derivative feedback constant \\textit{k}\\textsubscript{0} so that the system damping factor is 0.8 is \\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto one decimal place)",
+      "options": [],
+      "answer": "2.4",
+      "solution_text": "2.4 (2.3 - 2.5)",
+      "solution_latex": "2.4 (2.3 - 2.5)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A portion of the polar plot of an open-loop transfer function is shown in the given figure. The phase margin and gain margin will be respectively",
+      "question_latex": "A portion of the polar plot of an open-loop transfer function is shown in the given figure. The phase margin and gain margin will be respectively\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.30° and 0.75",
+          "latex": "30$^\\circ$ and 0.75"
+        },
+        {
+          "option": "B",
+          "text": "B.60° and 1.38",
+          "latex": "60$^\\circ$ and 1.38"
+        },
+        {
+          "option": "C",
+          "text": "C.60° and 0.75",
+          "latex": "60$^\\circ$ and 0.75"
+        },
+        {
+          "option": "D",
+          "text": "D.30° and 1.38",
+          "latex": "30$^\\circ$ and 1.38"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which one of the following is the polar plot of a typical type zero system with open-loop transfer function as given below?",
+      "question_latex": "Which one of the following is the polar plot of a typical type zero system with open-loop transfer function as given below?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Bode plot of a unity feedback system is given below:Which of the below statements are correct?",
+      "question_latex": "Bode plot of a unity feedback system is given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\nWhich of the below statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The open loop transfer function of the system has 4 poles and 4 zeroes.",
+          "latex": "The open loop transfer function of the system has 4 poles and 4 zeroes."
+        },
+        {
+          "option": "B",
+          "text": "B.The open loop transfer function of the system has 4 poles and 2 zeroes.",
+          "latex": "The open loop transfer function of the system has 4 poles and 2 zeroes."
+        },
+        {
+          "option": "C",
+          "text": "C.Acceleration error constant of the system is 100.",
+          "latex": "Acceleration error constant of the system is 100."
+        },
+        {
+          "option": "D",
+          "text": "D.System has finite positional error constant.",
+          "latex": "System has finite positional error constant."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The maximum phase shift (in degrees) that can be obtained using a compensator with the transfer function,is __________. (Rounded upto two decimal places)",
+      "question_latex": "The maximum phase shift (in degrees) that can be obtained using a compensator with the transfer function, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto two decimal places)",
+      "options": [],
+      "answer": "41.8",
+      "solution_text": "41.8 (40.2 - 42.3)",
+      "solution_latex": "41.8 (40.2 - 42.3)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A control system is described by state equation,Considering the unit impulse input, select the correct statement(s) from the options given below:",
+      "question_latex": "A control system is described by state equation,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\nConsidering the unit impulse input, select the correct statement(s) from the options given below:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the state equations of a system given below:Which of the following statements is correct?",
+      "question_latex": "Consider the state equations of a system given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n\n\n\n\n\n\nWhich of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(1) is unobservable, (2) is controllable",
+          "latex": "(1) is unobservable, (2) is controllable"
+        },
+        {
+          "option": "B",
+          "text": "B.(1) is observable, (2) is not controllable",
+          "latex": "(1) is observable, (2) is not controllable"
+        },
+        {
+          "option": "C",
+          "text": "C.(1) is controllable, (2) is controllable",
+          "latex": "(1) is controllable, (2) is controllable"
+        },
+        {
+          "option": "D",
+          "text": "D.(1) is not controllable, (2) is not controllable",
+          "latex": "(1) is not controllable, (2) is not controllable"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The transfer function of a lead compensator is given as,If the maximum phase provided by this compensator is 60°, then the time constant of the compensator will be",
+      "question_latex": "The transfer function of a lead compensator is given as,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\nIf the maximum phase provided by this compensator is 60$^\\circ$, then the time constant of the compensator will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.54 sec",
+          "latex": "0.54 sec"
+        },
+        {
+          "option": "B",
+          "text": "B.7.14 sec",
+          "latex": "7.14 sec"
+        },
+        {
+          "option": "C",
+          "text": "C.0.34 sec",
+          "latex": "0.34 sec"
+        },
+        {
+          "option": "D",
+          "text": "D.3.48 sec",
+          "latex": "3.48 sec"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The loop transfer function of a system is given byThe phase crossover frequency is 9 rad/s. The value of the dead timeLis",
+      "question_latex": "The loop transfer function of a system is given by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n The phase crossover frequency is 9 rad/s. The value of the dead time \\textit{L} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The transient response of a second order system when subjected to unit step input is found to have peak overshoot of 18.6 percent, occurring at timeseconds. If this system is subjected to a sinusoidal input of 1.5 volt, the frequency of input at which amplitude of steady state response will have maximum value and the maximum value of steady state output are respectively",
+      "question_latex": "The transient response of a second order system when subjected to unit step input is found to have peak overshoot of 18.6 percent, occurring at time  \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}\n seconds. If this system is subjected to a sinusoidal input of 1.5 volt, the frequency of input at which amplitude of steady state response will have maximum value and the maximum value of steady state output are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.7.625 rad/sec and 1.201",
+          "latex": "7.625 rad/sec and 1.201"
+        },
+        {
+          "option": "B",
+          "text": "B.5.658 rad/sec and 1.155",
+          "latex": "5.658 rad/sec and 1.155"
+        },
+        {
+          "option": "C",
+          "text": "C.5.658 rad/sec and 1.8",
+          "latex": "5.658 rad/sec and 1.8"
+        },
+        {
+          "option": "D",
+          "text": "D.7.625 rad/sec and 1.8",
+          "latex": "7.625 rad/sec and 1.8"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The Nyquist plot of an all pole second order open loop system is shown in figure. The transfer function of the system is",
+      "question_latex": "The Nyquist plot of an all pole second order open loop system is shown in figure. The transfer function of the system is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The open loop transfer function of a unity feedback control system is given by the expressionIfNis the number of encirclements of (–1 +j0) point by the Nyquist plot in the anti-clockwise direction, then which of the following statements is correct?",
+      "question_latex": "The open loop transfer function of a unity feedback control system is given by the expression\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\nIf \\textit{N} is the number of encirclements of (--1 + \\textit{j}0) point by the Nyquist plot in the anti-clockwise direction, then which of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.System is stable withN= 2",
+          "latex": "System is stable with \\textit{N} = 2"
+        },
+        {
+          "option": "B",
+          "text": "B.System is stable withN= 0.",
+          "latex": "System is stable with \\textit{N} = 0."
+        },
+        {
+          "option": "C",
+          "text": "C.System is unstable withN= –2",
+          "latex": "System is unstable with \\textit{N} = --2"
+        },
+        {
+          "option": "D",
+          "text": "D.System is unstable withN= 0",
+          "latex": "System is unstable with \\textit{N} = 0"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The state space representation of an LTI system is described as,The value of k to yield a 15% overshoot with a settling time of 0.6 sec for a step input is _______.(Rounded upto two decimal places)",
+      "question_latex": "The state space representation of an LTI system is described as,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n\n\n\n\n\n\nThe value of k to yield a 15\\% overshoot with a settling time of 0.6 sec for a step input is \\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(Rounded upto two decimal places)",
+      "options": [],
+      "answer": "41.57",
+      "solution_text": "41.57 (41.55 - 41.59)",
+      "solution_latex": "41.57 (41.55 - 41.59)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The system described by the state model shown below:becomes uncontrollable if α = _________. (Rounded upto one decimal place)",
+      "question_latex": "The system described by the state model shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n\n\n\n\n\n\nbecomes uncontrollable if $\\alpha$ = \\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto one decimal place)",
+      "options": [],
+      "answer": "10.5",
+      "solution_text": "10.5 (10.3 - 10.7)",
+      "solution_latex": "10.5 (10.3 - 10.7)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A PD controller is tuned to get desired phase margin for second order control system as shown below.The phase crossover frequency for compensated system is",
+      "question_latex": "A PD controller is tuned to get desired phase margin for second order control system as shown below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\nThe phase crossover frequency for compensated system is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.52 rad/sec",
+          "latex": "2.52 rad/sec"
+        },
+        {
+          "option": "B",
+          "text": "B.3.94 rad/sec",
+          "latex": "3.94 rad/sec"
+        },
+        {
+          "option": "C",
+          "text": "C.1.45 rad/sec",
+          "latex": "1.45 rad/sec"
+        },
+        {
+          "option": "D",
+          "text": "D.does not exist",
+          "latex": "does not exist"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The bode plot of a sytem with open loop gain ‘k' is shown below. The value of difference betweenkand magnitude at ω = 50 rad/sec is ________. (Rounded upto one decimal place)",
+      "question_latex": "The bode plot of a sytem with open loop gain `\\textit{k}' is shown below. The value of difference between \\textit{k} and magnitude at $\\omega$ = 50 rad/sec is \\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto one decimal place)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}",
+      "options": [],
+      "answer": "770.7",
+      "solution_text": "770.7 (768.5 - 772.5)",
+      "solution_latex": "770.7 (768.5 - 772.5)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+    }
+  ]
+}

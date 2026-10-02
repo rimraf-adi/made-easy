@@ -1,0 +1,461 @@
+{
+  "num": 31,
+  "title": "Topicwise Test-5 Part Syllabus GATE 2026 EC Electronic Devices-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/090_Topicwise Test-5 Part Syllabus GATE 2026 EC Electronic Devices-1.html",
+  "question_count": 17,
+  "image_count": 32,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The energy band diagram for an uniformly doped n-type semiconductor under thermal equilibrium is given by",
+      "question_latex": "The energy band diagram for an uniformly doped n-type semiconductor under thermal equilibrium is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A wire with a current density 8 × 105A/m2has 7.38 × 1032charge carriers per cubic meter.Assume the charge of an electron is 1.6 × 10–19C. The drift velocity of electrons in the wire is",
+      "question_latex": "A wire with a current density 8 $\\times$ 10\\textsuperscript{5} A/m\\textsuperscript{2} has 7.38 $\\times$ 10\\textsuperscript{32} charge carriers per cubic meter.\n\\newline\n\nAssume the charge of an electron is 1.6 $\\times$ 10\\textsuperscript{--19} C. The drift velocity of electrons in the wire is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6.77 × 10–9m/sec.",
+          "latex": "6.77 $\\times$ 10\\textsuperscript{--9} m/sec."
+        },
+        {
+          "option": "B",
+          "text": "B.5.25 × 10–9m/sec.",
+          "latex": "5.25 $\\times$ 10\\textsuperscript{--9} m/sec."
+        },
+        {
+          "option": "C",
+          "text": "C.7.89 × 10–9m/sec.",
+          "latex": "7.89 $\\times$ 10\\textsuperscript{--9} m/sec."
+        },
+        {
+          "option": "D",
+          "text": "D.9.32 × 10–9m/sec.",
+          "latex": "9.32 $\\times$ 10\\textsuperscript{--9} m/sec."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The Hall constant in a p-type silicon bar is given as 4 × 105cm3/C. The hole concentration in the bar is given by,",
+      "question_latex": "The Hall constant in a p-type silicon bar is given as 4 $\\times$ 10\\textsuperscript{5} cm\\textsuperscript{3}/C. The hole concentration in the bar is given by,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.56 × 1013/cm3",
+          "latex": "1.56 $\\times$ 10\\textsuperscript{13}/cm\\textsuperscript{3}"
+        },
+        {
+          "option": "B",
+          "text": "B.6.4 × 1014/cm3",
+          "latex": "6.4 $\\times$ 10\\textsuperscript{14}/cm\\textsuperscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.15.63 × 1013/cm3",
+          "latex": "15.63 $\\times$ 10\\textsuperscript{13}/cm\\textsuperscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.7.2 × 1014/cm3",
+          "latex": "7.2 $\\times$ 10\\textsuperscript{14}/cm\\textsuperscript{3}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Assume, intrinsic carrier concentration in n-type silicon sample is ni= 1.5 × 1010 cm–3at 300 K. The donor concentration is one impurity atom for 108silicon atoms. Given that density of atoms in silicon = 5 × 1022/cm3, the hole concentration in the silicon sample is equal to",
+      "question_latex": "Assume, intrinsic carrier concentration in n-type silicon sample is n\\textsubscript{i} = 1.5 $\\times$ 1010 cm\\textsuperscript{--3 }at 300 K. The donor concentration is one impurity atom for 10\\textsuperscript{8} silicon atoms. Given that density of atoms in silicon = 5 $\\times$ 10\\textsuperscript{22}/cm\\textsuperscript{3}, the hole concentration in the silicon sample is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.45 × 106cm–3",
+          "latex": "0.45 $\\times$ 10\\textsuperscript{6} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "B",
+          "text": "B.2.5 × 1014cm–3",
+          "latex": "2.5 $\\times$ 10\\textsuperscript{14} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "C",
+          "text": "C.2.5 × 106cm–3",
+          "latex": "2.5 $\\times$ 10\\textsuperscript{6} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "D",
+          "text": "D.5 × 106cm–3",
+          "latex": "5 $\\times$ 10\\textsuperscript{6} cm\\textsuperscript{--3}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a uniformly doped N-type semiconductor withNd= 1017cm–3is applied with potential difference of 1.5 V.The magnitude of electron drift current density in the above semiconductor sample is,(Assume effective mass of electronme= 2.46 × 10–31kg and carrier life time, τ = 0.2 psec)",
+      "question_latex": "Consider a uniformly doped N-type semiconductor with \\textit{N\\textsubscript{d} }= 10\\textsuperscript{17} cm\\textsuperscript{--3} is applied with potential difference of 1.5 V.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\nThe magnitude of electron drift current density in the above semiconductor sample is,\n\\newline\n\n(Assume effective mass of electron \\textit{m\\textsubscript{e}} = 2.46 $\\times$ 10\\textsuperscript{--31} kg and carrier life time, $\\tau$ = 0.2 psec)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.312 × 103A/cm2",
+          "latex": "0.312 $\\times$ 10\\textsuperscript{3} A/cm\\textsuperscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.3.12 × 10–5A/cm2",
+          "latex": "3.12 $\\times$ 10\\textsuperscript{--5} A/cm\\textsuperscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.3.12 × 10–3A/cm2",
+          "latex": "3.12 $\\times$ 10\\textsuperscript{--3} A/cm\\textsuperscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.31.2 A/cm2",
+          "latex": "31.2 A/cm\\textsuperscript{2}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The cut-off wavelength (in μm) of light that can be used for intrinsic excitation of a semiconductor material of bandgapEg= 1.21 eV is __________. (upto two decimal places)",
+      "question_latex": "The cut-off wavelength (in $\\mu$m) of light that can be used for intrinsic excitation of a semiconductor material of bandgap \\textit{E\\textsubscript{g}} = 1.21 eV is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)",
+      "options": [],
+      "answer": "1.02",
+      "solution_text": "1.02 (0.98 - 1.20)",
+      "solution_latex": "1.02 (0.98 - 1.20)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The resistivity of a uniformly doped p-type silicon sample is 0.65 Ω-cm. If the hole mobility is 3000 cm2/V-sec and the charge of hole is +1.6 × 10–19C. The acceptor impurity concentration (NA) in the sample is _________ × 1015/cm3. (rounded upto two decimal places)",
+      "question_latex": "The resistivity of a uniformly doped p-type silicon sample is 0.65 $\\Omega$-cm. If the hole mobility is 3000 cm\\textsuperscript{2}/V-sec and the charge of hole is +1.6 $\\times$ 10\\textsuperscript{--19} C. The acceptor impurity concentration (\\textit{N\\textsubscript{A}}) in the sample is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{15}/cm\\textsuperscript{3}. (rounded upto two decimal places)",
+      "options": [],
+      "answer": "3.2",
+      "solution_text": "3.20 (3.00 - 3.50)",
+      "solution_latex": "3.20 (3.00 - 3.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider two diodes,Awith step graded andBwith linearly graded junction. The ratio of capacitance of diodeAto diodeB, when applied voltage in reverse bias is 64 V is _______. (upto one decimal place)",
+      "question_latex": "Consider two diodes, \\textit{A} with step graded and \\textit{B} with linearly graded junction. The ratio of capacitance of diode \\textit{A} to diode \\textit{B}, when applied voltage in reverse bias is 64 V is \\_\\_\\_\\_\\_\\_\\_. (upto one decimal place)",
+      "options": [],
+      "answer": "0.5",
+      "solution_text": "0.5 (0.4 - 0.6)",
+      "solution_latex": "0.5 (0.4 - 0.6)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following statements are correct regarding the diffusion capacitance (CD) of ap-njunction diode?",
+      "question_latex": "Which of the following statements are correct regarding the diffusion capacitance (\\textit{C\\textsubscript{D}}) of a \\textit{p}-\\textit{n }junction diode?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Increases linearly with the forward bias current.",
+          "latex": "Increases linearly with the forward bias current."
+        },
+        {
+          "option": "B",
+          "text": "B.Increases exponentially with forward bias voltage.",
+          "latex": "Increases exponentially with forward bias voltage."
+        },
+        {
+          "option": "C",
+          "text": "C.Decreases exponentially with forward bias voltage.",
+          "latex": "Decreases exponentially with forward bias voltage."
+        },
+        {
+          "option": "D",
+          "text": "D.Increases linearly with forward bias voltage.",
+          "latex": "Increases linearly with forward bias voltage."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A diode is operating in forward bias region with a typical current levelSuppose the current is increased by a factor of ‘n’ by choosing a voltageVD1, then which of the following relation is correct forVD1?",
+      "question_latex": "A diode is operating in forward bias region with a typical current level \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n Suppose the current is increased by a factor of `n' by choosing a voltage \\textit{V}\\textsubscript{\\textit{D}1}, then which of the following relation is correct for \\textit{V}\\textsubscript{\\textit{D}1}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "With the introduction of donor dopant atoms in a semiconductor, the electrons spreads out by diffusion and disappears by recombination in semiconductor. Then which of the following equation represents diffusion equation for electrons in semiconductor?",
+      "question_latex": "With the introduction of donor dopant atoms in a semiconductor, the electrons spreads out by diffusion and disappears by recombination in semiconductor. Then which of the following equation represents diffusion equation for electrons in semiconductor?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the I-V characteristics of the two ideal p+-n step junction diodes maintained at room temperature. The diodes are identical except their doping concentrationsND1andND2, and their mobilities μp1= 4 μp2respectively.Then which of the following options are correct?",
+      "question_latex": "Consider the I-V characteristics of the two ideal p+-n step junction diodes maintained at room temperature. The diodes are identical except their doping concentrations \\textit{N}\\textsubscript{\\textit{D}1} and \\textit{N}\\textsubscript{\\textit{D}2}, and their mobilities $\\mu$\\textsubscript{\\textit{p}1} = 4 $\\mu$\\textsubscript{\\textit{p}2} respectively.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\n\nThen which of the following options are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.doping concentration of diodeD1is higher than doping concentration of diodeD2.",
+          "latex": "doping concentration of diode \\textit{D}\\textsubscript{1} is higher than doping concentration of diode \\textit{D}\\textsubscript{2}."
+        },
+        {
+          "option": "B",
+          "text": "B.doping concentration of diodeD2is higher than doping concentration of diodeD1.",
+          "latex": "doping concentration of diode \\textit{D}\\textsubscript{2} is higher than doping concentration of diode \\textit{D}\\textsubscript{1}."
+        },
+        {
+          "option": "C",
+          "text": "C.doping concentration of diodeD1is same as doping concentration of diodeD2.",
+          "latex": "doping concentration of diode \\textit{D}\\textsubscript{1} is same as doping concentration of diode \\textit{D}\\textsubscript{2}."
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The hole concentration in a semiconductor varies linearly fromx= 0 tox= 0.01 cm. The hole diffusion coefficientDp= 10 cm2/sec, the hole diffusion current density is 20 A/cm2, and the hole concentration atx= 0 isp= 4 × 1017cm–3. The hole concentration atx= 0.01 cm is",
+      "question_latex": "The hole concentration in a semiconductor varies linearly from \\textit{x} = 0 to \\textit{x} = 0.01 cm. The hole diffusion coefficient \\textit{D\\textsubscript{p}} = 10 cm\\textsuperscript{2}/sec, the hole diffusion current density is 20 A/cm\\textsuperscript{2}, and the hole concentration at \\textit{x} = 0 is \\textit{p} = 4 $\\times$ 10\\textsuperscript{17} cm\\textsuperscript{--3}. The hole concentration at \\textit{x} = 0.01 cm is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.75 × 1018cm–3",
+          "latex": "2.75 $\\times$ 10\\textsuperscript{18} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "B",
+          "text": "B.5.25 × 1017cm–3",
+          "latex": "5.25 $\\times$ 10\\textsuperscript{17} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "C",
+          "text": "C.2.75 × 1017cm–3",
+          "latex": "2.75 $\\times$ 10\\textsuperscript{17} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "D",
+          "text": "D.3.75 × 1018cm–3",
+          "latex": "3.75 $\\times$ 10\\textsuperscript{18} cm\\textsuperscript{--3}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Assume hole charge 1.6 × 10–19C,= 26 mV  and hole mobility, μp= 4000 cm2/V-s. The hole diffusion current is found to be –1 A in the 1 μm2sample. Then the concentration gradient of holes injected into the sample is _________ × 1024cm–4.",
+      "question_latex": "Assume hole charge 1.6 $\\times$ 10\\textsuperscript{--19} C, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n = 26 mV  and hole mobility, $\\mu$\\textsubscript{p} = 4000 cm\\textsuperscript{2}/V-s. The hole diffusion current is found to be --1 A in the 1 $\\mu$m\\textsuperscript{2} sample. Then the concentration gradient of holes injected into the sample is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{24} cm\\textsuperscript{--4}.",
+      "options": [],
+      "answer": "6",
+      "solution_text": "6 (5.90 - 6.10)",
+      "solution_latex": "6 (5.90 - 6.10)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a particular semiconductor, the electron concentration is constant and equal to 5 × 1015cm–3.Given hole concentration changes withxaswhere,L= 12 mm. Hole diffusion coefficient isDp= 12 cm2/s.Electron mobility, μn= 1000 cm2/V-s.Total current density,J= 4.5 A/cm2.Then the electric field at x = 10 μm is equal to _______ kV/m. (upto two decimal places)",
+      "question_latex": "In a particular semiconductor, the electron concentration is constant and equal to 5 $\\times$ 10\\textsuperscript{15} cm\\textsuperscript{--3}.\n\\newline\n\nGiven hole concentration changes with \\textit{x} as\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\n\n\nwhere, \\textit{L} = 12 mm. Hole diffusion coefficient is \\textit{D\\textsubscript{p}} = 12 cm\\textsuperscript{2}/s.\n\\newline\n\nElectron mobility, $\\mu$\\textit{\\textsubscript{n}} = 1000 cm\\textsuperscript{2}/V-s.\n\\newline\n\nTotal current density, \\textit{J} = 4.5 A/cm\\textsuperscript{2}.\n\\newline\n\nThen the electric field at x = 10 $\\mu$m is equal to \\_\\_\\_\\_\\_\\_\\_ kV/m. (upto two decimal places)",
+      "options": [],
+      "answer": "1.94",
+      "solution_text": "1.94  (1.85 - 2.00)",
+      "solution_latex": "1.94  (1.85 - 2.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In an abruptp+njunction, the charge density onp+side is 3.2 × 10–2C/cm3and on n side is 8 × 10–3C/cm3. The maximum electric field (in magnitude) at junction is 12 × 103V/cm. Then the depletion width ofp+njunction is _________ × 10–6cm. (Assume, ∈si= 1.05 × 10–12F/cm) (rounded off to three decimal places)",
+      "question_latex": "In an abrupt \\textit{p}\\textsuperscript{+}\\textit{n} junction, the charge density on \\textit{p}\\textsuperscript{+} side is 3.2 $\\times$ 10\\textsuperscript{--2} C/cm\\textsuperscript{3} and on n side is 8 $\\times$ 10\\textsuperscript{--3} C/cm\\textsuperscript{3}. The maximum electric field (in magnitude) at junction is 12 $\\times$ 10\\textsuperscript{3} V/cm. Then the depletion width of \\textit{p}\\textsuperscript{+}\\textit{n} junction is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--6} cm. (Assume, $\\in$\\textsubscript{si} = 1.05 $\\times$ 10\\textsuperscript{--12} F/cm) (rounded off to three decimal places)",
+      "options": [],
+      "answer": "1.968",
+      "solution_text": "1.968 (1.750 - 2.000)",
+      "solution_latex": "1.968 (1.750 - 2.000)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Select the CORRECT statement(s) regarding semiconductor devices:",
+      "question_latex": "Select the CORRECT statement(s) regarding semiconductor devices:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The frequency of Auger recombination increases with carrier concentration.",
+          "latex": "The frequency of Auger recombination increases with carrier concentration."
+        },
+        {
+          "option": "B",
+          "text": "B.All compound type of semiconductors are direct band gap semiconductor.",
+          "latex": "All compound type of semiconductors are direct band gap semiconductor."
+        },
+        {
+          "option": "C",
+          "text": "C.Photons, being massless entities, carry, very little momentum, and a photon-assisted transition is essentially vertical on theE-Kdiagram.",
+          "latex": "Photons, being massless entities, carry, very little momentum, and a photon-assisted transition is essentially vertical on the \\textit{E}-\\textit{K} diagram."
+        },
+        {
+          "option": "D",
+          "text": "D.With steady illumination of semiconductor at steady state, generation rate is equal to recombination rate.",
+          "latex": "With steady illumination of semiconductor at steady state, generation rate is equal to recombination rate."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    }
+  ]
+}

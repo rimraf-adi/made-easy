@@ -1,0 +1,461 @@
+{
+  "num": 28,
+  "title": "Topicwise Test-4 Part Syllabus GATE 2025 EC Control System-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/087_Topicwise Test-4 Part Syllabus GATE 2025 EC Control System-2.html",
+  "question_count": 17,
+  "image_count": 53,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A linear time-invariant causal system has a frequency response given in the polar form asFor input= sint, the output of the system is",
+      "question_latex": "A linear time-invariant causal system has a frequency response given in the polar form as\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nFor input \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}} = sin \\textit{t}, the output of the system is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The open loop transfer function of a feedback control system isThe gain margin of the system is",
+      "question_latex": "The open loop transfer function of a feedback control system is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n The gain margin of the system is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.16",
+          "latex": "16"
+        },
+        {
+          "option": "B",
+          "text": "B.8",
+          "latex": "8"
+        },
+        {
+          "option": "C",
+          "text": "C.4",
+          "latex": "4"
+        },
+        {
+          "option": "D",
+          "text": "D.2",
+          "latex": "2"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The loop transfer function of a system is given byIf the phase crossover frequency is 5 rad/sec, the value of the dead timeLis",
+      "question_latex": "The loop transfer function of a system is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nIf the phase crossover frequency is 5 rad/sec, the value of the dead time \\textit{L} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.zero",
+          "latex": "zero"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A unity feedback system has the following open-loop frequency response:The gain and phase margin of the system are respectively:",
+      "question_latex": "A unity feedback system has the following open-loop frequency response:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\nThe gain and phase margin of the system are respectively:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0 dB, –180°",
+          "latex": "0 dB, --180$^\\circ$"
+        },
+        {
+          "option": "B",
+          "text": "B.3.88 dB, –170°",
+          "latex": "3.88 dB, --170$^\\circ$"
+        },
+        {
+          "option": "C",
+          "text": "C.0 dB, 10°",
+          "latex": "0 dB, 10$^\\circ$"
+        },
+        {
+          "option": "D",
+          "text": "D.3.88 dB, 10°",
+          "latex": "3.88 dB, 10$^\\circ$"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The figure below shows the polar plot of a system,The transfer function of the system is",
+      "question_latex": "The figure below shows the polar plot of a system,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\nThe transfer function of the system is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5(1 + 0.1s)",
+          "latex": "5(1 + 0.1\\textit{s})"
+        },
+        {
+          "option": "B",
+          "text": "B.1 + 0.5s",
+          "latex": "1 + 0.5\\textit{s}"
+        },
+        {
+          "option": "C",
+          "text": "C.5(1 + 10s)",
+          "latex": "5(1 + 10\\textit{s})"
+        },
+        {
+          "option": "D",
+          "text": "D.5(1 +s)",
+          "latex": "5(1 + \\textit{s})"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The loop transfer function of a system has a pole in the right half of the s-plane. The Nyquist plot makes one clockwise encirclement of the (–1, 0) point. The number of poles of the closed loop system in RHP is _______.",
+      "question_latex": "The loop transfer function of a system has a pole in the right half of the s-plane. The Nyquist plot makes one clockwise encirclement of the (--1, 0) point. The number of poles of the closed loop system in RHP is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The system shown in figure is a unity feedback control system with a minor rate feedback loop. In the absence of rate feedback (α = 0), the peak overshoot of the system to unit step input in percentage is _______. (correct to one decimal place)",
+      "question_latex": "The system shown in figure is a unity feedback control system with a minor rate feedback loop. In the absence of rate feedback ($\\alpha$ = 0), the peak overshoot of the system to unit step input in percentage is \\_\\_\\_\\_\\_\\_\\_. (correct to one decimal place)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}",
+      "options": [],
+      "answer": "16.3",
+      "solution_text": "16.3 (15.8 - 16.9)",
+      "solution_latex": "16.3 (15.8 - 16.9)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The number of encirclements N of the origin for the given figure is _____",
+      "question_latex": "The number of encirclements N of the origin for the given figure is \\_\\_\\_\\_\\_\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3 (3 - 3)Beginning at the point α, we rotate a radial line from the origin to the contour in the direction of arrows. Three counter clockwise rotation of 360° results in the radial line returning to the point α. Hence,N= 3.",
+      "solution_latex": "3 (3 - 3)\n\n\n\n\nBeginning at the point $\\alpha$, we rotate a radial line from the origin to the contour in the direction of arrows. Three counter clockwise rotation of 360$^\\circ$ results in the radial line returning to the point $\\alpha$. Hence, \\textit{N} = 3."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The state space representation of a pendulum system is given byThe state feedback gain matrix elements that places both the closed loop poles of the system at –1 and –2 are",
+      "question_latex": "The state space representation of a pendulum system is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\nThe state feedback gain matrix elements that places both the closed loop poles of the system at --1 and --2 are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the system shown in figure, the damping ratio is to be made 0.8 using derivative control. The value ofKDshould be approximately",
+      "question_latex": "In the system shown in figure, the damping ratio is to be made 0.8 using derivative control. The value of \\textit{K\\textsubscript{D}} should be approximately\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.4",
+          "latex": "2.4"
+        },
+        {
+          "option": "B",
+          "text": "B.0.9",
+          "latex": "0.9"
+        },
+        {
+          "option": "C",
+          "text": "C.0.24",
+          "latex": "0.24"
+        },
+        {
+          "option": "D",
+          "text": "D.0.3",
+          "latex": "0.3"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The state representation of a system is given byThe transfer functionof the system is",
+      "question_latex": "The state representation of a system is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\nThe transfer function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n of the system is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The approximate bode magnitude plot of a lead network with its pole and zero on the left half of the s-plane is shown in the following figure.The frequency at which the phase angle of the network is maximum (in rad/s) is",
+      "question_latex": "The approximate bode magnitude plot of a lead network with its pole and zero on the left half of the s-plane is shown in the following figure.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}\n\n\n\n\nThe frequency at which the phase angle of the network is maximum (in rad/s) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the unity feedback system shown in the following figure, the phase crossover occurs at a frequency of ω = 2.448 rad/s. The transportation delayD, is given by",
+      "question_latex": "For the unity feedback system shown in the following figure, the phase crossover occurs at a frequency of $\\omega$ = 2.448 rad/s. The transportation delay \\textit{D}, is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.D= 45.81 sec",
+          "latex": "\\textit{D} = 45.81 sec"
+        },
+        {
+          "option": "B",
+          "text": "B.D= 0.8 sec",
+          "latex": "\\textit{D} = 0.8 sec"
+        },
+        {
+          "option": "C",
+          "text": "C.D= 2 sec",
+          "latex": "\\textit{D} = 2 sec"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Electrical circuit of compensator is shown in figure.To obtain a maximum 30° phase shift, the value of time constantTis ________ μsec. GivenC= 10 pF.",
+      "question_latex": "Electrical circuit of compensator is shown in figure.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n\n\n\n\nTo obtain a maximum 30$^\\circ$ phase shift, the value of time constant \\textit{T} is \\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$sec. Given \\textit{C} = 10 pF.",
+      "options": [],
+      "answer": "0.2",
+      "solution_text": "0.2 (0.18 - 0.22)",
+      "solution_latex": "0.2 (0.18 - 0.22)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The transfer function of a compensator is given byThe maximum phase shift is provided by this compensator at a frequency of ________ rad/sec.(correct to three decimal places)",
+      "question_latex": "The transfer function of a compensator is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\nThe maximum phase shift is provided by this compensator at a frequency of \\_\\_\\_\\_\\_\\_\\_\\_ rad/sec.\n\\newline\n\n(correct to three decimal places)",
+      "options": [],
+      "answer": "6.928",
+      "solution_text": "6.928 (6.540 - 7.280)",
+      "solution_latex": "6.928 (6.540 - 7.280)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A unity feedback control system has open loop transfer functionThe value of gainKfor which phase margin of the system becomes 60° is _________. (correct to two decimal places)",
+      "question_latex": "A unity feedback control system has open loop transfer function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n The value of gain \\textit{K} for which phase margin of the system becomes 60$^\\circ$ is \\_\\_\\_\\_\\_\\_\\_\\_\\_. (correct to two decimal places)",
+      "options": [],
+      "answer": "1.33",
+      "solution_text": "1.33 (1.30 - 1.35)",
+      "solution_latex": "1.33 (1.30 - 1.35)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The asymptotic approximation to the log-magnitude versus frequency plot (Bode plot) of a unity feedback system is shown in figure. The system is a minimum phase system.Then the gain crossover frequency, in rad/sec and PM is given by",
+      "question_latex": "The asymptotic approximation to the log-magnitude versus frequency plot (Bode plot) of a unity feedback system is shown in figure. The system is a minimum phase system.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n\n\n\n\nThen the gain crossover frequency, in rad/sec and PM is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.ωgc= 4 rad/sec",
+          "latex": "$\\omega$\\textit{\\textsubscript{gc}} = 4 rad/sec"
+        },
+        {
+          "option": "B",
+          "text": "B.ωgc= 2 rad/sec",
+          "latex": "$\\omega$\\textit{\\textsubscript{gc}} = 2 rad/sec"
+        },
+        {
+          "option": "C",
+          "text": "C.PM = 40.6°",
+          "latex": "PM = 40.6$^\\circ$"
+        },
+        {
+          "option": "D",
+          "text": "D.PM = 139.68°",
+          "latex": "PM = 139.68$^\\circ$"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    }
+  ]
+}

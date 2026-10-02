@@ -1,0 +1,858 @@
+{
+  "num": 17,
+  "title": "Subjectwise Test-3 Part Syllabus GATE 2026 EC ELECTRONIC DEVICES",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/038_Subjectwise Test-3 Part Syllabus GATE 2026 EC ELECTRONIC DEVICES.html",
+  "question_count": 33,
+  "image_count": 64,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The optical power incident on a photodiode is 3 μW and photocurrent generated is 4 μA. Then responsivity of photodiode is",
+      "question_latex": "The optical power incident on a photodiode is 3 $\\mu$W and photocurrent generated is 4 $\\mu$A. Then responsivity of photodiode is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 A/W",
+          "latex": "1 A/W"
+        },
+        {
+          "option": "B",
+          "text": "B.1.33 A/W",
+          "latex": "1.33 A/W"
+        },
+        {
+          "option": "C",
+          "text": "C.0.75 A/W",
+          "latex": "0.75 A/W"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A Bipolar junction transistor has α = 0.98, base currentThe emitter current is",
+      "question_latex": "A Bipolar junction transistor has $\\alpha$ = 0.98, base current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}} The emitter current is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.05 mA",
+          "latex": "1.05 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.1.235 mA",
+          "latex": "1.235 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.1.33 mA",
+          "latex": "1.33 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.1.26 mA",
+          "latex": "1.26 mA"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The forward current in a silicon diode is 15 mA at 27°C. If reverse saturation current is 0.24 nA, the forward bias voltage V is ________ V. (upto three decimal places)(Assume, η = 2)",
+      "question_latex": "The forward current in a silicon diode is 15 mA at 27$^\\circ$C. If reverse saturation current is 0.24 nA, the forward bias voltage V is \\_\\_\\_\\_\\_\\_\\_\\_ V. (upto three decimal places)\n\\newline\n\n(Assume, $\\eta$ = 2)",
+      "options": [],
+      "answer": "0.928",
+      "solution_text": "0.928 (0.800 - 1.000)",
+      "solution_latex": "0.928 (0.800 - 1.000)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An n-channel MOSFET requires overdrive voltage of 1 V to get the drain current of 1 mA. If the drain current required is 2 mA, then new overdrive voltage will be(Assume MOSFET to be in saturation region)",
+      "question_latex": "An n-channel MOSFET requires overdrive voltage of 1 V to get the drain current of 1 mA. If the drain current required is 2 mA, then new overdrive voltage will be\n\\newline\n\n(Assume MOSFET to be in saturation region)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.414 V",
+          "latex": "1.414 V"
+        },
+        {
+          "option": "B",
+          "text": "B.2.828 V",
+          "latex": "2.828 V"
+        },
+        {
+          "option": "C",
+          "text": "C.0.707 V",
+          "latex": "0.707 V"
+        },
+        {
+          "option": "D",
+          "text": "D.0.501 V",
+          "latex": "0.501 V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A MOS capacitor has an oxide layer thickness of 400and flat band voltage of –1.5 V. If the effective positive charge at the semiconductor-oxide layer interface isQs= 4.5 × 10–8C/cm2, the metal semiconductor work function potential differenceis __________ V.(Assume εox= 4 ε0and ε0= 8.85 × 10–12F/m)",
+      "question_latex": "A MOS capacitor has an oxide layer thickness of 400 \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}} and flat band voltage of --1.5 V. If the effective positive charge at the semiconductor-oxide layer interface is \\textit{Q\\textsubscript{s}} = 4.5 $\\times$ 10\\textsuperscript{--8} C/cm\\textsuperscript{2}, the metal semiconductor work function potential difference \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ V.\n\\newline\n\n(Assume $\\epsilon$\\textit{\\textsubscript{ox}} = 4 $\\epsilon$\\textsubscript{0} and $\\epsilon$\\textsubscript{0} = 8.85 $\\times$ 10\\textsuperscript{--12} F/m)",
+      "options": [],
+      "answer": "-0.992",
+      "solution_text": "-0.992 (-1.25 - -0.75)",
+      "solution_latex": "-0.992 (-1.25 - -0.75)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the forward current versus forward voltage graph of silicon pn-junction at two different temperaturesT1andT2:From the above graph, the relation betweenT1andT2holds good for (whereT: temperature (in degrees)).",
+      "question_latex": "Consider the forward current versus forward voltage graph of silicon pn-junction at two different temperatures \\textit{T}\\textsubscript{1} and \\textit{T}\\textsubscript{2}:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\n\n\nFrom the above graph, the relation between \\textit{T}\\textsubscript{1} and \\textit{T}\\textsubscript{2} holds good for (where \\textit{T} : temperature (in degrees)).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "An electric field of 150 V/cm is applied across it and the mobility of holes is μp= 1800 cm2/V-sec,then the average time taken by holes to travel a distance of 0.5 μm in this Ge sample is",
+      "question_latex": "An electric field of 150 V/cm is applied across it and the mobility of holes is $\\mu$\\textit{\\textsubscript{p}} = 1800 cm\\textsuperscript{2}/V-sec,\n\\newline\n\nthen the average time taken by holes to travel a distance of 0.5 $\\mu$m in this Ge sample is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.65 ns",
+          "latex": "0.65 ns"
+        },
+        {
+          "option": "B",
+          "text": "B.6.5 ns",
+          "latex": "6.5 ns"
+        },
+        {
+          "option": "C",
+          "text": "C.0.185 ns",
+          "latex": "0.185 ns"
+        },
+        {
+          "option": "D",
+          "text": "D.1.85 ns",
+          "latex": "1.85 ns"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If a semiconductor photodetector is used to detect a wavelength of 4.23 μm, then the required maximum energy gap of the semiconductor at room temperature should be",
+      "question_latex": "If a semiconductor photodetector is used to detect a wavelength of 4.23 $\\mu$m, then the required maximum energy gap of the semiconductor at room temperature should be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.293 eV",
+          "latex": "0.293 eV"
+        },
+        {
+          "option": "B",
+          "text": "B.2.93 eV",
+          "latex": "2.93 eV"
+        },
+        {
+          "option": "C",
+          "text": "C.3.21 eV",
+          "latex": "3.21 eV"
+        },
+        {
+          "option": "D",
+          "text": "D.3.33 eV",
+          "latex": "3.33 eV"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a silicon semiconductor at T = 300 K, if the fermi energy is 0.22 eV above the valence band energy, then the approximate electron concentration (n0) in semiconductor is equal to _________ × 105cm–3. (upto three decimal places)(Assume, intrinsic carrier concentration of silicon,ni= 1.5 × 1010cm–3, density of states in valence band,NV= 1.04 × 1019cm–3,kT= 0.0259 eV)",
+      "question_latex": "In a silicon semiconductor at T = 300 K, if the fermi energy is 0.22 eV above the valence band energy, then the approximate electron concentration (\\textit{n}\\textsubscript{0}) in semiconductor is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{5} cm\\textsuperscript{--3}. (upto three decimal places)\n\\newline\n\n(Assume, intrinsic carrier concentration of silicon, \\textit{n\\textsubscript{i}} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3}, density of states in valence band, \\textit{N\\textsubscript{V}} = 1.04 $\\times$ 10\\textsuperscript{19} cm\\textsuperscript{--3}, \\textit{kT} = 0.0259 eV)",
+      "options": [],
+      "answer": "1.057",
+      "solution_text": "1.057 (1.000 - 1.150)",
+      "solution_latex": "1.057 (1.000 - 1.150)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A silicon diode at an ambient temperature of 25°C has cut-in voltage of 0.65 V. If the junction temperature is increased to 35°C, then the percentage change in the cut-in voltage will be",
+      "question_latex": "A silicon diode at an ambient temperature of 25$^\\circ$C has cut-in voltage of 0.65 V. If the junction temperature is increased to 35$^\\circ$C, then the percentage change in the cut-in voltage will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.decrease by 2.5%",
+          "latex": "decrease by 2.5\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.increase by 2.5%",
+          "latex": "increase by 2.5\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.decrease by 3.85%",
+          "latex": "decrease by 3.85\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.increase by 3.85%",
+          "latex": "increase by 3.85\\%"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The temperature coefficient of resistivity in intrinsic semiconductor is",
+      "question_latex": "The temperature coefficient of resistivity in intrinsic semiconductor is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.large positive value",
+          "latex": "large positive value"
+        },
+        {
+          "option": "B",
+          "text": "B.small positive value",
+          "latex": "small positive value"
+        },
+        {
+          "option": "C",
+          "text": "C.zero",
+          "latex": "zero"
+        },
+        {
+          "option": "D",
+          "text": "D.negative value",
+          "latex": "negative value"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A silicon sample doped with n-type impurities at 1018cm–3has a resistance of 10 Ω. The silicon sample has an area of 10–6cm2and the length of 10 μm. Given that the electron mobility ‘μn’ is 800 cm2/V-s, the doping efficiency of the sample is _________% (upto one decimal place)",
+      "question_latex": "A silicon sample doped with n-type impurities at 10\\textsuperscript{18} cm\\textsuperscript{--3} has a resistance of 10 $\\Omega$. The silicon sample has an area of 10\\textsuperscript{--6} cm\\textsuperscript{2} and the length of 10 $\\mu$m. Given that the electron mobility `$\\mu$\\textit{\\textsubscript{n}}' is 800 cm\\textsuperscript{2}/V-s, the doping efficiency of the sample is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\% (upto one decimal place)",
+      "options": [],
+      "answer": "78.1",
+      "solution_text": "78.1 (76.0 - 79.0)",
+      "solution_latex": "78.1 (76.0 - 79.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A step graded siliconPNjunction diode at room temperature under equilibrium conditions has a p-side doping concentration ofNA= 2 × 1015/cm3and built in potential across the junction is 0.6 V. Then doping concentration on n-side (ND) is ______ × 1015/cm3.(AssumeVT= 26 mV, intrinsic carrier concentration of Si isni= 1.5 × 1010cm–3at room temperature).",
+      "question_latex": "A step graded silicon \\textit{PN} junction diode at room temperature under equilibrium conditions has a p-side doping concentration of \\textit{N\\textsubscript{A}} = 2 $\\times$ 10\\textsuperscript{15}/cm\\textsuperscript{3} and built in potential across the junction is 0.6 V. Then doping concentration on n-side (\\textit{N\\textsubscript{D}}) is \\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{15}/cm\\textsuperscript{3}.\n\\newline\n\n(Assume \\textit{V\\textsubscript{T}} = 26 mV, intrinsic carrier concentration of Si is \\textit{n\\textsubscript{i}} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3} at room temperature).",
+      "options": [],
+      "answer": "1.184",
+      "solution_text": "1.184 (1.10 - 1.30)",
+      "solution_latex": "1.184 (1.10 - 1.30)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The depletion width of an abruptp+njunction is 0.457 μm and penetration of the depletion region intop-side is 0.00457 μm. Then the ratio of acceptor concentration onp+- side to donor concentration onn-side is __________.(Assume under thermal equilibrium condition).",
+      "question_latex": "The depletion width of an abrupt \\textit{p}\\textsuperscript{+}\\textit{n} junction is 0.457 $\\mu$m and penetration of the depletion region into \\textit{p}-side is 0.00457 $\\mu$m. Then the ratio of acceptor concentration on \\textit{p}\\textsuperscript{+}- side to donor concentration on \\textit{n}-side is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(Assume under thermal equilibrium condition).",
+      "options": [],
+      "answer": "99",
+      "solution_text": "99 (98 - 100)",
+      "solution_latex": "99 (98 - 100)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Excess electrons are generated in a semiconductor to a concentration of 1016cm–3. The excess carrier lifetime in the semiconductor is 5 × 10–6sec. The source generating the excess carriers is switched off att= 0. The recombination rate of excess electrons att= 5 μsec is________ × 1021cm–3s–1. (upto two decimal places)",
+      "question_latex": "Excess electrons are generated in a semiconductor to a concentration of 10\\textsuperscript{16} cm\\textsuperscript{--3}. The excess carrier lifetime in the semiconductor is 5 $\\times$ 10\\textsuperscript{--6} sec. The source generating the excess carriers is switched off at \\textit{t} = 0. The recombination rate of excess electrons at \\textit{t} = 5 $\\mu$sec is\n\\newline\n\n\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{21} cm\\textsuperscript{--3} s\\textsuperscript{--1}. (upto two decimal places)",
+      "options": [],
+      "answer": "0.74",
+      "solution_text": "0.74 (0.60 - 0.80)",
+      "solution_latex": "0.74 (0.60 - 0.80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An n-type silicon with doping concentrationND= 1016cm–3is given. If this sample is uniformly illuminated, the steady state minority concentration in the sample will be 4 × 104cm–3. Which of the following statement(s) is/are correct?(Assumeni= 1.5 × 1010cm–3and τp= 10–6sec)",
+      "question_latex": "An n-type silicon with doping concentration \\textit{N\\textsubscript{D}} = 10\\textsuperscript{16} cm\\textsuperscript{--3} is given. If this sample is uniformly illuminated, the steady state minority concentration in the sample will be 4 $\\times$ 10\\textsuperscript{4} cm\\textsuperscript{--3}. Which of the following statement(s) is/are correct?\n\\newline\n\n(Assume \\textit{n\\textsubscript{i}} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3} and $\\tau$\\textit{\\textsubscript{p}} = 10\\textsuperscript{--6} sec)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.the thermal equilibrium concentration of holes is equal to 2.25 × 104cm–3.",
+          "latex": "the thermal equilibrium concentration of holes is equal to 2.25 $\\times$ 10\\textsuperscript{4} cm\\textsuperscript{--3}."
+        },
+        {
+          "option": "B",
+          "text": "B.EHPs are generated at the rate 1.75 × 1010cm–3/s.",
+          "latex": "EHPs are generated at the rate 1.75 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3}/s."
+        },
+        {
+          "option": "C",
+          "text": "C.the excess hole concentration is equal to 1.75 × 104cm–3",
+          "latex": "the excess hole concentration is equal to 1.75 $\\times$ 10\\textsuperscript{4} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "D",
+          "text": "D.the minority carrier lifetime of electrons is equal to hole minority carrier lifetime",
+          "latex": "the minority carrier lifetime of electrons is equal to hole minority carrier lifetime"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A conductor has cross sectional area of 1 cm2and free electron concentration of 1019cm–3. If a current of 0.24 A is flowing through this conductor, then the drift velocity of electrons in that conductor is",
+      "question_latex": "A conductor has cross sectional area of 1 cm\\textsuperscript{2} and free electron concentration of 10\\textsuperscript{19} cm\\textsuperscript{--3}. If a current of 0.24 A is flowing through this conductor, then the drift velocity of electrons in that conductor is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.024 cm/sec",
+          "latex": "0.024 cm/sec"
+        },
+        {
+          "option": "B",
+          "text": "B.2.4 cm/sec",
+          "latex": "2.4 cm/sec"
+        },
+        {
+          "option": "C",
+          "text": "C.1.6 cm/sec",
+          "latex": "1.6 cm/sec"
+        },
+        {
+          "option": "D",
+          "text": "D.0.15 cm/sec",
+          "latex": "0.15 cm/sec"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "At what temperature we can expect a 15% probability that electrons in silver have an energy which is 2% above the fermi energy? (Assume the fermi energy of silver is 5.5 eV and Boltzmann’s constant k = 1.38 × 10–23J-s)",
+      "question_latex": "At what temperature we can expect a 15\\% probability that electrons in silver have an energy which is 2\\% above the fermi energy? (Assume the fermi energy of silver is 5.5 eV and Boltzmann's constant k = 1.38 $\\times$ 10\\textsuperscript{--23} J-s)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.456.38 K",
+          "latex": "456.38 K"
+        },
+        {
+          "option": "B",
+          "text": "B.529.47 K",
+          "latex": "529.47 K"
+        },
+        {
+          "option": "C",
+          "text": "C.735.75 K",
+          "latex": "735.75 K"
+        },
+        {
+          "option": "D",
+          "text": "D.623.52 K",
+          "latex": "623.52 K"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A step-graded siliconpnjunction is doped withNa=Nd= 1017cm–3. When the magnitude of reverse biasing voltage is 5.5 V, the peak electric field across the junction reaches 106 V/cm. If the magnitude of reverse biasing voltage across junction is increased to 8 V, then the peak electricfield that appears across the junction is(AssumeVT= 26 mV,ni= 1.5 × 1010cm–3)",
+      "question_latex": "A step-graded silicon \\textit{pn} junction is doped with \\textit{N\\textsubscript{a}} = \\textit{N\\textsubscript{d}} = 10\\textsuperscript{17} cm\\textsuperscript{--3}. When the magnitude of reverse biasing voltage is 5.5 V, the peak electric field across the junction reaches 106 V/cm. If the magnitude of reverse biasing voltage across junction is increased to 8 V, then the peak electric\n\\newline\n\nfield that appears across the junction is\n\\newline\n\n(Assume \\textit{V\\textsubscript{T}} = 26 mV, \\textit{n\\textsubscript{i}} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3})",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.18 × 106V/cm",
+          "latex": "1.18 $\\times$ 10\\textsuperscript{6} V/cm"
+        },
+        {
+          "option": "B",
+          "text": "B.1.42 × 105V/cm",
+          "latex": "1.42 $\\times$ 10\\textsuperscript{5} V/cm"
+        },
+        {
+          "option": "C",
+          "text": "C.1.56 × 106V/cm",
+          "latex": "1.56 $\\times$ 10\\textsuperscript{6} V/cm"
+        },
+        {
+          "option": "D",
+          "text": "D.1.62 × 104V/cm",
+          "latex": "1.62 $\\times$ 10\\textsuperscript{4} V/cm"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A photodiode with a bandgap energy ofEg= 1.4 eV is exposed to monochromatic radiation of wavelength 0.6 μm and power density of 500 W/m2. If the photo diode has an area of 100 cm2, then the short circuit current of the diode is(Assume planck’s constanth= 6.6 × 10–34J-s,c= 3 × 108m/sec and quantum efficiency is 100%)",
+      "question_latex": "A photodiode with a bandgap energy of \\textit{E\\textsubscript{g}} = 1.4 eV is exposed to monochromatic radiation of wavelength 0.6 $\\mu$m and power density of 500 W/m\\textsuperscript{2}. If the photo diode has an area of 100 cm\\textsuperscript{2}, then the short circuit current of the diode is\n\\newline\n\n(Assume planck's constant \\textit{h} = 6.6 $\\times$ 10\\textsuperscript{--34} J-s, \\textit{c} = 3 $\\times$ 10\\textsuperscript{8} m/sec and quantum efficiency is 100\\%)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.52 A",
+          "latex": "1.52 A"
+        },
+        {
+          "option": "B",
+          "text": "B.1.92 A",
+          "latex": "1.92 A"
+        },
+        {
+          "option": "C",
+          "text": "C.2.12 A",
+          "latex": "2.12 A"
+        },
+        {
+          "option": "D",
+          "text": "D.2.43 A",
+          "latex": "2.43 A"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "At 300 K, a 0.01 cm2ideal Si p-n junction solar cell has a short-circuit current of 2A and an opencircuit voltage of 0.5 V. The maximum output power density of the solar cell is 1020 W/cm2. Then fill factor is equal to _________ (upto one decimal place)",
+      "question_latex": "At 300 K, a 0.01 cm\\textsuperscript{2} ideal Si p-n junction solar cell has a short-circuit current of 2A and an opencircuit voltage of 0.5 V. The maximum output power density of the solar cell is 1020 W/cm\\textsuperscript{2}. Then fill factor is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_ (upto one decimal place)",
+      "options": [],
+      "answer": "10.2",
+      "solution_text": "10.2 (9.0 - 11.0)",
+      "solution_latex": "10.2 (9.0 - 11.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A transistor has leakage currents,then the value of collector currentis",
+      "question_latex": "A transistor has leakage currents, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\nthen the value of collector current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.12 mA",
+          "latex": "2.12 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.2.44 mA",
+          "latex": "2.44 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.2.77 mA",
+          "latex": "2.77 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.2.87 mA",
+          "latex": "2.87 mA"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A silicon bar is doped with 1015donor atoms per cm3at room temperature (T= 300K) and the minority carrier life time is τp= 10–6sec. The diffusion length of the holes is(AssumekT/q= 0.026 V,mobility of holes μp= 500 cm2/V-sec)",
+      "question_latex": "A silicon bar is doped with 10\\textsuperscript{15} donor atoms per cm\\textsuperscript{3} at room temperature (\\textit{T} = 300K) and the minority carrier life time is $\\tau$\\textit{\\textsubscript{p}} = 10\\textsuperscript{--6} sec. The diffusion length of the holes is\n\\newline\n\n(Assume \\textit{kT}/\\textit{q} = 0.026 V,mobility of holes $\\mu$\\textit{\\textsubscript{p}} = 500 cm\\textsuperscript{2}/V-sec)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.8 × 10–3cm",
+          "latex": "1.8 $\\times$ 10\\textsuperscript{--3} cm"
+        },
+        {
+          "option": "B",
+          "text": "B.2.5 × 10–3cm",
+          "latex": "2.5 $\\times$ 10\\textsuperscript{--3} cm"
+        },
+        {
+          "option": "C",
+          "text": "C.3.6 × 10–3cm",
+          "latex": "3.6 $\\times$ 10\\textsuperscript{--3} cm"
+        },
+        {
+          "option": "D",
+          "text": "D.5 × 10–3cm",
+          "latex": "5 $\\times$ 10\\textsuperscript{--3} cm"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider a reverse biased PN junction diode with a depletion width ofW= 0.1 mm and an area of A = 0.1 cm2. The junction capacitance per unit area of diode is __________ pF/cm2. (upto two decimal places)(Assume, ∈si= 11.7∈0)",
+      "question_latex": "Consider a reverse biased PN junction diode with a depletion width of \\textit{W} = 0.1 mm and an area of A = 0.1 cm\\textsuperscript{2}. The junction capacitance per unit area of diode is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ pF/cm\\textsuperscript{2}. (upto two decimal places)\n\\newline\n\n(Assume, $\\in$\\textit{\\textsubscript{si}} = 11.7$\\in$\\textsubscript{0})",
+      "options": [],
+      "answer": "10.35",
+      "solution_text": "10.35 (10.10 - 10.50)",
+      "solution_latex": "10.35 (10.10 - 10.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "When emitter currentof a transistor is changed by 1 mA, its collector currentchanges by 0.995 mA. Then the common emitter current gain (β) of the transistor is(Assume that the reverse saturation currentis negligible).",
+      "question_latex": "When emitter current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}} of a transistor is changed by 1 mA, its collector current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}} changes by 0.995 mA. Then the common emitter current gain ($\\beta$) of the transistor is\n\\newline\n\n(Assume that the reverse saturation current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}} is negligible).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.99",
+          "latex": "99"
+        },
+        {
+          "option": "B",
+          "text": "B.249",
+          "latex": "249"
+        },
+        {
+          "option": "C",
+          "text": "C.199",
+          "latex": "199"
+        },
+        {
+          "option": "D",
+          "text": "D.299",
+          "latex": "299"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The siliconPNjunction diode has a forward current of 10 mA and carrier lifetime of 20 psec. Then the diffusion capacitance across the junction is _____ pF.(Assume η = 2 for Si diode,VT= 26 mV)",
+      "question_latex": "The silicon \\textit{PN} junction diode has a forward current of 10 mA and carrier lifetime of 20 psec. Then the diffusion capacitance across the junction is \\_\\_\\_\\_\\_ pF.\n\\newline\n\n(Assume $\\eta$ = 2 for Si diode, \\textit{V\\textsubscript{T}} = 26 mV)",
+      "options": [],
+      "answer": "3.85",
+      "solution_text": "3.85 (3.70 - 4.00)",
+      "solution_latex": "3.85 (3.70 - 4.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A silicon sample is 2.5 cm long and has a cross sectional area of 0.1 cm2. The silicon is n-type with a donor impurity concentration ofNd= 2 × 1015cm–3. The resistance of the sample is measured and found to be 70 Ω. The electron mobility is equal to __________ cm2/V-sec.(upto two decimal places)",
+      "question_latex": "A silicon sample is 2.5 cm long and has a cross sectional area of 0.1 cm\\textsuperscript{2}. The silicon is n-type with a donor impurity concentration of \\textit{N\\textsubscript{d}} = 2 $\\times$ 10\\textsuperscript{15} cm\\textsuperscript{--3}. The resistance of the sample is measured and found to be 70 $\\Omega$. The electron mobility is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ cm\\textsuperscript{2}/V-sec.\n\n\n\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "1116.07",
+      "solution_text": "1116.07 (1114.00 - 1118.00)",
+      "solution_latex": "1116.07 (1114.00 - 1118.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the following charge density distribution of step junction PN diode under thermal equilibrium condition:IfWP= 1 μm andWN= 1.5 μm, then the relation between the doping concentrationsNAandNDis",
+      "question_latex": "Consider the following charge density distribution of step junction PN diode under thermal equilibrium condition:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\n\n\nIf \\textit{W\\textsubscript{P}} = 1 $\\mu$m and \\textit{W\\textsubscript{N}} = 1.5 $\\mu$m, then the relation between the doping concentrations \\textit{N\\textsubscript{A}} and \\textit{N\\textsubscript{D}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0044.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Threshold voltage of a n-channel MOS can be increased by",
+      "question_latex": "Threshold voltage of a n-channel MOS can be increased by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Increasing the oxide thickness",
+          "latex": "Increasing the oxide thickness"
+        },
+        {
+          "option": "B",
+          "text": "B.Decreasing the oxide thickness",
+          "latex": "Decreasing the oxide thickness"
+        },
+        {
+          "option": "C",
+          "text": "C.Increasing the acceptor doping concentration of substrate",
+          "latex": "Increasing the acceptor doping concentration of substrate"
+        },
+        {
+          "option": "D",
+          "text": "D.Decreasing the acceptor doping concentration of substrate",
+          "latex": "Decreasing the acceptor doping concentration of substrate"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For an intrinsic semiconductor with a bandgap of 0.7 eV, the position of fermi levelEFatT= 300 K, ifare effective mass of hole and electron. Assume Boltzmann’s constantk= 1.38 × 10–23J/K) (upto three decimal places)",
+      "question_latex": "For an intrinsic semiconductor with a bandgap of 0.7 eV, the position of fermi level \\textit{E\\textsubscript{F}} at \\textit{T} = 300 K, if \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n are effective mass of hole and electron. Assume Boltzmann's constant \\textit{k} = 1.38 $\\times$ 10\\textsuperscript{--23} J/K) (upto three decimal places)",
+      "options": [],
+      "answer": "0.384",
+      "solution_text": "0.384 (0.250 - 0.450)",
+      "solution_latex": "0.384 (0.250 - 0.450)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Early effect is the phenomenon of decrease of the base width with the increase of voltageVCBin BJT. Due to the Early effect,",
+      "question_latex": "Early effect is the phenomenon of decrease of the base width with the increase of voltage \\textit{V\\textsubscript{CB}} in BJT. Due to the Early effect,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Collector current increases",
+          "latex": "Collector current increases"
+        },
+        {
+          "option": "B",
+          "text": "B.Collector current decreases",
+          "latex": "Collector current decreases"
+        },
+        {
+          "option": "C",
+          "text": "C.Concentration gradient of charge carriers increases.",
+          "latex": "Concentration gradient of charge carriers increases."
+        },
+        {
+          "option": "D",
+          "text": "D.Concentration gradient of charge carriers decreases.",
+          "latex": "Concentration gradient of charge carriers decreases."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The measured transconductancegmof an NMOS transistor operating in saturation region is plottedagainst the gate-to-source voltageVGSat constantand against drain currentat constantWhich of the following figures represents correct dependence of gm onVGSand",
+      "question_latex": "The measured transconductance \\textit{g\\textsubscript{m}} of an NMOS transistor operating in saturation region is plotted\n\\newline\n\nagainst the gate-to-source voltage \\textit{V\\textsubscript{GS}} at constant \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n and against drain current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0054.png}} at constant \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n Which of the following figures represents correct dependence of gm on \\textit{V\\textsubscript{GS}} and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0056.png}}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the energy band diagram of semiconductor shown below under the influence of electric field,where,is potential applied.Then the electric field applied across the semiconductor is _________ kV/cm.",
+      "question_latex": "Consider the energy band diagram of semiconductor shown below under the influence of electric field,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}\n\n\n\n\nwhere, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0063.png}} is potential applied.\n\\newline\n\nThen the electric field applied across the semiconductor is \\_\\_\\_\\_\\_\\_\\_\\_\\_ kV/cm.",
+      "options": [],
+      "answer": "200",
+      "solution_text": "200 (200 - 200)",
+      "solution_latex": "200 (200 - 200)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    }
+  ]
+}

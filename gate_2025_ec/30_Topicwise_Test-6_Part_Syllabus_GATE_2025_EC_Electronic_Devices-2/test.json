@@ -1,0 +1,461 @@
+{
+  "num": 30,
+  "title": "Topicwise Test-6 Part Syllabus GATE 2025 EC Electronic Devices-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/091_Topicwise Test-6 Part Syllabus GATE 2025 EC Electronic Devices-2.html",
+  "question_count": 17,
+  "image_count": 38,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The maximum wavelength of photons that a photodiode built of a semiconductor with a bandgap of 4 eV can detect is around",
+      "question_latex": "The maximum wavelength of photons that a photodiode built of a semiconductor with a bandgap of 4 eV can detect is around",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.265 nm",
+          "latex": "265 nm"
+        },
+        {
+          "option": "B",
+          "text": "B.289 μm",
+          "latex": "289 $\\mu$m"
+        },
+        {
+          "option": "C",
+          "text": "C.310 μm",
+          "latex": "310 $\\mu$m"
+        },
+        {
+          "option": "D",
+          "text": "D.310 nm",
+          "latex": "310 nm"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The optical power incident on a photodiode is 3 μW and photocurrent generated is 4 μA. Then responsivity of photodiode is",
+      "question_latex": "The optical power incident on a photodiode is 3 $\\mu$W and photocurrent generated is 4 $\\mu$A. Then responsivity of photodiode is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 A/W",
+          "latex": "1 A/W"
+        },
+        {
+          "option": "B",
+          "text": "B.1.33 A/W",
+          "latex": "1.33 A/W"
+        },
+        {
+          "option": "C",
+          "text": "C.0.75 A/W",
+          "latex": "0.75 A/W"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the BJT shown below:Which of the following relations is correct?",
+      "question_latex": "Consider the BJT shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\nWhich of the following relations is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In a npn bipolar junction transistor, the emitter injection efficiencytakes into account the",
+      "question_latex": "In a npn bipolar junction transistor, the emitter injection efficiency \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} takes into account the",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.minority carrier hole diffusion current in emitter.",
+          "latex": "minority carrier hole diffusion current in emitter."
+        },
+        {
+          "option": "B",
+          "text": "B.majority carrier hole drift current in emitter.",
+          "latex": "majority carrier hole drift current in emitter."
+        },
+        {
+          "option": "C",
+          "text": "C.minority carrier electron diffusion current in collector.",
+          "latex": "minority carrier electron diffusion current in collector."
+        },
+        {
+          "option": "D",
+          "text": "D.majority carrier electron drift current in collector.",
+          "latex": "majority carrier electron drift current in collector."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A transistor with α = 0.98 andat quiescent point is equal to 100 μA. Then the emitter quiescent currentis",
+      "question_latex": "A transistor with $\\alpha$ = 0.98 and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n at quiescent point is equal to 100 $\\mu$A. Then the emitter quiescent current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.52 mA",
+          "latex": "0.52 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.5.25 mA",
+          "latex": "5.25 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.2.56 mA",
+          "latex": "2.56 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.3.45 mA",
+          "latex": "3.45 mA"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "If an n-channel enhancement MOSFET is biased in common source mode such that its gate to source voltageVGS= 2 V, drain to source voltageVDS= 3 V,andVT= 1 V.The value of transconductance is _________(Neglect channel length modulation).",
+      "question_latex": "If an n-channel enhancement MOSFET is biased in common source mode such that its gate to source voltage \\textit{V\\textsubscript{GS}} = 2 V, drain to source voltage \\textit{V\\textsubscript{DS}} = 3 V, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n and \\textit{V\\textsubscript{T}} = 1 V.\n\\newline\n\n\tThe value of transconductance is \\_\\_\\_\\_\\_\\_\\_\\_\\_ \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}}\n\\newline\n\n\t(Neglect channel length modulation).",
+      "options": [],
+      "answer": "0.4 to 0.6",
+      "solution_text": "0.5 (0.40 - 0.60)",
+      "solution_latex": "0.5 (0.40 - 0.60)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider n-type silicon in MOS structure with doping concentration of 3 × 1014cm–3atT= 300 K, intrinsic carrier concentration of silicon,= 1.5 × 1010cm–3. The surface potential that results in maximum space charge width is _________ V. (correct to two decimal places)(Assume,VT= 26 mV)",
+      "question_latex": "Consider n-type silicon in MOS structure with doping concentration of 3 $\\times$ 10\\textsuperscript{14} cm\\textsuperscript{--3} at \\textit{T }= 300 K, intrinsic carrier concentration of silicon, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3}. The surface potential that results in maximum space charge width is \\_\\_\\_\\_\\_\\_\\_\\_\\_ V. (correct to two decimal places)\n\\newline\n\n\t(Assume, \\textit{V\\textsubscript{T}} = 26 mV)",
+      "options": [],
+      "answer": "0.4 to 0.6",
+      "solution_text": "0.515 (0.40 - 0.60)",
+      "solution_latex": "0.515 (0.40 - 0.60)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For a particular MOSFET operating in the saturation region, at a constant gate to source voltage (VGS), drain currentis found to be 2 mA forVDS= 4 V and 2.5 mA forVDS= 8 V. Then the value of channel length modulation parameteris _____________ V–1. (correct to two decimal places)",
+      "question_latex": "For a particular MOSFET operating in the saturation region, at a constant gate to source voltage (\\textit{V\\textsubscript{GS}}), drain current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} is found to be 2 mA for \\textit{V\\textsubscript{DS}} = 4 V and 2.5 mA for \\textit{V\\textsubscript{DS}} = 8 V. Then the value of channel length modulation parameter \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ V\\textsuperscript{--1}. (correct to two decimal places)",
+      "options": [],
+      "answer": "0.07 to 0.1",
+      "solution_text": "0.083 (0.07 - 0.10)",
+      "solution_latex": "0.083 (0.07 - 0.10)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following statements is/are true in the construction of a Bipolar junction transistor?",
+      "question_latex": "Which of the following statements is/are true in the construction of a Bipolar junction transistor?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The collector region dissipates more power.",
+          "latex": "The collector region dissipates more power."
+        },
+        {
+          "option": "B",
+          "text": "B.The emitter supplies minority carriers.",
+          "latex": "The emitter supplies minority carriers."
+        },
+        {
+          "option": "C",
+          "text": "C.The collector is made physically larger than emitter.",
+          "latex": "The collector is made physically larger than emitter."
+        },
+        {
+          "option": "D",
+          "text": "D.The emitter and collector can be interchanged.",
+          "latex": "The emitter and collector can be interchanged."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• The collector region is made physically larger than the emitter region because it has to dissipate much greater power.• The emitter injects majority carriers into the base region.• The emitter and collector regions have different doping concentrations and thicknesses, cannot be interchanged.Hence, only options (a) and (c) are correct.",
+      "solution_latex": "(a, c)\n\\newline\n\n\t$\\bullet$ The collector region is made physically larger than the emitter region because it has to dissipate much greater power.\n\\newline\n\n\t$\\bullet$ The emitter injects majority carriers into the base region.\n\\newline\n\n\t$\\bullet$ The emitter and collector regions have different doping concentrations and thicknesses, cannot be interchanged.\n\\newline\n\n\tHence, only options (a) and (c) are correct."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the N-channel depletion mode MOSFET in circuit shown below,VTN= –2 V andAs sume that,VDD= 5 V andRs= 5 kΩ. Then the value ofVDS(drain to source voltage) is",
+      "question_latex": "For the N-channel depletion mode MOSFET in circuit shown below, \\textit{V\\textsubscript{TN}} = --2 V and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n As sume that, \\textit{V\\textsubscript{DD}} = 5 V and \\textit{R\\textsubscript{s}} = 5 k$\\Omega$. Then the value of \\textit{V\\textsubscript{DS}} (drain to source voltage) is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 V",
+          "latex": "1 V"
+        },
+        {
+          "option": "B",
+          "text": "B.2 V",
+          "latex": "2 V"
+        },
+        {
+          "option": "C",
+          "text": "C.3 V",
+          "latex": "3 V"
+        },
+        {
+          "option": "D",
+          "text": "D.4 V",
+          "latex": "4 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The n-channel EMOSFETsT1andT2are connected as shown below. Both the MOSFETs are identical except that, the channel width ofT2is twice that ofT1.If the threshold voltage ofT1andT2are 1.5 V, then value of output voltageV0will be(Assume all non-ideal effects are negligible)",
+      "question_latex": "The n-channel EMOSFETs \\textit{T}\\textsubscript{1} and \\textit{T}\\textsubscript{2} are connected as shown below. Both the MOSFETs are identical except that, the channel width of \\textit{T}\\textsubscript{2} is twice that of \\textit{T}\\textsubscript{1}.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nIf the threshold voltage of \\textit{T}\\textsubscript{1} and \\textit{T}\\textsubscript{2} are 1.5 V, then value of output voltage \\textit{V}\\textsubscript{0} will be\n\\newline\n\n\t(Assume all non-ideal effects are negligible)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.33 V",
+          "latex": "1.33 V"
+        },
+        {
+          "option": "B",
+          "text": "B.2.33 V",
+          "latex": "2.33 V"
+        },
+        {
+          "option": "C",
+          "text": "C.3.50 V",
+          "latex": "3.50 V"
+        },
+        {
+          "option": "D",
+          "text": "D.4.00 V",
+          "latex": "4.00 V"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A MOSFET operating atmA has transconductance (gm) of 1 mA/V. Assume the MOSFET is operating in saturation region, then the value of (Vgs–Vth) is",
+      "question_latex": "A MOSFET operating at \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} mA has transconductance (\\textit{g\\textsubscript{m}}) of 1 mA/V. Assume the MOSFET is operating in saturation region, then the value of (\\textit{V\\textsubscript{gs}} -- \\textit{V\\textsubscript{th}}) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 V",
+          "latex": "1 V"
+        },
+        {
+          "option": "B",
+          "text": "B.2 V",
+          "latex": "2 V"
+        },
+        {
+          "option": "C",
+          "text": "C.3 V",
+          "latex": "3 V"
+        },
+        {
+          "option": "D",
+          "text": "D.4 V",
+          "latex": "4 V"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A depletion type N-channel MOSFET is biased in linear region for use as a voltage controlled resistor. AtVGS= 2 V, the drain to source resistance (rds) is found to be 500 Ω. IfVGSis increased to 3 V, then the value ofrdsis(Assume, Threshold voltage,VTh= –0.5 V and the value ofVDSto be very small)",
+      "question_latex": "A depletion type N-channel MOSFET is biased in linear region for use as a voltage controlled resistor. At \\textit{V\\textsubscript{GS}} = 2 V, the drain to source resistance (\\textit{r\\textsubscript{ds}}) is found to be 500 $\\Omega$. If \\textit{V\\textsubscript{GS}} is increased to 3 V, then the value of \\textit{r\\textsubscript{ds}} is\n\\newline\n\n\t(Assume, Threshold voltage, \\textit{V\\textsubscript{Th}} = --0.5 V and the value of \\textit{V\\textsubscript{DS}} to be very small)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.357.14 Ω",
+          "latex": "357.14 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.425.67 Ω",
+          "latex": "425.67 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.562.23 Ω",
+          "latex": "562.23 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.623.75 Ω",
+          "latex": "623.75 $\\Omega$"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The near punch-through voltage of an n-channel MOSFET is to be no less thanVDS= 5 V. The source and drain regions are doped withNd= 1019cm–3and the channel region is doped withNa= 3 × 1016cm–3. The source and body are at ground potential. Then the zero-biased sourcesubstrate junction width is equal to ________ μm. (Assume,= 1.5 × 1010cm–3,VT= 25.9 mV)",
+      "question_latex": "The near punch-through voltage of an n-channel MOSFET is to be no less than \\textit{V\\textsubscript{DS}} = 5 V. The source and drain regions are doped with \\textit{N\\textsubscript{d}} = 10\\textsuperscript{19} cm\\textsuperscript{--3} and the channel region is doped with \\textit{N\\textsubscript{a}} = 3 $\\times$ 10\\textsuperscript{16} cm\\textsuperscript{--3}. The source and body are at ground potential. Then the zero-biased sourcesubstrate junction width is equal to \\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$m. (Assume, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}}= 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3},\\textit{V\\textsubscript{T}} = 25.9 mV)",
+      "options": [],
+      "answer": "0.15 to 0.225",
+      "solution_text": "0.197 (0.150 - 0.225)",
+      "solution_latex": "0.197 (0.150 - 0.225)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The parameters of the base region of an npn bipolar transistor areDn= 20 cm2/sec,nB0= 104cm–3, base widthWB= 1 μm and area of base-emitter junctionABE= 10–4cm2. Then the collector current forVBE= 0.5 V is ________ × 10–6A. (upto two decimal places) (Assume,Ln>>WB, η = 1,VT= 25.9 mV)",
+      "question_latex": "The parameters of the base region of an npn bipolar transistor are \\textit{D\\textsubscript{n }}= 20 cm\\textsuperscript{2}/sec, \\textit{n}\\textsubscript{\\textit{B}0} = 10\\textsuperscript{4} cm\\textsuperscript{--3}, base width \\textit{W\\textsubscript{B}} = 1 $\\mu$m and area of base-emitter junction \\textit{A\\textsubscript{BE}} = 10\\textsuperscript{--4} cm\\textsuperscript{2}. Then the collector current for \\textit{V\\textsubscript{BE}} = 0.5 V is \\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--6} A. (upto two decimal places) (Assume, \\textit{L\\textsubscript{n}} >> \\textit{W\\textsubscript{B}}, $\\eta$ = 1, \\textit{V\\textsubscript{T}} = 25.9 mV)",
+      "options": [],
+      "answer": "7 to 8",
+      "solution_text": "7.75 (7.00 - 8.00)",
+      "solution_latex": "7.75 (7.00 - 8.00)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a particular bipolar junction transistor, the base transit time is 20% of total delay time. The base width is 1 μm and the base diffusion coefficient isDB= 20 cm2/s. The cutoff frequency of transistor is _________ MHz (upto two decimal places)",
+      "question_latex": "In a particular bipolar junction transistor, the base transit time is 20\\% of total delay time. The base width is 1 $\\mu$m and the base diffusion coefficient is \\textit{D\\textsubscript{B}} = 20 cm\\textsuperscript{2}/s. The cutoff frequency of transistor is \\_\\_\\_\\_\\_\\_\\_\\_\\_ MHz (upto two decimal places)",
+      "options": [],
+      "answer": "120 to 130",
+      "solution_text": "127.39 (120.00 - 130.00)",
+      "solution_latex": "127.39 (120.00 - 130.00)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A photo-diode has an area of 1 × 1 cm and is illuminated by light withnm and with a power density of 1000 W/m2. Assume at 300 K, the open circuit voltage is 0.683 V and the quantum efficiency of photodiode is 100%. Then, which of the following options is/are correct?",
+      "question_latex": "A photo-diode has an area of 1 $\\times$ 1 cm and is illuminated by light with \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}} nm and with a power density of 1000 W/m\\textsuperscript{2}. Assume at 300 K, the open circuit voltage is 0.683 V and the quantum efficiency of photodiode is 100\\%. Then, which of the following options is/are correct?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.the photo flux is equal to 392 × 1015photons s–1.",
+          "latex": "the photo flux is equal to 392 $\\times$ 10\\textsuperscript{15} photons s\\textsuperscript{--1}."
+        },
+        {
+          "option": "B",
+          "text": "B.the frequency of photonsf= 385 × 1012Hz.",
+          "latex": "the frequency of photons \\textit{f} = 385 $\\times$ 10\\textsuperscript{12} Hz."
+        },
+        {
+          "option": "C",
+          "text": "C.the reverse saturation current is equal to 2 pA.",
+          "latex": "the reverse saturation current is equal to 2 pA."
+        },
+        {
+          "option": "D",
+          "text": "D.the photo flux is equal to 3.92 × 1013photons s–1.",
+          "latex": "the photo flux is equal to 3.92 $\\times$ 10\\textsuperscript{13} photons s\\textsuperscript{--1}."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    }
+  ]
+}

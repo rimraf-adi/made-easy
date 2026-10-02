@@ -1,0 +1,858 @@
+{
+  "num": 14,
+  "title": "Subjectwise Test-2 Part Syllabus GATE 2025 EC Control Systems",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/035_Subjectwise Test-2 Part Syllabus GATE 2025 EC Control Systems.html",
+  "question_count": 33,
+  "image_count": 101,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the open loop transfer function of a feedback control system,where input to the system is (1 + 2t)2u(t). Then which of the following results are correct?",
+      "question_latex": "Consider the open loop transfer function of a feedback control system,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nwhere input to the system is (1 + 2t)2u(t). Then which of the following results are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Steady state error due to step input is zero.",
+          "latex": "Steady state error due to step input is zero."
+        },
+        {
+          "option": "B",
+          "text": "B.Steady state error due to velocity input is 1.379.",
+          "latex": "Steady state error due to velocity input is 1.379."
+        },
+        {
+          "option": "C",
+          "text": "C.Steady state error due to acceleration input is zero.",
+          "latex": "Steady state error due to acceleration input is zero."
+        },
+        {
+          "option": "D",
+          "text": "D.Velocity error constant is zero.",
+          "latex": "Velocity error constant is zero."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the state space description of an LTI system as shown below:If the input= sin ωt; ω > 0, then the value of ω for which the steady-state output of the system will be zero is _______ rad/sec.(Round off to two decimal places)",
+      "question_latex": "Consider the state space description of an LTI system as shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\nIf the input \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}} = sin $\\omega$t; $\\omega$ > 0, then the value of $\\omega$ for which the steady-state output of the system will be zero is \\_\\_\\_\\_\\_\\_\\_ rad/sec.\n\n\n\n\n(Round off to two decimal places)",
+      "options": [],
+      "answer": "1.2 to 1.5",
+      "solution_text": "1.41 (1.20 - 1.50)",
+      "solution_latex": "1.41 (1.20 - 1.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a state model for a system characterized by the differential equationThen which of the following block diagram correctly matches to the given state model?",
+      "question_latex": "Consider a state model for a system characterized by the differential equation\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nThen which of the following block diagram correctly matches to the given state model?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the block diagram of a system shown below:The given system is said to be",
+      "question_latex": "Consider the block diagram of a system shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\nThe given system is said to be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a minimum phase system",
+          "latex": "a minimum phase system"
+        },
+        {
+          "option": "B",
+          "text": "B.an unstable system",
+          "latex": "an unstable system"
+        },
+        {
+          "option": "C",
+          "text": "C.a stable system",
+          "latex": "a stable system"
+        },
+        {
+          "option": "D",
+          "text": "D.a marginally stable system",
+          "latex": "a marginally stable system"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the system shown below,The value ofKthat results in critical damping is ______. (upto two decimal places)",
+      "question_latex": "For the system shown below,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n\n\n\n\nThe value of \\textit{K} that results in critical damping is \\_\\_\\_\\_\\_\\_. (upto two decimal places)",
+      "options": [],
+      "answer": "0.3 to 0.5",
+      "solution_text": "0.417 (0.30 - 0.50)",
+      "solution_latex": "0.417 (0.30 - 0.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the root locus diagram for a unity feedback system with open-loop transfer function,The intersection of the asymptotes on the real axis occurs at",
+      "question_latex": "Consider the root locus diagram for a unity feedback system with open-loop transfer function, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n The intersection of the asymptotes on the real axis occurs at",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–1.2",
+          "latex": "--1.2"
+        },
+        {
+          "option": "B",
+          "text": "B.–0.85",
+          "latex": "--0.85"
+        },
+        {
+          "option": "C",
+          "text": "C.–0.75",
+          "latex": "--0.75"
+        },
+        {
+          "option": "D",
+          "text": "D.–1.05",
+          "latex": "--1.05"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Open loop transfer function of a feedback system isG(s)H(s) =Phase margin of system is _________ degree. (upto two decimal places)",
+      "question_latex": "Open loop transfer function of a feedback system is \\textit{G}(\\textit{s})\\textit{H}(\\textit{s}) = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n Phase margin of system is \\_\\_\\_\\_\\_\\_\\_\\_\\_ degree. (upto two decimal places)",
+      "options": [],
+      "answer": "62.16 to 65.13",
+      "solution_text": "64.06 (62.16 - 65.13)",
+      "solution_latex": "64.06 (62.16 - 65.13)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the system shown below :The steady state offset due to D(s) will be zero for",
+      "question_latex": "Consider the system shown below :\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\nThe steady state offset due to D(s) will be zero for",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.K= 0",
+          "latex": "\\textit{K} = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.K= 0.3",
+          "latex": "\\textit{K} = 0.3"
+        },
+        {
+          "option": "C",
+          "text": "C.K= 2",
+          "latex": "\\textit{K} = 2"
+        },
+        {
+          "option": "D",
+          "text": "D.K= ∞",
+          "latex": "\\textit{K} = $\\infty$"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the polar plot of two systems as shown below,Then, which of the following statements is/are correct?",
+      "question_latex": "Consider the polar plot of two systems as shown below,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\nThen, which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ais unstable",
+          "latex": "\\textit{A} is unstable"
+        },
+        {
+          "option": "B",
+          "text": "B.Ais stable",
+          "latex": "\\textit{A} is stable"
+        },
+        {
+          "option": "C",
+          "text": "C.Bis marginally stable",
+          "latex": "\\textit{B} is marginally stable"
+        },
+        {
+          "option": "D",
+          "text": "D.Bis unstable",
+          "latex": "\\textit{B} is unstable"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)AsAlies to the right of (–1, 0), the Nyquist pole doesn't encircle (–1, 0) point, hence systemAis stable andBcuts the real axial at (–1, 0), therefore it is marginally stable.",
+      "solution_latex": "(b, c)\n\\newline\n\n\tAs \\textit{A} lies to the right of (--1, 0), the Nyquist pole doesn't encircle (--1, 0) point, hence system \\textit{A} is stable and \\textit{B} cuts the real axial at (--1, 0), therefore it is marginally stable."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The open loop pole zero plot of a negative feedback system is shown below:The appropriate root locus plot of this system is given by",
+      "question_latex": "The open loop pole zero plot of a negative feedback system is shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\nThe appropriate root locus plot of this system is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Root locus always starts from open loop poles and terminates at open loop zeros. Also, a point on the real axis lies on the root locus if the total number of poles and zeros to the right of this point is odd. Thus, only option (a) satisfies.",
+      "solution_latex": "(a)\n\\newline\n\n\tRoot locus always starts from open loop poles and terminates at open loop zeros. Also, a point on the real axis lies on the root locus if the total number of poles and zeros to the right of this point is odd. Thus, only option (a) satisfies."
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The Bode magnitude plot of a lag compensator is given in the figure below:The angular frequency at which the phase lag provided by this compensator will be maximum is ________ rad/sec. (upto two decimal places)",
+      "question_latex": "The Bode magnitude plot of a lag compensator is given in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\nThe angular frequency at which the phase lag provided by this compensator will be maximum is \\_\\_\\_\\_\\_\\_\\_\\_ rad/sec. (upto two decimal places)",
+      "options": [],
+      "answer": "3.6 to 3.9",
+      "solution_text": "3.74 (3.60 - 3.90)",
+      "solution_latex": "3.74 (3.60 - 3.90)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the compensator network shown in the figure below:The maximum phase difference between the input and output voltage of the network is",
+      "question_latex": "Consider the compensator network shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\nThe maximum phase difference between the input and output voltage of the network is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following transfer function corresponds to the Bode magnitude plot shown below?",
+      "question_latex": "Which of the following transfer function corresponds to the Bode magnitude plot shown below?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The response of a system shown in figure (a), to an input ofr(t) = 5u(t), is shown in figure (b).The time constantof the system is equal to",
+      "question_latex": "The response of a system shown in figure (a), to an input of \\textit{r}(\\textit{t}) = 5u(\\textit{t}), is shown in figure (b).\n\\newline\n\n\tThe time constant \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0044.png}} of the system is equal to\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.35 msec",
+          "latex": "0.35 msec"
+        },
+        {
+          "option": "B",
+          "text": "B.0.29 msec",
+          "latex": "0.29 msec"
+        },
+        {
+          "option": "C",
+          "text": "C.0.19 msec",
+          "latex": "0.19 msec"
+        },
+        {
+          "option": "D",
+          "text": "D.0.083 msec",
+          "latex": "0.083 msec"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The state model of a system is given as,For unit step input, the system response is",
+      "question_latex": "The state model of a system is given as,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\nFor unit step input, the system response is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.undamped",
+          "latex": "undamped"
+        },
+        {
+          "option": "B",
+          "text": "B.underdamped",
+          "latex": "underdamped"
+        },
+        {
+          "option": "C",
+          "text": "C.critically damped",
+          "latex": "critically damped"
+        },
+        {
+          "option": "D",
+          "text": "D.overdamped",
+          "latex": "overdamped"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The characteristic equation of a negative feedback control system is given by,The value of resonant frequency ωrof this system is _______ rad/sec. (upto two decimal places)",
+      "question_latex": "The characteristic equation of a negative feedback control system is given by,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n\n\n\n\nThe value of resonant frequency $\\omega$\\textit{\\textsubscript{r}} of this system is \\_\\_\\_\\_\\_\\_\\_ rad/sec. (upto two decimal places)",
+      "options": [],
+      "answer": "5.55 to 5.75",
+      "solution_text": "5.66 (5.55 - 5.75)",
+      "solution_latex": "5.66 (5.55 - 5.75)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The characteristic equation of a unity feedback control system is given by,s6+ 2s5+ 8s4+ 12s3+ 20s2+ 16s + 16 = 0The given system is said to be",
+      "question_latex": "The characteristic equation of a unity feedback control system is given by,\n\\newline\n\n\\textit{s}\\textsuperscript{6} + 2\\textit{s}\\textsuperscript{5} + 8\\textit{s}\\textsuperscript{4} + 12\\textit{s}\\textsuperscript{3} + 20\\textit{s}\\textsuperscript{2} + 16s + 16 = 0\n\\newline\n\n\tThe given system is said to be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.stable",
+          "latex": "stable"
+        },
+        {
+          "option": "B",
+          "text": "B.marginally stable",
+          "latex": "marginally stable"
+        },
+        {
+          "option": "C",
+          "text": "C.conditionally stable",
+          "latex": "conditionally stable"
+        },
+        {
+          "option": "D",
+          "text": "D.unstable",
+          "latex": "unstable"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Magnitude plot of a unity negative feedback system is shown in figureSteady state error for unit ramp input is ________ × 10–3. (Give answer upto three decimal places)",
+      "question_latex": "Magnitude plot of a unity negative feedback system is shown in figure\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}\n\n\n\n\nSteady state error for unit ramp input is \\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--3}. (Give answer upto three decimal places)",
+      "options": [],
+      "answer": "1.031 to 1.512",
+      "solution_text": "1.265 (1.031 - 1.512)",
+      "solution_latex": "1.265 (1.031 - 1.512)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The open loop transfer function of a unity negative feedback control system is given byIfsatisfies the condition for gain cross-over frequency, then the gain margin and the phase margin of the system are respectively",
+      "question_latex": "The open loop transfer function of a unity negative feedback control system is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}\n\n\n\n\nIf \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0057.png}} satisfies the condition for gain cross-over frequency, then the gain margin and the phase margin of the system are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.GM = 0 dB and PM = 180°",
+          "latex": "GM = 0 dB and PM = 180$^\\circ$"
+        },
+        {
+          "option": "B",
+          "text": "B.GM = 0 dB and PM = 0°",
+          "latex": "GM = 0 dB and PM = 0$^\\circ$"
+        },
+        {
+          "option": "C",
+          "text": "C.GM = ∞ and PM = 0°",
+          "latex": "GM = $\\infty$ and PM = 0$^\\circ$"
+        },
+        {
+          "option": "D",
+          "text": "D.GM = ∞ and PM = 180°",
+          "latex": "GM = $\\infty$ and PM = 180$^\\circ$"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Polar plot of a lead compensator is given byMaximum phase lead introduced by the compensator is _______ degree.",
+      "question_latex": "Polar plot of a lead compensator is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}\n\n\n\n\nMaximum phase lead introduced by the compensator is \\_\\_\\_\\_\\_\\_\\_ degree.",
+      "options": [],
+      "answer": "27 to 33",
+      "solution_text": "30 (27 - 33)",
+      "solution_latex": "30 (27 - 33)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A unity negative feedback control system has uncompensated open loop transfer function,If it is required that the steady state error of the system for unit ramp excitation should be less than 0.05, then which one of the following compensators should be connected in cascade withG(s), to achieve the desired error performance?",
+      "question_latex": "A unity negative feedback control system has uncompensated open loop transfer function,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}\n\n\n\n\nIf it is required that the steady state error of the system for unit ramp excitation should be less than 0.05, then which one of the following compensators should be connected in cascade with \\textit{G}(\\textit{s}), to achieve the desired error performance?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Open loop transfer function of a system is given asG(s)H(s) =In the root locus plot, the angle of departure at s = –1 + 2jis ________.(upto two decimal places)",
+      "question_latex": "Open loop transfer function of a system is given as \\textit{G}(\\textit{s}) \\textit{H}(\\textit{s}) = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}\n In the root locus plot, the angle of departure at s = --1 + 2\\textit{j} is \\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "201.23 to 208.65",
+      "solution_text": "206.57 (201.23 - 208.65)",
+      "solution_latex": "206.57 (201.23 - 208.65)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The state block diagram of a control system is shown in the figure below:The system is",
+      "question_latex": "The state block diagram of a control system is shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}\n\n\n\n\nThe system is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.controllable as well as observable",
+          "latex": "controllable as well as observable"
+        },
+        {
+          "option": "B",
+          "text": "B.controllable but not observable",
+          "latex": "controllable but not observable"
+        },
+        {
+          "option": "C",
+          "text": "C.observable but not controllable",
+          "latex": "observable but not controllable"
+        },
+        {
+          "option": "D",
+          "text": "D.neither controllable nor observable",
+          "latex": "neither controllable nor observable"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the root locus diagram shown below.The root locus intersects the imaginary axis at",
+      "question_latex": "Consider the root locus diagram shown below.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}\n\n\n\n\nThe root locus intersects the imaginary axis at",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0073.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Block diagram of a system is shown in the figure,The whole system is equivalent to",
+      "question_latex": "Block diagram of a system is shown in the figure,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}\n\n\n\n\nThe whole system is equivalent to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.An integrator with gain = 0.5",
+          "latex": "An integrator with gain = 0.5"
+        },
+        {
+          "option": "B",
+          "text": "B.A differentiator with gain = 2",
+          "latex": "A differentiator with gain = 2"
+        },
+        {
+          "option": "C",
+          "text": "C.First order system",
+          "latex": "First order system"
+        },
+        {
+          "option": "D",
+          "text": "D.Zero order system",
+          "latex": "Zero order system"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Characteristic equation of a system is given ass7+ 9s6+ 24s5+ 24s4+ 24s3+ 24s7+ 23s + 15 = 0then number of roots that lie in RHS of s-plane is ________",
+      "question_latex": "Characteristic equation of a system is given as\n\\newline\n\n\\textit{s}\\textsuperscript{7} + 9\\textit{s}\\textsuperscript{6} + 24\\textit{s}\\textsuperscript{5} + 24\\textit{s}\\textsuperscript{4} + 24\\textit{s}\\textsuperscript{3} + 24\\textit{s}\\textsuperscript{7} + 23s + 15 = 0\n\\newline\n\n\tthen number of roots that lie in RHS of s-plane is \\_\\_\\_\\_\\_\\_\\_\\_",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Unit step response of second order system is shown in figureTransfer function of the system is",
+      "question_latex": "Unit step response of second order system is shown in figure\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}\n\n\n\n\nTransfer function of the system is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Transfer function of a second order control system is given asBandwidth of the system is ________ rad/sec. (upto two decimal places)",
+      "question_latex": "Transfer function of a second order control system is given as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}\n Bandwidth of the system is \\_\\_\\_\\_\\_\\_\\_\\_ rad/sec. (upto two decimal places)",
+      "options": [],
+      "answer": "4.35 to 5.91",
+      "solution_text": "5.372 (4.35 - 5.91)",
+      "solution_latex": "5.372 (4.35 - 5.91)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the closed loop transfer function of a control systemIf the state space model of above transfer function is represent in phase variable form, then the correct statement(s) is/are",
+      "question_latex": "Consider the closed loop transfer function of a control system\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}\n\n\n\n\nIf the state space model of above transfer function is represent in phase variable form, then the correct statement(s) is/are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.There are four forward paths in signal flow graph (SFG) of given transfer function.",
+          "latex": "There are four forward paths in signal flow graph (SFG) of given transfer function."
+        },
+        {
+          "option": "B",
+          "text": "B.There are 3 feedback paths having gainin SFG.",
+          "latex": "There are 3 feedback paths having gain \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}\n in SFG."
+        },
+        {
+          "option": "C",
+          "text": "C.State matrix,",
+          "latex": "State matrix, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.There are 3 forward paths in SFG of given transfer function",
+          "latex": "There are 3 forward paths in SFG of given transfer function"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The open loop transfer function of a unity negative feedback control system is given byThe ramp input to the system is 2 rpm and steady state error being 0.05°. The natural frequency of oscillations if the system is critically damped, will be ________ rad/sec.",
+      "question_latex": "The open loop transfer function of a unity negative feedback control system is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}\n\n\n\n\nThe ramp input to the system is 2 rpm and steady state error being 0.05$^\\circ$. The natural frequency of oscillations if the system is critically damped, will be \\_\\_\\_\\_\\_\\_\\_\\_ rad/sec.",
+      "options": [],
+      "answer": "480",
+      "solution_text": "480",
+      "solution_latex": "480\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0094.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "DC generator schematic is shown in figureIf time constant of the system is to be made 20 msec, then feedback factor required will be ________",
+      "question_latex": "DC generator schematic is shown in figure\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0096.png}\\end{center}\n\n\n\n\nIf time constant of the system is to be made 20 msec, then feedback factor required will be \\_\\_\\_\\_\\_\\_\\_\\_",
+      "options": [],
+      "answer": "0.04 to 0.06",
+      "solution_text": "0.05 (0.04 - 0.06)",
+      "solution_latex": "0.05 (0.04 - 0.06)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the system shown in figure, withK> 1Which of the following statements is/are correct for the system?",
+      "question_latex": "Consider the system shown in figure, with \\textit{K} > 1\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}\n\n\n\n\nWhich of the following statements is/are correct for the system?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The type of the system is 2.",
+          "latex": "The type of the system is 2."
+        },
+        {
+          "option": "B",
+          "text": "B.The velocity error constant is zero.",
+          "latex": "The velocity error constant is zero."
+        },
+        {
+          "option": "C",
+          "text": "C.The acceleration error constant is infinite.",
+          "latex": "The acceleration error constant is infinite."
+        },
+        {
+          "option": "D",
+          "text": "D.The value ofKto yield 0.1% error in the steady state is 1.001.",
+          "latex": "The value of \\textit{K} to yield 0.1\\% error in the steady state is 1.001."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)",
+      "solution_latex": "(b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0099.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The open loop transfer function of a control system is given by,If GM = 6 dB, thenKis __________ .",
+      "question_latex": "The open loop transfer function of a control system is given by,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}\n\n\n\n\nIf GM = 6 dB, then \\textit{K} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ .",
+      "options": [],
+      "answer": "119 to 121",
+      "solution_text": "120 (119 - 121)",
+      "solution_latex": "120 (119 - 121)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}"
+    }
+  ]
+}

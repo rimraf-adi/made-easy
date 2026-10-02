@@ -1,0 +1,858 @@
+{
+  "num": 26,
+  "title": "Subjectwise Test-12 Part Syllabus GATE 2026 EC COMPUTER ORGANISATION",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/034_Subjectwise Test-12 Part Syllabus GATE 2026 EC COMPUTER ORGANISATION.html",
+  "question_count": 33,
+  "image_count": 32,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "List-I(special values) withList-IIFloating point representation as shown below:",
+      "question_latex": "\\textbf{List-I} (special values) with \\textbf{List-II} Floating point representation as shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following statements:(i) In Von-Neumann architecture, program is always required in the main-memory.(ii) In Harvard architecture, program is predefined in the code memory (ROM) and data is storedin the data memory (RAM) separately.Which of the above statement(s) is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n(i) In Von-Neumann architecture, program is always required in the main-memory.\n\\newline\n\n(ii) In Harvard architecture, program is predefined in the code memory (ROM) and data is stored\n\\newline\n\nin the data memory (RAM) separately.\n\\newline\n\nWhich of the above statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(i) only",
+          "latex": "(i) only"
+        },
+        {
+          "option": "B",
+          "text": "B.(ii) only",
+          "latex": "(ii) only"
+        },
+        {
+          "option": "C",
+          "text": "C.(i) and (ii)",
+          "latex": "(i) and (ii)"
+        },
+        {
+          "option": "D",
+          "text": "D.None",
+          "latex": "None"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)The von Neumann architecture uses a single memory space for both instructions and data whereasin Harvard architecture, there are separate buses for both instruction and data. Hence, both thestatements are correct.",
+      "solution_latex": "(c)\n\\newline\n\nThe von Neumann architecture uses a single memory space for both instructions and data whereas\n\\newline\n\nin Harvard architecture, there are separate buses for both instruction and data. Hence, both the\n\\newline\n\nstatements are correct."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Among Hardwired, horizontal and vertical micro-programmed control architecture, which is the fastest?",
+      "question_latex": "Among Hardwired, horizontal and vertical micro-programmed control architecture, which is the fastest?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Hardwired Architecture",
+          "latex": "Hardwired Architecture"
+        },
+        {
+          "option": "B",
+          "text": "B.Vertical Microprogrammed Architecture",
+          "latex": "Vertical Microprogrammed Architecture"
+        },
+        {
+          "option": "C",
+          "text": "C.Horizontal Microprogrammed Architecture",
+          "latex": "Horizontal Microprogrammed Architecture"
+        },
+        {
+          "option": "D",
+          "text": "D.both (a) and (b)",
+          "latex": "both (a) and (b)"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)A hardwired control unit is faster because it directly generates control signals using hardware,while the micro-programmed control unit is slower because of the time it takes to fetchmicroinstructions from the control memory.Speed : Hardwired architecture > Horizontal micro-programmed architecture > Verticalmicro-programmed architecture",
+      "solution_latex": "(a)\n\\newline\n\nA hardwired control unit is faster because it directly generates control signals using hardware,\n\\newline\n\nwhile the micro-programmed control unit is slower because of the time it takes to fetch\n\\newline\n\nmicroinstructions from the control memory.\n\\newline\n\nSpeed : Hardwired architecture > Horizontal micro-programmed architecture > Vertical\n\\newline\n\nmicro-programmed architecture"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A processor has a word length of 16 bits. If the memory is byte-addressable, how many address lines are required to access 4 kB memory?",
+      "question_latex": "A processor has a word length of 16 bits. If the memory is byte-addressable, how many address lines are required to access 4 kB memory?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10",
+          "latex": "10"
+        },
+        {
+          "option": "B",
+          "text": "B.11",
+          "latex": "11"
+        },
+        {
+          "option": "C",
+          "text": "C.12",
+          "latex": "12"
+        },
+        {
+          "option": "D",
+          "text": "D.13",
+          "latex": "13"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which one of the following is NOT a hazard in pipelining?",
+      "question_latex": "Which one of the following is NOT a hazard in pipelining?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Structural hazard",
+          "latex": "Structural hazard"
+        },
+        {
+          "option": "B",
+          "text": "B.Data Hazard",
+          "latex": "Data Hazard"
+        },
+        {
+          "option": "C",
+          "text": "C.Control Hazard",
+          "latex": "Control Hazard"
+        },
+        {
+          "option": "D",
+          "text": "D.Capacity Hazard",
+          "latex": "Capacity Hazard"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Standard hazards are structural, data and control hazard. “Capacity hazard” is not a type ofpipeline hazard.• Structural hazards occur when two or more instructions simultaneously require the samehardware resources.• Data Hazard occurs when an instruction depends on the result of a previous instruction thathas not yet completed.• A control hazard, often referred to as a branch hazard, happens when the pipeline incorrectlypredicts a branch, leading to unnecessary instructions.",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ Standard hazards are structural, data and control hazard. ``Capacity hazard'' is not a type of\n\\newline\n\npipeline hazard.\n\\newline\n\n$\\bullet$ Structural hazards occur when two or more instructions simultaneously require the same\n\\newline\n\nhardware resources.\n\\newline\n\n$\\bullet$ Data Hazard occurs when an instruction depends on the result of a previous instruction that\n\\newline\n\nhas not yet completed.\n\\newline\n\n$\\bullet$ A control hazard, often referred to as a branch hazard, happens when the pipeline incorrectly\n\\newline\n\npredicts a branch, leading to unnecessary instructions."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following are the characteristics of the deadlock?1. Mutual exclusion2. Hold and wait3. No pre-emption4. Circular wait",
+      "question_latex": "Which of the following are the characteristics of the deadlock?\n\\newline\n\n1. Mutual exclusion\n\\newline\n\n2. Hold and wait\n\\newline\n\n3. No pre-emption\n\\newline\n\n4. Circular wait",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1, 2, and 4 only",
+          "latex": "1, 2, and 4 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2, 3, and 4 only",
+          "latex": "2, 3, and 4 only"
+        },
+        {
+          "option": "C",
+          "text": "C.3 and 4 only",
+          "latex": "3 and 4 only"
+        },
+        {
+          "option": "D",
+          "text": "D.1, 2, 3 and 4",
+          "latex": "1, 2, 3 and 4"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Deadlock is a situation where the execution of two or more processes is blocked because eachprocess holds some resource and waits for another resource held by some other process. Thenecessary conditions for deadlock to occur are:• Mutual Exclusion: There must exist at least one resource in the system which can be used byonly one process at a time.• Hold and Wait: There must exist a process which holds some resource and waits for anotherresource held by some other process.• No pre-emption: A resource cannot be preempted from a process by force. A process can onlyrelease a resource voluntarily.• Circular Wait: A process is waiting for the resource held by the second process, which iswaiting for the resource held by the third process and so on, till the last process is waiting fora resource held by the first process. This forms a circular chain.",
+      "solution_latex": "(d)\n\\newline\n\nDeadlock is a situation where the execution of two or more processes is blocked because each\n\\newline\n\nprocess holds some resource and waits for another resource held by some other process. The\n\\newline\n\nnecessary conditions for deadlock to occur are:\n\\newline\n\n$\\bullet$ Mutual Exclusion: There must exist at least one resource in the system which can be used by\n\\newline\n\nonly one process at a time.\n\\newline\n\n$\\bullet$ Hold and Wait: There must exist a process which holds some resource and waits for another\n\\newline\n\nresource held by some other process.\n\\newline\n\n$\\bullet$ No pre-emption: A resource cannot be preempted from a process by force. A process can only\n\\newline\n\nrelease a resource voluntarily.\n\\newline\n\n$\\bullet$ Circular Wait: A process is waiting for the resource held by the second process, which is\n\\newline\n\nwaiting for the resource held by the third process and so on, till the last process is waiting for\n\\newline\n\na resource held by the first process. This forms a circular chain."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following isnota type of machine instruction?1. Data transfer instruction.2. Data manipulation instruction.3. Program control instruction.",
+      "question_latex": "Which of the following is \\textbf{not }a type of machine instruction?\n\\newline\n\n1. Data transfer instruction.\n\\newline\n\n2. Data manipulation instruction.\n\\newline\n\n3. Program control instruction.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 only",
+          "latex": "1 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 only",
+          "latex": "2 only"
+        },
+        {
+          "option": "C",
+          "text": "C.3 only",
+          "latex": "3 only"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Types of machine instructions:1. Data transfer instruction: MOVE, LOAD, STORE, etc.2. Data manipulation instruction (computation): Arithmetic, logical, shift and rotate instructions.3. Program control instruction: JUMP, CALL, etc.",
+      "solution_latex": "(d)\n\\newline\n\nTypes of machine instructions:\n\\newline\n\n1. Data transfer instruction: MOVE, LOAD, STORE, etc.\n\\newline\n\n2. Data manipulation instruction (computation): Arithmetic, logical, shift and rotate instructions.\n\\newline\n\n3. Program control instruction: JUMP, CALL, etc."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Microprogrammed control unit uses fixed logic to interpret instructions.S2: Horizontal microprogramming needs signal decoders as like vertical microprogramming.Which of the following options is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Microprogrammed control unit uses fixed logic to interpret instructions.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Horizontal microprogramming needs signal decoders as like vertical microprogramming.\n\\newline\n\nWhich of the following options is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.BothS1andS2are correct",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} are correct"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1is correct",
+          "latex": "Only \\textit{S}\\textsubscript{1} is correct"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2is correct",
+          "latex": "Only \\textit{S}\\textsubscript{2} is correct"
+        },
+        {
+          "option": "D",
+          "text": "D.None ofS1andS2is correct",
+          "latex": "None of \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} is correct"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Hardwired control unit uses fixed logic circuits to interpret instructions and generate appropriatecontrol signals. Micro-programmed control unit is flexible in nature as a code is used to generatethe control signals.Since, the control signals in horizontal microprogram control unit are not encoded, 1 bit is requiredper control signal. Hence, no signal decoder is needed unlike vertical microprogramming whichuses encoded control signals.",
+      "solution_latex": "(d)\n\\newline\n\nHardwired control unit uses fixed logic circuits to interpret instructions and generate appropriate\n\\newline\n\ncontrol signals. Micro-programmed control unit is flexible in nature as a code is used to generate\n\\newline\n\nthe control signals.\n\\newline\n\nSince, the control signals in horizontal microprogram control unit are not encoded, 1 bit is required\n\\newline\n\nper control signal. Hence, no signal decoder is needed unlike vertical microprogramming which\n\\newline\n\nuses encoded control signals."
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A hypothetical memory with access time and hit ratio is shown below,For the simultaneous access, average access time is 4.6 μsec, then the access time of secondary memory is ________ μsec(rounded upto two decimal places)",
+      "question_latex": "A hypothetical memory with access time and hit ratio is shown below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\n\n\nFor the simultaneous access, average access time is 4.6 $\\mu$sec, then the access time of secondary memory is \\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$sec\n\n\n\n\n(rounded upto two decimal places)",
+      "options": [],
+      "answer": "348.23",
+      "solution_text": "348.23 (348.00 - 349.00)",
+      "solution_latex": "348.23 (348.00 - 349.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "To represent (–256)10in 2’s complement signed number system, the minimum number of bits required is _________.",
+      "question_latex": "To represent (--256)\\textsubscript{10} in 2's complement signed number system, the minimum number of bits required is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "9",
+      "solution_text": "9 (9 - 9)",
+      "solution_latex": "9 (9 - 9)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A hypothetical CPU executes a program having ‘n’ instructions, where each instruction requiresclock cycles. If the program is executed 3 times, the execution time is 0.6 ms. Then number of clock cycles required for execution of each instruction is _________ clock cycles. (Assume frequency of clock is half of crystal frequency and crystal frequency is 4 MHz)",
+      "question_latex": "A hypothetical CPU executes a program having `\\textit{n}' instructions, where each instruction requires \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n clock cycles. If the program is executed 3 times, the execution time is 0.6 ms. Then number of clock cycles required for execution of each instruction is \\_\\_\\_\\_\\_\\_\\_\\_\\_ clock cycles. (Assume frequency of clock is half of crystal frequency and crystal frequency is 4 MHz)",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 5 stage pipeline with the stages taking 1, 1, 3, 1, 1 units of time has a throughput of ________ instructions per unit time. (rounded upto two decimal places)",
+      "question_latex": "A 5 stage pipeline with the stages taking 1, 1, 3, 1, 1 units of time has a throughput of \\_\\_\\_\\_\\_\\_\\_\\_ instructions per unit time. (rounded upto two decimal places)",
+      "options": [],
+      "answer": "0.33",
+      "solution_text": "0.33 (0.30 - 0.40)(Execution Time)pipeline= max (1,1,3,1,1) = 3 units. On average, one instruction is completed every3 units of time, hence, resulting in a throughput of 1/3 = 0.33 instructions per time unit.",
+      "solution_latex": "0.33 (0.30 - 0.40)\n\n\n\n\n(Execution Time)\\textsubscript{pipeline} = max (1,1,3,1,1) = 3 units. On average, one instruction is completed every\n\\newline\n\n3 units of time, hence, resulting in a throughput of 1/3 = 0.33 instructions per time unit."
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider a 5-stage pipeline with stage delays as 100, 120, 160, 180 and 200 ns respectively. Registers that are used between every two stages have a delay of 5 ns each. If clock frequency is 0.5 MHz, then the total time taken to process 1000 data items on this pipeline will be _______ (in μsec).(upto two decimal places)",
+      "question_latex": "Consider a 5-stage pipeline with stage delays as 100, 120, 160, 180 and 200 ns respectively. Registers that are used between every two stages have a delay of 5 ns each. If clock frequency is 0.5 MHz, then the total time taken to process 1000 data items on this pipeline will be \\_\\_\\_\\_\\_\\_\\_ (in $\\mu$sec).\n\\newline\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "205.82",
+      "solution_text": "205.82 (204.00 - 206.00)",
+      "solution_latex": "205.82 (204.00 - 206.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the following set of processes, with arrival time and CPU burst time given in msec.Then the average turnaround time for these processes with the pre-emptive shortest remaining time first (SRTF) scheduling algorithm is equal to ______ msec. (rounded upto two decimal places)",
+      "question_latex": "Consider the following set of processes, with arrival time and CPU burst time given in msec.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\nThen the average turnaround time for these processes with the pre-emptive shortest remaining time first (SRTF) scheduling algorithm is equal to \\_\\_\\_\\_\\_\\_ msec. (rounded upto two decimal places)",
+      "options": [],
+      "answer": "5.5",
+      "solution_text": "5.50 (5.00 - 6.00)",
+      "solution_latex": "5.50 (5.00 - 6.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following scheduling algorithms may cause starvation??",
+      "question_latex": "Which of the following scheduling algorithms may cause starvation??",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Short remaining time first (SRTF)",
+          "latex": "Short remaining time first (SRTF)"
+        },
+        {
+          "option": "B",
+          "text": "B.Round Robin Scheduling",
+          "latex": "Round Robin Scheduling"
+        },
+        {
+          "option": "C",
+          "text": "C.Shortest Job First (SJF)",
+          "latex": "Shortest Job First (SJF)"
+        },
+        {
+          "option": "D",
+          "text": "D.First in First out",
+          "latex": "First in First out"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)In SJF, SRTF starration may occur. In the shortest remaining time first scheduling algorithm, theprocess with the shortest remaining time gets the CPU next. However, if short processes keepcoming, a long process may never get the CPU, causing starvation. Also, in shortest job first, ifnew, shorter jobs are consistently arriving, a long-running job might never get the CPU, leadingto starvation.",
+      "solution_latex": "(a, c)\n\\newline\n\nIn SJF, SRTF starration may occur. In the shortest remaining time first scheduling algorithm, the\n\\newline\n\nprocess with the shortest remaining time gets the CPU next. However, if short processes keep\n\\newline\n\ncoming, a long process may never get the CPU, causing starvation. Also, in shortest job first, if\n\\newline\n\nnew, shorter jobs are consistently arriving, a long-running job might never get the CPU, leading\n\\newline\n\nto starvation."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the following statements:",
+      "question_latex": "Consider the following statements:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Starvation: Starvation is a situation where a process never gets the CPU (or resource) indefinitely because scheduling keeps favoring other processes.",
+          "latex": "Starvation: Starvation is a situation where a process never gets the CPU (or resource) indefinitely because scheduling keeps favoring other processes."
+        },
+        {
+          "option": "B",
+          "text": "B.Convoy effect: Convoy effect is a situation where many processes get delayed because one long process is ahead of them.",
+          "latex": "Convoy effect: Convoy effect is a situation where many processes get delayed because one long process is ahead of them."
+        },
+        {
+          "option": "C",
+          "text": "C.In FCFS scheduling, starvation may occur.",
+          "latex": "In FCFS scheduling, starvation may occur."
+        },
+        {
+          "option": "D",
+          "text": "D.In FCFS scheduling, convoy effect may occur.",
+          "latex": "In FCFS scheduling, convoy effect may occur."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)• Starvation occurs when a low-priority process keeps waiting indefinitely because higherpriorityprocesses continuously get the CPU.• The convoy effect in First-Come-First-Serve (FCFS) scheduling arises when shorter processesare delayed by longer ones in the queue.• First-Come, First-Serve (FCFS) scheduling guarantees that every process will eventually beserved in the order it arrives, ensuring no process is starved.Hence, options (a), (b) and (d) are correct.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n$\\bullet$ Starvation occurs when a low-priority process keeps waiting indefinitely because higherpriority\n\\newline\n\nprocesses continuously get the CPU.\n\\newline\n\n$\\bullet$ The convoy effect in First-Come-First-Serve (FCFS) scheduling arises when shorter processes\n\\newline\n\nare delayed by longer ones in the queue.\n\\newline\n\n$\\bullet$ First-Come, First-Serve (FCFS) scheduling guarantees that every process will eventually be\n\\newline\n\nserved in the order it arrives, ensuring no process is starved.\n\\newline\n\nHence, options (a), (b) and (d) are correct."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the following process table with arrival time and CPU Burst time given in msec.GivenTQ= 3 msec, then the average waiting time using Round Robin scheduling is",
+      "question_latex": "Consider the following process table with arrival time and CPU Burst time given in msec.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\n\n\nGiven \\textit{T\\textsubscript{Q}} = 3 msec, then the average waiting time using Round Robin scheduling is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.25 msec",
+          "latex": "25 msec"
+        },
+        {
+          "option": "B",
+          "text": "B.7.5 msec",
+          "latex": "7.5 msec"
+        },
+        {
+          "option": "C",
+          "text": "C.11 msec",
+          "latex": "11 msec"
+        },
+        {
+          "option": "D",
+          "text": "D.9.5 msec",
+          "latex": "9.5 msec"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the following statements:1. Vertical microprogrammed organisation is highly encoded schemes that use compact codes tospecify only a small number of control functions in each micro-instruction.2. Hardwired control unit are faster than microprogrammed ones. They are used in RISCs.3. Microprogram is also called as firmware.Which of the following statement(s) is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n1. Vertical microprogrammed organisation is highly encoded schemes that use compact codes to\n\\newline\n\nspecify only a small number of control functions in each micro-instruction.\n\\newline\n\n2. Hardwired control unit are faster than microprogrammed ones. They are used in RISCs.\n\\newline\n\n3. Microprogram is also called as firmware.\n\\newline\n\nWhich of the following statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 and 2 only",
+          "latex": "1 and 2 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 and 3 only",
+          "latex": "2 and 3 only"
+        },
+        {
+          "option": "C",
+          "text": "C.3 only",
+          "latex": "3 only"
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• In Vertical micro-programmed control unit, the control signals are represented in the encodedbinary format. Here, ‘n’ control signals require log2nbits.• Hardwired control unit generate control signals directly using dedicated logic circuits, rather thanrelying on microcode stored in memory. Hence, they are faster than microprogrammed controlunits. RISC processors, with their simpler instruction format, typically use hardwired control units.• A microprogram consisting of the set of microinstructions is often referred to as firmware.",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ In Vertical micro-programmed control unit, the control signals are represented in the encoded\n\\newline\n\nbinary format. Here, `n' control signals require log\\textsubscript{2}\\textit{n} bits.\n\\newline\n\n$\\bullet$ Hardwired control unit generate control signals directly using dedicated logic circuits, rather than\n\\newline\n\nrelying on microcode stored in memory. Hence, they are faster than microprogrammed control\n\\newline\n\nunits. RISC processors, with their simpler instruction format, typically use hardwired control units.\n\\newline\n\n$\\bullet$ A microprogram consisting of the set of microinstructions is often referred to as firmware."
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The speed up gained by an ‘n’ segment pipeline executing ‘m’ tasks is",
+      "question_latex": "The speed up gained by an `\\textit{n}' segment pipeline executing `\\textit{m}' tasks is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "If machine A runs a program in 20 seconds and machineBruns the same program in 30 seconds,which of the following statement(s) is/are correct?1.Ais 50% faster thanB.2.Bis 25% slower thanA.",
+      "question_latex": "If machine A runs a program in 20 seconds and machine \\textit{B} runs the same program in 30 seconds,\n\\newline\n\nwhich of the following statement(s) is/are correct?\n\\newline\n\n1. \\textit{A} is 50\\% faster than \\textit{B}.\n\\newline\n\n2. \\textit{B} is 25\\% slower than \\textit{A}.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 only",
+          "latex": "1 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 only",
+          "latex": "2 only"
+        },
+        {
+          "option": "C",
+          "text": "C.Both 1 and 2",
+          "latex": "Both 1 and 2"
+        },
+        {
+          "option": "D",
+          "text": "D.neither 1 nor 2",
+          "latex": "neither 1 nor 2"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In theIEEEfloating point representation, the hexadecimal value 0×00000000 corresponds to",
+      "question_latex": "In the \\textit{IEEE} floating point representation, the hexadecimal value 0$\\times$00000000 corresponds to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.the hexadecimal value 2–127.",
+          "latex": "the hexadecimal value 2\\textsuperscript{--127}."
+        },
+        {
+          "option": "B",
+          "text": "B.the normalized value 2–126.",
+          "latex": "the normalized value 2\\textsuperscript{--126}."
+        },
+        {
+          "option": "C",
+          "text": "C.the normalized value +0.",
+          "latex": "the normalized value +0."
+        },
+        {
+          "option": "D",
+          "text": "D.the special value +0.",
+          "latex": "the special value +0."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "With a single resource, deadlock occurs",
+      "question_latex": "With a single resource, deadlock occurs",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.If there are more than two processes competing for that resource.",
+          "latex": "If there are more than two processes competing for that resource."
+        },
+        {
+          "option": "B",
+          "text": "B.If there are only two processes competing for that resource.",
+          "latex": "If there are only two processes competing for that resource."
+        },
+        {
+          "option": "C",
+          "text": "C.If there is a single process competing for that resource.",
+          "latex": "If there is a single process competing for that resource."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Deadlock is a situation where the execution of two or more processes is blocked because eachprocess holds some resource and waits for another resource held by some other process. For asingle resource, the necessary conditions of hold and wait and circular wait are not met. Therefore,deadlock will never occur for a single resource.",
+      "solution_latex": "(d)\n\\newline\n\nDeadlock is a situation where the execution of two or more processes is blocked because each\n\\newline\n\nprocess holds some resource and waits for another resource held by some other process. For a\n\\newline\n\nsingle resource, the necessary conditions of hold and wait and circular wait are not met. Therefore,\n\\newline\n\ndeadlock will never occur for a single resource."
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A compiler is",
+      "question_latex": "A compiler is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a program that places programmes into memory and prepares them for execution.",
+          "latex": "a program that places programmes into memory and prepares them for execution."
+        },
+        {
+          "option": "B",
+          "text": "B.a program that automates the translation of assembly language into machine language.",
+          "latex": "a program that automates the translation of assembly language into machine language."
+        },
+        {
+          "option": "C",
+          "text": "C.a program that accepts a program written in a high level language and produces an object program.",
+          "latex": "a program that accepts a program written in a high level language and produces an object program."
+        },
+        {
+          "option": "D",
+          "text": "D.A program that appears to execute a source program as if it were machine language.",
+          "latex": "A program that appears to execute a source program as if it were machine language."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)A compiler is a software program that accepts a program written in a high level language andgenerate object code (machine code). Thereafter, a linker links several object files to generate anexecutable file.",
+      "solution_latex": "(c)\n\\newline\n\nA compiler is a software program that accepts a program written in a high level language and\n\\newline\n\ngenerate object code (machine code). Thereafter, a linker links several object files to generate an\n\\newline\n\nexecutable file."
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following statements are correct regarding CISC?1. Programs in CISC architecture take less space in memory.2. It is used in personal applications.3. It uses microprogrammed CPU.",
+      "question_latex": "Which of the following statements are correct regarding CISC?\n\\newline\n\n1. Programs in CISC architecture take less space in memory.\n\\newline\n\n2. It is used in personal applications.\n\\newline\n\n3. It uses microprogrammed CPU.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 and 2 only",
+          "latex": "1 and 2 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 and 3 only",
+          "latex": "2 and 3 only"
+        },
+        {
+          "option": "C",
+          "text": "C.1 and 3 only",
+          "latex": "1 and 3 only"
+        },
+        {
+          "option": "D",
+          "text": "D.1, 2 and 3",
+          "latex": "1, 2 and 3"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• CISC architecture aims to reduce the number of instructions per program while increasing thenumber of cycles per instruction. Hence, programs in CISC architecture takes less space inmemory.• RISC is used in high-end applications like video processing, telecommunications, and imageprocessing whereas CISC is used in low-end applications such as personal applications.• CISC processor uses microprogrammed control unit as compared to hardwired control unitused in RISC.",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ CISC architecture aims to reduce the number of instructions per program while increasing the\n\\newline\n\nnumber of cycles per instruction. Hence, programs in CISC architecture takes less space in\n\\newline\n\nmemory.\n\\newline\n\n$\\bullet$ RISC is used in high-end applications like video processing, telecommunications, and image\n\\newline\n\nprocessing whereas CISC is used in low-end applications such as personal applications.\n\\newline\n\n$\\bullet$ CISC processor uses microprogrammed control unit as compared to hardwired control unit\n\\newline\n\nused in RISC."
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A benchmark has 100 instructions out of which:• 25 instructions are loads/stores (each take 2 cycles)• 50 instructions are adds (each take 1 cycle)• 25 instructions are square root (each take 100 cycles)Then CPI for this benchmark is _________.",
+      "question_latex": "A benchmark has 100 instructions out of which:\n\\newline\n\n$\\bullet$ 25 instructions are loads/stores (each take 2 cycles)\n\\newline\n\n$\\bullet$ 50 instructions are adds (each take 1 cycle)\n\\newline\n\n$\\bullet$ 25 instructions are square root (each take 100 cycles)\n\\newline\n\nThen CPI for this benchmark is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "26",
+      "solution_text": "26 (26 - 26)",
+      "solution_latex": "26 (26 - 26)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A computer has 180 different operations. Word size is 5 bytes and one word instructions requires two address fields: one address for register and one address for memory. If there are 47 registers, then the memory size is ________ (in MB).",
+      "question_latex": "A computer has 180 different operations. Word size is 5 bytes and one word instructions requires two address fields: one address for register and one address for memory. If there are 47 registers, then the memory size is \\_\\_\\_\\_\\_\\_\\_\\_ (in MB).",
+      "options": [],
+      "answer": "64",
+      "solution_text": "64 (64 - 64)",
+      "solution_latex": "64 (64 - 64)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider aK-way set associative cache consisting of 128 lines with line size of 64 words. The number of bits in the TAG, SET and Word Offset fields are 9, 5 and 6 bits respectively. If CPU generates 20 bits address of a word, then value ofKis ________.",
+      "question_latex": "Consider a \\textit{K}-way set associative cache consisting of 128 lines with line size of 64 words. The number of bits in the TAG, SET and Word Offset fields are 9, 5 and 6 bits respectively. If CPU generates 20 bits address of a word, then value of \\textit{K} is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a machine with a byte addressable main memory of 256 MB, block size of 128 bytes and 8-way set associative cache of size 64 kB. For the memory location (AB01C23)Haccessed by the CPU, the tag field of the corresponding cache line is ________ in Hexadecimal.",
+      "question_latex": "Consider a machine with a byte addressable main memory of 256 MB, block size of 128 bytes and 8-way set associative cache of size 64 kB. For the memory location (AB01C23)\\textsubscript{H }accessed by the CPU, the tag field of the corresponding cache line is \\_\\_\\_\\_\\_\\_\\_\\_ in Hexadecimal.",
+      "options": [],
+      "answer": "3380",
+      "solution_text": "3380 (3380 - 3380)",
+      "solution_latex": "3380 (3380 - 3380)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the following set of processes that need to be scheduled on a single CPU.If SRTF CPU scheduling is used, the waiting time for processP4is ________.",
+      "question_latex": "Consider the following set of processes that need to be scheduled on a single CPU.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\n\n\n\n\nIf SRTF CPU scheduling is used, the waiting time for process \\textit{P}\\textsubscript{4} is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0)",
+      "solution_latex": "0 (0 - 0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A disk rotates at a speed of 3600 rpm. It has 4000 cylinders, 16 surfaces and 206 sectors per track.Track storage capacity is 2048 bytes. The average latency time is _________ msec. (rounded upto two decimal places)",
+      "question_latex": "A disk rotates at a speed of 3600 rpm. It has 4000 cylinders, 16 surfaces and 206 sectors per track.\n\\newline\n\nTrack storage capacity is 2048 bytes. The average latency time is \\_\\_\\_\\_\\_\\_\\_\\_\\_ msec. (rounded upto two decimal places)",
+      "options": [],
+      "answer": "8.33",
+      "solution_text": "8.33 (8.30 - 8.50)",
+      "solution_latex": "8.33 (8.30 - 8.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the following reference string:7, 0, 6, 1, 7, 2, 0, 6, 1, 7, 2, 6, 3, 2Assume optimal page replacement policy is used and the system uses 3 page frames. The page references left at the end in the frame (i.e.,= 123) for the above string is ________. (Assume that frame has initially 0, 2, 3).",
+      "question_latex": "Consider the following reference string:\n\\newline\n\n7, 0, 6, 1, 7, 2, 0, 6, 1, 7, 2, 6, 3, 2\n\\newline\n\nAssume optimal page replacement policy is used and the system uses 3 page frames. The page references left at the end in the frame (i.e., \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n = 123) for the above string is \\_\\_\\_\\_\\_\\_\\_\\_. (Assume that frame has initially 0, 2, 3).",
+      "options": [],
+      "answer": "263",
+      "solution_text": "263 (263 - 263)",
+      "solution_latex": "263 (263 - 263)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A 4-way set associative cache memory consists of 128 blocks. The main memory consists of 32768 memory blocks and each block contain 512 eight bit words. Which of the following option(s) is/are correct?",
+      "question_latex": "A 4-way set associative cache memory consists of 128 blocks. The main memory consists of 32768 memory blocks and each block contain 512 eight bit words. Which of the following option(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Number of bits required to represent TAG is 10.",
+          "latex": "Number of bits required to represent TAG is 10."
+        },
+        {
+          "option": "B",
+          "text": "B.Number of bits required to represent SET offset is 5.",
+          "latex": "Number of bits required to represent SET offset is 5."
+        },
+        {
+          "option": "C",
+          "text": "C.Number of bits required to represent word offset is 10.",
+          "latex": "Number of bits required to represent word offset is 10."
+        },
+        {
+          "option": "D",
+          "text": "D.Number of bits required to represent word offset is 4.",
+          "latex": "Number of bits required to represent word offset is 4."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Which of the following statements about floating-point representation are true?",
+      "question_latex": "Which of the following statements about floating-point representation are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The bias value in a single-precision IEEE 754 format is 127.",
+          "latex": "The bias value in a single-precision IEEE 754 format is 127."
+        },
+        {
+          "option": "B",
+          "text": "B.A denormalized number has a biased exponent of zero.",
+          "latex": "A denormalized number has a biased exponent of zero."
+        },
+        {
+          "option": "C",
+          "text": "C.The mantissa of a normalized floating point number always starts with 1.",
+          "latex": "The mantissa of a normalized floating point number always starts with 1."
+        },
+        {
+          "option": "D",
+          "text": "D.The IEEE 754 format uses sign-bit to represent the sign of the floating point number.",
+          "latex": "The IEEE 754 format uses sign-bit to represent the sign of the floating point number."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a, b, c, d)• In the single-precision IEEE 754 format, the exponent is stored using a bias value of 127. Theactual exponent E is calculated as:E = Stored exponent-127• Denormalized numbers are used to represent values closer to zero. Denormalized (orsubnormal) numbers are represented with a biased exponent of all 0 bits, which represents anexponent of –126.• For normalized number in IEEE 754, the mantissa (fraction) always has an implicit leading 1.e.g. if the mantissa is stored as xxxxx, it is interpreted as 1.xxxxx• The sign bit in IEEE 754 represents the sign of the number, with 0 indicating positive and 1 indicating negative number.Thus, all the options are correct.",
+      "solution_latex": "(a, b, c, d)\n\\newline\n\n$\\bullet$ In the single-precision IEEE 754 format, the exponent is stored using a bias value of 127. The\n\\newline\n\nactual exponent E is calculated as:\n\\newline\n\nE = Stored exponent-127\n\\newline\n\n$\\bullet$ Denormalized numbers are used to represent values closer to zero. Denormalized (or\n\\newline\n\nsubnormal) numbers are represented with a biased exponent of all 0 bits, which represents an\n\\newline\n\nexponent of --126.\n\\newline\n\n$\\bullet$ For normalized number in IEEE 754, the mantissa (fraction) always has an implicit leading 1.\n\\newline\n\ne.g. if the mantissa is stored as xxxxx, it is interpreted as 1.xxxxx\n\\newline\n\n$\\bullet$ The sign bit in IEEE 754 represents the sign of the number, with 0 indicating positive and 1 indicating negative number.\n\\newline\n\nThus, all the options are correct."
+    }
+  ]
+}

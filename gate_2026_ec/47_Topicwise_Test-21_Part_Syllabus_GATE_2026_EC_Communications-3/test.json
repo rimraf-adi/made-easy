@@ -1,0 +1,461 @@
+{
+  "num": 47,
+  "title": "Topicwise Test-21 Part Syllabus GATE 2026 EC Communications-3",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/078_Topicwise Test-21 Part Syllabus GATE 2026 EC Communications-3.html",
+  "question_count": 17,
+  "image_count": 45,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A message signalm(t) = Amtanh(βt) is applied to a delta modulator, where ‘Am’ and ‘β’ are real positive constants. The minimum step-size required by the delta modulator to eliminate the slopeoverload distortion for the given message signal is, [Ts: Sampling interval]",
+      "question_latex": "A message signal \\textit{m}(\\textit{t}) = Amtanh($\\beta$\\textit{t}) is applied to a delta modulator, where `\\textit{A\\textsubscript{m}}' and `$\\beta$' are real positive constants. The minimum step-size required by the delta modulator to eliminate the slopeoverload distortion for the given message signal is, [\\textit{T\\textsubscript{s}}: Sampling interval]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following (n,k) block code is not an example of ‘hamming code’?",
+      "question_latex": "Which of the following (\\textit{n}, \\textit{k}) block code is not an example of `hamming code'?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(7, 4)",
+          "latex": "(7, 4)"
+        },
+        {
+          "option": "B",
+          "text": "B.(15, 11)",
+          "latex": "(15, 11)"
+        },
+        {
+          "option": "C",
+          "text": "C.(6, 3)",
+          "latex": "(6, 3)"
+        },
+        {
+          "option": "D",
+          "text": "D.(3, 1)",
+          "latex": "(3, 1)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In a (6, 3) block code, the parity equations arep1=d2⊕d3,p2=d1⊕d3,p3=d1⊕d2The minimum hamming distance is,",
+      "question_latex": "In a (6, 3) block code, the parity equations are \\textit{p}\\textsubscript{1} = \\textit{d}\\textsubscript{2} $\\oplus$ \\textit{d}\\textsubscript{3}, \\textit{p}\\textsubscript{2} = \\textit{d}\\textsubscript{1} $\\oplus$ \\textit{d}\\textsubscript{3}, \\textit{p}\\textsubscript{3} = \\textit{d}\\textsubscript{1} $\\oplus$ \\textit{d}\\textsubscript{2}\n\\newline\n\nThe minimum hamming distance is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.3",
+          "latex": "3"
+        },
+        {
+          "option": "C",
+          "text": "C.2",
+          "latex": "2"
+        },
+        {
+          "option": "D",
+          "text": "D.1",
+          "latex": "1"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A signal constellation for some modulation scheme is as shown below. Minimum distance between adjacent points is 2A. Assume that the signal points are equally probable, the average transmitted energy for this constellation is,",
+      "question_latex": "A signal constellation for some modulation scheme is as shown below. Minimum distance between adjacent points is 2A. Assume that the signal points are equally probable, the average transmitted energy for this constellation is,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.9A2",
+          "latex": "9\\textit{A}\\textsuperscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.36A2",
+          "latex": "36\\textit{A}\\textsuperscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.4.5A2",
+          "latex": "4.5\\textit{A}\\textsuperscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.18A2",
+          "latex": "18\\textit{A}\\textsuperscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Letdenote the probabilities of symbol error for the in-phase and quadrature channels of a narrow-band digital communication system. The average probability of symbol error for the overall system is given by,",
+      "question_latex": "Let \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}} denote the probabilities of symbol error for the in-phase and quadrature channels of a narrow-band digital communication system. The average probability of symbol error for the overall system is given by,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider voice transmission using BPSK signalling at a transmission rate of 4.8 kbps and a bandwidth efficiency of 1 bps/Hz. In order to increase the data rate to 38.4 kbps with the symbol rate to remain at 4800 symbols/sec, the number of points required in the signal constellation will be _______.",
+      "question_latex": "Consider voice transmission using BPSK signalling at a transmission rate of 4.8 kbps and a bandwidth efficiency of 1 bps/Hz. In order to increase the data rate to 38.4 kbps with the symbol rate to remain at 4800 symbols/sec, the number of points required in the signal constellation will be \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "256",
+      "solution_text": "256 (256 - 256)",
+      "solution_latex": "256 (256 - 256)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The input signals(t) to the matched filter is given by,If the impulse response of the matched filter ish(t), the value of the integralis ____________,",
+      "question_latex": "The input signal \\textit{s}(\\textit{t}) to the matched filter is given by,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\n\n\nIf the impulse response of the matched filter is \\textit{h}(\\textit{t}), the value of the integral \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_,",
+      "options": [],
+      "answer": "-3",
+      "solution_text": "-3 (-3 - -3)",
+      "solution_latex": "-3 (-3 - -3)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 5 kHz bandpass channel is to be used for M-ary PSK transmission of data at a rate of 10500 bits/sec.If we use a signal pulse with a raised cosine spectrum having an excess bandwidth of atleast 70%, the minimum value of M is _______.",
+      "question_latex": "A 5 kHz bandpass channel is to be used for M-ary PSK transmission of data at a rate of 10500 bits/sec.\n\\newline\n\nIf we use a signal pulse with a raised cosine spectrum having an excess bandwidth of atleast 70\\%, the minimum value of M is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "16",
+      "solution_text": "16 (16 - 16)",
+      "solution_latex": "16 (16 - 16)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For (n,k) Linear Block Code, which of the following is/are correct?",
+      "question_latex": "For (\\textit{n}, \\textit{k}) Linear Block Code, which of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.CHT= 0",
+          "latex": "\\textit{CH\\textsuperscript{T}} = 0"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.GHT= 0",
+          "latex": "\\textit{GH\\textsuperscript{T}} = 0"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An FSK system transmits binary data at the rate of 2.5 × 106 bits per second. During the course of transmission, AWGN of zero mean and power spectral density 5 × 10–20W/Hz is added to the signal. In the absence of noise, the amplitude of the received sinusoidal wave for digit 1 or 0 is 1 μV.The average probability of symbol error, assuming coherent detection is,",
+      "question_latex": "An FSK system transmits binary data at the rate of 2.5 $\\times$ 106 bits per second. During the course of transmission, AWGN of zero mean and power spectral density 5 $\\times$ 10\\textsuperscript{--20} W/Hz is added to the signal. In the absence of noise, the amplitude of the received sinusoidal wave for digit 1 or 0 is 1 $\\mu$V.\n\\newline\n\nThe average probability of symbol error, assuming coherent detection is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2erfc(1)",
+          "latex": "2\\textit{erfc}(1)"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In a digital communication receiver, the input to the threshold comparator is either 5 V or –5 V for ‘1’ and ‘0’ transmission respectively. The received signal is affected by AWGN with variance 0.5 V2. Ifp(0) =the threshold voltage of the comparator is,",
+      "question_latex": "In a digital communication receiver, the input to the threshold comparator is either 5 V or --5 V for `1' and `0' transmission respectively. The received signal is affected by AWGN with variance 0.5 V\\textsuperscript{2}. If \\textit{p}(0) = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n the threshold voltage of the comparator is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.0347 V",
+          "latex": "0.0347 V"
+        },
+        {
+          "option": "B",
+          "text": "B.4.97 V",
+          "latex": "4.97 V"
+        },
+        {
+          "option": "C",
+          "text": "C.–4.97 V",
+          "latex": "--4.97 V"
+        },
+        {
+          "option": "D",
+          "text": "D.–0.0347 V",
+          "latex": "--0.0347 V"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following pair of modulation schemes have the same average symbol error probability?",
+      "question_latex": "Which of the following pair of modulation schemes have the same average symbol error probability?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.ASK with 0° phase shift and FSK with 90° phase shift in the local oscillator.",
+          "latex": "ASK with 0$^\\circ$ phase shift and FSK with 90$^\\circ$ phase shift in the local oscillator."
+        },
+        {
+          "option": "B",
+          "text": "B.ASK with 0° phase shift and PSK with 90° phase shift in the local oscillator.",
+          "latex": "ASK with 0$^\\circ$ phase shift and PSK with 90$^\\circ$ phase shift in the local oscillator."
+        },
+        {
+          "option": "C",
+          "text": "C.FSK with 0° phase shift and PSK with 45° phase shift in the local oscillator.",
+          "latex": "FSK with 0$^\\circ$ phase shift and PSK with 45$^\\circ$ phase shift in the local oscillator."
+        },
+        {
+          "option": "D",
+          "text": "D.FSK with 45° phase shift and ASK with 45° phase shift in the local oscillator.",
+          "latex": "FSK with 45$^\\circ$ phase shift and ASK with 45$^\\circ$ phase shift in the local oscillator."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the channel and message probabilities given in the below figure, the decisions about the transmitted message for each possible received response is made using MAP decoding technique.Choose the correct decision according to MAP decoding technique:",
+      "question_latex": "For the channel and message probabilities given in the below figure, the decisions about the transmitted message for each possible received response is made using MAP decoding technique.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\n\n\nChoose the correct decision according to MAP decoding technique:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.‘r0’ is decoded as ‘m0’",
+          "latex": "`\\textit{r}\\textsubscript{0}' is decoded as `\\textit{m}\\textsubscript{0}'"
+        },
+        {
+          "option": "B",
+          "text": "B.‘r1’ is decoded as ‘m1’",
+          "latex": "`\\textit{r}\\textsubscript{1}' is decoded as `\\textit{m}\\textsubscript{1}'"
+        },
+        {
+          "option": "C",
+          "text": "C.‘r2’ is decoded as ‘m1’",
+          "latex": "`\\textit{r}\\textsubscript{2}' is decoded as `\\textit{m}\\textsubscript{1}'"
+        },
+        {
+          "option": "D",
+          "text": "D.‘r1’ is decoded as ‘m0’",
+          "latex": "`\\textit{r}\\textsubscript{1}' is decoded as `\\textit{m}\\textsubscript{0}'"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A delta modulation system samples a sinusoidal sample of audio data at 256 kHz. Consider the bandwidth of the signal to be 16 kHz and a peak amplitude of 4 V. The Granular noise power generated at the output of DM receiver in order to prevent slope overload is _________ mW.(Rounded off to one decimal place)",
+      "question_latex": "A delta modulation system samples a sinusoidal sample of audio data at 256 kHz. Consider the bandwidth of the signal to be 16 kHz and a peak amplitude of 4 V. The Granular noise power generated at the output of DM receiver in order to prevent slope overload is \\_\\_\\_\\_\\_\\_\\_\\_\\_ mW.\n\\newline\n\n(Rounded off to one decimal place)",
+      "options": [],
+      "answer": "51.4",
+      "solution_text": "51.4 (51.0 - 51.9)",
+      "solution_latex": "51.4 (51.0 - 51.9)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a threshold detector with inputR=X+N, whereXis the signal level at the input of the detector due to transmitted binary data andNis a noise variable which is characterised by the probability density function fN(n) = 0.5e–|n|.Xtakes the values : +1 with probability of 1/3–1 with probability of 2/3If the threshold value of the detector is decided in an optimum way using maximum a posteriori(MAP) criteria, the value of optimum threshold voltage is _________. [Rounded off to two decimal places]",
+      "question_latex": "Consider a threshold detector with input \\textit{R} = \\textit{X} + \\textit{N}, where \\textit{X} is the signal level at the input of the detector due to transmitted binary data and \\textit{N} is a noise variable which is characterised by the probability density function f\\textsubscript{N}(n) = 0.5e\\textsuperscript{--}|\\textsuperscript{n}|.\n\\newline\n\n\\textit{X} takes the values : +1 with probability of 1/3\n\\newline\n\n--1 with probability of 2/3\n\\newline\n\nIf the threshold value of the detector is decided in an optimum way using maximum a posteriori\n\\newline\n\n(MAP) criteria, the value of optimum threshold voltage is \\_\\_\\_\\_\\_\\_\\_\\_\\_. [Rounded off to two decimal places]",
+      "options": [],
+      "answer": "0.35",
+      "solution_text": "0.35 (0.30 - 0.40)",
+      "solution_latex": "0.35 (0.30 - 0.40)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The amplitude of a random signal is uniformly distributed between –2 V and 2 V.If the positive values of the signal are uniformly quantized with a step size of 0.07 V, and the negative values are uniformly quantized with a step size of 0.5 V, the signal to quantization noise ratio of the given PCM system is __________. (rounded off to two decimal places)",
+      "question_latex": "The amplitude of a random signal is uniformly distributed between --2 V and 2 V.\n\\newline\n\nIf the positive values of the signal are uniformly quantized with a step size of 0.07 V, and the negative values are uniformly quantized with a step size of 0.5 V, the signal to quantization noise ratio of the given PCM system is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (rounded off to two decimal places)",
+      "options": [],
+      "answer": "125.54",
+      "solution_text": "125.54 (125.00 - 126.00)",
+      "solution_latex": "125.54 (125.00 - 126.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "SignalsS1(t) andS2(t) shown in below figure (a) are used as orthonormal basis in a binary data transmission system.The vector representationsof the two signal waveforms used for transmission are shown in below figure (b).The probability of error if transmission is over an AWGN channel with noise having power spectral density equal to 0.5 W/Hz is Q(c).Select the correct values of a, b, c from the options given below:",
+      "question_latex": "Signals \\textit{S}\\textsubscript{1}(\\textit{t}) and \\textit{S}\\textsubscript{2}(\\textit{t}) shown in below figure (a) are used as orthonormal basis in a binary data transmission system.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n\n\n\n\n\n\nThe vector representations \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0039.png}} of the two signal waveforms used for transmission are shown in below figure (b).\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}\n\n\n\n\nThe probability of error if transmission is over an AWGN channel with noise having power spectral density equal to 0.5 W/Hz is Q(c).\n\\newline\n\nSelect the correct values of a, b, c from the options given below:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.c= 2",
+          "latex": "\\textit{c} = 2"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    }
+  ]
+}

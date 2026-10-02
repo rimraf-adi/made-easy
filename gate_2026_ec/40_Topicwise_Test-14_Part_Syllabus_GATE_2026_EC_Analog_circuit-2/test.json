@@ -1,0 +1,461 @@
+{
+  "num": 40,
+  "title": "Topicwise Test-14 Part Syllabus GATE 2026 EC Analog circuit-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/062_Topicwise Test-14 Part Syllabus GATE 2026 EC Analog circuit-2.html",
+  "question_count": 17,
+  "image_count": 74,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the NMOS common gate circuit shown below. The device parameters are:Transconductance,gm= 3 mS and channel length modulation parameter, λ = 0 V–1.The mid-band voltage gainAVis",
+      "question_latex": "Consider the NMOS common gate circuit shown below. The device parameters are:\n\\newline\n\nTransconductance, \\textit{g\\textsubscript{m}} = 3 mS and channel length modulation parameter, $\\lambda$ = 0 V\\textsuperscript{--1}.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nThe mid-band voltage gain \\textit{A\\textsubscript{V}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.21.56",
+          "latex": "21.56"
+        },
+        {
+          "option": "B",
+          "text": "B.–21.56",
+          "latex": "--21.56"
+        },
+        {
+          "option": "C",
+          "text": "C.–10.28",
+          "latex": "--10.28"
+        },
+        {
+          "option": "D",
+          "text": "D.10.28",
+          "latex": "10.28"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the transistor circuit shown in the figure below:Assume that the biasing details are left out and the transistors are working in active region withT1having transconductance gm1 and input small signal base-emitter resistancerπ1and transistorT2having the transconductancegm2and input small signal base-emitter resistancerπ2. Then the voltage gain |AV| is given as",
+      "question_latex": "Consider the transistor circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\nAssume that the biasing details are left out and the transistors are working in active region with \\textit{T}\\textsubscript{1} having transconductance gm1 and input small signal base-emitter resistance \\textit{r}\\textsubscript{$\\pi$1} and transistor \\textit{T}\\textsubscript{2} having the transconductance \\textit{g}\\textsubscript{\\textit{m}2} and input small signal base-emitter resistance \\textit{r}\\textsubscript{$\\pi$2}. Then the voltage gain |\\textit{A\\textsubscript{V}}| is given as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Given for an FET, gm= 11.2 mA/Volt and Total capacitance = 530 pF. For a voltage gain of –40, the bandwidth of the FET amplifier will be",
+      "question_latex": "Given for an FET, g\\textsubscript{m} = 11.2 mA/Volt and Total capacitance = 530 pF. For a voltage gain of --40, the bandwidth of the FET amplifier will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.360 kHz",
+          "latex": "3.360 kHz"
+        },
+        {
+          "option": "B",
+          "text": "B.84.08 kHz",
+          "latex": "84.08 kHz"
+        },
+        {
+          "option": "C",
+          "text": "C.84.08 MHz",
+          "latex": "84.08 MHz"
+        },
+        {
+          "option": "D",
+          "text": "D.3.360 MHz",
+          "latex": "3.360 MHz"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown in the figure below:Assume both the transistors are in active region with current gain β1= β2= β, small-signal input resistance rπ1and rπ2and the transconductance gm1and gm2respectively, then the value of Rinis equal to",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\nAssume both the transistors are in active region with current gain $\\beta$\\textsubscript{1} = $\\beta$\\textsubscript{2} = $\\beta$, small-signal input resistance r\\textsubscript{$\\pi$1} and r\\textsubscript{$\\pi$2} and the transconductance g\\textsubscript{m1} and g\\textsubscript{m2} respectively, then the value of R\\textsubscript{in} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown in the figure below:Assume r0 = 96.5 kΩ and β = 75, then the value ofis equal to __________. (AssumeVT= 26 mV)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\n\n\nAssume r0 = 96.5 k$\\Omega$ and $\\beta$ = 75, then the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (Assume \\textit{V\\textsubscript{T}} = 26 mV)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–7.573 mA/V",
+          "latex": "--7.573 mA/V"
+        },
+        {
+          "option": "B",
+          "text": "B.22.72 mA/V",
+          "latex": "22.72 mA/V"
+        },
+        {
+          "option": "C",
+          "text": "C.7.573 mA/V",
+          "latex": "7.573 mA/V"
+        },
+        {
+          "option": "D",
+          "text": "D.–22.72 mA/V",
+          "latex": "--22.72 mA/V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below:The transistor is biased such thatgm= 4 mA/V and value ofRDandRSis equal to 12 kΩ and 6 kΩ respectively. Then the value ofis equal to _________. (Rounded upto nearest integer value)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\nThe transistor is biased such that \\textit{g\\textsubscript{m}} = 4 mA/V and value of \\textit{R\\textsubscript{D}} and \\textit{R\\textsubscript{S}} is equal to 12 k$\\Omega$ and 6 k$\\Omega$ respectively. Then the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto nearest integer value)",
+      "options": [],
+      "answer": "-2",
+      "solution_text": "-2 (-3 - -1)",
+      "solution_latex": "-2 (-3 - -1)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the transistor circuit shown in the figure below:Assume the transistor is biased in saturation region withgm= 4 mA/V. Then the value of input resistanceRin(in Ω) is equal to _________. (Rounded upto nearest integer value)",
+      "question_latex": "Consider the transistor circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\nAssume the transistor is biased in saturation region with \\textit{g\\textsubscript{m}} = 4 mA/V. Then the value of input resistance \\textit{R}\\textsubscript{in} (in $\\Omega$) is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto nearest integer value)",
+      "options": [],
+      "answer": "250",
+      "solution_text": "250 (248 - 252)",
+      "solution_latex": "250 (248 - 252)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the current mirror circuit shown below:The transistors has the following parameters:k′n= 60 μA/V2,VTN= 1.2 V and λ = 0. The value ofrequired forandVDS2(sat)= 0.92 V is(Rounded upto three decimal places)",
+      "question_latex": "Consider the current mirror circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\nThe transistors has the following parameters: \\textit{k}′\\textit{\\textsubscript{n}} = 60 $\\mu$A/V\\textsuperscript{2} , \\textit{V\\textsubscript{TN}} = 1.2 V and $\\lambda$ = 0. The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n required for \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}} and \\textit{V}\\textsubscript{DS2(sat)} = 0.92 V is\n\\newline\n\n(Rounded upto three decimal places)",
+      "options": [],
+      "answer": "0.548",
+      "solution_text": "0.548 (0.524 - 0.586)",
+      "solution_latex": "0.548 (0.524 - 0.586)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In the circuit shown below:If= 1.5 mA and the value of CC= ∞ andC1= 12 μF, then which of the following options arecorrect? (AssumeVT= 25 mV andfLis the input cut-off frequency due to capacitorC1.)",
+      "question_latex": "In the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\nIf \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}} = 1.5 mA and the value of C\\textsubscript{C} = $\\infty$ and \\textit{C}\\textsubscript{1} = 12 $\\mu$F, then which of the following options are\n\\newline\n\ncorrect? (Assume \\textit{V\\textsubscript{T}} = 25 mV and \\textit{f\\textsubscript{L}} is the input cut-off frequency due to capacitor \\textit{C}\\textsubscript{1}.)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.fL= 9 Hz",
+          "latex": "\\textit{f\\textsubscript{L}} = 9 Hz"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below:Assume that both the transistors are working in the active region withVA= ∞ and both the transistors have current gain equal to ‘β’. Then the value of input resistanceRinas seen by small signal applied to the emitter of transistorQ1is",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\nAssume that both the transistors are working in the active region with \\textit{V\\textsubscript{A}} = $\\infty$ and both the transistors have current gain equal to `$\\beta$'. Then the value of input resistance \\textit{R}\\textsubscript{in} as seen by small signal applied to the emitter of transistor \\textit{Q}\\textsubscript{1} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below:Assume that the transistor has β = 100,VA= 120 V andVT= 26 mV, then the small-signal voltage gainAV=is equal to",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\nAssume that the transistor has $\\beta$ = 100, \\textit{V\\textsubscript{A}} = 120 V and \\textit{V\\textsubscript{T}} = 26 mV, then the small-signal voltage gain \\textit{A\\textsubscript{V}} =\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–39.47",
+          "latex": "--39.47"
+        },
+        {
+          "option": "B",
+          "text": "B.42.34 × 103",
+          "latex": "42.34 $\\times$ 10\\textsuperscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.42.34",
+          "latex": "42.34"
+        },
+        {
+          "option": "D",
+          "text": "D.–39.47 × 103",
+          "latex": "--39.47 $\\times$ 10\\textsuperscript{3}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the circuit shown in figure, the transistor parameters are: β = 120,VBE(on)= 0.7 V,VA= 100 V,Cμ= 1 pF andfT= 600 MHz. The value ofCπand the equivalent input Miller capacitanceCMare [VT= 25 mV]",
+      "question_latex": "In the circuit shown in figure, the transistor parameters are: $\\beta$ = 120, \\textit{V}\\textsubscript{\\textit{BE}(on)} = 0.7 V, \\textit{V\\textsubscript{A}} = 100 V, \\textit{C}\\textsubscript{$\\mu$} = 1 pF and \\textit{f\\textsubscript{T}} = 600 MHz. The value of \\textit{C}\\textsubscript{$\\pi$} and the equivalent input Miller capacitance \\textit{C\\textsubscript{M}} are [\\textit{V\\textsubscript{T}} = 25 mV]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below:Assume the thermal voltageVT= 25 mV andVBE= 0.7 V. The voltage gainis equal to",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\nAssume the thermal voltage \\textit{V\\textsubscript{T}} = 25 mV and \\textit{V\\textsubscript{BE}} = 0.7 V. The voltage gain \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}\n is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–196.265 V/V",
+          "latex": "--196.265 V/V"
+        },
+        {
+          "option": "B",
+          "text": "B.–291.41 V/V",
+          "latex": "--291.41 V/V"
+        },
+        {
+          "option": "C",
+          "text": "C.–392.53 V/V",
+          "latex": "--392.53 V/V"
+        },
+        {
+          "option": "D",
+          "text": "D.–292.53 V/V",
+          "latex": "--292.53 V/V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the differential amplifier circuit shown below. The circuit and transistor parameters areV–1. The differential mode voltage gain is ________________. (Rounded upto nearest integer value)",
+      "question_latex": "Consider the differential amplifier circuit shown below. The circuit and transistor parameters are\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}\n\n\n\n\nV\\textsuperscript{--1}. The differential mode voltage gain is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto nearest integer value)\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}",
+      "options": [],
+      "answer": "79",
+      "solution_text": "79 (79 - 79)",
+      "solution_latex": "79 (79 - 79)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the differential amplifier shown in figure. Neglect base currents, assumeVA= ∞ for alltransistors, and let= 2 mA. The emitter currents can be written asAssumeV1=V2= 0 and= 1 × 10–13A. The value of (V01–V02) (in volts) whenRc1= 8 kΩ,Rc2= 7.9 kΩ andVT= 26 mV is __________. (Rounded upto two decimal place)",
+      "question_latex": "Consider the differential amplifier shown in figure. Neglect base currents, assume \\textit{V\\textsubscript{A}} = $\\infty$ for all\n\\newline\n\ntransistors, and let \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0062.png}} = 2 mA. The emitter currents can be written as\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}\n\n\n\n\n\n\nAssume \\textit{V}\\textsubscript{1} = \\textit{V}\\textsubscript{2} = 0 and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0064.png}} = 1 $\\times$ 10\\textsuperscript{--13}A. The value of (\\textit{V}\\textsubscript{01} --\\textit{V}\\textsubscript{02}) (in volts) when \\textit{R}\\textsubscript{\\textit{c}1} = 8 k$\\Omega$, \\textit{R}\\textsubscript{\\textit{c}2} = 7.9 k$\\Omega$ and \\textit{V\\textsubscript{T}} = 26 mV is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto two decimal place)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}",
+      "options": [],
+      "answer": "-0.1",
+      "solution_text": "–0.10 (-0.50 - -0.01)",
+      "solution_latex": "--0.10 (-0.50 - -0.01)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The common mode gain of the differential amplifier circuit shown below is _________.(Rounded upto two decimal places)",
+      "question_latex": "The common mode gain of the differential amplifier circuit shown below is \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}\n\n\n\n\n(Rounded upto two decimal places)",
+      "options": [],
+      "answer": "-0.56",
+      "solution_text": "-0.56 (-0.62 - -0.53)",
+      "solution_latex": "-0.56 (-0.62 - -0.53)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the common-gate circuit shown in figure with parametersV+= 5 V,V–= –5 V,Rs= 4 kΩ,RD= 2 kΩ,RL= 4 kΩ,RG= 50 kΩ andRi= 0.5 kΩ. The transistor parameters are:kp= 1 mA/V2,VTP= –0.8 V, λ = 0, Cgs= 4 pF, Cds= 0 and Cgd= 1 pF. Which of the following statements is/arecorrect?",
+      "question_latex": "Consider the common-gate circuit shown in figure with parameters \\textit{V}\\textsuperscript{+} = 5 V, \\textit{V}\\textsuperscript{--} = --5 V, \\textit{R\\textsubscript{s}} = 4 k$\\Omega$, \\textit{R\\textsubscript{D}} = 2 k$\\Omega$, \\textit{R\\textsubscript{L}} = 4 k$\\Omega$, \\textit{R\\textsubscript{G}} = 50 k$\\Omega$ and \\textit{R}\\textsubscript{i} = 0.5 k$\\Omega$. The transistor parameters are: \\textit{k\\textsubscript{p}} = 1 mA/V\\textsuperscript{2}, \\textit{V\\textsubscript{TP}} = --0.8 V, $\\lambda$ = 0, C\\textsubscript{gs} = 4 pF, C\\textsubscript{ds} = 0 and C\\textsubscript{gd} = 1 pF. Which of the following statements is/are\n\\newline\n\ncorrect?\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The mid band voltage gain is 3.164 V/V.",
+          "latex": "The mid band voltage gain is 3.164 V/V."
+        },
+        {
+          "option": "B",
+          "text": "B.The 3 dB upper cutoff frequency is 119.36 MHz.",
+          "latex": "The 3 dB upper cutoff frequency is 119.36 MHz."
+        },
+        {
+          "option": "C",
+          "text": "C.The mid band voltage gain is 0.936 V/V",
+          "latex": "The mid band voltage gain is 0.936 V/V"
+        },
+        {
+          "option": "D",
+          "text": "D.The drain current is 0.74 mA",
+          "latex": "The drain current is 0.74 mA"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}\n\n\n\n\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+    }
+  ]
+}

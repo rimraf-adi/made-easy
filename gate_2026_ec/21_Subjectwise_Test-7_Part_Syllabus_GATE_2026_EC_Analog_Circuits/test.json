@@ -1,0 +1,858 @@
+{
+  "num": 21,
+  "title": "Subjectwise Test-7 Part Syllabus GATE 2026 EC Analog Circuits",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/046_Subjectwise Test-7 Part Syllabus GATE 2026 EC Analog Circuits.html",
+  "question_count": 33,
+  "image_count": 124,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the voltage reference circuit shown in figure below. Assume the op-amp to be ideal, then the value of currentis equal to",
+      "question_latex": "Consider the voltage reference circuit shown in figure below. Assume the op-amp to be ideal, then the value of current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} is equal to\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.57 mA",
+          "latex": "0.57 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.0.5 mA",
+          "latex": "0.5 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.0.24 mA",
+          "latex": "0.24 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.0.11 mA",
+          "latex": "0.11 mA"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown below:If op-amps in the circuit are ideal, then the value ofV02–V01is equal to",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\n\n\nIf op-amps in the circuit are ideal, then the value of \\textit{V}\\textsubscript{02} -- \\textit{V}\\textsubscript{01} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5 V",
+          "latex": "5 V"
+        },
+        {
+          "option": "B",
+          "text": "B.15 V",
+          "latex": "15 V"
+        },
+        {
+          "option": "C",
+          "text": "C.–15 V",
+          "latex": "--15 V"
+        },
+        {
+          "option": "D",
+          "text": "D.–5 V",
+          "latex": "--5 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown in the figure below:The value of output voltageV0is equal to",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n\n\n\n\nThe value of output voltage \\textit{V}\\textsubscript{0} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0 V",
+          "latex": "0 V"
+        },
+        {
+          "option": "B",
+          "text": "B.4 V",
+          "latex": "4 V"
+        },
+        {
+          "option": "C",
+          "text": "C.5 V",
+          "latex": "5 V"
+        },
+        {
+          "option": "D",
+          "text": "D.8 V",
+          "latex": "8 V"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below:The transistorsQ1andQ2are identical and operated in active mode such thatandVT= 26 mV. If the value of voltageV1= 25 mV, then the value ofV2is equal to _______mV. (upto two decimal places)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\n\n\nThe transistors \\textit{Q}\\textsubscript{1} and \\textit{Q}\\textsubscript{2} are identical and operated in active mode such that \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} and \\textit{V\\textsubscript{T}} = 26 mV. If the value of voltage \\textit{V}\\textsubscript{1} = 25 mV, then the value of \\textit{V}\\textsubscript{2} is equal to \\_\\_\\_\\_\\_\\_\\_mV. (upto two decimal places)",
+      "options": [],
+      "answer": "-34.86",
+      "solution_text": "-34.86 (-35.00 - -34.50)",
+      "solution_latex": "-34.86 (-35.00 - -34.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below:The two transistorsT1andT2have parameters kn =The threshold voltageVTof transistorT1= 1 V. Then the value of small signal output resistanceRoutis equal to______Ω.",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nThe two transistors \\textit{T}\\textsubscript{1} and \\textit{T}\\textsubscript{2} have parameters kn = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n The threshold voltage \\textit{V\\textsubscript{T}} of transistor \\textit{T}\\textsubscript{1} = 1 V. Then the value of small signal output resistance \\textit{R}\\textsubscript{out} is equal to\\_\\_\\_\\_\\_\\_$\\Omega$.",
+      "options": [],
+      "answer": "125",
+      "solution_text": "125 (124 - 126)",
+      "solution_latex": "125 (124 - 126)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown in the figure below:The complete biasing of the MOSFET is not shown for simplicity but it can be taken as a fact thatM1is switched ON for positive value ofVingreater than 3.2 V withrds(on)= 0 Ω. WhenM1is switched OFF, then the value ofrds= ∞. A D.C. current source I is also connected across the MOS transistor. AssumingVchas negligible ripple voltage . If the sourceVinhas a duty cycle ofD, then the value ofVcafter 5 input pulses will be (Assuming ResistanceRto be very large)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\nThe complete biasing of the MOSFET is not shown for simplicity but it can be taken as a fact that \\textit{M}\\textsubscript{1} is switched ON for positive value of \\textit{V}\\textsubscript{in} greater than 3.2 V with \\textit{r}\\textsubscript{\\textit{ds}(on)} = 0 $\\Omega$. When \\textit{M}\\textsubscript{1} is switched OFF, then the value of \\textit{r\\textsubscript{ds}} = $\\infty$. A D.C. current source I is also connected across the MOS transistor. Assuming \\textit{V\\textsubscript{c}} has negligible ripple voltage . If the source \\textit{V}\\textsubscript{in} has a duty cycle of \\textit{D}, then the value of \\textit{V\\textsubscript{c}} after 5 input pulses will be (Assuming Resistance \\textit{R} to be very large)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Three diodes with cut-in voltage of 0.7 V each are connected as shown in figure below.The status of all the diodes will be",
+      "question_latex": "Three diodes with cut-in voltage of 0.7 V each are connected as shown in figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\n\n\nThe status of all the diodes will be\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the zener voltage regulator shown in the figure below:The current through zener diodeis ________ mA.",
+      "question_latex": "Consider the zener voltage regulator shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\nThe current through zener diode \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}} is \\_\\_\\_\\_\\_\\_\\_\\_ mA.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0.01)",
+      "solution_latex": "0 (0 - 0.01)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the clamper circuit shown in the figure below:The input,Viis given by(Assume capacitor can hold a maximum of 29 volt)",
+      "question_latex": "Consider the clamper circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n\n\n\n\n\n\nThe input, \\textit{V\\textsubscript{i}} is given by\n\\newline\n\n(Assume capacitor can hold a maximum of 29 volt)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the circuit shown in the figure, common collector current gain γ1= 50, γ2= 25,Vcc= 22 V,RC= 0.12 kΩ andiE= –100 mAThe overall ‘γ’ of the system is _________.",
+      "question_latex": "For the circuit shown in the figure, common collector current gain $\\gamma$\\textsubscript{1} = 50, $\\gamma$\\textsubscript{2} = 25, \\textit{V}\\textsubscript{cc} = 22 V, \\textit{R\\textsubscript{C}} = 0.12 k$\\Omega$ and \\textit{i\\textsubscript{E}} = --100 mA\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\nThe overall `$\\gamma$' of the system is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1250",
+      "solution_text": "1250 (1249.50 - 1250.50)",
+      "solution_latex": "1250 (1249.50 - 1250.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the transistor circuit shown in the figure below:The forward voltage drop of BJT and the diode is equal to 0.7 V and the zener breakdown voltageVZ= 5 V. If β = 30 andV, then the current through collector is equal to __________mA.(rounded upto three decimal places)",
+      "question_latex": "Consider the transistor circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\nThe forward voltage drop of BJT and the diode is equal to 0.7 V and the zener breakdown voltage \\textit{V\\textsubscript{Z}} = 5 V. If $\\beta$ = 30 and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}} V, then the current through collector is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_mA.\n\\newline\n\n(rounded upto three decimal places)",
+      "options": [],
+      "answer": "0.108",
+      "solution_text": "0.108 (0.007 - 0.300)",
+      "solution_latex": "0.108 (0.007 - 0.300)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown below:For which value of resistance ‘R’, the output of the circuit is zero?",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\nFor which value of resistance `\\textit{R}', the output of the circuit is zero?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 kΩ",
+          "latex": "2 k$\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.0.5 kΩ",
+          "latex": "0.5 k$\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.1 kΩ",
+          "latex": "1 k$\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.4 kΩ",
+          "latex": "4 k$\\Omega$"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below,The MOS transistor serve as an electronic switch. ConsiderVin≈ 0;VG= 1.8 V andRL= 100 Ω. If the circuit is designed to attenuate an incoming small signal by 5%, then the value ofis equal to ________. (rounded upto two decimal places)(AssumeVT= 0.5 V and μnCox= 150 μA/V2)",
+      "question_latex": "Consider the circuit shown in the figure below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\nThe MOS transistor serve as an electronic switch. Consider \\textit{V}\\textsubscript{in }$\\approx$ 0; \\textit{V\\textsubscript{G}} = 1.8 V and \\textit{R\\textsubscript{L}} = 100 $\\Omega$. If the circuit is designed to attenuate an incoming small signal by 5\\%, then the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_. (rounded upto two decimal places)\n\n\n\n\n(Assume \\textit{V\\textsubscript{T}} = 0.5 V and $\\mu$\\textit{\\textsubscript{n}C\\textsubscript{ox}} = 150 $\\mu$A/V\\textsuperscript{2})",
+      "options": [],
+      "answer": "974.94",
+      "solution_text": "974.94 (973.00 - 975.00)",
+      "solution_latex": "974.94 (973.00 - 975.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown in the figure below:Assume op-amp to be ideal, then the value of output voltage is [TakeV1= 5 V]",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n\n\n\n\n\n\nAssume op-amp to be ideal, then the value of output voltage is [Take \\textit{V}\\textsubscript{1} = 5 V]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.7.5 V",
+          "latex": "7.5 V"
+        },
+        {
+          "option": "B",
+          "text": "B.10 V",
+          "latex": "10 V"
+        },
+        {
+          "option": "C",
+          "text": "C.20 V",
+          "latex": "20 V"
+        },
+        {
+          "option": "D",
+          "text": "D.Insufficient data",
+          "latex": "Insufficient data"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below:The transistorsM1andM2are in saturation, have threshold voltageVT= 1 V, and the process transcondutance parameterIfthen the value of voltageVis equal to ________ V. (rounded upto two decimal places).",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\n\n\nThe transistors \\textit{M}\\textsubscript{1} and \\textit{M}\\textsubscript{2} are in saturation, have threshold voltage \\textit{V\\textsubscript{T}} = 1 V, and the process transcondutance parameter \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\nIf \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n then the value of voltage \\textit{V} is equal to \\_\\_\\_\\_\\_\\_\\_\\_ V. (rounded upto two decimal places).",
+      "options": [],
+      "answer": "-0.25",
+      "solution_text": "-0.25 (-0.30 - -0.20)",
+      "solution_latex": "-0.25 (-0.30 - -0.20)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below:If the value of voltage on the secondary side of transformer isVm(t) = 2 sin(2t) V, then the value ofV0is equal to ________ V.",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n\n\n\n\nIf the value of voltage on the secondary side of transformer is \\textit{V\\textsubscript{m}}(\\textit{t}) = 2 sin(2\\textit{t}) V, then the value of \\textit{V}\\textsubscript{0} is equal to \\_\\_\\_\\_\\_\\_\\_\\_ V.",
+      "options": [],
+      "answer": "-2",
+      "solution_text": "-2 (-2 - -2)",
+      "solution_latex": "-2 (-2 - -2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit below:If the input and output waveform is shown in figure below as fig. (a) and fig. (b) respectively, then the value of Amplitude |A| is __________ mV.",
+      "question_latex": "Consider the circuit below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}\n\n\n\n\nIf the input and output waveform is shown in figure below as fig. (a) and fig. (b) respectively, then the value of Amplitude |A| is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ mV.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}",
+      "options": [],
+      "answer": "80",
+      "solution_text": "80 (80 - 80)",
+      "solution_latex": "80 (80 - 80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown in the figure below. The circuit is constructed to increase the value of driving output current of the circuit. It consists of three transistors with β1= 99, β2= 50 and β3= 20. The biasing circuit is omitted for the simplicity but it is ensured that all the three transistors are working in active region with negligible effect of base width modulation. If the output current of the third transistor is 1.03 A, then the value of input current will be _________ μA. (rounded upto two decimal places)",
+      "question_latex": "Consider the circuit shown in the figure below. The circuit is constructed to increase the value of driving output current of the circuit. It consists of three transistors with $\\beta$\\textsubscript{1} = 99, $\\beta$\\textsubscript{2} = 50 and $\\beta$\\textsubscript{3} = 20. The biasing circuit is omitted for the simplicity but it is ensured that all the three transistors are working in active region with negligible effect of base width modulation. If the output current of the third transistor is 1.03 A, then the value of input current will be \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$A. (rounded upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}",
+      "options": [],
+      "answer": "10.09",
+      "solution_text": "10.09 (9.50 - 11.00)",
+      "solution_latex": "10.09 (9.50 - 11.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the given circuit, all the transistors are matched and identical. The currentthrough each of the transistorsQ2andQ3when I0 is 5 mA and β = 100 is",
+      "question_latex": "In the given circuit, all the transistors are matched and identical. The current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0059.png}} through each of the transistors \\textit{Q}\\textsubscript{2} and \\textit{Q}\\textsubscript{3} when I0 is 5 mA and $\\beta$ = 100 is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5.72 mA",
+          "latex": "5.72 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.4.85 mA",
+          "latex": "4.85 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.5 mA",
+          "latex": "5 mA"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a square wave astable multivibrator circuit shown in the figure below:If the value of output frequency of the amplifier circuit is 2.5 Hz, then the resistanceR2is",
+      "question_latex": "Consider a square wave astable multivibrator circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}\n\n\n\n\nIf the value of output frequency of the amplifier circuit is 2.5 Hz, then the resistance \\textit{R}\\textsubscript{2} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.12.25 kΩ",
+          "latex": "12.25 k$\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.15.23 kΩ",
+          "latex": "15.23 k$\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.8.32 kΩ",
+          "latex": "8.32 k$\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.389.18 kΩ",
+          "latex": "389.18 k$\\Omega$"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the op-amp circuit shown in the figure below:The value of output voltageV0is equal to _______ V.",
+      "question_latex": "Consider the op-amp circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}\n\n\n\n\n\n\nThe value of output voltage \\textit{V}\\textsubscript{0} is equal to \\_\\_\\_\\_\\_\\_\\_ V.",
+      "options": [],
+      "answer": "55",
+      "solution_text": "55 (54 - 56)",
+      "solution_latex": "55 (54 - 56)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below:Assume the op-amp and the diodesD1andD2to be ideal, then the transfer characteristics of the circuit can be given as",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}\n\n\n\n\nAssume the op-amp and the diodes \\textit{D}\\textsubscript{1} and \\textit{D}\\textsubscript{2} to be ideal, then the transfer characteristics of the circuit can be given as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider an amplifier circuit shown in the figure below:Assuming the D.C. biasing conditions are proper, and the transistorQ1andQ2have parameters gm1, rπ1 and gm2, rπ2 respectively, then the value of voltage gainis (Assume both the transistors have large value of β and D.C. base current IB are nearly equal.)",
+      "question_latex": "Consider an amplifier circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}\n\n\n\n\nAssuming the D.C. biasing conditions are proper, and the transistor \\textit{Q}\\textsubscript{1} and \\textit{Q}\\textsubscript{2} have parameters gm1, r$\\pi$1 and gm2, r$\\pi$2 respectively, then the value of voltage gain \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0075.png}} is (Assume both the transistors have large value of $\\beta$ and D.C. base current IB are nearly equal.)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.none of the above",
+          "latex": "none of the above"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below.The transistors are biased so that they work in active region and have small signal parameters offor transistorQ1andQ2respectively. The value of small signal resistance Rin is equal to (Assume β1= 99).",
+      "question_latex": "Consider the circuit shown in the figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}\n\n\n\n\nThe transistors are biased so that they work in active region and have small signal parameters of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0081.png}} for transistor \\textit{Q}\\textsubscript{1} and \\textit{Q}\\textsubscript{2} respectively. The value of small signal resistance Rin is equal to (Assume $\\beta$\\textsubscript{1} = 99).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below.The switch in the circuit is initially closed for a long time, and at t = 0 it is opened. Then which of the following statements is true? (Assume forward voltage drop of zener diode = 0.7 V).",
+      "question_latex": "Consider the circuit shown in the figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}\n\n\n\n\nThe switch in the circuit is initially closed for a long time, and at t = 0 it is opened. Then which of the following statements is true? (Assume forward voltage drop of zener diode = 0.7 V).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The output makes a transition from +5.7 V to –5.7 V att= 14.23 μsec.",
+          "latex": "The output makes a transition from +5.7 V to --5.7 V at \\textit{t} = 14.23 $\\mu$sec."
+        },
+        {
+          "option": "B",
+          "text": "B.The output makes a transition from +5.7 V to –5.7 V att= 13 μsec.",
+          "latex": "The output makes a transition from +5.7 V to --5.7 V at \\textit{t} = 13 $\\mu$sec."
+        },
+        {
+          "option": "C",
+          "text": "C.The output makes a transition from +5.7 V to –5.7 V att= 1.29 μsec.",
+          "latex": "The output makes a transition from +5.7 V to --5.7 V at \\textit{t} = 1.29 $\\mu$sec."
+        },
+        {
+          "option": "D",
+          "text": "D.The output makes a transition from +5.7 V to –5.7 V att= 3 μsec.",
+          "latex": "The output makes a transition from +5.7 V to --5.7 V at \\textit{t} = 3 $\\mu$sec."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a multistage amplifier circuit as shown in the figure below:The transistor parametersVT1=VT2= 1.2 V and the quiescent drain currents aremA respectively.Assuming no channel length modulation in both the transistors, the value of voltage gainis equal to",
+      "question_latex": "Consider a multistage amplifier circuit as shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}\n\n\n\n\nThe transistor parameters \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}\n \\textit{V}\\textsubscript{\\textit{T}1} = \\textit{V}\\textsubscript{\\textit{T}2} = 1.2 V and the quiescent drain currents are \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}\n mA respectively.\n\\newline\n\nAssuming no channel length modulation in both the transistors, the value of voltage gain \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}\n is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–130.20",
+          "latex": "--130.20"
+        },
+        {
+          "option": "B",
+          "text": "B.–400.11",
+          "latex": "--400.11"
+        },
+        {
+          "option": "C",
+          "text": "C.–6.14",
+          "latex": "--6.14"
+        },
+        {
+          "option": "D",
+          "text": "D.–1.11",
+          "latex": "--1.11"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0094.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown in the figure below:Assume that the transistor has β = 99,VA= 100 V andVT= 25 mV, then the small signal voltage gainis equal to ________. (upto two decimal places)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}\n\n\n\n\nAssume that the transistor has $\\beta$ = 99, \\textit{V\\textsubscript{A}} = 100 V and \\textit{V\\textsubscript{T}} = 25 mV, then the small signal voltage gain \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0096.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)",
+      "options": [],
+      "answer": "31.42",
+      "solution_text": "31.42 (29.00 - 34.00)",
+      "solution_latex": "31.42 (29.00 - 34.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "To obtain the input output relation shown in figure below:The circuitAis given by",
+      "question_latex": "To obtain the input output relation shown in figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}\n\n\n\n\nThe circuit \\textit{A} is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0099.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0102.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0103.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0104.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the circuit given below, all the Si transistors are matched.The relation betweenis",
+      "question_latex": "In the circuit given below, all the Si transistors are matched.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0105.png}\\end{center}\n\n\n\n\n\n\nThe relation between \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0106.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0107.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0108.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0109.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0110.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0111.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown in the figure below:Transistor parameters areThe gain,is __________.(Rounded upto three decimal places)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\\newline\n\nTransistor parameters are \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0112.png}\\end{center}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0113.png}\\end{center}\n\n\n\n\nThe gain, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0114.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(Rounded upto three decimal places)",
+      "options": [],
+      "answer": "0.026",
+      "solution_text": "0.026 (0.020 - 0.030)",
+      "solution_latex": "0.026 (0.020 - 0.030)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0115.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0116.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A single phase full wave rectifier with silicon diode has a load of 1 kΩ. The transformer primary voltage is 220 rms with frequency of 50 Hz. If the step down transformer has a turns ratio of 5 : 1, then which of the following statement(s) is correct?",
+      "question_latex": "A single phase full wave rectifier with silicon diode has a load of 1 k$\\Omega$. The transformer primary voltage is 220 rms with frequency of 50 Hz. If the step down transformer has a turns ratio of 5 : 1, then which of the following statement(s) is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.DC load current,Idc= 39.61 mA",
+          "latex": "DC load current, \\textit{I\\textsubscript{dc}} = 39.61 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.Average load across the load,V0= 62.23 Volt",
+          "latex": "Average load across the load, \\textit{V}\\textsubscript{0} = 62.23 Volt"
+        },
+        {
+          "option": "C",
+          "text": "C.Frequency of load voltage,f= 50 Hz",
+          "latex": "Frequency of load voltage, \\textit{f} = 50 Hz"
+        },
+        {
+          "option": "D",
+          "text": "D.Frequency of load voltage,f= 100 Hz",
+          "latex": "Frequency of load voltage, \\textit{f} = 100 Hz"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0117.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below:Assuming diodesD1andD2to be identical with cut-in-voltage of 0.7 V, then the output voltageVoutwhenVin= 0.6 V, 10 V and 15 V respectively are(AssumeR1= 265 Ω andR2= 200 Ω)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0118.png}\\end{center}\n\n\n\n\nAssuming diodes \\textit{D}\\textsubscript{1} and \\textit{D}\\textsubscript{2} to be identical with cut-in-voltage of 0.7 V, then the output voltage \\textit{V}\\textsubscript{out} when \\textit{V}\\textsubscript{in} = 0.6 V, 10 V and 15 V respectively are\n\\newline\n\n(Assume \\textit{R}\\textsubscript{1} = 265 $\\Omega$ and \\textit{R}\\textsubscript{2} = 200 $\\Omega$)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(4 V; 4 V and 5.7 V)",
+          "latex": "(4 V; 4 V and 5.7 V)"
+        },
+        {
+          "option": "B",
+          "text": "B.(5 V; 4 V and 5.7 V)",
+          "latex": "(5 V; 4 V and 5.7 V)"
+        },
+        {
+          "option": "C",
+          "text": "C.(0 V; 4 V and 5.7 V)",
+          "latex": "(0 V; 4 V and 5.7 V)"
+        },
+        {
+          "option": "D",
+          "text": "D.(0 V; 4 V and 5 V)",
+          "latex": "(0 V; 4 V and 5 V)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0119.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0120.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the circuit shown below, a silicon transistor is used andV0= 1.05 volt.The value of current sourceis",
+      "question_latex": "In the circuit shown below, a silicon transistor is used and \\textit{V}\\textsubscript{0} = 1.05 volt.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0121.png}\\end{center}\n\n\n\n\nThe value of current source \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0122.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.2 mA",
+          "latex": "0.2 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.2 mA",
+          "latex": "2 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.3.2 mA",
+          "latex": "3.2 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.Can’t be determined",
+          "latex": "Can't be determined"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0123.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0124.png}\\end{center}"
+    }
+  ]
+}

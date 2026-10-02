@@ -1,0 +1,461 @@
+{
+  "num": 43,
+  "title": "Topicwise Test-19 Part Syllabus GATE 2025 EC Communications",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/071_Topicwise Test-19 Part Syllabus GATE 2025 EC Communications.html",
+  "question_count": 17,
+  "image_count": 29,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The bandwidth required for the frequency modulated signal is(Assumefmis the maximum frequency present in the message signal)",
+      "question_latex": "The bandwidth required for the frequency modulated signal is\n\\newline\n\n(Assume \\textit{f\\textsubscript{m}} is the maximum frequency present in the message signal)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(β + 1)2fm",
+          "latex": "($\\beta$ + 1)2 \\textit{f\\textsubscript{m}}"
+        },
+        {
+          "option": "B",
+          "text": "B.2fm",
+          "latex": "2 \\textit{f\\textsubscript{m}}"
+        },
+        {
+          "option": "C",
+          "text": "C.fm",
+          "latex": "\\textit{f\\textsubscript{m}}"
+        },
+        {
+          "option": "D",
+          "text": "D.infinite",
+          "latex": "infinite"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Ideally, for frequency modulated signal, requirement of bandwidth is infinite.• The bandwidth required to obtain the most significant sidebands in the FM signal is given by Carson’s rule as BW = (β + 1)2fm.Since, here nothing is mentioned. Therefore by default we assume for ideal case. Hence, option (d) is correct.",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ Ideally, for frequency modulated signal, requirement of bandwidth is infinite.\n\\newline\n\n$\\bullet$ The bandwidth required to obtain the most significant sidebands in the FM signal is given by Carson's rule as BW = ($\\beta$ + 1)2\\textit{f\\textsubscript{m}}.\n\\newline\n\nSince, here nothing is mentioned. Therefore by default we assume for ideal case. Hence, option (d) is correct."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A setup is made to calculate the modulation index, μ of an AM signal using trapezoidal display.If the tapezoidal pattern as shown above is obtained, the modulation index, μ is",
+      "question_latex": "A setup is made to calculate the modulation index, $\\mu$ of an AM signal using trapezoidal display.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nIf the tapezoidal pattern as shown above is obtained, the modulation index, $\\mu$ is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.3",
+          "latex": "3"
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "An angle modulated signalas 250. Then, the maximum frequency deviation for phase modulated signal is given as",
+      "question_latex": "An angle modulated signal \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n as 250. Then, the maximum frequency deviation for phase modulated signal is given as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5KfkHz",
+          "latex": "5\\textit{K\\textsubscript{f}} kHz"
+        },
+        {
+          "option": "B",
+          "text": "B.1.25KpkHz",
+          "latex": "1.25\\textit{K\\textsubscript{p}} kHz"
+        },
+        {
+          "option": "C",
+          "text": "C.1.25KfkHz",
+          "latex": "1.25\\textit{K\\textsubscript{f}} kHz"
+        },
+        {
+          "option": "D",
+          "text": "D.500KpkHz",
+          "latex": "500\\textit{K\\textsubscript{p}} kHz"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A DSB-SC signal is generated using the carrier cos(ωct+ θ) and modulating signalm(t). The envelope of the resulting DSB-SC signal is",
+      "question_latex": "A DSB-SC signal is generated using the carrier cos($\\omega$\\textit{\\textsubscript{c}t} + $\\theta$) and modulating signal \\textit{m}(\\textit{t}). The envelope of the resulting DSB-SC signal is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.m(t)cos2θ",
+          "latex": "\\textit{m}(\\textit{t})cos\\textsuperscript{2}$\\theta$"
+        },
+        {
+          "option": "B",
+          "text": "B.directly proportional to θ",
+          "latex": "directly proportional to $\\theta$"
+        },
+        {
+          "option": "C",
+          "text": "C.inversely proportional to θ",
+          "latex": "inversely proportional to $\\theta$"
+        },
+        {
+          "option": "D",
+          "text": "D.independent of θ",
+          "latex": "independent of $\\theta$"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The RF stage of a super heterodyne receiver is tuned to a frequency of 1200 kHz. If intermediate frequency is 455 kHz, then the image frequency (in kHz) of the tuned station is",
+      "question_latex": "The RF stage of a super heterodyne receiver is tuned to a frequency of 1200 kHz. If intermediate frequency is 455 kHz, then the image frequency (in kHz) of the tuned station is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.290 kHz",
+          "latex": "290 kHz"
+        },
+        {
+          "option": "B",
+          "text": "B.1655 kHz",
+          "latex": "1655 kHz"
+        },
+        {
+          "option": "C",
+          "text": "C.745 kHz",
+          "latex": "745 kHz"
+        },
+        {
+          "option": "D",
+          "text": "D.Both (c) and (d)",
+          "latex": "Both (c) and (d)"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "An unmodulated AM transmitter power is given by 10 kW. When carrier is modulated by 1stmessage signal, AM power is increased to 15 kW. If carrier is simultaneously modulated by 2ndmessage signal with 50% of modulation, then resultant AM power will be _______ kW.",
+      "question_latex": "An unmodulated AM transmitter power is given by 10 kW. When carrier is modulated by 1\\textsuperscript{st }message signal, AM power is increased to 15 kW. If carrier is simultaneously modulated by 2\\textsuperscript{nd} message signal with 50\\% of modulation, then resultant AM power will be \\_\\_\\_\\_\\_\\_\\_ kW.",
+      "options": [],
+      "answer": "16.25",
+      "solution_text": "16.25 (16.00 - 16.50)",
+      "solution_latex": "16.25 (16.00 - 16.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The maximum phase deviation of angle modulated signalwith carrier frequency 1000 kHz is _______ degree. (Rounded off to two decimal places)",
+      "question_latex": "The maximum phase deviation of angle modulated signal\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n with carrier frequency 1000 kHz is \\_\\_\\_\\_\\_\\_\\_ degree. (Rounded off to two decimal places)",
+      "options": [],
+      "answer": "1890.76",
+      "solution_text": "1890.76 (1890.70 - 1890.79)",
+      "solution_latex": "1890.76 (1890.70 - 1890.79)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The input given to an envelope detector of a singletone modulated signal is given byThe maximum value of time constant “RC” of the detector that can follow the envelope of the modulated signal is _________ μsec. (Rounded off to two decimal places)",
+      "question_latex": "The input given to an envelope detector of a singletone modulated signal is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n The maximum value of time constant ``\\textit{RC}'' of the detector that can follow the envelope of the modulated signal is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$sec. (Rounded off to two decimal places)",
+      "options": [],
+      "answer": "76.38",
+      "solution_text": "76.38 (76.35 - 76.40)",
+      "solution_latex": "76.38 (76.35 - 76.40)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the following statements about superheterodyne receiver:(a) IF used in AM receiver is 455 kHz.(b) IF used in FM receiver is 10.7 kHz.(c) The bandwidth of IF amplifier in AM is 10 kHz.(d) The bandwidth of IF amplifier in FM is 200 Hz.Which of the above statement(s) is/are correct?",
+      "question_latex": "Consider the following statements about superheterodyne receiver:\n\\newline\n\n(a) IF used in AM receiver is 455 kHz.\n\\newline\n\n(b) IF used in FM receiver is 10.7 kHz.\n\\newline\n\n(c) The bandwidth of IF amplifier in AM is 10 kHz.\n\\newline\n\n(d) The bandwidth of IF amplifier in FM is 200 Hz.\n\\newline\n\nWhich of the above statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)The bandwidth of a single channel for an FM radio is 200 kHz. So, the bandwidth of IF amplifierin FM is 200 kHz. Hence, option (d) is not correct.",
+      "solution_latex": "(a, c)\n\\newline\n\nThe bandwidth of a single channel for an FM radio is 200 kHz. So, the bandwidth of IF amplifier\n\\newline\n\nin FM is 200 kHz. Hence, option (d) is not correct."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A 15 watts, 1 MHz unmodulated carrier is frequency modulated with a sinusoidal signal such that the peak deviation is 6 kHz. The frequency of modulating signal is 2 kHz. The average power contained in the bandwidth as per Carson’s rule is(For modulation index β, consider Bessel coefficientsJn(β),J0= –0.26,J1= 0.34,j2= 0.44,J3= 0.31,J4= 0.13,J5= 0.04,J6= 0.01)",
+      "question_latex": "A 15 watts, 1 MHz unmodulated carrier is frequency modulated with a sinusoidal signal such that the peak deviation is 6 kHz. The frequency of modulating signal is 2 kHz. The average power contained in the bandwidth as per Carson's rule is\n\\newline\n\n(For modulation index $\\beta$, consider Bessel coefficients \\textit{J\\textsubscript{n}}($\\beta$), \\textit{J}\\textsubscript{0} = --0.26, \\textit{J}\\textsubscript{1} = 0.34, \\textit{j\\textsubscript{2}} = 0.44, \\textit{J}\\textsubscript{3} = 0.31, \\textit{J}\\textsubscript{4} = 0.13, \\textit{J}\\textsubscript{5} = 0.04, \\textit{J}\\textsubscript{6} = 0.01)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.13.68 Watt",
+          "latex": "13.68 Watt"
+        },
+        {
+          "option": "B",
+          "text": "B.15 Watt",
+          "latex": "15 Watt"
+        },
+        {
+          "option": "C",
+          "text": "C.1.0084 Watt",
+          "latex": "1.0084 Watt"
+        },
+        {
+          "option": "D",
+          "text": "D.13.73 Watt",
+          "latex": "13.73 Watt"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In a superheterodyne receiver having no RF amplifier the loaded Q of the antenna coupling circuit (at the input of mixer) is 90. If the intermediate frequency is 455 kHz and the receiver is tuned at 950 kHz, then the image frequency rejection ratio is",
+      "question_latex": "In a superheterodyne receiver having no RF amplifier the loaded Q of the antenna coupling circuit (at the input of mixer) is 90. If the intermediate frequency is 455 kHz and the receiver is tuned at 950 kHz, then the image frequency rejection ratio is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.288.2",
+          "latex": "288.2"
+        },
+        {
+          "option": "B",
+          "text": "B.144.81",
+          "latex": "144.81"
+        },
+        {
+          "option": "C",
+          "text": "C.162",
+          "latex": "162"
+        },
+        {
+          "option": "D",
+          "text": "D.130.5",
+          "latex": "130.5"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The resonant frequency of RF amplifier of a receiver is 1 MHz and its bandwidth is 10 kHz, then the quality factorQof the amplifier is",
+      "question_latex": "The resonant frequency of RF amplifier of a receiver is 1 MHz and its bandwidth is 10 kHz, then the quality factor \\textit{Q} of the amplifier is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.99",
+          "latex": "99"
+        },
+        {
+          "option": "B",
+          "text": "B.100",
+          "latex": "100"
+        },
+        {
+          "option": "C",
+          "text": "C.101",
+          "latex": "101"
+        },
+        {
+          "option": "D",
+          "text": "D.50",
+          "latex": "50"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An amplifier has a bandwidth of 4 MHz with 10 kΩ as the input resistor. The rms noise voltage at the input to this amplifier at room temperature (25°C) is _______.",
+      "question_latex": "An amplifier has a bandwidth of 4 MHz with 10 k$\\Omega$ as the input resistor. The rms noise voltage at the input to this amplifier at room temperature (25$^\\circ$C) is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6.58 × 10–10V",
+          "latex": "6.58 $\\times$ 10\\textsuperscript{--10} V"
+        },
+        {
+          "option": "B",
+          "text": "B.5.52 × 10–11V",
+          "latex": "5.52 $\\times$ 10\\textsuperscript{--11} V"
+        },
+        {
+          "option": "C",
+          "text": "C.2.57 × 10–5V",
+          "latex": "2.57 $\\times$ 10\\textsuperscript{--5} V"
+        },
+        {
+          "option": "D",
+          "text": "D.Insufficient data",
+          "latex": "Insufficient data"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The carrier of an AM transmitter is modulated by a sinusoidal message signal. The unmodulated carrier power is 80 W. If the transmitting antenna can withstand upto 100 W, then the maximum allowed value of modulation index of the AM wave will be _________.(upto two decimal places)",
+      "question_latex": "The carrier of an AM transmitter is modulated by a sinusoidal message signal. The unmodulated carrier power is 80 W. If the transmitting antenna can withstand upto 100 W, then the maximum allowed value of modulation index of the AM wave will be \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "0.707",
+      "solution_text": "0.707 (0.65 - 0.75)",
+      "solution_latex": "0.707 (0.65 - 0.75)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A DSB-SC signals(t) = Acos(ωct)m(t) is passed through the receiver circuit shown below:If the bandwidth of the LPF is equal to the bandwidth of the message signalm(t) andPmis the average power of the message signal m(t), then the average power of the signal y(t) forA= 16 V is _________PmWatt.",
+      "question_latex": "A DSB-SC signal \\textit{s}(\\textit{t}) = Acos($\\omega$\\textit{\\textsubscript{c}t}) \\textit{m}(\\textit{t}) is passed through the receiver circuit shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\nIf the bandwidth of the LPF is equal to the bandwidth of the message signal \\textit{m}(\\textit{t}) and \\textit{P\\textsubscript{m}} is the average power of the message signal m(t), then the average power of the signal y(t) for \\textit{A} = 16 V is \\_\\_\\_\\_\\_\\_\\_\\_\\_ \\textit{P\\textsubscript{m}} Watt.",
+      "options": [],
+      "answer": "12288",
+      "solution_text": "12288 (12280 - 12299)",
+      "solution_latex": "12288 (12280 - 12299)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A frequency modulated signal with a carrier frequency of “fc” is given by,The maximum frequency deviation of the signal s(t) is equal to ______ kHz.",
+      "question_latex": "A frequency modulated signal with a carrier frequency of ``\\textit{f\\textsubscript{c}}'' is given by,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\nThe maximum frequency deviation of the signal s(t) is equal to \\_\\_\\_\\_\\_\\_ kHz.",
+      "options": [],
+      "answer": "15",
+      "solution_text": "15 (15 - 15)",
+      "solution_latex": "15 (15 - 15)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the amplitude modulated signal shown below:For the above signal, which of the following statement(s) is/are correct?",
+      "question_latex": "Consider the amplitude modulated signal shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n\n\n\n\nFor the above signal, which of the following statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The modulation index, μ is 0.25.",
+          "latex": "The modulation index, $\\mu$ is 0.25."
+        },
+        {
+          "option": "B",
+          "text": "B.The message signal,Volt",
+          "latex": "The message signal, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} Volt"
+        },
+        {
+          "option": "C",
+          "text": "C.To get modulation index, μ = 0.2, extra 20 V AC amplitude is required in the carrier signal.",
+          "latex": "To get modulation index, $\\mu$ = 0.2, extra 20 V AC amplitude is required in the carrier signal."
+        },
+        {
+          "option": "D",
+          "text": "D.The message signal,Volt.",
+          "latex": "The message signal, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}} Volt."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    }
+  ]
+}

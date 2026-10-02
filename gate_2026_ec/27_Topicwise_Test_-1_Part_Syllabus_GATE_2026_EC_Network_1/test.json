@@ -1,0 +1,461 @@
+{
+  "num": 27,
+  "title": "Topicwise Test -1 Part Syllabus GATE 2026 EC Network 1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/051_Topicwise Test -1 Part Syllabus GATE 2026 EC Network 1.html",
+  "question_count": 17,
+  "image_count": 56,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The relative heating effects of two current waves of equal peak value, one rectangular and the other, triangular in shape as shown in figure is,",
+      "question_latex": "The relative heating effects of two current waves of equal peak value, one rectangular and the other, triangular in shape as shown in figure is,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.3 : 1",
+          "latex": "3 : 1"
+        },
+        {
+          "option": "C",
+          "text": "C.3 : 2",
+          "latex": "3 : 2"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Two load resistancesR1andR2dissipate the same power when connected individually to a voltage source ‘Vs’ having an internal resistance ofChoose the correct relation betweenR1andR2.",
+      "question_latex": "Two load resistances \\textit{R}\\textsubscript{1} and \\textit{R}\\textsubscript{2} dissipate the same power when connected individually to a voltage source `\\textit{V\\textsubscript{s}}' having an internal resistance of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}}\n\\newline\n\nChoose the correct relation between \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}} \\textit{R}\\textsubscript{1} and \\textit{R}\\textsubscript{2}.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A tungsten filament bulb rated at 500 W, 150 V is to be connected in series with a capacitance across 220 V, 50 Hz supply. The value of capacitor such that the voltage and power consumed by the bulb are according to the rating of the bulb is,",
+      "question_latex": "A tungsten filament bulb rated at 500 W, 150 V is to be connected in series with a capacitance across 220 V, 50 Hz supply. The value of capacitor such that the voltage and power consumed by the bulb are according to the rating of the bulb is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.66 μF",
+          "latex": "66 $\\mu$F"
+        },
+        {
+          "option": "B",
+          "text": "B.33 μF",
+          "latex": "33 $\\mu$F"
+        },
+        {
+          "option": "C",
+          "text": "C.132 μF",
+          "latex": "132 $\\mu$F"
+        },
+        {
+          "option": "D",
+          "text": "D.16.5 μF",
+          "latex": "16.5 $\\mu$F"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following static V-I characteristics represents a Bilateral device?",
+      "question_latex": "Which of the following static V-I characteristics represents a Bilateral device?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)When the same relation exists between voltage and current for the current flowing in both directions or in other words, if the VI characteristics curve is similar in opposite quadrants then the element is bidirectional (or) bilateral. Hence, option (d) is correct.",
+      "solution_latex": "(d)\n\\newline\n\nWhen the same relation exists between voltage and current for the current flowing in both directions or in other words, if the VI characteristics curve is similar in opposite quadrants then the element is bidirectional (or) bilateral. Hence, option (d) is correct."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "To analyze a complex network which consists of a supernode, which of the following laws are required to write the supernodal equations?",
+      "question_latex": "To analyze a complex network which consists of a supernode, which of the following laws are required to write the supernodal equations?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.KVL and Ohm’s law",
+          "latex": "KVL and Ohm's law"
+        },
+        {
+          "option": "B",
+          "text": "B.KCL and Ohm’s law",
+          "latex": "KCL and Ohm's law"
+        },
+        {
+          "option": "C",
+          "text": "C.KVL, KCL and Ohm’s law",
+          "latex": "KVL, KCL and Ohm's law"
+        },
+        {
+          "option": "D",
+          "text": "D.KVL and KCL",
+          "latex": "KVL and KCL"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)When only an ideal voltage source is connected between two non-reference nodes without any impedance, we form a supernode encompassing these two nodes for applying KCL while the voltage between the nodes are related by KVL. Thus, supernodal equations require applications of KCL, KVL and Ohm’s law.",
+      "solution_latex": "(c)\n\\newline\n\nWhen only an ideal voltage source is connected between two non-reference nodes without any impedance, we form a supernode encompassing these two nodes for applying KCL while the voltage between the nodes are related by KVL. Thus, supernodal equations require applications of KCL, KVL and Ohm's law."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The current in the 100 Ω resistor is _________ A. [Rounded off to two decimal places].",
+      "question_latex": "The current in the 100 $\\Omega$ resistor is \\_\\_\\_\\_\\_\\_\\_\\_\\_ A. [Rounded off to two decimal places].\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}",
+      "options": [],
+      "answer": "0.48",
+      "solution_text": "0.48 (0.40 - 0.50)",
+      "solution_latex": "0.48 (0.40 - 0.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For maximum power transfer, the value of load resistance ‘RL’ is __________ Ω. [Rounded off to two decimal places].",
+      "question_latex": "For maximum power transfer, the value of load resistance `\\textit{R\\textsubscript{L}}' is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$. [Rounded off to two decimal places].\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}",
+      "options": [],
+      "answer": "4.67",
+      "solution_text": "4.67 (4.50 - 4.80)",
+      "solution_latex": "4.67 (4.50 - 4.80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The magnitude of Thevenin’s equivalent voltage ‘VTh’ across the terminalsA-Bis ________ V.[Rounded off to one decimal place]",
+      "question_latex": "The magnitude of Thevenin's equivalent voltage `\\textit{V}\\textsubscript{Th}' across the terminals \\textit{A}-\\textit{B} is \\_\\_\\_\\_\\_\\_\\_\\_ V.\n\\newline\n\n[Rounded off to one decimal place]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}",
+      "options": [],
+      "answer": "62.5",
+      "solution_text": "62.5 (62.0 - 63.0)",
+      "solution_latex": "62.5 (62.0 - 63.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "When a sinusoidal voltage of 150 V (rms) is applied to a series R-L circuit, it is found that the power dissipation is 1000 W and the current flowing in the circuit is given byWhich of the following statements are correct?",
+      "question_latex": "When a sinusoidal voltage of 150 V (rms) is applied to a series R-L circuit, it is found that the power dissipation is 1000 W and the current flowing in the circuit is given by \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}}\n\\newline\n\nWhich of the following statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The resistance of the circuit is 2.223 Ω.",
+          "latex": "The resistance of the circuit is 2.223 $\\Omega$."
+        },
+        {
+          "option": "B",
+          "text": "B.The inductance of the circuit is 1.07 H.",
+          "latex": "The inductance of the circuit is 1.07 H."
+        },
+        {
+          "option": "C",
+          "text": "C.The power factor angle of the circuit is 77.16°.",
+          "latex": "The power factor angle of the circuit is 77.16$^\\circ$."
+        },
+        {
+          "option": "D",
+          "text": "D.Magnitude of total impedance is 5 Ω.",
+          "latex": "Magnitude of total impedance is 5 $\\Omega$."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The periodic currentin the given figure is applied to a pure resistor of 5 Ω. The power dissipated in the resistor is,",
+      "question_latex": "The periodic current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} in the given figure is applied to a pure resistor of 5 $\\Omega$. The power dissipated in the resistor is,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "If a voltage of 200 V applied between terminalsAandBproduces a current of 25 A for the circuit shown in the figure below, the power factor of the circuit is",
+      "question_latex": "If a voltage of 200 V applied between terminals \\textit{A} and \\textit{B} produces a current of 25 A for the circuit shown in the figure below, the power factor of the circuit is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.707 (lead)",
+          "latex": "0.707 (lead)"
+        },
+        {
+          "option": "B",
+          "text": "B.0.5 (lag)",
+          "latex": "0.5 (lag)"
+        },
+        {
+          "option": "C",
+          "text": "C.0.87 (lead)",
+          "latex": "0.87 (lead)"
+        },
+        {
+          "option": "D",
+          "text": "D.1",
+          "latex": "1"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The resistive circuit shown in figure (1) is simplified as shown in figure (2). The sum of resistances (a+b+c+d+e+f) is,",
+      "question_latex": "The resistive circuit shown in figure (1) is simplified as shown in figure (2). The sum of resistances (\\textit{a} + \\textit{b} + \\textit{c} + \\textit{d} + \\textit{e} + \\textit{f}) is,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.57 Ω",
+          "latex": "57 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.28.5 Ω",
+          "latex": "28.5 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.14.25 Ω",
+          "latex": "14.25 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.7.125 Ω",
+          "latex": "7.125 $\\Omega$"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the network shown below, the value ofV1so that the current through (1 +j) Ω impedance is zero is,",
+      "question_latex": "In the network shown below, the value of \\textit{V}\\textsubscript{1} so that the current through (1 + \\textit{j}) $\\Omega$ impedance is zero is,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0040.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0041.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0042.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0043.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Two voltage sources have equal emfs ‘E’ and a phase difference ‘θ’. When they are connected in series, the total voltage is 100 V. When one source is reversed, the total voltage is 10 V. The phase angle ‘θ’ is _________ degrees [Rounded off to one decimal place].",
+      "question_latex": "Two voltage sources have equal emfs `\\textit{E}' and a phase difference `$\\theta$'. When they are connected in series, the total voltage is 100 V. When one source is reversed, the total voltage is 10 V. The phase angle `$\\theta$' is \\_\\_\\_\\_\\_\\_\\_\\_\\_ degrees [Rounded off to one decimal place].",
+      "options": [],
+      "answer": "11.4",
+      "solution_text": "11.4  (11.0 - 11.9)",
+      "solution_latex": "11.4  (11.0 - 11.9)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "If(degrees).[Rounded off to one decimal place]",
+      "question_latex": "If \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n (degrees).\n\\newline\n\n[Rounded off to one decimal place]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}",
+      "options": [],
+      "answer": "51.2",
+      "solution_text": "51.2 (51.0 - 51.9)",
+      "solution_latex": "51.2 (51.0 - 51.9)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The square wave voltage seen in figure (a) is applied to the combination of inductors seen in figure (b).The current through the combination of inductors att= 4 ms is ____________ A.",
+      "question_latex": "The square wave voltage seen in figure (a) is applied to the combination of inductors seen in figure (b).\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n\n\n\n\n\n\nThe current through the combination of inductors at \\textit{t} = 4 ms is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ A.",
+      "options": [],
+      "answer": "10",
+      "solution_text": "10 (10 - 10)",
+      "solution_latex": "10 (10 - 10)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the circuit shown below,Select the correct options regarding power in the given circuit.",
+      "question_latex": "In the circuit shown below, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}\n\n\n\n\nSelect the correct options regarding power in the given circuit.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The total complex power is 403.04∠+8.07° VA.",
+          "latex": "The total complex power is 403.04$\\angle$+8.07$^\\circ$ VA."
+        },
+        {
+          "option": "B",
+          "text": "B.The total real power is 200 W.",
+          "latex": "The total real power is 200 W."
+        },
+        {
+          "option": "C",
+          "text": "C.The total reactive power is 56.569 VAR.",
+          "latex": "The total reactive power is 56.569 VAR."
+        },
+        {
+          "option": "D",
+          "text": "D.The power factor of the circuit is 0.866.",
+          "latex": "The power factor of the circuit is 0.866."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    }
+  ]
+}

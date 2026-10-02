@@ -1,0 +1,461 @@
+{
+  "num": 44,
+  "title": "Topicwise Test-20 Part Syllabus GATE 2025 EC Communications-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/075_Topicwise Test-20 Part Syllabus GATE 2025 EC Communications-2.html",
+  "question_count": 17,
+  "image_count": 65,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a WSS random processX(t) with autocorrelation functionand power spectrumSXX(ω). Letis",
+      "question_latex": "Consider a WSS random process \\textit{X}(\\textit{t}) with autocorrelation function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n and power spectrum \\textit{S\\textsubscript{XX}}($\\omega$). Let \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "LetXbe a random variable andWhich of the following options is/are correct?",
+      "question_latex": "Let \\textit{X} be a random variable and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n Which of the following options is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.E[Y] = 2",
+          "latex": "E[Y] = 2"
+        },
+        {
+          "option": "B",
+          "text": "B.E[Y] = 0",
+          "latex": "E[Y] = 0"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}}"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a white noise signal having mean 12 V and power spectrum of its non DC component equal to 130 V2/Hz. The autocorrelation functionis equal to",
+      "question_latex": "Consider a white noise signal having mean 12 V and power spectrum of its non DC component equal to 130 V\\textsuperscript{2}/Hz. The autocorrelation function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Capacity and BSC, with crossover probability 1 will be equal to _________ bits/symbol.",
+      "question_latex": "Capacity and BSC, with crossover probability 1 will be equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_ bits/symbol.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "It is given that:• TV picture consists of 6 × 105picture elements.• Number of equally probable brightness levels = 15.• Number of frames transmitted/sec = 40.• SNR = 35 dB.The minimum bandwidth (in MHz) required to support the transmission of the resulting video signal is _________ . (Rounded off to two decimal places)",
+      "question_latex": "It is given that:\n\\newline\n\n$\\bullet$ TV picture consists of 6 $\\times$ 10\\textsuperscript{5} picture elements.\n\\newline\n\n$\\bullet$ Number of equally probable brightness levels = 15.\n\\newline\n\n$\\bullet$ Number of frames transmitted/sec = 40.\n\\newline\n\n$\\bullet$ SNR = 35 dB.\n\\newline\n\nThe minimum bandwidth (in MHz) required to support the transmission of the resulting video signal is \\_\\_\\_\\_\\_\\_\\_\\_\\_ . (Rounded off to two decimal places)",
+      "options": [],
+      "answer": "8.06",
+      "solution_text": "8.06 (7.90 - 8.20)",
+      "solution_latex": "8.06 (7.90 - 8.20)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "LetXbe a continuous random variable with cumulative distribution functionAnother random variableYis defined as,The mean ofYwill be",
+      "question_latex": "Let \\textit{X} be a continuous random variable with cumulative distribution function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}} Another random variable \\textit{Y} is defined as, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}} The mean of \\textit{Y} will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A white noise process with a two-sided power spectral density of unity is passed through an ideal low-pass filter, whose cut-off frequency is 8 kHz. The resultant process is sampled with a sampling interval ofTs. The minimum value ofTs(in μsec), for which the adjacent samples will be uncorrelated is ________.(Rounded off to one decimal place)",
+      "question_latex": "A white noise process with a two-sided power spectral density of unity is passed through an ideal low-pass filter, whose cut-off frequency is 8 kHz. The resultant process is sampled with a sampling interval of \\textit{T\\textsubscript{s}}. The minimum value of \\textit{T\\textsubscript{s}} (in $\\mu$sec), for which the adjacent samples will be uncorrelated is \\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n(Rounded off to one decimal place)",
+      "options": [],
+      "answer": "62.5",
+      "solution_text": "62.5 (60.2 - 65.6)",
+      "solution_latex": "62.5 (60.2 - 65.6)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Assume the joint sample spaceS1which has only three possible elements (1, 1), (2, 1) and (3, 3). The probabilities of these elements are to beP(1, 1) = 0.3,P(2, 1) = 0.4 andP(3, 3) = 0.3 respectively. Then which of the following statements is/are correct?",
+      "question_latex": "Assume the joint sample space \\textit{S}\\textsubscript{1} which has only three possible elements (1, 1), (2, 1) and (3, 3). The probabilities of these elements are to be\n\n\n\n\n\\textit{P}(1, 1) = 0.3, \\textit{P}(2, 1) = 0.4 and \\textit{P}(3, 3) = 0.3 respectively. Then which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The entropy of noiseless discrete channel with ‘n’ input symbolsXand ‘m’ output symbolsYis given by",
+      "question_latex": "The entropy of noiseless discrete channel with `\\textit{n}' input symbols \\textit{X} and `\\textit{m}' output symbols \\textit{Y} is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0034.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Two random processesand z(t) are defined as follows:where, Y is a uniform random variable distributed in the range [1, 3] andAssume ω andTare constants. IfE(∞) represents expectation operator, thenE[z(t)] will be",
+      "question_latex": "Two random processes \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}} and z(t) are defined as follows:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\nwhere, Y is a uniform random variable distributed in the range [1, 3] and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}\n Assume $\\omega$ and \\textit{T }are constants. If \\textit{E}($\\infty$) represents expectation operator, then \\textit{E}[\\textit{z}(\\textit{t})] will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–4cosωt",
+          "latex": "--4cos$\\omega$\\textit{t}"
+        },
+        {
+          "option": "B",
+          "text": "B.–sinωt",
+          "latex": "--sin$\\omega$\\textit{t}"
+        },
+        {
+          "option": "C",
+          "text": "C.4cosωt",
+          "latex": "4cos$\\omega$\\textit{t}"
+        },
+        {
+          "option": "D",
+          "text": "D.sinωt",
+          "latex": "sin$\\omega$\\textit{t}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A communication channel has a bandwidth of 120 MHz. The channel is extremely noisy such that signal power is very much below the noise power. The capacity (in bps) of the channel is ______. (Rounded to the nearest integer multiple)",
+      "question_latex": "A communication channel has a bandwidth of 120 MHz. The channel is extremely noisy such that signal power is very much below the noise power. The capacity (in bps) of the channel is \\_\\_\\_\\_\\_\\_. (Rounded to the nearest integer multiple)",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0",
+      "solution_latex": "0\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Two binary channels are connected in cascade, as shown in the figure below:Ifthen the conditional entropyis equal to",
+      "question_latex": "Two binary channels are connected in cascade, as shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\nIf \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0044.png}} then the conditional entropy \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.952 bits/symbol",
+          "latex": "0.952 bits/symbol"
+        },
+        {
+          "option": "B",
+          "text": "B.0.7226 bits/symbol",
+          "latex": "0.7226 bits/symbol"
+        },
+        {
+          "option": "C",
+          "text": "C.0.368 bits/symbol",
+          "latex": "0.368 bits/symbol"
+        },
+        {
+          "option": "D",
+          "text": "D.0.625 bits/symbol",
+          "latex": "0.625 bits/symbol"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The autocorrelation sequence of a discrete time stochastic process isIts power spectral density is given by",
+      "question_latex": "The autocorrelation sequence of a discrete time stochastic process is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n Its power spectral density is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a white Gaussian noise process of zero mean and power spectral densityNo/2 is applied to the input of low-pass RL filter shown in figure below. The variance of the random process at the output is ______.[No= 2.5 W/Hz] (Ronded off to two decimal places)",
+      "question_latex": "Consider a white Gaussian noise process of zero mean and power spectral density \\textit{N\\textsubscript{o}}/2 is applied to the input of low-pass RL filter shown in figure below. The variance of the random process at the output is \\_\\_\\_\\_\\_\\_.\n\\newline\n\n[\\textit{N\\textsubscript{o}} = 2.5 W/Hz] (Ronded off to two decimal places)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}",
+      "options": [],
+      "answer": "1.04",
+      "solution_text": "1.04 (0.96 - 1.12)",
+      "solution_latex": "1.04 (0.96 - 1.12)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The differential entropy of a Gaussian random variable with mean of 2 and variance of 4 will be",
+      "question_latex": "The differential entropy of a Gaussian random variable with mean of 2 and variance of 4 will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0057.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The channel transition matrix of a binary channel is given byIfthen thep(y1) –p(y0) will be _____.(Rounded off to two decimal places)",
+      "question_latex": "The channel transition matrix of a binary channel is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}\n\n\n\n\nIf \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}\n then the \\textit{p}(\\textit{y}\\textsubscript{1}) -- \\textit{p}(\\textit{y}\\textsubscript{0}) will be \\_\\_\\_\\_\\_.\n\\newline\n\n(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "0.19",
+      "solution_text": "0.19 (0.17 - 0.22)",
+      "solution_latex": "0.19 (0.17 - 0.22)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "X and Y are two independent continuous random variables with variances 13 and 8 respectively. Another random variable W is defined asW= (X+ Y – 7). If the mean values ofXandYare 3 and 5 respectively, then the variance of W and covariance of X and Y will be respectively",
+      "question_latex": "X and Y are two independent continuous random variables with variances 13 and 8 respectively. Another random variable W is defined as \\textit{W} = (\\textit{X} + Y -- 7). If the mean values of \\textit{X} and \\textit{Y} are 3 and 5 respectively, then the variance of W and covariance of X and Y will be respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.12 and 3",
+          "latex": "12 and 3"
+        },
+        {
+          "option": "B",
+          "text": "B.15 and 1",
+          "latex": "15 and 1"
+        },
+        {
+          "option": "C",
+          "text": "C.0 and 21",
+          "latex": "0 and 21"
+        },
+        {
+          "option": "D",
+          "text": "D.21 and 0",
+          "latex": "21 and 0"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+    }
+  ]
+}

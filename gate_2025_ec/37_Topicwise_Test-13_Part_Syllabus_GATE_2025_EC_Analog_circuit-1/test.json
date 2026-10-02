@@ -1,0 +1,461 @@
+{
+  "num": 37,
+  "title": "Topicwise Test-13 Part Syllabus GATE 2025 EC Analog circuit-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/059_Topicwise Test-13 Part Syllabus GATE 2025 EC Analog circuit-1.html",
+  "question_count": 17,
+  "image_count": 58,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The figure below shows a circuit for charging a 12 V battery. IfVsis a cosine function with 24 V peak amplitude, then the fraction of each cycle during which diode conducts is",
+      "question_latex": "The figure below shows a circuit for charging a 12 V battery. If \\textit{V\\textsubscript{s}} is a cosine function with 24 V peak amplitude, then the fraction of each cycle during which diode conducts is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.for complete cycle",
+          "latex": "for complete cycle"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown below with a non-linear device,Characteristics of non-linear device:The operating pointVDandfor (VA = 12 V) is",
+      "question_latex": "Consider the circuit shown below with a non-linear device,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\nCharacteristics of non-linear device:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n\n\n\n\nThe operating point \\textit{V\\textsubscript{D}} and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}} for (VA = 12 V) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 V, 3 A",
+          "latex": "2 V, 3 A"
+        },
+        {
+          "option": "B",
+          "text": "B.3 V, 2 A",
+          "latex": "3 V, 2 A"
+        },
+        {
+          "option": "C",
+          "text": "C.2 V, 2 A",
+          "latex": "2 V, 2 A"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A NPN silicon transistor circuit uses a voltage divider bias as shown in figure withVCC= 16 V andRC= 1.5 kΩ. The quiescent point is chosen to beVCE= 8 V andmA. The desired value of the stability factor, S is 12. If β is 50, then the value ofREforVBE= 0.7 V is",
+      "question_latex": "A NPN silicon transistor circuit uses a voltage divider bias as shown in figure with \\textit{V\\textsubscript{CC}} = 16 V and \\textit{R\\textsubscript{C}} = 1.5 k$\\Omega$. The quiescent point is chosen to be \\textit{V\\textsubscript{CE}} = 8 V and\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}}mA. The desired value of the stability factor, S is 12. If $\\beta$ is 50, then the value of \\textit{R\\textsubscript{E}} for \\textit{V\\textsubscript{BE}} = 0.7 V is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.34.56 kΩ",
+          "latex": "34.56 k$\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.8.86 kΩ",
+          "latex": "8.86 k$\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.1 kΩ",
+          "latex": "1 k$\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.0.49 kΩ",
+          "latex": "0.49 k$\\Omega$"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the series diode configuration shown in the figure, the value ofis(Given:R= 2.2 kΩ)",
+      "question_latex": "For the series diode configuration shown in the figure, the value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}} is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\n(Given: \\textit{R} = 2.2 k$\\Omega$)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.2 mA",
+          "latex": "1.2 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.9 mA",
+          "latex": "9 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.3.32 mA",
+          "latex": "3.32 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.5 mA",
+          "latex": "5 mA"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The silicon transistor shown in figure below has= 0.5 μA,VBE= 0.7 V and β = 75 at room temperature and VBE has a temperature coefficient of –2 mV/°C. Then what is the value ofif the temperature rises by 20°C? Assume β to be constant.",
+      "question_latex": "The silicon transistor shown in figure below has \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}} = 0.5 $\\mu$A, \\textit{V\\textsubscript{BE}} = 0.7 V and $\\beta$ = 75 at room temperature and VBE has a temperature coefficient of --2 mV/$^\\circ$C. Then what is the value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}} if the temperature rises by 20$^\\circ$C? Assume $\\beta$ to be constant.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 mA",
+          "latex": "2 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.1.5 mA",
+          "latex": "1.5 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.3.24 mA",
+          "latex": "3.24 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.5 mA",
+          "latex": "5 mA"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The circuit in the figure utilizes three identical diodes having η = 1 and= 10–14 A. Then the value of the currentrequired to obtain voltageVo= 2 V is ________ mA. (Take,VT= 25 mV) (Rounded off to one decimal place)",
+      "question_latex": "The circuit in the figure utilizes three identical diodes having $\\eta$ = 1 and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}} = 10--14 A. Then the value of the current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}} required to obtain voltage \\textit{V}\\textsubscript{o} = 2 V is \\_\\_\\_\\_\\_\\_\\_\\_ mA. (Take, \\textit{V\\textsubscript{T}} = 25 mV) (Rounded off to one decimal place)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}",
+      "options": [],
+      "answer": "3.8",
+      "solution_text": "3.8 (3.7 - 3.9)",
+      "solution_latex": "3.8 (3.7 - 3.9)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The circuit shown in figure is a model for a battery charger. Here,is a 10 V peak sine wave,D1andD2are ideal diodes,is 100 mA current source andBis a 4.5 V battery. If the peak value ofis reduced by 10%, then average value ofbecomes _____ mA.(Rounded off to two decimal places)",
+      "question_latex": "The circuit shown in figure is a model for a battery charger. Here, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}} is a 10 V peak sine wave, \\textit{D}\\textsubscript{1 }and \\textit{D\\textsubscript{2}} are ideal diodes, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}} is 100 mA current source and \\textit{B} is a 4.5 V battery. If the peak value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}} is reduced by 10\\%, then average value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} becomes \\_\\_\\_\\_\\_ mA.\n\\newline\n\n(Rounded off to two decimal places)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}",
+      "options": [],
+      "answer": "33.33",
+      "solution_text": "33.33 (32.50 - 34.50)",
+      "solution_latex": "33.33 (32.50 - 34.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the network given below total output swing voltage is ____V. (Assume RC to be very large)",
+      "question_latex": "For the network given below total output swing voltage is \\_\\_\\_\\_V. (Assume RC to be very large)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}",
+      "options": [],
+      "answer": "40",
+      "solution_text": "40 (40 - 40)",
+      "solution_latex": "40 (40 - 40)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the network shown below,VLis to be maintained at 12 V for a load variationfrom 0 to 200 mA. Then the value ofRSand VZ is given by(Assume the Zener diode to be ideal)",
+      "question_latex": "For the network shown below, \\textit{V\\textsubscript{L}} is to be maintained at 12 V for a load variation \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}} from 0 to 200 mA. Then the value of \\textit{R\\textsubscript{S}} and VZ is given by\n\n\n\n\n(Assume the Zener diode to be ideal)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.VZ= 12 V,RS= 20 Ω",
+          "latex": "\\textit{V\\textsubscript{Z}} = 12 V, \\textit{R\\textsubscript{S}} = 20 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.VZ= 12 V,RS= 10 Ω",
+          "latex": "\\textit{V\\textsubscript{Z}} = 12 V, \\textit{R\\textsubscript{S}} = 10 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.VZ= 20 V,RS= 12 Ω",
+          "latex": "\\textit{V\\textsubscript{Z}} = 20 V, \\textit{R\\textsubscript{S}} = 12 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.VZ= 10 V,RS= 12 Ω",
+          "latex": "\\textit{V\\textsubscript{Z}} = 10 V, \\textit{R\\textsubscript{S}} = 12 $\\Omega$"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the network shown below, the range ofthat maintainVLat 8 V and not exceed the maximum power rating of the Zener diode is",
+      "question_latex": "For the network shown below, the range of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}} that maintain \\textit{V\\textsubscript{L}} at 8 V and not exceed the maximum power rating of the Zener diode is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10.50 V to 12.20 V",
+          "latex": "10.50 V to 12.20 V"
+        },
+        {
+          "option": "B",
+          "text": "B.8 V to 19 V",
+          "latex": "8 V to 19 V"
+        },
+        {
+          "option": "C",
+          "text": "C.11.30 V to 15.85 V",
+          "latex": "11.30 V to 15.85 V"
+        },
+        {
+          "option": "D",
+          "text": "D.10 V to 40 V",
+          "latex": "10 V to 40 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the figure shown below, the value ofVois",
+      "question_latex": "For the figure shown below, the value of \\textit{V\\textsubscript{o}} is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.1 V",
+          "latex": "3.1 V"
+        },
+        {
+          "option": "B",
+          "text": "B.18 V",
+          "latex": "18 V"
+        },
+        {
+          "option": "C",
+          "text": "C.19.3 V",
+          "latex": "19.3 V"
+        },
+        {
+          "option": "D",
+          "text": "D.6.2 V",
+          "latex": "6.2 V"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The voltage gainfor the network shown below, ifmV and R = 1 kΩ is Assume αDC= 1.",
+      "question_latex": "The voltage gain \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n for the network shown below, if \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0043.png}} mV and R = 1 k$\\Omega$ is Assume $\\alpha$\\textsubscript{DC} = 1.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.200",
+          "latex": "200"
+        },
+        {
+          "option": "B",
+          "text": "B.150",
+          "latex": "150"
+        },
+        {
+          "option": "C",
+          "text": "C.50",
+          "latex": "50"
+        },
+        {
+          "option": "D",
+          "text": "D.100",
+          "latex": "100"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the circuit given below, the value of β andRBis",
+      "question_latex": "For the circuit given below, the value of $\\beta$ and \\textit{R\\textsubscript{B}} is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.β = 50,RB= 100 kΩ",
+          "latex": "$\\beta$ = 50, \\textit{R\\textsubscript{B}} = 100 k$\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.β = 100,RB= 76 kΩ",
+          "latex": "$\\beta$ = 100, \\textit{R\\textsubscript{B}} = 76 k$\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.β = 199,RB= 762.8 kΩ",
+          "latex": "$\\beta$ = 199, \\textit{R\\textsubscript{B}} = 762.8 k$\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.β = 99,RB= 726.8 kΩ",
+          "latex": "$\\beta$ = 99, \\textit{R\\textsubscript{B}} = 726.8 k$\\Omega$"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A full wave rectifier produces rms voltage of 10 V from a 50 Hz line source and feeds a resistive load of 1100 Ω. If the filter uses a capacitanceC= 50 μF, the resulting output ripple factor is _____. (Rounded of to two decimal places)",
+      "question_latex": "A full wave rectifier produces rms voltage of 10 V from a 50 Hz line source and feeds a resistive load of 1100 $\\Omega$. If the filter uses a capacitance \\textit{C} = 50 $\\mu$F, the resulting output ripple factor is \\_\\_\\_\\_\\_. (Rounded of to two decimal places)",
+      "options": [],
+      "answer": "0.052",
+      "solution_text": "0.052 (0.049 - 0.055)",
+      "solution_latex": "0.052 (0.049 - 0.055)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "At what temperature (in degrees) will 10 V Zener diode have a nominal voltage of 10.75 V? Given that the temperature coefficientsTC= 0.072%/°C,T0= 25°C.(Rounded of to two decimal places)",
+      "question_latex": "At what temperature (in degrees) will 10 V Zener diode have a nominal voltage of 10.75 V? Given that the temperature coefficients \\textit{T\\textsubscript{C}} = 0.072\\%/$^\\circ$C, \\textit{T}\\textsubscript{0} = 25$^\\circ$C.\n\\newline\n\n(Rounded of to two decimal places)",
+      "options": [],
+      "answer": "129.16",
+      "solution_text": "129.16 (129.10 - 129.30)",
+      "solution_latex": "129.16 (129.10 - 129.30)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Given the measurementVS= 1.7 V for the network shown in figure below, the value ofis _______ mA. (Rounded of to two decimal places)",
+      "question_latex": "Given the measurement \\textit{V\\textsubscript{S}} = 1.7 V for the network shown in figure below, the value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0050.png}} is \\_\\_\\_\\_\\_\\_\\_ mA. (Rounded of to two decimal places)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}",
+      "options": [],
+      "answer": "10.07",
+      "solution_text": "10.07 (9.50 - 10.50)",
+      "solution_latex": "10.07 (9.50 - 10.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The value ofVEandfor the network shown below is given by",
+      "question_latex": "The value of \\textit{V\\textsubscript{E}} and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0054.png}} for the network shown below is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0056.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.VE= 2.544 V",
+          "latex": "\\textit{V\\textsubscript{E}} = 2.544 V"
+        },
+        {
+          "option": "C",
+          "text": "C.VE= –2.544 V",
+          "latex": "\\textit{V\\textsubscript{E}} = --2.544 V"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    }
+  ]
+}

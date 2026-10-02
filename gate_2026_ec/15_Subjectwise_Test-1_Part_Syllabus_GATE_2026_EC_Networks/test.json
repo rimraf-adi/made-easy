@@ -1,0 +1,858 @@
+{
+  "num": 15,
+  "title": "Subjectwise Test-1 Part Syllabus GATE 2026 EC Networks",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/028_Subjectwise Test-1 Part Syllabus GATE 2026 EC Networks.html",
+  "question_count": 33,
+  "image_count": 95,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit shown below,The currentiis",
+      "question_latex": "For the circuit shown below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nThe current \\textit{i} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.8 A",
+          "latex": "3.8 A"
+        },
+        {
+          "option": "B",
+          "text": "B.7.8 A",
+          "latex": "7.8 A"
+        },
+        {
+          "option": "C",
+          "text": "C.2.8 A",
+          "latex": "2.8 A"
+        },
+        {
+          "option": "D",
+          "text": "D.4.8 A",
+          "latex": "4.8 A"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the circuit shown below, which of the following statements is/are correct?",
+      "question_latex": "For the circuit shown below, which of the following statements is/are correct?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The Thevenin voltage across the load, Vth= 7.45Volt",
+          "latex": "The Thevenin voltage across the load, V\\textsubscript{th} = 7.45 \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}} Volt"
+        },
+        {
+          "option": "B",
+          "text": "B.For obtaining maximum power,ZL= (2.93 +j4.46) Ω",
+          "latex": "For obtaining maximum power, \\textit{Z\\textsubscript{L}} = (2.93 + \\textit{j}4.46) $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.The maximum power drawn from the circuit is 2.368 W",
+          "latex": "The maximum power drawn from the circuit is 2.368 W"
+        },
+        {
+          "option": "D",
+          "text": "D.For obtaining maximum power, the load must be capacitive in nature.",
+          "latex": "For obtaining maximum power, the load must be capacitive in nature."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the figure, the capacitor initially has a charge of 5 coulomb. The current in the circuit one milli second after the switch is closed will be _________ A. (upto two decimal places)",
+      "question_latex": "In the figure, the capacitor initially has a charge of 5 coulomb. The current in the circuit one milli second after the switch is closed will be \\_\\_\\_\\_\\_\\_\\_\\_\\_ A. (upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}",
+      "options": [],
+      "answer": "49.5",
+      "solution_text": "49.50 (49.00 - 50.00)",
+      "solution_latex": "49.50 (49.00 - 50.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown below:The voltage at the node,are",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\nThe voltage at the node, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 V, 2 V and 3 Volt respectively.",
+          "latex": "1 V, 2 V and 3 Volt respectively."
+        },
+        {
+          "option": "B",
+          "text": "B.2 V, 4 V and 3.5 Volt respectively.",
+          "latex": "2 V, 4 V and 3.5 Volt respectively."
+        },
+        {
+          "option": "C",
+          "text": "C.1.25 V, 2 V and 3.75 Volt respectively.",
+          "latex": "1.25 V, 2 V and 3.75 Volt respectively."
+        },
+        {
+          "option": "D",
+          "text": "D.2 V, 4.25 V and 3.75 Volt respectively.",
+          "latex": "2 V, 4.25 V and 3.75 Volt respectively."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The node voltagesV1,V2,V3andV4in the circuit given below are",
+      "question_latex": "The node voltages \\textit{V}\\textsubscript{1}, \\textit{V}\\textsubscript{2}, \\textit{V}\\textsubscript{3} and \\textit{V}\\textsubscript{4} in the circuit given below are\n\n\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.V1= 10 V,V2= 20 V,V3= 30 V andV4= 40 V",
+          "latex": "\\textit{V}\\textsubscript{1} = 10 V, \\textit{V}\\textsubscript{2} = 20 V, \\textit{V}\\textsubscript{3} = 30 V and \\textit{V}\\textsubscript{4} = 40 V"
+        },
+        {
+          "option": "B",
+          "text": "B.V1= 20 V,V2= 10 V,V3= 30 V andV4= 40 V",
+          "latex": "\\textit{V}\\textsubscript{1} = 20 V, \\textit{V}\\textsubscript{2} = 10 V, \\textit{V}\\textsubscript{3} = 30 V and \\textit{V}\\textsubscript{4} = 40 V"
+        },
+        {
+          "option": "C",
+          "text": "C.V1= 10 V,V2= 20 V,V3= 40 V andV4= 30 V",
+          "latex": "\\textit{V}\\textsubscript{1} = 10 V, \\textit{V}\\textsubscript{2} = 20 V, \\textit{V}\\textsubscript{3} = 40 V and \\textit{V}\\textsubscript{4} = 30 V"
+        },
+        {
+          "option": "D",
+          "text": "D.V1= 10 V,V2= 20 V,V3= 35 V andV4= 40 V",
+          "latex": "\\textit{V}\\textsubscript{1} = 10 V, \\textit{V}\\textsubscript{2} = 20 V, \\textit{V}\\textsubscript{3} = 35 V and \\textit{V}\\textsubscript{4} = 40 V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The value ofin the circuit shown below is ________ A. (upto two decimal places)",
+      "question_latex": "The value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}in the circuit shown below is \\_\\_\\_\\_\\_\\_\\_\\_ A. (upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}",
+      "options": [],
+      "answer": "2.19",
+      "solution_text": "2.19 (1.90 - 2.50)",
+      "solution_latex": "2.19 (1.90 - 2.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The currentfor the circuit given below are.(Assume that the voltage source is applied att= –∞.)",
+      "question_latex": "The current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}} for the circuit given below are.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\n(Assume that the voltage source is applied at \\textit{t} = --$\\infty$.)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For the circuit shown below, which of the following statements is/are correct?",
+      "question_latex": "For the circuit shown below, which of the following statements is/are correct?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The voltage across capacitor 2 mF is 8 V",
+          "latex": "The voltage across capacitor 2 mF is 8 V"
+        },
+        {
+          "option": "B",
+          "text": "B.The voltage across capacitor 4 mF is 4 V",
+          "latex": "The voltage across capacitor 4 mF is 4 V"
+        },
+        {
+          "option": "C",
+          "text": "C.Energy stored in capacitor 2 mF is 16 mJ",
+          "latex": "Energy stored in capacitor 2 mF is 16 mJ"
+        },
+        {
+          "option": "D",
+          "text": "D.Energy stored in capacitor 4 mF is 128 mJ",
+          "latex": "Energy stored in capacitor 4 mF is 128 mJ"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The y-parameters of circuit shown below in s-domain is",
+      "question_latex": "The y-parameters of circuit shown below in s-domain is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following two port network shown below:If the z-parameter |Z11| = |Z22|, then the value of the impedance Z1is equal to",
+      "question_latex": "Consider the following two port network shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\nIf the z-parameter |Z\\textsubscript{11}| = |Z\\textsubscript{22}|, then the value of the impedance Z\\textsubscript{1} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.j4 Ω",
+          "latex": "\\textit{j}4 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.–j4 Ω",
+          "latex": "--\\textit{j}4 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.4 Ω",
+          "latex": "4 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.5 Ω",
+          "latex": "5 $\\Omega$"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For the circuit shown in figure below, if the currentis 4 A when 20 volt power supply is provided to circuit then,The value of resistance ‘R’ is _________ Ω. (Rounded upto two decimal places)",
+      "question_latex": "For the circuit shown in figure below, if the current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}} is 4 A when 20 volt power supply is provided to circuit then,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n\n\n\n\n\n\nThe value of resistance `\\textit{R}' is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$. (Rounded upto two decimal places)",
+      "options": [],
+      "answer": "2.67",
+      "solution_text": "2.67 (2.50 - 2.80)",
+      "solution_latex": "2.67 (2.50 - 2.80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the network shown below:The short circuit current betweenAandBterminals is ________ × 10–3A (upto two decimal places)",
+      "question_latex": "Consider the network shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\nThe short circuit current between \\textit{A} and \\textit{B} terminals is \\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{--3} A (upto two decimal places)",
+      "options": [],
+      "answer": "2.5",
+      "solution_text": "2.50 (2.00 - 3.00)",
+      "solution_latex": "2.50 (2.00 - 3.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The initial current through a 1H inductor is 1 A. A voltage waveformis applied to the inductor, the electric current through inductor att= 2 is",
+      "question_latex": "The initial current through a 1H inductor is 1 A. A voltage waveform \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0044.png}} is applied to the inductor, the electric current through inductor at \\textit{t} = 2 is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.32 A",
+          "latex": "32 A"
+        },
+        {
+          "option": "B",
+          "text": "B.33 A",
+          "latex": "33 A"
+        },
+        {
+          "option": "C",
+          "text": "C.34 A",
+          "latex": "34 A"
+        },
+        {
+          "option": "D",
+          "text": "D.38 A",
+          "latex": "38 A"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit shown below:V0(t) fort> 0 is equal to",
+      "question_latex": "For the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n\n\n\n\n\n\n\\textit{V}\\textsubscript{0}(\\textit{t}) for \\textit{t} > 0 is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0 V",
+          "latex": "0 V"
+        },
+        {
+          "option": "B",
+          "text": "B.2e–tV",
+          "latex": "2\\textit{e}\\textsuperscript{--\\textit{t}} V"
+        },
+        {
+          "option": "C",
+          "text": "C.e–tV",
+          "latex": "\\textit{e}\\textsuperscript{--\\textit{t}} V"
+        },
+        {
+          "option": "D",
+          "text": "D.2e–t/2V",
+          "latex": "2\\textit{e}\\textsuperscript{--\\textit{t}/2} V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a series RC circuit withR= 10 Ω andC= 25 μF. At what frequency, will the current lead the voltage by 30°?",
+      "question_latex": "Consider a series RC circuit with \\textit{R} = 10 $\\Omega$ and \\textit{C} = 25 $\\mu$F. At what frequency, will the current lead the voltage by 30$^\\circ$?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.86 kHz",
+          "latex": "0.86 kHz"
+        },
+        {
+          "option": "B",
+          "text": "B.0.94 kHz",
+          "latex": "0.94 kHz"
+        },
+        {
+          "option": "C",
+          "text": "C.1.1 kHz",
+          "latex": "1.1 kHz"
+        },
+        {
+          "option": "D",
+          "text": "D.1.43 kHz",
+          "latex": "1.43 kHz"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider a parallel RLC circuit having inductance of 10 mH and a capacitance of 100 μF. For an underdamped response, the value of resistor must be greater than ________ Ω.",
+      "question_latex": "Consider a parallel RLC circuit having inductance of 10 mH and a capacitance of 100 $\\mu$F. For an underdamped response, the value of resistor must be greater than \\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5 (4.8 - 5.2)",
+      "solution_latex": "5 (4.8 - 5.2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A 50 μF capacitor, when connected in series with a coil having a resistance of 40 Ω across 100 V source resonates at 1 kHz. Assume the circuit is in resonating condition. Then the voltage across capacitor and power loss in the coil are respectively",
+      "question_latex": "A 50 $\\mu$F capacitor, when connected in series with a coil having a resistance of 40 $\\Omega$ across 100 V source resonates at 1 kHz. Assume the circuit is in resonating condition. Then the voltage across capacitor and power loss in the coil are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.7.96 V, 25 W",
+          "latex": "7.96 V, 25 W"
+        },
+        {
+          "option": "B",
+          "text": "B.79.6 V, 250 W",
+          "latex": "79.6 V, 250 W"
+        },
+        {
+          "option": "C",
+          "text": "C.79.6 V, 25 W",
+          "latex": "79.6 V, 25 W"
+        },
+        {
+          "option": "D",
+          "text": "D.7.96 V, 250 W",
+          "latex": "7.96 V, 250 W"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The average power delivered to the 6 Ω load in the circuit shown below is _________ W. (upto two decimal places)",
+      "question_latex": "The average power delivered to the 6 $\\Omega$ load in the circuit shown below is \\_\\_\\_\\_\\_\\_\\_\\_\\_ W. (upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}",
+      "options": [],
+      "answer": "76.54",
+      "solution_text": "76.54 (74.00 - 78.00)",
+      "solution_latex": "76.54 (74.00 - 78.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A series RLC circuit hasR= 50 Ω,L= 100 μH andC= 1 μF. The upper half power frequency of the circuit is",
+      "question_latex": "A series RLC circuit has \\textit{R} = 50 $\\Omega$, \\textit{L} = 100 $\\mu$H and \\textit{C} = 1 $\\mu$F. The upper half power frequency of the circuit is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.56.56 kHz",
+          "latex": "56.56 kHz"
+        },
+        {
+          "option": "B",
+          "text": "B.74.38 kHz",
+          "latex": "74.38 kHz"
+        },
+        {
+          "option": "C",
+          "text": "C.62.92 kHz",
+          "latex": "62.92 kHz"
+        },
+        {
+          "option": "D",
+          "text": "D.82.64 kHz",
+          "latex": "82.64 kHz"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit shown, currentThe instantaneous currentat 60 Hz frequency is",
+      "question_latex": "For the circuit shown, current \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}\n\n\n\n\n\n\nThe instantaneous current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0057.png}} at 60 Hz frequency is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5.72 sin (377t+ 34.92°) A",
+          "latex": "5.72 sin (377\\textit{t} + 34.92$^\\circ$) A"
+        },
+        {
+          "option": "B",
+          "text": "B.5.72 cos (377t– 34.92°)A",
+          "latex": "5.72 cos (377\\textit{t} -- 34.92$^\\circ$) \\textit{A}"
+        },
+        {
+          "option": "C",
+          "text": "C.4.27 sin (314t+ 26.91°)A",
+          "latex": "4.27 sin (314\\textit{t} + 26.91$^\\circ$) \\textit{A}"
+        },
+        {
+          "option": "D",
+          "text": "D.4.27 cos (314t– 26.91°)A",
+          "latex": "4.27 cos (314\\textit{t} -- 26.91$^\\circ$) \\textit{A}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "TheRCcircuit shown in the figure is",
+      "question_latex": "The \\textit{RC} circuit shown in the figure is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a low-pass filter",
+          "latex": "a low-pass filter"
+        },
+        {
+          "option": "B",
+          "text": "B.a high-pass filter",
+          "latex": "a high-pass filter"
+        },
+        {
+          "option": "C",
+          "text": "C.a band-pass filter",
+          "latex": "a band-pass filter"
+        },
+        {
+          "option": "D",
+          "text": "D.a band-reject filter",
+          "latex": "a band-reject filter"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the circuit shown, the ideal switch has been open for a long time. If it is closed att= 0, then the magnitude of the current (in mA) through the 4 kΩ resistor att= 0+is _______ A.",
+      "question_latex": "In the circuit shown, the ideal switch has been open for a long time. If it is closed at \\textit{t} = 0, then the magnitude of the current (in mA) through the 4 k$\\Omega$ resistor at \\textit{t} = 0\\textsuperscript{+} is \\_\\_\\_\\_\\_\\_\\_ A.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}",
+      "options": [],
+      "answer": "1.25",
+      "solution_text": "1.25 (1.00 - 1.50)",
+      "solution_latex": "1.25 (1.00 - 1.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The two elements in the circuit given below are,",
+      "question_latex": "The two elements in the circuit given below are,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.R= 4 Ω andC= 0.4 mF",
+          "latex": "\\textit{R} = 4 $\\Omega$ and \\textit{C} = 0.4 mF"
+        },
+        {
+          "option": "B",
+          "text": "B.R= 4.5 Ω andL= 0.6 mH",
+          "latex": "\\textit{R} = 4.5 $\\Omega$ and \\textit{L} = 0.6 mH"
+        },
+        {
+          "option": "C",
+          "text": "C.R= 3 Ω andL= 0.8 mH",
+          "latex": "\\textit{R} = 3 $\\Omega$ and \\textit{L} = 0.8 mH"
+        },
+        {
+          "option": "D",
+          "text": "D.R= 3 Ω andC= 0.8 mF",
+          "latex": "\\textit{R} = 3 $\\Omega$ and \\textit{C} = 0.8 mF"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In the circuit shown below,Power delivered by 60 V source is ________ W.",
+      "question_latex": "In the circuit shown below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}\n\n\n\n\nPower delivered by 60 V source is \\_\\_\\_\\_\\_\\_\\_\\_ W.",
+      "options": [],
+      "answer": "1620",
+      "solution_text": "1620 (1615 - 1625)",
+      "solution_latex": "1620 (1615 - 1625)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In the circuit shown below,The maximum power that can be delivered to load is _________ W. (correct to two decimal places)",
+      "question_latex": "In the circuit shown below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}\n\n\n\n\n\n\nThe maximum power that can be delivered to load is \\_\\_\\_\\_\\_\\_\\_\\_\\_ W. (correct to two decimal places)",
+      "options": [],
+      "answer": "179.97",
+      "solution_text": "179.97 (179.00 - 181.50)",
+      "solution_latex": "179.97 (179.00 - 181.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A series connected load draws a currentA when the applied voltage isWhich of the following elements comprises the load?",
+      "question_latex": "A series connected load draws a current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0071.png}} A when the applied voltage is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0072.png}} Which of the following elements comprises the load?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Resistance,R= 25.98 Ω",
+          "latex": "Resistance, \\textit{R} = 25.98 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.Resistance,R= 05.98 Ω",
+          "latex": "Resistance, \\textit{R} = 05.98 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.Inductance,L= 4.77 mH",
+          "latex": "Inductance, \\textit{L} = 4.77 mH"
+        },
+        {
+          "option": "D",
+          "text": "D.Capacitance,C= 212.2 μF",
+          "latex": "Capacitance, \\textit{C} = 212.2 $\\mu$F"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit given below,The switchk1is kept at positionAand switchk2was closed for a long time. Att= 0, switchk1is moved to positionBandk2is opened. The voltageVLacross 6Hinductor att= 0+is _______ V.",
+      "question_latex": "Consider the circuit given below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}\n\n\n\n\n\n\nThe switch \\textit{k}\\textsubscript{1} is kept at position \\textit{A} and switch \\textit{k}\\textsubscript{2} was closed for a long time. At \\textit{t} = 0, switch \\textit{k}\\textsubscript{1} is moved to position \\textit{B} and \\textit{k}\\textsubscript{2} is opened. The voltage \\textit{V\\textsubscript{L}} across 6 \\textit{H} inductor at \\textit{t} = 0\\textsuperscript{+} is \\_\\_\\_\\_\\_\\_\\_ V.",
+      "options": [],
+      "answer": "-3.75",
+      "solution_text": "-3.75 (-3.99 - -3.50)",
+      "solution_latex": "-3.75 (-3.99 - -3.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The circuit shown below is in steady state with the switch s-closed.The currentafter switch is opened,",
+      "question_latex": "The circuit shown below is in steady state with the switch s-closed.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}\n\n\n\n\n\n\nThe current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0077.png}} after switch is opened,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2e–2t",
+          "latex": "2\\textit{e}\\textsuperscript{--2\\textit{t}}"
+        },
+        {
+          "option": "B",
+          "text": "B.e–4t",
+          "latex": "\\textit{e}\\textsuperscript{--4t}"
+        },
+        {
+          "option": "C",
+          "text": "C.e4t",
+          "latex": "\\textit{e}\\textsuperscript{4\\textit{t}}"
+        },
+        {
+          "option": "D",
+          "text": "D.e–2t",
+          "latex": "\\textit{e}\\textsuperscript{--2\\textit{t}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the circuit shown below, the average power supplied by the dependent source is ________ W.",
+      "question_latex": "In the circuit shown below, the average power supplied by the dependent source is \\_\\_\\_\\_\\_\\_\\_\\_ W.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}",
+      "options": [],
+      "answer": "96",
+      "solution_text": "96",
+      "solution_latex": "96\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the h-parameter model of the 2 port network given in the figure shown, the value ofh22(in s) is _________ . (Answer upto three decimal)",
+      "question_latex": "In the h-parameter model of the 2 port network given in the figure shown, the value of \\textit{h}\\textsubscript{22} (in s) is \\_\\_\\_\\_\\_\\_\\_\\_\\_ . (Answer upto three decimal)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}",
+      "options": [],
+      "answer": "1.125",
+      "solution_text": "1.125 (1.000 - 1.500)",
+      "solution_latex": "1.125 (1.000 - 1.500)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In the network shown below, the measurements obtained are given in the table. IfV1= 10 V andV2= 5 V then the currentis",
+      "question_latex": "In the network shown below, the measurements obtained are given in the table. If \\textit{V}\\textsubscript{1} = 10 V and \\textit{V}\\textsubscript{2} = 5 V then the current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0083.png}} is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.5 A",
+          "latex": "2.5 A"
+        },
+        {
+          "option": "B",
+          "text": "B.1.5 A",
+          "latex": "1.5 A"
+        },
+        {
+          "option": "C",
+          "text": "C.1 A",
+          "latex": "1 A"
+        },
+        {
+          "option": "D",
+          "text": "D.0.5 A",
+          "latex": "0.5 A"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The power dissipated by the 10 Ω resistor in the circuit shown below is ________ W.",
+      "question_latex": "The power dissipated by the 10 $\\Omega$ resistor in the circuit shown below is \\_\\_\\_\\_\\_\\_\\_\\_ W.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}",
+      "options": [],
+      "answer": "3.32",
+      "solution_text": "3.32 (3.00 - 4.00)",
+      "solution_latex": "3.32 (3.00 - 4.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the circuit shown below, which of the following is correct?",
+      "question_latex": "For the circuit shown below, which of the following is correct?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0094.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}"
+    }
+  ]
+}

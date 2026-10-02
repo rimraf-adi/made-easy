@@ -1,0 +1,19 @@
+# Ignore large zip archives (exceeds GitHub 100MB limit)
+Archive.zip
+*.zip
+
+# macOS
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Python
+__pycache__/
+*.pyc

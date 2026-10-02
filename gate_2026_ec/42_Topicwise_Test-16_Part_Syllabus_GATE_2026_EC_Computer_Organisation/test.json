@@ -1,0 +1,440 @@
+{
+  "num": 42,
+  "title": "Topicwise Test-16 Part Syllabus GATE 2026 EC Computer Organisation",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/066_Topicwise Test-16 Part Syllabus GATE 2026 EC Computer Organisation.html",
+  "question_count": 17,
+  "image_count": 19,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "‘Mantissa alignment process is used to adjust the decimal point.’ In this process right alignment _________ the exponent and left alignment _________ the exponent.",
+      "question_latex": "`Mantissa alignment process is used to adjust the decimal point.' In this process right alignment \\_\\_\\_\\_\\_\\_\\_\\_\\_ the exponent and left alignment \\_\\_\\_\\_\\_\\_\\_\\_\\_ the exponent.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.increase, increase",
+          "latex": "increase, increase"
+        },
+        {
+          "option": "B",
+          "text": "B.decrease, decrease",
+          "latex": "decrease, decrease"
+        },
+        {
+          "option": "C",
+          "text": "C.increase, decrease",
+          "latex": "increase, decrease"
+        },
+        {
+          "option": "D",
+          "text": "D.decrease, increase",
+          "latex": "decrease, increase"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Match Column (I) (Bias Exponent and Mantissa) with Column (II) (Special values) corresponding to the IEEE 754 floating point representation.",
+      "question_latex": "Match Column (I) (Bias Exponent and Mantissa) with Column (II) (Special values) corresponding to the IEEE 754 floating point representation.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "How many 128 × 4 RAM chips are needed to provide a memory capacity of 1 k Bytes?",
+      "question_latex": "How many 128 $\\times$ 4 RAM chips are needed to provide a memory capacity of 1 k Bytes?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.32",
+          "latex": "32"
+        },
+        {
+          "option": "B",
+          "text": "B.23",
+          "latex": "2\\textsuperscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.26",
+          "latex": "2\\textsuperscript{6}"
+        },
+        {
+          "option": "D",
+          "text": "D.24",
+          "latex": "2\\textsuperscript{4}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Microprogram is",
+      "question_latex": "Microprogram is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.the name of a source program in microcomputers.",
+          "latex": "the name of a source program in microcomputers."
+        },
+        {
+          "option": "B",
+          "text": "B.set of micro instructions that defines the individual operations in response to a machine language instruction.",
+          "latex": "set of micro instructions that defines the individual operations in response to a machine language instruction."
+        },
+        {
+          "option": "C",
+          "text": "C.a very small segment of machine code.",
+          "latex": "a very small segment of machine code."
+        },
+        {
+          "option": "D",
+          "text": "D.none of these",
+          "latex": "none of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)A sequence of microinstructions is called a microprogram, which is stored in a ROM or RAMcalled a control memory. Each step in a sequence of steps in the execution of a certain machineinstruction is considered as a microinstruction.",
+      "solution_latex": "(b)\n\\newline\n\nA sequence of microinstructions is called a microprogram, which is stored in a ROM or RAM\n\\newline\n\ncalled a control memory. Each step in a sequence of steps in the execution of a certain machine\n\\newline\n\ninstruction is considered as a microinstruction."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following component plays major role in routing data in CPU?",
+      "question_latex": "Which of the following component plays major role in routing data in CPU?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Decoder",
+          "latex": "Decoder"
+        },
+        {
+          "option": "B",
+          "text": "B.Encoder",
+          "latex": "Encoder"
+        },
+        {
+          "option": "C",
+          "text": "C.Multiplexer",
+          "latex": "Multiplexer"
+        },
+        {
+          "option": "D",
+          "text": "D.Latch",
+          "latex": "Latch"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)A Multiplexer (MUX) is a key component in routing data within the CPU. It selects one of manyinput signals and forwards the selected input into a single line, based on control signals.",
+      "solution_latex": "(c)\n\\newline\n\nA Multiplexer (MUX) is a key component in routing data within the CPU. It selects one of many\n\\newline\n\ninput signals and forwards the selected input into a single line, based on control signals."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Assume that a processor uses a four-stage instruction pipeline. It executes a program with 50 instructions. Assuming an ideal pipeline and complete absence of any hazards, speedup achieved over an equivalent non-pipelined processor would be _________. (correct to two decimal places)",
+      "question_latex": "Assume that a processor uses a four-stage instruction pipeline. It executes a program with 50 instructions. Assuming an ideal pipeline and complete absence of any hazards, speedup achieved over an equivalent non-pipelined processor would be \\_\\_\\_\\_\\_\\_\\_\\_\\_. (correct to two decimal places)",
+      "options": [],
+      "answer": "3.77",
+      "solution_text": "3.77 (3.00 - 4.00)",
+      "solution_latex": "3.77 (3.00 - 4.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Select the correct options regarding different semiconductor memories:",
+      "question_latex": "Select the correct options regarding different semiconductor memories:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.SRAM uses 6 transistors for storage of one bit.",
+          "latex": "SRAM uses 6 transistors for storage of one bit."
+        },
+        {
+          "option": "B",
+          "text": "B.DRAM uses 2 MOSFETs for storage of one bit.",
+          "latex": "DRAM uses 2 MOSFETs for storage of one bit."
+        },
+        {
+          "option": "C",
+          "text": "C.DRAMs are faster than SRAMs.",
+          "latex": "DRAMs are faster than SRAMs."
+        },
+        {
+          "option": "D",
+          "text": "D.SRAMs are the main memory of computer systems.",
+          "latex": "SRAMs are the main memory of computer systems."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)• DRAMs are slower than SRAMs as it requires periodic refreshing.• SRAMs are faster and expensive and typically used as the cache memory of computer systems.• DRAMs are slower but more affordable and typically used as the main memory of computersystems.• SRAMs are fabricated using BJT and MOSFET. For storage of 1-bit, 6 transistors are required.• DRAMs are fabricated using only MOSFET. For storage of 1-bit, 2 MOSFETs are required.",
+      "solution_latex": "(a, b)\n\\newline\n\n$\\bullet$ DRAMs are slower than SRAMs as it requires periodic refreshing.\n\\newline\n\n$\\bullet$ SRAMs are faster and expensive and typically used as the cache memory of computer systems.\n\\newline\n\n$\\bullet$ DRAMs are slower but more affordable and typically used as the main memory of computer\n\\newline\n\nsystems.\n\\newline\n\n$\\bullet$ SRAMs are fabricated using BJT and MOSFET. For storage of 1-bit, 6 transistors are required.\n\\newline\n\n$\\bullet$ DRAMs are fabricated using only MOSFET. For storage of 1-bit, 2 MOSFETs are required."
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "When executing a set of benchmark program for a machine ‘A’, the following performance measures were recorded.The overall average number of clock cycles per instruction (CPI) for the machine ‘A’ is ________(Rounded off to two decimal places)",
+      "question_latex": "When executing a set of benchmark program for a machine `A', the following performance measures were recorded.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nThe overall average number of clock cycles per instruction (CPI) for the machine `A' is \\_\\_\\_\\_\\_\\_\\_\\_\n\\newline\n\n(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "4.58",
+      "solution_text": "4.58 (4.40 - 4.80)",
+      "solution_latex": "4.58 (4.40 - 4.80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The semiconductor RAM of a digital computer has a word length of 32-bits and a capacity of 16,384 words. It has a cycle time of 50 ns. If the CPU is much faster than the memory, the time required to fill 1024 bytes of this memory with all 0’s will be __________ μs. (Rounded off to one decimal place)",
+      "question_latex": "The semiconductor RAM of a digital computer has a word length of 32-bits and a capacity of 16,384 words. It has a cycle time of 50 ns. If the CPU is much faster than the memory, the time required to fill 1024 bytes of this memory with all 0's will be \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$s. (Rounded off to one decimal place)",
+      "options": [],
+      "answer": "12.8",
+      "solution_text": "12.8 (12.5 - 13.0)",
+      "solution_latex": "12.8 (12.5 - 13.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "IEEE standard 754 defined single floating point precision formate uses the excess-bias, then the bias is",
+      "question_latex": "IEEE standard 754 defined single floating point precision formate uses the excess-bias, then the bias is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.centre of a exponent range",
+          "latex": "centre of a exponent range"
+        },
+        {
+          "option": "B",
+          "text": "B.half of centre of exponent range",
+          "latex": "half of centre of exponent range"
+        },
+        {
+          "option": "C",
+          "text": "C.one less than the half of centre of exponent range",
+          "latex": "one less than the half of centre of exponent range"
+        },
+        {
+          "option": "D",
+          "text": "D.one less than the centre of a exponent range",
+          "latex": "one less than the centre of a exponent range"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)In IEEE 754 single-precision floating-point format, the bias is calculated asBias = 2(k – 1)– 1where k is the number of bits in exponent. Thus, bias is one less than the center of the exponent range.",
+      "solution_latex": "(d)\n\\newline\n\nIn IEEE 754 single-precision floating-point format, the bias is calculated as\n\\newline\n\nBias = 2\\textsuperscript{(k -- 1)} -- 1\n\\newline\n\nwhere k is the number of bits in exponent. Thus, bias is one less than the center of the exponent range."
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A computer has 24-bit instructions and 8-bit addresses. If there are 250 two address instructions,then the one address instructions which can be formulated are _________.",
+      "question_latex": "A computer has 24-bit instructions and 8-bit addresses. If there are 250 two address instructions,then the one address instructions which can be formulated are \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1536",
+      "solution_text": "1536 (1536 - 1536)",
+      "solution_latex": "1536 (1536 - 1536)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A CPU supports x-bit instruction andbit address. If number of possible single address instructions are 4, then the number of bits assigned for address is ___________.",
+      "question_latex": "A CPU supports x-bit instruction and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n bit address. If number of possible single address instructions are 4, then the number of bits assigned for address is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A number is written in a specified format as shownThe equivalent number in decimal number system is _________.",
+      "question_latex": "A number is written in a specified format as shown \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\nThe equivalent number in decimal number system is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "-6.25",
+      "solution_text": "-6.25 (-6.25 - -6.25)",
+      "solution_latex": "-6.25 (-6.25 - -6.25)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the following hypothetical formate used to represent the data:Consider the data as (–14.75) ∗ 2+12. The hexadecimal equivalent when the data is stored in the memory is",
+      "question_latex": "Consider the following hypothetical formate used to represent the data:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n\n\n\n\nConsider the data as (--14.75) ∗ 2\\textsuperscript{+12}. The hexadecimal equivalent when the data is stored in the memory is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(CBD30)H",
+          "latex": "(CBD30)\\textsubscript{H}"
+        },
+        {
+          "option": "B",
+          "text": "B.(4CD40)H",
+          "latex": "(4CD40)\\textsubscript{H}"
+        },
+        {
+          "option": "C",
+          "text": "C.(4BD40)H",
+          "latex": "(4BD40)\\textsubscript{H}"
+        },
+        {
+          "option": "D",
+          "text": "D.(CED40)H",
+          "latex": "(CED40)\\textsubscript{H}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A pipelined processor has five pipeline stages. These stages along with their execution times are as follows: IF → 3.1 nsec, ID → 2.32 nsec, EXE → 5.5 nsec, MEM → 5 nsec, WB → 6 nsec. The pipeline latch delay is 0.25 nsec.Assuming complete absence of all types of hazards, the time taken to execute 96 instructions on this processor is ________ μsec. (correct to three decimal places)",
+      "question_latex": "A pipelined processor has five pipeline stages. These stages along with their execution times are as follows: IF $\\to$ 3.1 nsec, ID $\\to$ 2.32 nsec, EXE $\\to$ 5.5 nsec, MEM $\\to$ 5 nsec, WB $\\to$ 6 nsec. The pipeline latch delay is 0.25 nsec.\n\\newline\n\nAssuming complete absence of all types of hazards, the time taken to execute 96 instructions on this processor is \\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$sec. (correct to three decimal places)",
+      "options": [],
+      "answer": "0.625",
+      "solution_text": "0.625 (0.600 - 0.650)",
+      "solution_latex": "0.625 (0.600 - 0.650)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A six stage pipeline has stage delays of 152, 121, 111, 169, 147 and 132 nsec. Consider that the register that are used between the pipeline stages have negligible delays.The total time to execute 150 independent instructions on this pipeline, assuming there are no pipeline stalls is",
+      "question_latex": "A six stage pipeline has stage delays of 152, 121, 111, 169, 147 and 132 nsec. Consider that the register that are used between the pipeline stages have negligible delays.\n\\newline\n\nThe total time to execute 150 independent instructions on this pipeline, assuming there are no pipeline stalls is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.16.64 μsec",
+          "latex": "16.64 $\\mu$sec"
+        },
+        {
+          "option": "B",
+          "text": "B.23.56 μsec",
+          "latex": "23.56 $\\mu$sec"
+        },
+        {
+          "option": "C",
+          "text": "C.22.88 μsec",
+          "latex": "22.88 $\\mu$sec"
+        },
+        {
+          "option": "D",
+          "text": "D.26.195 μsec",
+          "latex": "26.195 $\\mu$sec"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The microinstructions stored in the control memory of a processor have a width of 28 bits. Each microinstruction is divided into 4 fields, a micro-operation field of 12 bits, an address field (X) and two fields for register operand (Y1) and (Y2). If there are 64 registers present then, choose the correct statements:",
+      "question_latex": "The microinstructions stored in the control memory of a processor have a width of 28 bits. Each microinstruction is divided into 4 fields, a micro-operation field of 12 bits, an address field (\\textit{X}) and two fields for register operand (\\textit{Y}\\textsubscript{1}) and (\\textit{Y}\\textsubscript{2}). If there are 64 registers present then, choose the correct statements:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.maximum possible of addresses is 4.",
+          "latex": "maximum possible of addresses is 4."
+        },
+        {
+          "option": "B",
+          "text": "B.Y1andY2fields are of 6 bits.",
+          "latex": "\\textit{Y}\\textsubscript{1} and \\textit{Y}\\textsubscript{2} fields are of 6 bits."
+        },
+        {
+          "option": "C",
+          "text": "C.number of possible microinstructions is 4096.",
+          "latex": "number of possible microinstructions is 4096."
+        },
+        {
+          "option": "D",
+          "text": "D.X field is of 4 bits.",
+          "latex": "X field is of 4 bits."
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    }
+  ]
+}

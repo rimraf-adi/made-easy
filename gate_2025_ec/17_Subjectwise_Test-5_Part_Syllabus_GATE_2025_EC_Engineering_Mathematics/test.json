@@ -1,0 +1,879 @@
+{
+  "num": 17,
+  "title": "Subjectwise Test-5 Part Syllabus GATE 2025 EC Engineering Mathematics",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/041_Subjectwise Test-5 Part Syllabus GATE 2025 EC Engineering Mathematics.html",
+  "question_count": 33,
+  "image_count": 116,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0",
+      "question_text": "Ifis continuous, then the value ofq–pis _______.",
+      "question_latex": "If \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n is continuous, then the value of \\textit{q} -- \\textit{p} is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0",
+      "question_text": "The derivative ofis __________.",
+      "question_latex": "The derivative of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "-1",
+      "solution_text": "-1 (-1 - -1)",
+      "solution_latex": "-1 (-1 - -1)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "Consider the following points:1. (–1, –3, 1)2. (–1, 3, 2)3. (–2, 5, 3)Which of the above points lie on the line joiningA(1, –1, 0) andB(0, 1, 1)?",
+      "question_latex": "Consider the following points:\n\\newline\n\n1. (--1, --3, 1)\n\\newline\n\n2. (--1, 3, 2)\n\\newline\n\n3. (--2, 5, 3)\n\\newline\n\nWhich of the above points lie on the line joining \\textit{A} (1, --1, 0) and \\textit{B} (0, 1, 1)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 and 2 only",
+          "latex": "1 and 2 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 and 3 only",
+          "latex": "2 and 3 only"
+        },
+        {
+          "option": "C",
+          "text": "C.1 and 3 only",
+          "latex": "1 and 3 only"
+        },
+        {
+          "option": "D",
+          "text": "D.1, 2 and 3",
+          "latex": "1, 2 and 3"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "The integrating factor of the differential equationis",
+      "question_latex": "The integrating factor of the differential equation \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.1 – y2",
+          "latex": "1 -- y\\textsuperscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "The solution of the differential equationy tan y, under the condition y = 0 andis given by",
+      "question_latex": "The solution of the differential equation\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n y tan y, under the condition y = 0 and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "Let A be a matrix of order 3 × 3 andthen the value of α – β is ______.",
+      "question_latex": "Let A be a matrix of order 3 $\\times$ 3 and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n then the value of $\\alpha$ -- $\\beta$ is \\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "LetAandBbe symmetric matrices of same order then which one of the following is correct regarding (AB–BA)?1. Its diagonal entries are equal but non-zero.2. The sum of its non-diagonal entries is zero.Select the correct answer using the codes given below:",
+      "question_latex": "Let \\textit{A} and \\textit{B} be symmetric matrices of same order then which one of the following is correct regarding (\\textit{AB} -- \\textit{BA})?\n\\newline\n\n1. Its diagonal entries are equal but non-zero.\n\\newline\n\n2. The sum of its non-diagonal entries is zero.\n\\newline\n\nSelect the correct answer using the codes given below:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 only",
+          "latex": "1 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 only",
+          "latex": "2 only"
+        },
+        {
+          "option": "C",
+          "text": "C.Both 1 and 2",
+          "latex": "Both 1 and 2"
+        },
+        {
+          "option": "D",
+          "text": "D.Neither 1 nor 2",
+          "latex": "Neither 1 nor 2"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "A natural numbernis chosen from the first 50 natural numbers. The probability thatis _______.",
+      "question_latex": "A natural number \\textit{n} is chosen from the first 50 natural numbers. The probability that \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "One bag contains 3 white and 2 black balls, another bag contains 2 white and 3 black balls. Two balls are drawn from the first bag and put into the second bag and then a ball is drawn from the second bag. The probability that it is white is _________.",
+      "question_latex": "One bag contains 3 white and 2 black balls, another bag contains 2 white and 3 black balls. Two balls are drawn from the first bag and put into the second bag and then a ball is drawn from the second bag. The probability that it is white is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "LetAandBbe two independent events such thatThe value ofKis",
+      "question_latex": "Let \\textit{A} and \\textit{B} be two independent events such that \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n The value of \\textit{K} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0",
+      "question_text": "The greatest rate of increase of the functionat the point (1, 0, 3) is ________.",
+      "question_latex": "The greatest rate of increase of the function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0040.png}} at the point (1, 0, 3) is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "9",
+      "solution_text": "9 (9 - 9)",
+      "solution_latex": "9 (9 - 9)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "The vector functionis",
+      "question_latex": "The vector function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Solenoidal but not irrotational",
+          "latex": "Solenoidal but not irrotational"
+        },
+        {
+          "option": "B",
+          "text": "B.Irrotational but not solenoidal",
+          "latex": "Irrotational but not solenoidal"
+        },
+        {
+          "option": "C",
+          "text": "C.Solenoidal and irrotational",
+          "latex": "Solenoidal and irrotational"
+        },
+        {
+          "option": "D",
+          "text": "D.Neither solenoidal nor irrotational",
+          "latex": "Neither solenoidal nor irrotational"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0",
+      "question_text": "The value off′(1), ifis ________.",
+      "question_latex": "The value of \\textit{f} ′(1), if \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "-0.22",
+      "solution_text": "-0.22 (-0.25 - -0.20)",
+      "solution_latex": "-0.22 (-0.25 - -0.20)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0",
+      "question_text": "The determinant of the given matrix is ________.",
+      "question_latex": "The determinant of the given matrix is \\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}",
+      "options": [],
+      "answer": "12",
+      "solution_text": "12 (12 - 12)",
+      "solution_latex": "12 (12 - 12)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "The function,has a local maximum value atequal to",
+      "question_latex": "The function, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0049.png}} has a local maximum value at \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0050.png}} equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–2",
+          "latex": "--2"
+        },
+        {
+          "option": "B",
+          "text": "B.–1",
+          "latex": "--1"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0",
+      "question_text": "The value of ‘α’ for which the differential equation, y sinis exact will be _______",
+      "question_latex": "The value of `$\\alpha$' for which the differential equation, y sin \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n is exact will be \\_\\_\\_\\_\\_\\_\\_",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0",
+      "question_text": "Buses arrive at a specified stop at 15 minute intervals starting at 7 AM. If a passenger arrives at the stop at a random time between 7:00 and 7:30 AM, then the probability that the passenger waits less than 6 minutes is ________.",
+      "question_latex": "Buses arrive at a specified stop at 15 minute intervals starting at 7 AM. If a passenger arrives at the stop at a random time between 7:00 and 7:30 AM, then the probability that the passenger waits less than 6 minutes is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0.4",
+      "solution_text": "0.4 (0.39 - 0.41)",
+      "solution_latex": "0.4 (0.39 - 0.41)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "The order and degree of the differential equationare respectively",
+      "question_latex": "The order and degree of the differential equation\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4, 3",
+          "latex": "4, 3"
+        },
+        {
+          "option": "B",
+          "text": "B.4, 2",
+          "latex": "4, 2"
+        },
+        {
+          "option": "C",
+          "text": "C.2, 3",
+          "latex": "2, 3"
+        },
+        {
+          "option": "D",
+          "text": "D.4, 1",
+          "latex": "4, 1"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "The parabolasdivide the square region bounded by the linesand the coordinate axes. IfS1,S2andS3are respectively the areas of these parts numbered from top to bottom; thenS1+S3:S2is",
+      "question_latex": "The parabolas \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0057.png}} divide the square region bounded by the lines \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0058.png}} and the coordinate axes. If \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3} are respectively the areas of these parts numbered from top to bottom; then \\textit{S}\\textsubscript{1} + \\textit{S}\\textsubscript{3} : \\textit{S}\\textsubscript{2} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 : 1",
+          "latex": "2 : 1"
+        },
+        {
+          "option": "B",
+          "text": "B.1 : 2",
+          "latex": "1 : 2"
+        },
+        {
+          "option": "C",
+          "text": "C.3 : 1",
+          "latex": "3 : 1"
+        },
+        {
+          "option": "D",
+          "text": "D.1 : 3",
+          "latex": "1 : 3"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "is equal to",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}\n is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +1 / -0.33",
+      "question_text": "For the given linear differential equation,Integrating factor (IF) is",
+      "question_latex": "For the given linear differential equation,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}\n\n\n\n\nIntegrating factor (IF) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0067.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0068.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0069.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0",
+      "question_text": "The volume enclosed by the paraboloidcut off by the plane z = 4 is ________ unit3.(Correct upto two decimal places)",
+      "question_latex": "The volume enclosed by the paraboloid \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0072.png}} cut off by the plane z = 4 is \\_\\_\\_\\_\\_\\_\\_\\_ unit\\textsuperscript{3}.\n\\newline\n\n\t(Correct upto two decimal places)",
+      "options": [],
+      "answer": "24 to 26",
+      "solution_text": "25.13 (24 - 26)",
+      "solution_latex": "25.13 (24 - 26)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "The values of ‘a’ and ‘b’ such that the surface ais orthogonal to the surfaceat the point (1, –1, 2), are respectively",
+      "question_latex": "The values of `a' and `b' such that the surface a \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0075.png}} is orthogonal to the surface \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0076.png}} at the point (1, --1, 2), are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a= 2,b= 1",
+          "latex": "\\textit{a} = 2, \\textit{b} = 1"
+        },
+        {
+          "option": "B",
+          "text": "B.a= 2.5,b= 1",
+          "latex": "\\textit{a} = 2.5, \\textit{b} = 1"
+        },
+        {
+          "option": "C",
+          "text": "C.a= 3,b= 1",
+          "latex": "\\textit{a} = 3, \\textit{b} = 1"
+        },
+        {
+          "option": "D",
+          "text": "D.a= 4,b= 1",
+          "latex": "\\textit{a} = 4, \\textit{b} = 1"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0",
+      "question_text": "Ifwill be ________.",
+      "question_latex": "If \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}\n will be \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1.4 to 1.6",
+      "solution_text": "1.50 (1.40 - 1.60)",
+      "solution_latex": "1.50 (1.40 - 1.60)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "Ifis",
+      "question_latex": "If \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0082.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0083.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0084.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "A function is defined byWhich one of the following statements is true about this function?",
+      "question_latex": "A function is defined by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}\n Which one of the following statements is true about this function?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.function is decreasing for (–2, –1).",
+          "latex": "function is decreasing for (--2, --1)."
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.function is decreasing for (–1, 2).",
+          "latex": "function is decreasing for (--1, 2)."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0",
+      "question_text": "Value of integralis _________. (Correct upto two decimal places)",
+      "question_latex": "Value of integral \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_. (Correct upto two decimal places)",
+      "options": [],
+      "answer": "87.5 to 88.5",
+      "solution_text": "87.96 (87.50 - 88.50)",
+      "solution_latex": "87.96 (87.50 - 88.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0",
+      "question_text": "In a certain city, 40 percent of the people consider themselves conservatives (C), 35 percent consider themselves to be liberals (L) and 25 percent consider themselves to be independentsDuring a particular election, 45 percent of the conservatives voted, 40 percent of the liberals voted and 60 percent of the independents voted. The probability percentage that a person that voted is liberal is ______ %. (Correct upto one decimal place)",
+      "question_latex": "In a certain city, 40 percent of the people consider themselves conservatives (C), 35 percent consider themselves to be liberals (L) and 25 percent consider themselves to be independents \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0094.png}} During a particular election, 45 percent of the conservatives voted, 40 percent of the liberals voted and 60 percent of the independents voted. The probability percentage that a person that voted is liberal is \\_\\_\\_\\_\\_\\_ \\%. (Correct upto one decimal place)",
+      "options": [],
+      "answer": "29 to 31",
+      "solution_text": "29.8 (29 - 31)",
+      "solution_latex": "29.8 (29 - 31)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "The solution of differential equationis",
+      "question_latex": "The solution of differential equation \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0096.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0099.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "Ifis equal to",
+      "question_latex": "If \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0102.png}\\end{center}\n is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0103.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0104.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0105.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0106.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0107.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "A functionis defined asForto be a valid probability density function the value of A must be",
+      "question_latex": "A function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0108.png}} is defined as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0109.png}\\end{center}\n\n\n\n\nFor \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0110.png}} to be a valid probability density function the value of A must be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.8",
+          "latex": "8"
+        },
+        {
+          "option": "B",
+          "text": "B.16",
+          "latex": "16"
+        },
+        {
+          "option": "C",
+          "text": "C.18",
+          "latex": "18"
+        },
+        {
+          "option": "D",
+          "text": "D.22",
+          "latex": "22"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0111.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • Difficult • +2 / -0",
+      "question_text": "The value of the integralis evaluated over the curve c which is defined by⎥ z⎥ = 4. The value of k is _____. (Correct upto two decimal places)",
+      "question_latex": "The value of the integral\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0112.png}\\end{center}\n\n\n\n\nis evaluated over the curve c which is defined by⎥ z⎥ = 4. The value of k is \\_\\_\\_\\_\\_. (Correct upto two decimal places)",
+      "options": [],
+      "answer": "19.5 to 20",
+      "solution_text": "19.74 (19.50 - 20.00)",
+      "solution_latex": "19.74 (19.50 - 20.00)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0113.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • Difficult • +2 / -0.66",
+      "question_text": "A complex functionfis defined asFor f(z) to be analytic m should be",
+      "question_latex": "A complex function \\textit{f} is defined as\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0114.png}}\n\n\n\n\nFor f(z) to be analytic m should be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.integral multiple of 2",
+          "latex": "integral multiple of 2"
+        },
+        {
+          "option": "B",
+          "text": "B.zero",
+          "latex": "zero"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.mcan take any real value",
+          "latex": "\\textit{m} can take any real value"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0115.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0116.png}\\end{center}"
+    }
+  ]
+}

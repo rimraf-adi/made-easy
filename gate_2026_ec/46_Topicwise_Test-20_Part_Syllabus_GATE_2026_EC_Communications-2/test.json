@@ -1,0 +1,461 @@
+{
+  "num": 46,
+  "title": "Topicwise Test-20 Part Syllabus GATE 2026 EC Communications-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/076_Topicwise Test-20 Part Syllabus GATE 2026 EC Communications-2.html",
+  "question_count": 17,
+  "image_count": 56,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider two narrow-band signals (with the same carrier frequency ‘fc’)x(t) andy(t) having their complex envelopesthen the complex envelope ofg(t) =x(t) +y(t) is,",
+      "question_latex": "Consider two narrow-band signals (with the same carrier frequency `\\textit{f\\textsubscript{c}}') \\textit{x}(\\textit{t}) and \\textit{y}(\\textit{t}) having their complex envelopes \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} then the complex envelope of \\textit{g}(\\textit{t}) = \\textit{x}(\\textit{t}) + \\textit{y}(\\textit{t}) is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a function,The relation betweenA,B,Cwhich makesf(x) a valid probability density function is,",
+      "question_latex": "Consider a function,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nThe relation between \\textit{A}, \\textit{B}, \\textit{C} which makes \\textit{f}(\\textit{x}) a valid probability density function is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A+B+C= 0",
+          "latex": "\\textit{A} + \\textit{B} + \\textit{C} = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.A+ 2B+ 5C= 1",
+          "latex": "\\textit{A} + 2\\textit{B} + 5\\textit{C} = 1"
+        },
+        {
+          "option": "C",
+          "text": "C.A+B+ 5C= 1",
+          "latex": "\\textit{A }+ \\textit{B} + 5\\textit{C} = 1"
+        },
+        {
+          "option": "D",
+          "text": "D.A+ 2B+ 5C= 0",
+          "latex": "\\textit{A} + 2\\textit{B} + 5\\textit{C} = 0"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The autocorrelation function of a wide sense stationary random processThe value ofE[X(5) –X(8)]2is",
+      "question_latex": "The autocorrelation function of a wide sense stationary random process \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} The value of \\textit{E}[\\textit{X}(5) -- \\textit{X}(8)]\\textsuperscript{2} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.50e–15",
+          "latex": "50\\textit{e}\\textsuperscript{--15}"
+        },
+        {
+          "option": "B",
+          "text": "B.50[1 –e–15]",
+          "latex": "50[1 -- \\textit{e}\\textsuperscript{--15}]"
+        },
+        {
+          "option": "C",
+          "text": "C.50[1 –e–5]",
+          "latex": "50[1 -- \\textit{e}\\textsuperscript{--5}]"
+        },
+        {
+          "option": "D",
+          "text": "D.25e–5",
+          "latex": "25\\textit{e}\\textsuperscript{--5}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider AM and PM singals having modulation indices ‘μ’ and ‘β’ respectively. The relation between ‘μ’ and ‘β’ to have the same noise performance for AM and PM receivers is,",
+      "question_latex": "Consider AM and PM singals having modulation indices `$\\mu$' and `$\\beta$' respectively. The relation between `$\\mu$' and `$\\beta$' to have the same noise performance for AM and PM receivers is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.β2+ μ2= 1",
+          "latex": "$\\beta$\\textsuperscript{2} + $\\mu$\\textsuperscript{2} = 1"
+        },
+        {
+          "option": "B",
+          "text": "B.β2– μ2= 1",
+          "latex": "$\\beta$\\textsuperscript{2} -- $\\mu$\\textsuperscript{2} = 1"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The power spectral density of a real processX(t) for positive frequencies is shown below. The value ofE[X2(t)] is,",
+      "question_latex": "The power spectral density of a real process \\textit{X}(\\textit{t}) for positive frequencies is shown below. The value of \\textit{E}[\\textit{X}\\textsuperscript{2}(t)] is,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.200400",
+          "latex": "200400"
+        },
+        {
+          "option": "B",
+          "text": "B.100200",
+          "latex": "100200"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The cumulative distribution functioncorresponding to the PDFis ________ (Rounded off to 2 decimal places)",
+      "question_latex": "The cumulative distribution function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}} corresponding to the PDF \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_ (Rounded off to 2 decimal places)",
+      "options": [],
+      "answer": "0.75",
+      "solution_text": "0.75 (0.70 - 0.80)",
+      "solution_latex": "0.75 (0.70 - 0.80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A WSS random processx(t) is applied to the input of an LTI system with impulse response,The mean value of the output y(t) of the system, ifE[x(t)] = 10 is _______. (Roundedoff to three decimal places)",
+      "question_latex": "A WSS random process \\textit{x}(\\textit{t}) is applied to the input of an LTI system with impulse response,\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n The mean value of the output y(t) of the system, if \\textit{E}[\\textit{x}(\\textit{t})] = 10 is \\_\\_\\_\\_\\_\\_\\_. (Roundedoff to three decimal places)",
+      "options": [],
+      "answer": "62.832",
+      "solution_text": "62.832 (62.000 - 63.000)",
+      "solution_latex": "62.832 (62.000 - 63.000)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the channel shown in figure below, the entropyH(X) = _________bits/symbol. (Rounded off to three decimal places)",
+      "question_latex": "For the channel shown in figure below, the entropy \\textit{H}(\\textit{X}) = \\_\\_\\_\\_\\_\\_\\_\\_\\_bits/symbol. (Rounded off to three decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}",
+      "options": [],
+      "answer": "1.571",
+      "solution_text": "1.571 (1.550 - 1.850)",
+      "solution_latex": "1.571 (1.550 - 1.850)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Let z be a random variable with probability density functionfz(z) = 0.5; –1 ≤ z ≤ 1.Let ‘x’ and ‘y’ are the random variables given by x = z and y = z2. Select the correct options given below:",
+      "question_latex": "Let z be a random variable with probability density function \\textit{f\\textsubscript{z}}(\\textit{z}) = 0.5; --1 $\\le$ z $\\le$ 1.\n\\newline\n\nLet `x' and `y' are the random variables given by x = z and y = z2. Select the correct options given below:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.E(z) = 0",
+          "latex": "\\textit{E}(\\textit{z}) = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.E(x) = 1",
+          "latex": "\\textit{E}(\\textit{x}) = 1"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.‘x’ and ‘y’ are independent random variables.",
+          "latex": "`x' and `y' are independent random variables."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a random processX(t) =Ccosω0t +Dsin ω0twhere ‘ω0’ is constant, ‘C’ and ‘D’ are independent random variables.‘C’ and ‘D’ both have zero mean and variance of ‘σ2’. The autocorrelation function ofX(t) is,",
+      "question_latex": "Consider a random process \\textit{X}(\\textit{t}) = \\textit{C} cos$\\omega$\\textsubscript{0}t + \\textit{D} sin $\\omega$\\textsubscript{0}\\textit{t} where `$\\omega$\\textsubscript{0}' is constant, `\\textit{C}' and `\\textit{D}' are independent random variables.\n\\newline\n\n`\\textit{C}' and `\\textit{D}' both have zero mean and variance of `$\\sigma$\\textsuperscript{2}'. The autocorrelation function of \\textit{X}(\\textit{t}) is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a white Gaussian noise process of zero mean and power spectral densitythat is applied to the input of the high-pass RL filter as shown below:The Autocorrelation function of the filter output is,",
+      "question_latex": "Consider a white Gaussian noise process of zero mean and power spectral density \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n that is applied to the input of the high-pass RL filter as shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\n\n\nThe Autocorrelation function of the filter output is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the sum of two ergodic noise voltages:n(t) =n1(t) +n2(t)The power ofn1(t) is 15 W and the power ofn2(t) is 25 W. What is the power ofn(t) if the cross correlation ofn1(t) andn2(t) is 5 for τ = 0?",
+      "question_latex": "Consider the sum of two ergodic noise voltages:\n\\newline\n\n\\textit{n}(\\textit{t}) = \\textit{n}\\textsubscript{1}(\\textit{t}) + \\textit{n}\\textsubscript{2}(\\textit{t})\n\\newline\n\nThe power of \\textit{n}\\textsubscript{1}(\\textit{t}) is 15 W and the power of \\textit{n}\\textsubscript{2}(\\textit{t}) is 25 W. What is the power of \\textit{n}(\\textit{t}) if the cross correlation of \\textit{n}\\textsubscript{1}(\\textit{t}) and \\textit{n}\\textsubscript{2}(\\textit{t}) is 5 for $\\tau$ = 0?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.40 W",
+          "latex": "40 W"
+        },
+        {
+          "option": "B",
+          "text": "B.45 W",
+          "latex": "45 W"
+        },
+        {
+          "option": "C",
+          "text": "C.50 W",
+          "latex": "50 W"
+        },
+        {
+          "option": "D",
+          "text": "D.65 W",
+          "latex": "65 W"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An independent random variable voltage processX(t) is applied to an RLC network as shown in the figure below to get the output random processY(t). The power spectral density of inputX(t) isSX(ω) and the power spectral density of outputY(t) isSY(ω).The value ofis,",
+      "question_latex": "An independent random variable voltage process \\textit{X}(\\textit{t}) is applied to an RLC network as shown in the figure below to get the output random process \\textit{Y}(\\textit{t}). The power spectral density of input \\textit{X}(\\textit{t}) is \\textit{S\\textsubscript{X}}($\\omega$) and the power spectral density of output \\textit{Y}(\\textit{t}) is \\textit{S\\textsubscript{Y}}($\\omega$).\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\n\n\nThe value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A continuous random variable ‘X’ is uniformly distributed with pdf as,The differential entropy ofXforM= 1 is _________.",
+      "question_latex": "A continuous random variable `\\textit{X}' is uniformly distributed with pdf as,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\nThe differential entropy of \\textit{X} for \\textit{M} = 1 is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An information source is modelled as a bandlimited process with a bandwidth of 1000 Hz. This process is sampled at a rate higher than the Nyquist rate to provide a guard band of 500 Hz. The resulting samples takes one of the value in the set {a,b,c,d,e,f} with corresponding probabilities {0.05, 0.05, 0.1, 0.5, 0.25, 0.05}. The rate of information of the source is _________ kbps. (correct to two decimal places)",
+      "question_latex": "An information source is modelled as a bandlimited process with a bandwidth of 1000 Hz. This process is sampled at a rate higher than the Nyquist rate to provide a guard band of 500 Hz. The resulting samples takes one of the value in the set \\{\\textit{a}, \\textit{b}, \\textit{c}, \\textit{d}, \\textit{e}, \\textit{f}\\} with corresponding probabilities \\{0.05, 0.05, 0.1, 0.5, 0.25, 0.05\\}. The rate of information of the source is \\_\\_\\_\\_\\_\\_\\_\\_\\_ kbps. (correct to two decimal places)",
+      "options": [],
+      "answer": "4.95",
+      "solution_text": "4.95 (4.50 - 5.50)",
+      "solution_latex": "4.95 (4.50 - 5.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A voice-grade AWGN (additive white Gaussian noise) telephone channel has a bandwidth of 5 kHz and two sided noise power spectral densityWatt/Hz. If information rate of 50 kbps is to be transmitted over this channel with arbitrarily small bit error rate, the minimum bit energy required is _________ (mJ/bit) (Rounded off to three decimal places)",
+      "question_latex": "A voice-grade AWGN (additive white Gaussian noise) telephone channel has a bandwidth of 5 kHz and two sided noise power spectral density \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n Watt/Hz. If information rate of 50 kbps is to be transmitted over this channel with arbitrarily small bit error rate, the minimum bit energy required is \\_\\_\\_\\_\\_\\_\\_\\_\\_ (mJ/bit) (Rounded off to three decimal places)",
+      "options": [],
+      "answer": "2.046",
+      "solution_text": "2.046 (1.990 - 2.150)",
+      "solution_latex": "2.046 (1.990 - 2.150)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Which of the following functions represent a valid Autocorrelation function?",
+      "question_latex": "Which of the following functions represent a valid Autocorrelation function?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)",
+      "solution_latex": "(b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    }
+  ]
+}

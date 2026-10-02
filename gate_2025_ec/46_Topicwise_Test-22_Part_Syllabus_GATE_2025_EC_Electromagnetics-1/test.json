@@ -1,0 +1,456 @@
+{
+  "num": 46,
+  "title": "Topicwise Test-22 Part Syllabus GATE 2025 EC Electromagnetics-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/079_Topicwise Test-22 Part Syllabus GATE 2025 EC Electromagnetics-1.html",
+  "question_count": 17,
+  "image_count": 54,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The Maxwell equation based on Ampere’s circuital law is",
+      "question_latex": "The Maxwell equation based on Ampere's circuital law is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A light beam is incident from air to a medium with a dielectric constant 4 and relative permeability 100. If the angle of incidence is 60°, the angle of transmission is ______ degrees(correct to two decimal places)",
+      "question_latex": "A light beam is incident from air to a medium with a dielectric constant 4 and relative permeability 100. If the angle of incidence is 60$^\\circ$, the angle of transmission is \\_\\_\\_\\_\\_\\_ degrees\n\\newline\n\n\t(correct to two decimal places)\n\\newline",
+      "options": [],
+      "answer": "2.3 to 2.6",
+      "solution_text": "2.48 (2.30 - 2.60)",
+      "solution_latex": "2.48 (2.30 - 2.60)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A uniform plane wave withpropagates in a lossless medium (∈r= 4, μr= 1, σ = 0) in the +z direction. Assume thatis sinusoidal with a frequency 100 MHz and has a maximum value of 10–4(V/m) at t = 0 andThe instantaneous expression forHis",
+      "question_latex": "A uniform plane wave with \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}} propagates in a lossless medium ($\\in$\\textit{\\textsubscript{r}} = 4, $\\mu$\\textit{\\textsubscript{r}} = 1, $\\sigma$ = 0) in the +z direction. Assume that \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}} is sinusoidal with a frequency 100 MHz and has a maximum value of 10\\textsuperscript{--4} (V/m) at t = 0 and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n The instantaneous expression for \\textit{H} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A sinusoidal electric intensity of amplitude 250 (V/m) and frequency 1 GHz exists in a lossy dielectric medium that has a relative permittivity of 2.5 and a loss tangent of 0.001. The average power dissipated in the medium per cubic meter is",
+      "question_latex": "A sinusoidal electric intensity of amplitude 250 (V/m) and frequency 1 GHz exists in a lossy dielectric medium that has a relative permittivity of 2.5 and a loss tangent of 0.001. The average power dissipated in the medium per cubic meter is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.8 W/m3",
+          "latex": "8 W/m\\textsuperscript{3}"
+        },
+        {
+          "option": "B",
+          "text": "B.10 W/m3",
+          "latex": "10 W/m\\textsuperscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.7.2 W/m3",
+          "latex": "7.2 W/m\\textsuperscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.4.34 W/m3",
+          "latex": "4.34 W/m\\textsuperscript{3}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Which of the following fields is/are genuine EM fields (i.e., they satisfy Maxwell’s equations)?(Assume the medium is charge free, linear, homogeneous)",
+      "question_latex": "Which of the following fields is/are genuine EM fields (i.e., they satisfy Maxwell's equations)?\n\\newline\n\n\t(Assume the medium is charge free, linear, homogeneous)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a,c)",
+      "solution_latex": "(a,c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following statements is correct regarding the boundary conditions for electromagnetic fields?",
+      "question_latex": "Which of the following statements is correct regarding the boundary conditions for electromagnetic fields?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The tangential component offield is continuous across an interface.",
+          "latex": "The tangential component of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}} field is continuous across an interface."
+        },
+        {
+          "option": "B",
+          "text": "B.The normal component offield is discontinuous across an interface.",
+          "latex": "The normal component of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}} field is discontinuous across an interface."
+        },
+        {
+          "option": "C",
+          "text": "C.The tangential component offield is continuous across an interface, where a surface current exists.",
+          "latex": "The tangential component of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}} field is continuous across an interface, where a surface current exists."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "If 3cosωt – 4sinωt is expressed asA1cos(ωt + θ1), then the value of θ1is _______ degree. (correct to one decimal place)",
+      "question_latex": "If 3cos$\\omega$t -- 4sin$\\omega$t is expressed as \\textit{A}\\textsubscript{1}cos($\\omega$t + $\\theta$\\textsubscript{1}), then the value of $\\theta$\\textsubscript{1} is \\_\\_\\_\\_\\_\\_\\_ degree. (correct to one decimal place)",
+      "options": [],
+      "answer": "52.5 to 53.8",
+      "solution_text": "53.1 (52.5 - 53.8)",
+      "solution_latex": "53.1 (52.5 - 53.8)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "ConsiderE(R) of a TEM wave is given asis a unit vector in the direction of propagation.A relation expressingE(R) in terms ofH(R) is,Then the value ofAis ___________",
+      "question_latex": "Consider \\textit{E}(\\textit{R}) of a TEM wave is given as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n is a unit vector in the direction of propagation.\n\n\n\n\nA relation expressing \\textit{E}(\\textit{R}) in terms of \\textit{H}(\\textit{R}) is,  \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}}\n\n\n\n\nThen the value of \\textit{A} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}}",
+      "options": [],
+      "answer": "-125 to -115",
+      "solution_text": "-120 (-125 - -115)",
+      "solution_latex": "-120 (-125 - -115)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The electric flux density is given asIf ρ represent the volume charge density andQrepresent the charge enclosed inside a cube of side 2 m centered at the origin with its sides along the coordinate axis, then which of the following options is/are correct?",
+      "question_latex": "The electric flux density is given as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n If $\\rho$ represent the volume charge density and \\textit{Q} represent the charge enclosed inside a cube of side 2 m centered at the origin with its sides along the coordinate axis, then which of the following options is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.Q= 8C",
+          "latex": "\\textit{Q} = 8C"
+        },
+        {
+          "option": "D",
+          "text": "D.Q= 12C",
+          "latex": "\\textit{Q} = 12C"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A volume charge density inside a hollow sphere centered at the origin with radius 2 m is ρ = 10e–20rC/m3. The total charge enclosed within the sphere is ________ C (upto two decimal places).",
+      "question_latex": "A volume charge density inside a hollow sphere centered at the origin with radius 2 m is $\\rho$ = 10\\textit{e}\\textsuperscript{--20r} C/m\\textsuperscript{3}. The total charge enclosed within the sphere is \\_\\_\\_\\_\\_\\_\\_\\_ C (upto two decimal places).",
+      "options": [],
+      "answer": "0.02 to 0.04",
+      "solution_text": "0.03 (0.02 - 0.04)",
+      "solution_latex": "0.03 (0.02 - 0.04)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In a conducting medium, the magnetic field is given asThe conduction current density at point (2, 0, –1) is",
+      "question_latex": "In a conducting medium, the magnetic field is given as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n The conduction current density at point (2, 0, --1) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A uniform plane wave at frequency of 300 MHz travels in vacuum along +y direction. The electric field of the wave at some instant is given aThe magnitude of vector magnetic field at that instant indirection is _______. (correct to two decimal places)",
+      "question_latex": "A uniform plane wave at frequency of 300 MHz travels in vacuum along +y direction. The electric field of the wave at some instant is given a \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0042.png}} The magnitude of vector magnetic field at that instant in \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0043.png}} direction is \\_\\_\\_\\_\\_\\_\\_. (correct to two decimal places)",
+      "options": [],
+      "answer": "0.2 to 0.3",
+      "solution_text": "0.26 (0.20 - 0.30)",
+      "solution_latex": "0.26 (0.20 - 0.30)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A square loop of 4 m side is placed inplane with its center at the origin and sides along the coordinate axes. If the magnetic flux density in the region is given byThe emf induced in the loop att= 10 sec is",
+      "question_latex": "A square loop of 4 m side is placed in \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}} plane with its center at the origin and sides along the coordinate axes. If the magnetic flux density in the region is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n\n\n\n\nThe emf induced in the loop at \\textit{t} = 10 sec is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.35 V",
+          "latex": "0.35 V"
+        },
+        {
+          "option": "B",
+          "text": "B.0.2354 V",
+          "latex": "0.2354 V"
+        },
+        {
+          "option": "C",
+          "text": "C.0.92 V",
+          "latex": "0.92 V"
+        },
+        {
+          "option": "D",
+          "text": "D.0.61 V",
+          "latex": "0.61 V"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Just inside the surface of a dielectric slab, the electric field is 10 V/m and makes an angle of 60° with the surface. If the dielectric constant of the slab is 4, the electric field just above the surface is",
+      "question_latex": "Just inside the surface of a dielectric slab, the electric field is 10 V/m and makes an angle of 60$^\\circ$ with the surface. If the dielectric constant of the slab is 4, the electric field just above the surface is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.2 V/m",
+          "latex": "1.2 V/m"
+        },
+        {
+          "option": "B",
+          "text": "B.10 V/m",
+          "latex": "10 V/m"
+        },
+        {
+          "option": "C",
+          "text": "C.35 V/m",
+          "latex": "35 V/m"
+        },
+        {
+          "option": "D",
+          "text": "D.73.9 V/m",
+          "latex": "73.9 V/m"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The electric field intensity of a linearly polarized uniform plane wave propagating in the +z direction in sea water isThe constitutive parameters of sea water are ∈r= 72, μr= 1 and σ = 4 (S/m). The attenuation constant in Np/m is given by",
+      "question_latex": "The electric field intensity of a linearly polarized uniform plane wave propagating in the +z direction in sea water is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n The constitutive parameters of sea water are $\\in$\\textit{\\textsubscript{r}} = 72, $\\mu$\\textit{\\textsubscript{r}} = 1 and $\\sigma$ = 4 (S/m). The attenuation constant in Np/m is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.8.89 Np/m",
+          "latex": "8.89 Np/m"
+        },
+        {
+          "option": "B",
+          "text": "B.5 Np/m",
+          "latex": "5 Np/m"
+        },
+        {
+          "option": "C",
+          "text": "C.2 Np/m",
+          "latex": "2 Np/m"
+        },
+        {
+          "option": "D",
+          "text": "D.7.2 Np/m",
+          "latex": "7.2 Np/m"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "At some location inside a lossy dielectric material, the measured peak electric field of a wave is 10 V/m. The material has relative permittivity of 8 and conductivity ofThe average power density of wave at that location is _________ W/m2. (correct to two decimal places)(Assumef= 300 MHz)",
+      "question_latex": "At some location inside a lossy dielectric material, the measured peak electric field of a wave is 10 V/m. The material has relative permittivity of 8 and conductivity of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0051.png}} The average power density of wave at that location is \\_\\_\\_\\_\\_\\_\\_\\_\\_ W/m2. (correct to two decimal places)\n\\newline\n\n\t(Assume \\textit{f} = 300 MHz)",
+      "options": [],
+      "answer": "6.8 to 7.9",
+      "solution_text": "7.27 (6.80 - 7.90)",
+      "solution_latex": "7.27 (6.80 - 7.90)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A material has σ = 0 and ∈r= 1. If the electric field intensity in the material is given byThe value of μris",
+      "question_latex": "A material has $\\sigma$ = 0 and $\\in$\\textit{\\textsubscript{r}} = 1. If the electric field intensity in the material is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n\n\n\n\nThe value of $\\mu$\\textit{\\textsubscript{r}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.6",
+          "latex": "6"
+        },
+        {
+          "option": "C",
+          "text": "C.9",
+          "latex": "9"
+        },
+        {
+          "option": "D",
+          "text": "D.2.25",
+          "latex": "2.25"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    }
+  ]
+}

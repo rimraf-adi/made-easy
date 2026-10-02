@@ -1,0 +1,461 @@
+{
+  "num": 33,
+  "title": "Topicwise Test-7 Part Syllabus GATE 2026 EC Signals and Systems-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/094_Topicwise Test-7 Part Syllabus GATE 2026 EC Signals and Systems-1.html",
+  "question_count": 17,
+  "image_count": 57,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The Fourier series expansion of a periodic signal x(t) which possesses the ‘half-wave symmetry’ have only",
+      "question_latex": "The Fourier series expansion of a periodic signal x(t) which possesses the `half-wave symmetry' have only",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.even harmonic components.",
+          "latex": "even harmonic components."
+        },
+        {
+          "option": "B",
+          "text": "B.odd harmonic components.",
+          "latex": "odd harmonic components."
+        },
+        {
+          "option": "C",
+          "text": "C.even harmonic components of the sine terms.",
+          "latex": "even harmonic components of the sine terms."
+        },
+        {
+          "option": "D",
+          "text": "D.odd harmonic components of the cosine terms.",
+          "latex": "odd harmonic components of the cosine terms."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Let x(t) be a periodic signal whose Fourier series coefficient isCn. Then, the Fourier series coefficient of x(at + b) is",
+      "question_latex": "Let x(t) be a periodic signal whose Fourier series coefficient is \\textit{C\\textsubscript{n}}. Then, the Fourier series coefficient of x(at + b) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a discrete time signal as follows:If y[n] = x[n] + x[–n], then the energy of the signal y[n] will be",
+      "question_latex": "Consider a discrete time signal as follows:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\n\n\nIf y[n] = x[n] + x[--n], then the energy of the signal y[n] will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.A2",
+          "latex": "\\textit{A}\\textsuperscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a periodic signal shown below:If the DC value of the above signal is 5, then the value of constant ‘A’ is",
+      "question_latex": "Consider a periodic signal shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nIf the DC value of the above signal is 5, then the value of constant `\\textit{A}' is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10 V",
+          "latex": "10 V"
+        },
+        {
+          "option": "B",
+          "text": "B.5 V",
+          "latex": "5 V"
+        },
+        {
+          "option": "C",
+          "text": "C.20 V",
+          "latex": "20 V"
+        },
+        {
+          "option": "D",
+          "text": "D.2.5 V",
+          "latex": "2.5 V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following statements:1. Spectrum of the Exponential Fourier series is double sided.2. Spectrum of the Trigonometric Fourier series is single sided.Which of the above statement(s) is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n1. Spectrum of the Exponential Fourier series is double sided.\n\\newline\n\n2. Spectrum of the Trigonometric Fourier series is single sided.\n\\newline\n\nWhich of the above statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 only",
+          "latex": "1 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 only",
+          "latex": "2 only"
+        },
+        {
+          "option": "C",
+          "text": "C.Both 1 and 2",
+          "latex": "Both 1 and 2"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Let signalas Laplace transformX(s) with ROC = Re{s} >m. The value of m is __________.",
+      "question_latex": "Let signal \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n as Laplace transform \\textit{X}(\\textit{s}) with ROC = Re\\{s\\} > \\textit{m}. The value of m is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "-11",
+      "solution_text": "-11 (-11 - -11)",
+      "solution_latex": "-11 (-11 - -11)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The energy of the signalis _______ Joules. (Rounded off to three decimal places)",
+      "question_latex": "The energy of the signal \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_ Joules. (Rounded off to three decimal places)",
+      "options": [],
+      "answer": "0.125",
+      "solution_text": "0.125 (0.120 - 0.130)",
+      "solution_latex": "0.125 (0.120 - 0.130)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A periodic signalx(t) has a power of 10 W. Let the power of signalx(5t) is A and power of signalx(15t+ 3) isB. The ratiois equal to _________.",
+      "question_latex": "A periodic signal \\textit{x}(\\textit{t}) has a power of 10 W. Let the power of signal \\textit{x}(5\\textit{t}) is A and power of signal \\textit{x}(15\\textit{t} + 3) is \\textit{B}. The ratio \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The input-output relationship of a system isThe system is",
+      "question_latex": "The input-output relationship of a system is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\nThe system is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Non-linear",
+          "latex": "Non-linear"
+        },
+        {
+          "option": "B",
+          "text": "B.Linear",
+          "latex": "Linear"
+        },
+        {
+          "option": "C",
+          "text": "C.Causal",
+          "latex": "Causal"
+        },
+        {
+          "option": "D",
+          "text": "D.Non causal",
+          "latex": "Non causal"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A causal LTI system has the frequency response H(ω) as shown in below figure.The filtered outputy(t) for the input x(t) =ej8tis,",
+      "question_latex": "A causal LTI system has the frequency response H($\\omega$) as shown in below figure.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\nThe filtered output \\textit{y}(\\textit{t}) for the input x(\\textit{t}) = \\textit{e}\\textsuperscript{\\textit{j}8t} is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The energy of signal x(t) which is the combination of rectangular, triangular and half cycle sinusoidal waveform, as shown below is _________ J.(Rounded off to two decimal places)",
+      "question_latex": "The energy of signal x(t) which is the combination of rectangular, triangular and half cycle sinusoidal waveform, as shown below is \\_\\_\\_\\_\\_\\_\\_\\_\\_ J.\n\\newline\n\n(Rounded off to two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}",
+      "options": [],
+      "answer": "18.67",
+      "solution_text": "18.67 (18.00 - 19.00)",
+      "solution_latex": "18.67 (18.00 - 19.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Let a real-causal signalx(t) has Fourier transformX(ω).The signal x(t) is,",
+      "question_latex": "Let a real-causal signal \\textit{x}(\\textit{t}) has Fourier transform \\textit{X}($\\omega$).\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\n\n\nThe signal x(\\textit{t}) is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Lety(t) is the output of a half wave rectifier circuit when an input x(t) =Esin ω0tis applied to it.For even values of n, the exponential Fourier series coefficientCnfory(t) is",
+      "question_latex": "Let \\textit{y}(\\textit{t}) is the output of a half wave rectifier circuit when an input x(\\textit{t}) = \\textit{E} sin $\\omega$\\textsubscript{0}\\textit{t} is applied to it.\n\\newline\n\nFor even values of n, the exponential Fourier series coefficient \\textit{C\\textsubscript{n}} for \\textit{y}(\\textit{t}) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.0",
+          "latex": "0"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The value ofg(t) in terms of x(t), ifis",
+      "question_latex": "The value of \\textit{g}(\\textit{t}) in terms of x(\\textit{t}), if \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A signal x(t) =e–25tu(t) is passed through an ideal LPF with cut-off frequency ωcand magnitude of unity. The energy of output signaly(t) isJoules. The cut-off frequency of the LPF to obtain this output energy is _________ rad/s. (Rounded upto 2 decimal places)",
+      "question_latex": "A signal x(\\textit{t}) = \\textit{e}\\textsuperscript{--25t}\\textit{u}(\\textit{t}) is passed through an ideal LPF with cut-off frequency $\\omega$\\textit{\\textsubscript{c}} and magnitude of unity. The energy of output signal \\textit{y}(\\textit{t}) is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n Joules. The cut-off frequency of the LPF to obtain this output energy is \\_\\_\\_\\_\\_\\_\\_\\_\\_ rad/s. (Rounded upto 2 decimal places)",
+      "options": [],
+      "answer": "43.3",
+      "solution_text": "43.30 (43.00 - 44.00)",
+      "solution_latex": "43.30 (43.00 - 44.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Let x(t) be a signal whose Fourier transform isThe value of x(t) att= 8 is ________,",
+      "question_latex": "Let x(\\textit{t}) be a signal whose Fourier transform is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}\n The value of x(\\textit{t}) at \\textit{t} = 8 is \\_\\_\\_\\_\\_\\_\\_\\_,",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0)",
+      "solution_latex": "0 (0 - 0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The input to an LTI system is x(t) =u(t+a) –u(t– a) and impulse response of the LTI system ish(t) =ejbt. The relation between ‘a’ and ‘b’ such that output of the system, y(0) = 0 is,",
+      "question_latex": "The input to an LTI system is x(\\textit{t}) = \\textit{u}(\\textit{t} + \\textit{a}) -- \\textit{u}(\\textit{t} -- a) and impulse response of the LTI system is \\textit{h}(\\textit{t}) = \\textit{e}\\textsuperscript{\\textit{j}bt}. The relation between `\\textit{a}' and `\\textit{b}' such that output of the system, y(0) = 0 is,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0053.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0054.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+    }
+  ]
+}

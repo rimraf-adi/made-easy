@@ -1,0 +1,858 @@
+{
+  "num": 20,
+  "title": "Subjectwise Test-8 Part Syllabus GATE 2025 EC Analog Communication Systems",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/047_Subjectwise Test-8 Part Syllabus GATE 2025 EC Analog Communication Systems.html",
+  "question_count": 33,
+  "image_count": 79,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A DSB-SC signal is being detected synchronously. The phase error in the locally generated carrier will",
+      "question_latex": "A DSB-SC signal is being detected synchronously. The phase error in the locally generated carrier will",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.cause phase delay.",
+          "latex": "cause phase delay."
+        },
+        {
+          "option": "B",
+          "text": "B.cause phase distortion only.",
+          "latex": "cause phase distortion only."
+        },
+        {
+          "option": "C",
+          "text": "C.have the effect of reducing the amplitude of output and causing phase distortion also.",
+          "latex": "have the effect of reducing the amplitude of output and causing phase distortion also."
+        },
+        {
+          "option": "D",
+          "text": "D.reduce the amplitude of detected output only.",
+          "latex": "reduce the amplitude of detected output only."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a superheterodyne receiver having no RF amplifier the loaded Q of the antenna coupling circuit (at the input of the mixer) is 90. If the intermediate frequency is 455 kHz, then",
+      "question_latex": "In a superheterodyne receiver having no RF amplifier the loaded Q of the antenna coupling circuit (at the input of the mixer) is 90. If the intermediate frequency is 455 kHz, then",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.the image frequency at 950 kHz is 1860 kHz.",
+          "latex": "the image frequency at 950 kHz is 1860 kHz."
+        },
+        {
+          "option": "B",
+          "text": "B.the image frequency at 10 MHz is 10.91 MHz.",
+          "latex": "the image frequency at 10 MHz is 10.91 MHz."
+        },
+        {
+          "option": "C",
+          "text": "C.image frequency rejection ratio at 950 kHz is approximately 130.25.",
+          "latex": "image frequency rejection ratio at 950 kHz is approximately 130.25."
+        },
+        {
+          "option": "D",
+          "text": "D.image frequency rejection ratio at 10 MHz is 0.174.",
+          "latex": "image frequency rejection ratio at 10 MHz is 0.174."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The load on an AM diode detector consists of a resistance of 50 kΩ in parallel with a capacitor of 0.01 μF. The maximum modulation index that the detector can handle without distortion when modulating frequency is 7 kHz is __________. (rounded off to three decimal places).",
+      "question_latex": "The load on an AM diode detector consists of a resistance of 50 k$\\Omega$ in parallel with a capacitor of 0.01 $\\mu$F. The maximum modulation index that the detector can handle without distortion when modulating frequency is 7 kHz is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (rounded off to three decimal places).",
+      "options": [],
+      "answer": "0.04 to 0.049",
+      "solution_text": "0.045 (0.040 - 0.049)",
+      "solution_latex": "0.045 (0.040 - 0.049)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A sine wave carrierV=Vcsin ωctis amplitude modulated by the signalV=Vmsin ωmtso that the modulation index is unity. Then the normalised total power in carrier and side frequencies forVc= 3 volt is given by",
+      "question_latex": "A sine wave carrier \\textit{V} = \\textit{V\\textsubscript{c}} sin $\\omega$\\textit{\\textsubscript{c}} \\textit{t} is amplitude modulated by the signal \\textit{V} = \\textit{V\\textsubscript{m}} sin $\\omega$\\textit{\\textsubscript{m}t} so that the modulation index is unity. Then the normalised total power in carrier and side frequencies for \\textit{V\\textsubscript{c}} = 3 volt is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6.75 W",
+          "latex": "6.75 W"
+        },
+        {
+          "option": "B",
+          "text": "B.4.5 W",
+          "latex": "4.5 W"
+        },
+        {
+          "option": "C",
+          "text": "C.7.5 W",
+          "latex": "7.5 W"
+        },
+        {
+          "option": "D",
+          "text": "D.none of these",
+          "latex": "none of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For a angle modulated sinusoidal message signal, if the maximum frequency deviation for phasemodulated and frequency modulated signal are same, then the ratio ofis _________.",
+      "question_latex": "For a angle modulated sinusoidal message signal, if the maximum frequency deviation for phasemodulated and frequency modulated signal are same, then the ratio of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "An amplitude-modulated analog waveform has a maximum amplitudeAmaxand a minimum amplitudeAmin, then for modulation index of 0.5, which of the following relations hold true?",
+      "question_latex": "An amplitude-modulated analog waveform has a maximum amplitude \\textit{A}\\textsubscript{max} and a minimum amplitude \\textit{A}\\textsubscript{min}, then for modulation index of 0.5, which of the following relations hold true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.Insufficient data",
+          "latex": "Insufficient data"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the scheme shown in figure:Letfcbe the frequency of the modulator whenx(t) = 0; Ifs(t) represents the standard phase modulated signal, then modulation index of the system, βPMis ________ (rounded off to two decimal places)",
+      "question_latex": "Consider the scheme shown in figure:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\nLet \\textit{f\\textsubscript{c}} be the frequency of the modulator when \\textit{x}(\\textit{t}) = 0; If \\textit{s}(\\textit{t}) represents the standard phase modulated signal, then modulation index of the system, $\\beta$\\textsubscript{PM} is \\_\\_\\_\\_\\_\\_\\_\\_ (rounded off to two decimal places)",
+      "options": [],
+      "answer": "12.5",
+      "solution_text": "12.50 (12.50 - 12.50)",
+      "solution_latex": "12.50 (12.50 - 12.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a FM signal,If the maximum deviation of theinstantaneous frequency from the carrier frequency is 310 Hertz, then the value of β2will be[Assumef1= 100 Hz,f2= 200 Hz and β1= 1.2]",
+      "question_latex": "Consider a FM signal, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n If the maximum deviation of the\n\\newline\n\n\tinstantaneous frequency from the carrier frequency is 310 Hertz, then the value of $\\beta$\\textsubscript{2} will be\n\\newline\n\n\t[Assume \\textit{f}\\textsubscript{1} = 100 Hz, \\textit{f}\\textsubscript{2} = 200 Hz and $\\beta$\\textsubscript{1} = 1.2]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.95",
+          "latex": "0.95"
+        },
+        {
+          "option": "B",
+          "text": "B.1.55",
+          "latex": "1.55"
+        },
+        {
+          "option": "C",
+          "text": "C.3.1",
+          "latex": "3.1"
+        },
+        {
+          "option": "D",
+          "text": "D.1",
+          "latex": "1"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the Trapezoidal pattern for AM wave shown below whose modulation depth is 0.5, then the amplitude of carrier signal is ________ volt.",
+      "question_latex": "Consider the Trapezoidal pattern for AM wave shown below whose modulation depth is 0.5, then the amplitude of carrier signal is \\_\\_\\_\\_\\_\\_\\_\\_ volt.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1",
+      "solution_latex": "1\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "An FM signal is given byis given in figure below:If the peak frequency deviation of the above signal isthen the peak amplitude of message signal,Ais ________.",
+      "question_latex": "An FM signal is given by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n is given in figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\nIf the peak frequency deviation of the above signal is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n then the peak amplitude of message signal, \\textit{A} is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5 V",
+          "latex": "5 V"
+        },
+        {
+          "option": "B",
+          "text": "B.2.5 V",
+          "latex": "2.5 V"
+        },
+        {
+          "option": "C",
+          "text": "C.10 V",
+          "latex": "10 V"
+        },
+        {
+          "option": "D",
+          "text": "D.7.5 Volt",
+          "latex": "7.5 Volt"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the spectrum of a frequency modulated wave,",
+      "question_latex": "In the spectrum of a frequency modulated wave,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.the carrier frequency disappear when the modulation index is large.",
+          "latex": "the carrier frequency disappear when the modulation index is large."
+        },
+        {
+          "option": "B",
+          "text": "B.the amplitude of any sideband depends on the modulation index.",
+          "latex": "the amplitude of any sideband depends on the modulation index."
+        },
+        {
+          "option": "C",
+          "text": "C.the total number of sidebands depends on the modulation index.",
+          "latex": "the total number of sidebands depends on the modulation index."
+        },
+        {
+          "option": "D",
+          "text": "D.the carrier frequency can not disappear.",
+          "latex": "the carrier frequency can not disappear."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A 10 MHz carrier is frequency modulated using a modulating signalem=Emsin 1000If the resultant FM signal has frequency deviation of 5 kHz, then capture range of a PLL used for demodulation is approximately",
+      "question_latex": "A 10 MHz carrier is frequency modulated using a modulating signal \\textit{e\\textsubscript{m}} = \\textit{E\\textsubscript{m}} sin 1000 \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}} If the resultant FM signal has frequency deviation of 5 kHz, then capture range of a PLL used for demodulation is approximately",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5 kHz",
+          "latex": "5 kHz"
+        },
+        {
+          "option": "B",
+          "text": "B.3.2 kHz",
+          "latex": "3.2 kHz"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.1 kHz",
+          "latex": "1 kHz"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The output of a FM modulator is fed to a frequency multiplier with a factor of 5 and it’s output is then fed to a mixer with local oscillator frequency of 6 MHz. If original frequency deviation was 15 MHz, then frequency deviation at the output of mixer will be ___________ MHz.",
+      "question_latex": "The output of a FM modulator is fed to a frequency multiplier with a factor of 5 and it's output is then fed to a mixer with local oscillator frequency of 6 MHz. If original frequency deviation was 15 MHz, then frequency deviation at the output of mixer will be \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ MHz.",
+      "options": [],
+      "answer": "74 to 76",
+      "solution_text": "75 (74 - 76)",
+      "solution_latex": "75 (74 - 76)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "When a radio receiver is tuned to 505 kHz, its local oscillator provides the mixer with an input at 1001 kHz. At the output, another signal is also received along with the desired signal, then the frequency of undesired signal station is",
+      "question_latex": "When a radio receiver is tuned to 505 kHz, its local oscillator provides the mixer with an input at 1001 kHz. At the output, another signal is also received along with the desired signal, then the frequency of undesired signal station is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1497 kHz",
+          "latex": "1497 kHz"
+        },
+        {
+          "option": "B",
+          "text": "B.496 kHz",
+          "latex": "496 kHz"
+        },
+        {
+          "option": "C",
+          "text": "C.296 kHz",
+          "latex": "296 kHz"
+        },
+        {
+          "option": "D",
+          "text": "D.1292 kHz",
+          "latex": "1292 kHz"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In a superheterodyne receiver, the tuning range required for the variable capacitor for the MW band 550 kHz to 1650 kHz withof 455 kHz is",
+      "question_latex": "In a superheterodyne receiver, the tuning range required for the variable capacitor for the MW band 550 kHz to 1650 kHz with \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}} of 455 kHz is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4.38",
+          "latex": "4.38"
+        },
+        {
+          "option": "B",
+          "text": "B.0.28",
+          "latex": "0.28"
+        },
+        {
+          "option": "C",
+          "text": "C.2.09",
+          "latex": "2.09"
+        },
+        {
+          "option": "D",
+          "text": "D.None of them",
+          "latex": "None of them"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The message signaland carrier signalare used to generate an FM signal having modulation index of 7. The frequency of the 3rd harmonic component of the FM modulated signal is _______ × 106radian/sec. (upto three decimal places)",
+      "question_latex": "The message signal \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}} and carrier signal \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}} are used to generate an FM signal having modulation index of 7. The frequency of the 3rd harmonic component of the FM modulated signal is \\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{6} radian/sec. (upto three decimal places)",
+      "options": [],
+      "answer": "62.849 to 62.86",
+      "solution_text": "62.851 (62.849 - 62.860)",
+      "solution_latex": "62.851 (62.849 - 62.860)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The range of tuning of local oscillator in a superheterodyne receiver whenfL0>fcwith broadcast frequency ranging from 504 to 1400 kHz is",
+      "question_latex": "The range of tuning of local oscillator in a superheterodyne receiver when \\textit{f}\\textsubscript{\\textit{L}0} > \\textit{f\\textsubscript{c}} with broadcast frequency ranging from 504 to 1400 kHz is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "An angle modulated signal with carrier frequencyis given byThe maximum frequency deviation is _________rad/sec.",
+      "question_latex": "An angle modulated signal with carrier frequency \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}} is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\nThe maximum frequency deviation is \\_\\_\\_\\_\\_\\_\\_\\_\\_ \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0040.png}} rad/sec.",
+      "options": [],
+      "answer": "14 to 16",
+      "solution_text": "15 (14 - 16)",
+      "solution_latex": "15 (14 - 16)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An AM signal having unmodulated carrier power of 100 Watt has total modulated transmitted power of 112.5 Watt. If operator wants to enhance the efficiency of the system and reach uptoefficiency, then the amplitude carrier must be decreased by",
+      "question_latex": "An AM signal having unmodulated carrier power of 100 Watt has total modulated transmitted power of 112.5 Watt. If operator wants to enhance the efficiency of the system and reach upto \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n efficiency, then the amplitude carrier must be decreased by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.9.36 volt",
+          "latex": "9.36 volt"
+        },
+        {
+          "option": "B",
+          "text": "B.3.2 volt",
+          "latex": "3.2 volt"
+        },
+        {
+          "option": "C",
+          "text": "C.9.69 volt",
+          "latex": "9.69 volt"
+        },
+        {
+          "option": "D",
+          "text": "D.4.46 volt",
+          "latex": "4.46 volt"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A message signalm(t) bandlimited to the frequencyfmhas a power ofPm. If the power of output signal in the below figure is 8 watt, then the value ofPmis ________ watt.",
+      "question_latex": "A message signal \\textit{m}(\\textit{t}) bandlimited to the frequency \\textit{f\\textsubscript{m}} has a power of \\textit{P\\textsubscript{m}}. If the power of output signal in the below figure is 8 watt, then the value of \\textit{P\\textsubscript{m}} is \\_\\_\\_\\_\\_\\_\\_\\_ watt. \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}",
+      "options": [],
+      "answer": "64",
+      "solution_text": "64 (64 - 64)",
+      "solution_latex": "64 (64 - 64)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For an angle modulated sinusoidal signal, if FOM (figure of merit) for frequency modulated signal and phase modulated signal are equal, then which of the following relation hold true?",
+      "question_latex": "For an angle modulated sinusoidal signal, if FOM (figure of merit) for frequency modulated signal and phase modulated signal are equal, then which of the following relation hold true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0051.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A message signalm(t) = 20 cos 100t is amplitude modulated with 75% modulation depth. For demodulating the AM signal using an envelope detector, the maximum RC time constant will be ________ ms. (rounded off to two decimal places)",
+      "question_latex": "A message signal \\textit{m}(\\textit{t}) = 20 cos 100t is amplitude modulated with 75\\% modulation depth. For demodulating the AM signal using an envelope detector, the maximum RC time constant will be \\_\\_\\_\\_\\_\\_\\_\\_ ms. (rounded off to two decimal places)",
+      "options": [],
+      "answer": "8.81 to 8.9",
+      "solution_text": "8.82 (8.81 - 8.90)",
+      "solution_latex": "8.82 (8.81 - 8.90)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following statement(s) is/are correct?",
+      "question_latex": "Which of the following statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Pre-emphasis is the process of artificial boosting of high frequency components ofm(t) to increase corresponding SNR.",
+          "latex": "Pre-emphasis is the process of artificial boosting of high frequency components of \\textit{m}(\\textit{t}) to increase corresponding SNR."
+        },
+        {
+          "option": "B",
+          "text": "B.Generally, a low pass filter is used to perform de-emphasis.",
+          "latex": "Generally, a low pass filter is used to perform de-emphasis."
+        },
+        {
+          "option": "C",
+          "text": "C.For audio signal pre-emphasis and de-emphasis is not required whereas for video signal preemphasis and de-emphasis is required.",
+          "latex": "For audio signal pre-emphasis and de-emphasis is not required whereas for video signal preemphasis and de-emphasis is required."
+        },
+        {
+          "option": "D",
+          "text": "D.First stage of the receiver contributes the maximum to the noise figure of the receiver.",
+          "latex": "First stage of the receiver contributes the maximum to the noise figure of the receiver."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A Gaussian message signalis applied to a phase modulator. If the maximum frequency deviation of the resultant phase modulated signal is 3.43 kHz, then the phase sensitivity of the modulator is",
+      "question_latex": "A Gaussian message signal \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0056.png}} is applied to a phase modulator. If the maximum frequency deviation of the resultant phase modulated signal is 3.43 kHz, then the phase sensitivity of the modulator is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.25125 rad/volt",
+          "latex": "25125 rad/volt"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.20321 rad/volt",
+          "latex": "20321 rad/volt"
+        },
+        {
+          "option": "D",
+          "text": "D.0",
+          "latex": "0"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following statement(s) is/are correct?",
+      "question_latex": "Which of the following statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.For the generation of SSB-SC signal, filter method or phasing method is used.",
+          "latex": "For the generation of SSB-SC signal, filter method or phasing method is used."
+        },
+        {
+          "option": "B",
+          "text": "B.For a message signalm(t), when transmitted using SSB-SC modulation scheme, if the power used in SSB-SC modulation scheme (w.r.t AM) is 9.84%, it implies the modulation depth of 0.7 for the AM signal.",
+          "latex": "For a message signal \\textit{m}(\\textit{t}), when transmitted using SSB-SC modulation scheme, if the power used in SSB-SC modulation scheme (w.r.t AM) is 9.84\\%, it implies the modulation depth of 0.7 for the AM signal."
+        },
+        {
+          "option": "C",
+          "text": "C.For the demodulation of SSB-SC signal weaver’s method is used at the receiver side.",
+          "latex": "For the demodulation of SSB-SC signal weaver's method is used at the receiver side."
+        },
+        {
+          "option": "D",
+          "text": "D.SSB-SC modulation is also called as asymmetric sideband system which is a compromise between DSB-SC and DSB-FC modulation.",
+          "latex": "SSB-SC modulation is also called as asymmetric sideband system which is a compromise between DSB-SC and DSB-FC modulation."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A message signalmodulates the carrierwherefc= 10 MHz to produce an AM signal with sideband power of 6.25 watts. For demodulating the generated AM signal, envelope detector is used. Then the maximum envelope detector time constant is",
+      "question_latex": "A message signal \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}\n modulates the carrier \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0060.png}} where \\textit{f\\textsubscript{c}} = 10 MHz to produce an AM signal with sideband power of 6.25 watts. For demodulating the generated AM signal, envelope detector is used. Then the maximum envelope detector time constant is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.122.52 msec",
+          "latex": "122.52 msec"
+        },
+        {
+          "option": "B",
+          "text": "B.122.52 μsec",
+          "latex": "122.52 $\\mu$sec"
+        },
+        {
+          "option": "C",
+          "text": "C.62.5 μsec",
+          "latex": "62.5 $\\mu$sec"
+        },
+        {
+          "option": "D",
+          "text": "D.769.81 μsec",
+          "latex": "769.81 $\\mu$sec"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A 2 kHz single tone signal is used to generate both AM and an FM signal. The modulation index β of FM signal is 8. If the frequency component at (fc± 2000) Hz have the same magnitude in AM as well as in FM signal, then the efficiency of the AM modulated signal is ________%. (upto two decimal places)(AssumeJ1(8) = 0.24)",
+      "question_latex": "A 2 kHz single tone signal is used to generate both AM and an FM signal. The modulation index $\\beta$ of FM signal is 8. If the frequency component at (\\textit{f\\textsubscript{c}} $\\pm$ 2000) Hz have the same magnitude in AM as well as in FM signal, then the efficiency of the AM modulated signal is \\_\\_\\_\\_\\_\\_\\_\\_\\%. (upto two decimal places)\n\\newline\n\n(Assume \\textit{J}\\textsubscript{1}(8) = 0.24)",
+      "options": [],
+      "answer": "10.33",
+      "solution_text": "10.33 (10.25 - 10.35)",
+      "solution_latex": "10.33 (10.25 - 10.35)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following statements is not correct?",
+      "question_latex": "Which of the following statements is not correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.In modulation, base band signal is converted to bandpass signal.",
+          "latex": "In modulation, base band signal is converted to bandpass signal."
+        },
+        {
+          "option": "B",
+          "text": "B.Amplitude modulation are non-linear modulation scheme whereas angle modulation are linear modulation scheme.",
+          "latex": "Amplitude modulation are non-linear modulation scheme whereas angle modulation are linear modulation scheme."
+        },
+        {
+          "option": "C",
+          "text": "C.Phase modulation is non-linear modulation scheme.",
+          "latex": "Phase modulation is non-linear modulation scheme."
+        },
+        {
+          "option": "D",
+          "text": "D.Limiter is used to eliminate the noise effects in a FM detector.",
+          "latex": "Limiter is used to eliminate the noise effects in a FM detector."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• The purpose of the limiter is to provide a constant level of the signal to the FM demodulator, thus reducing the effect of signal level changes in the output.• Amplitude modulation are linear modulation scheme whereas angle modulation are non-linear modulation scheme.• In modulation, base band signal is converted to bandpass signal, whereby the signal is shifted to a higher frequency range.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ The purpose of the limiter is to provide a constant level of the signal to the FM demodulator, thus reducing the effect of signal level changes in the output.\n\\newline\n\n\t$\\bullet$ Amplitude modulation are linear modulation scheme whereas angle modulation are non-linear modulation scheme.\n\\newline\n\n\t$\\bullet$ In modulation, base band signal is converted to bandpass signal, whereby the signal is shifted to a higher frequency range."
+    },
+    {
+      "qnum": "29",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A message signal given byis amplitude modulated with a carrier of frequency ωcto generateS(t) = [1 +m(t)] cos ωct, then the percentage of power wastage in AM as compared to DSB-SC modulation scheme is _______% (rounded off to two decimal places)",
+      "question_latex": "A message signal given by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}\n is amplitude modulated with a carrier of frequency $\\omega$\\textit{\\textsubscript{c}} to generate \\textit{S}(\\textit{t}) = [1 + \\textit{m}(\\textit{t})] cos $\\omega$\\textit{\\textsubscript{c}t}, then the percentage of power wastage in AM as compared to DSB-SC modulation scheme is \\_\\_\\_\\_\\_\\_\\_\\% (rounded off to two decimal places)",
+      "options": [],
+      "answer": "47 to 47.2",
+      "solution_text": "47.06 (47.00 - 47.20)",
+      "solution_latex": "47.06 (47.00 - 47.20)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the scheme below:is given as= [1+Kam(t)]cos ωctand |Kam(t)| < 1. Also,m(t) is band limited toWHz and LPF has a bandwidth of 2 W Hz. Assumefc>>> 2 W. Ify(t) =A+Bm(t), thenBis equal to",
+      "question_latex": "Consider the scheme below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0067.png}} is given as \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0068.png}} = [1+ \\textit{K\\textsubscript{a}}\\textit{m}(\\textit{t})]cos $\\omega$\\textit{\\textsubscript{c}t} and |\\textit{K\\textsubscript{a}}\\textit{m}(\\textit{t})| < 1. Also, \\textit{m}(\\textit{t}) is band limited to \\textit{W} Hz and LPF has a bandwidth of 2 W Hz. Assume \\textit{f\\textsubscript{c}} >>> 2 W. If \\textit{y}(\\textit{t}) = \\textit{A} + \\textit{Bm}(\\textit{t}), then \\textit{B} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.866Ka",
+          "latex": "0.866 \\textit{K\\textsubscript{a}}"
+        },
+        {
+          "option": "B",
+          "text": "B.0.707Ka",
+          "latex": "0.707 \\textit{K\\textsubscript{a}}"
+        },
+        {
+          "option": "C",
+          "text": "C.0.5Ka",
+          "latex": "0.5 \\textit{K\\textsubscript{a}}"
+        },
+        {
+          "option": "D",
+          "text": "D.0.25Ka",
+          "latex": "0.25 \\textit{K\\textsubscript{a}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider an AM superheterodyne receiver with intermediate frequency of 455 kHz and having tracking error characteristics as follows:If the maximum frequency of modulating signal is 8 kHz, then bandwidth of the IF amplifier of the receiver is ________ kHz.",
+      "question_latex": "Consider an AM superheterodyne receiver with intermediate frequency of 455 kHz and having tracking error characteristics as follows:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}\n\n\n\n\nIf the maximum frequency of modulating signal is 8 kHz, then bandwidth of the IF amplifier of the receiver is \\_\\_\\_\\_\\_\\_\\_\\_ kHz.",
+      "options": [],
+      "answer": "23 to 25",
+      "solution_text": "24 (23 - 25)",
+      "solution_latex": "24 (23 - 25)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Armstrong method followed by frequency multiplier is used to generate wideband frequency modulated signal as shown below:(Every symbol has its standard meaning)Which of the following option(s) is/are not correct?",
+      "question_latex": "Armstrong method followed by frequency multiplier is used to generate wideband frequency modulated signal as shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}\n\n\n\n\n(Every symbol has its standard meaning)\n\\newline\n\nWhich of the following option(s) is/are not correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The multiplying factor ‘n’ of the frequency multiplier is 50.",
+          "latex": "The multiplying factor `\\textit{n}' of the frequency multiplier is 50."
+        },
+        {
+          "option": "B",
+          "text": "B.There is no effect of frequency multiplier on carrier frequency.",
+          "latex": "There is no effect of frequency multiplier on carrier frequency."
+        },
+        {
+          "option": "C",
+          "text": "C.Mixer affects the modulation index of the FM signal.",
+          "latex": "Mixer affects the modulation index of the FM signal."
+        },
+        {
+          "option": "D",
+          "text": "D.For up conversion, the local oscillator frequency must be 80 MHz.",
+          "latex": "For up conversion, the local oscillator frequency must be 80 MHz."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The antenna current of an AM broadcast transmitter modulated to a depth of 100% by an audio sine wave iswhich increases todue to simultaneous modulation by another audio sine wave. The modulation index due to second sine wave is _________. (rounded off to two decimal places)",
+      "question_latex": "The antenna current of an AM broadcast transmitter modulated to a depth of 100\\% by an audio sine wave is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}\n which increases to \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0077.png}} due to simultaneous modulation by another audio sine wave. The modulation index due to second sine wave is \\_\\_\\_\\_\\_\\_\\_\\_\\_. (rounded off to two decimal places)",
+      "options": [],
+      "answer": "0.98 to 1.02",
+      "solution_text": "1.00 (0.98 - 1.02)",
+      "solution_latex": "1.00 (0.98 - 1.02)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "num": 43,
+  "title": "Topicwise Test-17 Part Syllabus GATE 2026 EC Digital circuits-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/068_Topicwise Test-17 Part Syllabus GATE 2026 EC Digital circuits-1.html",
+  "question_count": 17,
+  "image_count": 52,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If (84)X(in base-Xnumber system) is equal to (64)Y(in base-Ynumber system), then possible values ofXandYare respectively",
+      "question_latex": "If (84)\\textsubscript{X} (in base-\\textit{X} number system) is equal to (64)\\textsubscript{Y} (in base-\\textit{Y} number system), then possible values of \\textit{X} and \\textit{Y} are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.8, 6",
+          "latex": "8, 6"
+        },
+        {
+          "option": "B",
+          "text": "B.12, 18",
+          "latex": "12, 18"
+        },
+        {
+          "option": "C",
+          "text": "C.9, 12",
+          "latex": "9, 12"
+        },
+        {
+          "option": "D",
+          "text": "D.4, 3",
+          "latex": "4, 3"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the logic circuit shown below:The circuit acts as",
+      "question_latex": "Consider the logic circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\nThe circuit acts as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.buffer forA=B",
+          "latex": "buffer for \\textit{A} = \\textit{B}"
+        },
+        {
+          "option": "B",
+          "text": "B.inverter forA≠B",
+          "latex": "inverter for \\textit{A} $\\ne$ \\textit{B}"
+        },
+        {
+          "option": "C",
+          "text": "C.OR gate for allA,B",
+          "latex": "OR gate for all \\textit{A}, \\textit{B}"
+        },
+        {
+          "option": "D",
+          "text": "D.AND gate for allA,B",
+          "latex": "AND gate for all \\textit{A}, \\textit{B}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The sum of the decimal values of the Gray codes for decimal numbers 0-9 is ________ .",
+      "question_latex": "The sum of the decimal values of the Gray codes for decimal numbers 0-9 is \\_\\_\\_\\_\\_\\_\\_\\_ .",
+      "options": [],
+      "answer": "53",
+      "solution_text": "53 (53 - 53)",
+      "solution_latex": "53 (53 - 53)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A functionF(A,B,C) = Σm{1, 2, 4, 7} is to be implemented using a 4 : 1 MUX with ‘AandC’ as select lines. Which of the following gives correct inputs for the multiplexer?",
+      "question_latex": "A function \\textit{F}(\\textit{A}, \\textit{B}, \\textit{C}) = $\\Sigma$\\textit{m}\\{1, 2, 4, 7\\} is to be implemented using a 4 : 1 MUX with `\\textit{A} and \\textit{C}' as select lines. Which of the following gives correct inputs for the multiplexer?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Number of two input NAND Gates required to realize a 3-bit majority function is:",
+      "question_latex": "Number of two input NAND Gates required to realize a 3-bit majority function is:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.4",
+          "latex": "4"
+        },
+        {
+          "option": "C",
+          "text": "C.5",
+          "latex": "5"
+        },
+        {
+          "option": "D",
+          "text": "D.6",
+          "latex": "6"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A function ‘F’ is to be implemented using a 2 × 1 Multiplexer only where,The number of 2 × 1 MUX required to implementFis:",
+      "question_latex": "A function `\\textit{F}' is to be implemented using a 2 $\\times$ 1 Multiplexer only where,\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}\n\n\n\n\nThe number of 2 $\\times$ 1 MUX required to implement \\textit{F} is:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.12",
+          "latex": "12"
+        },
+        {
+          "option": "B",
+          "text": "B.13",
+          "latex": "13"
+        },
+        {
+          "option": "C",
+          "text": "C.14",
+          "latex": "14"
+        },
+        {
+          "option": "D",
+          "text": "D.15",
+          "latex": "15"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The sum of all the digits in the number obtained after doing the 10’s complement of 988.79 is _______.",
+      "question_latex": "The sum of all the digits in the number obtained after doing the 10's complement of 988.79 is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5 (5 - 5)",
+      "solution_latex": "5 (5 - 5)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Two functionsF1andF2are given as;F1= Σm(0, 1, 2, 3, 6, 7, 13, 15)F2= Σm(2, 3, 6, 7, 10, 11, 12)The no. of Essential Prime Implicants (EPIs) inF1andF2areAandB. The value ofis _______.",
+      "question_latex": "Two functions \\textit{F}\\textsubscript{1} and \\textit{F}\\textsubscript{2} are given as;\n\\newline\n\n\\textit{F}\\textsubscript{1} = $\\Sigma$\\textit{m}(0, 1, 2, 3, 6, 7, 13, 15)\n\\newline\n\n\\textit{F}\\textsubscript{2} = $\\Sigma$\\textit{m}(2, 3, 6, 7, 10, 11, 12)\n\\newline\n\nThe no. of Essential Prime Implicants (EPIs) in \\textit{F}\\textsubscript{1} and \\textit{F}\\textsubscript{2} are \\textit{A} and \\textit{B}. The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A 4-bit BCD (B4B3B2B1) to Excess-3 code (X4X3X2X1) converter circuit is to be designed. Which of the given minimal expression is correct?",
+      "question_latex": "A 4-bit BCD (\\textit{B}\\textsubscript{4}\\textit{B}\\textsubscript{3}\\textit{B}\\textsubscript{2}\\textit{B}\\textsubscript{1}) to Excess-3 code (\\textit{X}\\textsubscript{4} \\textit{X}\\textsubscript{3} \\textit{X}\\textsubscript{2} \\textit{X}\\textsubscript{1}) converter circuit is to be designed. Which of the given minimal expression is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following gives the correct simplification of the Boolean expressions?",
+      "question_latex": "Which of the following gives the correct simplification of the Boolean expressions?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A functionFis to be implemented using a 4 : 1 multiplexer whereF(A,B,C) = ΠM(0, 3, 5, 6).Which of the following is not correct?",
+      "question_latex": "A function \\textit{F} is to be implemented using a 4 : 1 multiplexer where \\textit{F}(\\textit{A}, \\textit{B}, \\textit{C}) = $\\Pi$\\textit{M}(0, 3, 5, 6).\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\nWhich of the following is not correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.Fis output difference function of a full subtractor.",
+          "latex": "\\textit{F} is output difference function of a full subtractor."
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the logic circuit shown in the figure below:The outputFis given by",
+      "question_latex": "Consider the logic circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\nThe output \\textit{F} is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "An 8-bit SISO shift register is connected with a 4-bit PISO register as shown in the figure below.The minimum number of clock pulses required to get the 4-bit input data at the output is equal to __________.",
+      "question_latex": "An 8-bit SISO shift register is connected with a 4-bit PISO register as shown in the figure below.\n\\newline\n\nThe minimum number of clock pulses required to get the 4-bit input data at the output is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}",
+      "options": [],
+      "answer": "12",
+      "solution_text": "12 (12 - 12)",
+      "solution_latex": "12 (12 - 12)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A Boolean function is given as,Then the minimum number of two input NAND gates required to implement this function is ________.",
+      "question_latex": "A Boolean function is given as,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\nThen the minimum number of two input NAND gates required to implement this function is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "6",
+      "solution_text": "6 (6 - 6)",
+      "solution_latex": "6 (6 - 6)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The number (110011)2is numerically equal to",
+      "question_latex": "The number (110011)\\textsubscript{2} is numerically equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(51)9",
+          "latex": "(51)\\textsubscript{9}"
+        },
+        {
+          "option": "B",
+          "text": "B.(63)8",
+          "latex": "(63)\\textsubscript{8}"
+        },
+        {
+          "option": "C",
+          "text": "C.(33)16",
+          "latex": "(33)\\textsubscript{16}"
+        },
+        {
+          "option": "D",
+          "text": "D.(303)4",
+          "latex": "(303)\\textsubscript{4}"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The output ‘Y’ of the multiplexer circuit shown in figure below is",
+      "question_latex": "The output `\\textit{Y}' of the multiplexer circuit shown in figure below is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0047.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0048.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0049.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a Boolean expression,The minimum number of NAND-gates required to implement this function ‘f’ will be ______.",
+      "question_latex": "Consider a Boolean expression,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}\n\n\n\n\nThe minimum number of NAND-gates required to implement this function `f\\textit{ }' will be \\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0)",
+      "solution_latex": "0 (0 - 0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    }
+  ]
+}

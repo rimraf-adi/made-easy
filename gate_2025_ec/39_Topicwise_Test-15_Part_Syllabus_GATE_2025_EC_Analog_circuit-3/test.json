@@ -1,0 +1,461 @@
+{
+  "num": 39,
+  "title": "Topicwise Test-15 Part Syllabus GATE 2025 EC Analog circuit-3",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/063_Topicwise Test-15 Part Syllabus GATE 2025 EC Analog circuit-3.html",
+  "question_count": 17,
+  "image_count": 47,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown below:The basic op-amp shown in the circuit is ideal. The mathematical operation performed by the amplifier circuit and the value ofVoifis respectively given by",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nThe basic op-amp shown in the circuit is ideal. The mathematical operation performed by the amplifier circuit and the value of \\textit{V\\textsubscript{o}} if \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n is respectively given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Summation; 60 V",
+          "latex": "Summation; 60 V"
+        },
+        {
+          "option": "B",
+          "text": "B.Integrator ; 20 V",
+          "latex": "Integrator ; 20 V"
+        },
+        {
+          "option": "C",
+          "text": "C.Subtraction ; 30 V",
+          "latex": "Subtraction ; 30 V"
+        },
+        {
+          "option": "D",
+          "text": "D.Logarithm; 20 V",
+          "latex": "Logarithm; 20 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit shown,Voutfor the inputVinis –12 V. Then, the value ofVinmay be",
+      "question_latex": "For the circuit shown, \\textit{V}\\textsubscript{out} for the input \\textit{V}\\textsubscript{in} is --12 V. Then, the value of \\textit{V}\\textsubscript{in} may be\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–5 V",
+          "latex": "--5 V"
+        },
+        {
+          "option": "B",
+          "text": "B.2 V",
+          "latex": "2 V"
+        },
+        {
+          "option": "C",
+          "text": "C.–0.5 V",
+          "latex": "--0.5 V"
+        },
+        {
+          "option": "D",
+          "text": "D.0.5 V",
+          "latex": "0.5 V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For an ideal op-amp, which of the following properties is not correct?",
+      "question_latex": "For an ideal op-amp, which of the following properties is not correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Open loop voltage gain is infinite",
+          "latex": "Open loop voltage gain is infinite"
+        },
+        {
+          "option": "B",
+          "text": "B.Input resistance is infinite",
+          "latex": "Input resistance is infinite"
+        },
+        {
+          "option": "C",
+          "text": "C.Slew rate is infinite",
+          "latex": "Slew rate is infinite"
+        },
+        {
+          "option": "D",
+          "text": "D.CMRR is zero",
+          "latex": "CMRR is zero"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)For ideal op-amp, CMRR is infinite. i.e. differential gain is infinite and common-mode gain is zero",
+      "solution_latex": "(d)\n\\newline\n\n\tFor ideal op-amp, CMRR is infinite. i.e. differential gain is infinite and common-mode gain is zero"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit given below,IfX1andX2are inductors andX3is capacitor, then the circuit is know as",
+      "question_latex": "For the circuit given below,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n\n\n\n\nIf \\textit{X}\\textsubscript{1} and \\textit{X}\\textsubscript{2} are inductors and \\textit{X}\\textsubscript{3} is capacitor, then the circuit is know as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Colpitts oscillator",
+          "latex": "Colpitts oscillator"
+        },
+        {
+          "option": "B",
+          "text": "B.Wien bridge oscillator",
+          "latex": "Wien bridge oscillator"
+        },
+        {
+          "option": "C",
+          "text": "C.Hartley oscillator",
+          "latex": "Hartley oscillator"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the these",
+          "latex": "None of the these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)In Hartley Oscillator,X1andX2are inductors andX3is a capacitor and in the Colpitts oscillator,X1andX2are capacitors andX3is an inductor.",
+      "solution_latex": "(c)\n\\newline\n\n\tIn Hartley Oscillator, \\textit{X}\\textsubscript{1} and \\textit{X}\\textsubscript{2} are inductors and \\textit{X}\\textsubscript{3} is a capacitor and in the Colpitts oscillator, \\textit{X}\\textsubscript{1} and \\textit{X}\\textsubscript{2} are capacitors and \\textit{X}\\textsubscript{3} is an inductor."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the Schmitt trigger with parametersR1= 10 kΩ andR2= 90 kΩ. LetVH= 10 V andVL= –10 V.The hysteresis width of the Schmitt trigger shown below is ______.",
+      "question_latex": "Consider the Schmitt trigger with parameters \\textit{R}\\textsubscript{1} = 10 k$\\Omega$ and \\textit{R}\\textsubscript{2} = 90 k$\\Omega$. Let \\textit{V\\textsubscript{H}} = 10 V and \\textit{V\\textsubscript{L}} = --10 V.\n\n\n\n\nThe hysteresis width of the Schmitt trigger shown below is \\_\\_\\_\\_\\_\\_.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.1 V",
+          "latex": "0.1 V"
+        },
+        {
+          "option": "B",
+          "text": "B.0 V",
+          "latex": "0 V"
+        },
+        {
+          "option": "C",
+          "text": "C.2 V",
+          "latex": "2 V"
+        },
+        {
+          "option": "D",
+          "text": "D.1 V",
+          "latex": "1 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For an input ofmV in the circuit shown, the value of maximum frequency that may be used if the op-amp has the slew rate SR = 0.4 V/μs is _______ kHz. (Rounded off to two decimal places)",
+      "question_latex": "For an input of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} mV in the circuit shown, the value of maximum frequency that may be used if the op-amp has the slew rate SR = 0.4 V/$\\mu$s is \\_\\_\\_\\_\\_\\_\\_ kHz. (Rounded off to two decimal places)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}",
+      "options": [],
+      "answer": "0.28 to 0.34",
+      "solution_text": "2 (0.28 - 0.34)",
+      "solution_latex": "2 (0.28 - 0.34)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the integrator circuit shown in figure,Assume that voltageVCacross the capacitor is zero at t = 0. A step input voltage ofV1= –1V is applied att= 0. The time constant required such that the output reaches +10 V att= 1 ms is _______ msec.",
+      "question_latex": "Consider the integrator circuit shown in figure,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\nAssume that voltage \\textit{V\\textsubscript{C}} across the capacitor is zero at t = 0. A step input voltage of \\textit{V}\\textsubscript{1} = --1V is applied at \\textit{t} = 0. The time constant required such that the output reaches +10 V at \\textit{t} = 1 ms is \\_\\_\\_\\_\\_\\_\\_ msec.",
+      "options": [],
+      "answer": "0.08 to 0.12",
+      "solution_text": "0.1 (0.08 - 0.12)",
+      "solution_latex": "0.1 (0.08 - 0.12)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider an ideal summing amplifier as shown in the figure below:IfRf= 40 kΩ andVo= –1.5 mV forV1= 250 μV,V2= 200 μV andV3= 75 μV.Then, the resistanceR2is ____________ kΩ.",
+      "question_latex": "Consider an ideal summing amplifier as shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\nIf \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n \\textit{R\\textsubscript{f}} = 40 k$\\Omega$ and \\textit{V\\textsubscript{o}} = --1.5 mV for \\textit{V}\\textsubscript{1} = 250 $\\mu$V, \\textit{V}\\textsubscript{2} = 200 $\\mu$V and \\textit{V}\\textsubscript{3} = 75 $\\mu$V.\n\\newline\n\n\tThen, the resistance \\textit{R}\\textsubscript{2} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ k$\\Omega$.",
+      "options": [],
+      "answer": "20",
+      "solution_text": "20 (20 - 20)",
+      "solution_latex": "20 (20 - 20)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit given below,Ifthen which of the following option(s) is/are correct?",
+      "question_latex": "Consider the circuit given below,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\nIf \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} then which of the following option(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Load currentis independent ofZLand is equal to 5 mA.",
+          "latex": "Load current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}} is independent of \\textit{Z\\textsubscript{L}} and is equal to 5 mA."
+        },
+        {
+          "option": "B",
+          "text": "B.Load currentis dependent onZLand is equal to 0.5 mA.",
+          "latex": "Load current \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}} is dependent on \\textit{Z\\textsubscript{L}} and is equal to 0.5 mA."
+        },
+        {
+          "option": "C",
+          "text": "C.The output voltageVo= 6 V.",
+          "latex": "The output voltage \\textit{V}\\textsubscript{o} = 6 V."
+        },
+        {
+          "option": "D",
+          "text": "D.Current i3 = 5.5 mA",
+          "latex": "Current i3 = 5.5 mA"
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A crystal has the following parameters:LS= 0.33 H,CS= 0.065 pF,CP= 1 pF andRS= 5.5 kΩ. By what percent does the parallel resonant frequency exceed the series resonant frequency?",
+      "question_latex": "A crystal has the following parameters: \\textit{L\\textsubscript{S}} = 0.33 H, \\textit{C\\textsubscript{S}} = 0.065 pF, \\textit{C\\textsubscript{P}} = 1 pF and \\textit{R\\textsubscript{S}} = 5.5 k$\\Omega$. By what percent does the parallel resonant frequency exceed the series resonant frequency?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5%",
+          "latex": "5\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.9%",
+          "latex": "9\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.3.2%",
+          "latex": "3.2\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.6%",
+          "latex": "6\\%"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An amplifier with feedback has voltage gain equal to 40. To produce a specified output, the input voltage required without feedback is 0.1 V. When feedback has been provided the input must be increased to 2.4 V to produce the same output. The value of feedback ratio is",
+      "question_latex": "An amplifier with feedback has voltage gain equal to 40. To produce a specified output, the input voltage required without feedback is 0.1 V. When feedback has been provided the input must be increased to 2.4 V to produce the same output. The value of feedback ratio is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–1.5",
+          "latex": "--1.5"
+        },
+        {
+          "option": "B",
+          "text": "B.–0.99",
+          "latex": "--0.99"
+        },
+        {
+          "option": "C",
+          "text": "C.–1",
+          "latex": "--1"
+        },
+        {
+          "option": "D",
+          "text": "D.–0.024",
+          "latex": "--0.024"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An amplifier gain changes by ±10%. Using negative feedback, the amplifier is to be modified to provide a gain of 100 with ±0.1% variation. The required open loop gain of the amplifier is",
+      "question_latex": "An amplifier gain changes by $\\pm$10\\%. Using negative feedback, the amplifier is to be modified to provide a gain of 100 with $\\pm$0.1\\% variation. The required open loop gain of the amplifier is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.105",
+          "latex": "10\\textsuperscript{5}"
+        },
+        {
+          "option": "B",
+          "text": "B.106",
+          "latex": "10\\textsuperscript{6}"
+        },
+        {
+          "option": "C",
+          "text": "C.104",
+          "latex": "10\\textsuperscript{4}"
+        },
+        {
+          "option": "D",
+          "text": "D.103",
+          "latex": "10\\textsuperscript{3}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An amplifier has an input impedance of 1 kΩ, output impedance of 10 kΩ and a voltage gain of 104. If a voltage series negative feedback with β = 0.02 is applied to it, then the input and output impedance of the amplifier is given by",
+      "question_latex": "An amplifier has an input impedance of 1 k$\\Omega$, output impedance of 10 k$\\Omega$ and a voltage gain of 10\\textsuperscript{4}. If a voltage series negative feedback with $\\beta$ = 0.02 is applied to it, then the input and output impedance of the amplifier is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For the circuit shown below, the frequency of oscillation is _____ Hertz.(Rounded off to two decimal places) (Assume op-amp to be ideal)",
+      "question_latex": "For the circuit shown below, the frequency of oscillation is \\_\\_\\_\\_\\_ Hertz.\n\\newline\n\n\t(Rounded off to two decimal places) (Assume op-amp to be ideal)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}",
+      "options": [],
+      "answer": "33.8 to 33.9",
+      "solution_text": "33.86 (33.80 - 33.90)",
+      "solution_latex": "33.86 (33.80 - 33.90)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For the circuit shown below, the output voltage in steady state condition, is (i)Vo1when switch S is open, and (ii)Vo2when switch S is closed. The value ofVo1+Vo2is _______ Volts.",
+      "question_latex": "For the circuit shown below, the output voltage in steady state condition, is (i) \\textit{V}\\textsubscript{\\textit{o}1} when switch S is open, and (ii) \\textit{V}\\textsubscript{\\textit{o}2} when switch S is closed. The value of \\textit{V}\\textsubscript{\\textit{o}1} +\\textit{V}\\textsubscript{\\textit{o}2} is \\_\\_\\_\\_\\_\\_\\_ Volts.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}",
+      "options": [],
+      "answer": "-3",
+      "solution_text": "-3 (-3 - -3)",
+      "solution_latex": "-3 (-3 - -3)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An amplifier has a differential gain ofAd= 6000 and the input voltage ofμV andThe difference between the output for CMRR of 200 and 105is ________ mV. (Rounded off to one decimal place)",
+      "question_latex": "An amplifier has a differential gain of \\textit{A\\textsubscript{d}} = 6000 and the input voltage of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0039.png}} $\\mu$V and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0040.png}} The difference between the output for CMRR of 200 and 10\\textsuperscript{5} is \\_\\_\\_\\_\\_\\_\\_\\_ mV. (Rounded off to one decimal place)",
+      "options": [],
+      "answer": "4 to 6",
+      "solution_text": "5.1 (4 - 6)",
+      "solution_latex": "5.1 (4 - 6)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown below,Which of the following option(s) is/are correct?",
+      "question_latex": "Consider the circuit shown below,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\nWhich of the following option(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.The difference between upper and lower cut-off frequency is 80 Hz.",
+          "latex": "The difference between upper and lower cut-off frequency is 80 Hz."
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    }
+  ]
+}

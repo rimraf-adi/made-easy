@@ -1,0 +1,461 @@
+{
+  "num": 41,
+  "title": "Topicwise Test-15 Part Syllabus GATE 2026 EC Analog circuit-3",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/064_Topicwise Test-15 Part Syllabus GATE 2026 EC Analog circuit-3.html",
+  "question_count": 17,
+  "image_count": 47,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The opamp in circuit shown has input offset voltage 2 mV and it is ideal otherwise. IfV1=V2= 0 thenV0is",
+      "question_latex": "The opamp in circuit shown has input offset voltage 2 mV and it is ideal otherwise. If \\textit{V}\\textsubscript{1} = \\textit{V}\\textsubscript{2} = 0 then \\textit{V}\\textsubscript{0} is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.42 mV",
+          "latex": "42 mV"
+        },
+        {
+          "option": "B",
+          "text": "B.2 mV",
+          "latex": "2 mV"
+        },
+        {
+          "option": "C",
+          "text": "C.22 mV",
+          "latex": "22 mV"
+        },
+        {
+          "option": "D",
+          "text": "D.–10 mV",
+          "latex": "--10 mV"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the op-amp shown in figure below:If the op-amp is ideal, then the threshold voltages of the circuit is",
+      "question_latex": "Consider the op-amp shown in figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\nIf the op-amp is ideal, then the threshold voltages of the circuit is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 V, –2 V",
+          "latex": "2 V, --2 V"
+        },
+        {
+          "option": "B",
+          "text": "B.12 V, –12 V",
+          "latex": "12 V, --12 V"
+        },
+        {
+          "option": "C",
+          "text": "C.1.6 V, –1.6 V",
+          "latex": "1.6 V, --1.6 V"
+        },
+        {
+          "option": "D",
+          "text": "D.2.4 V, –2.4 V",
+          "latex": "2.4 V, --2.4 V"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the circuit shown below,Let at startVout= –15 V, then the input voltage (Vin) for which the output changes from –15 V to 15 V is",
+      "question_latex": "For the circuit shown below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\nLet at start \\textit{V}\\textsubscript{out} = --15 V, then the input voltage (\\textit{V}\\textsubscript{in}) for which the output changes from --15 V to 15 V is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–2.5 V",
+          "latex": "--2.5 V"
+        },
+        {
+          "option": "B",
+          "text": "B.–3 V",
+          "latex": "--3 V"
+        },
+        {
+          "option": "C",
+          "text": "C.–1.5 V",
+          "latex": "--1.5 V"
+        },
+        {
+          "option": "D",
+          "text": "D.–2.15 V",
+          "latex": "--2.15 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown below:The value ofCrequired for sinusoidal oscillation of frequency 7 kHz is",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nThe value of \\textit{C} required for sinusoidal oscillation of frequency 7 kHz is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.18 nF",
+          "latex": "3.18 nF"
+        },
+        {
+          "option": "B",
+          "text": "B.74.8 μF",
+          "latex": "74.8 $\\mu$F"
+        },
+        {
+          "option": "C",
+          "text": "C.31.8 μF",
+          "latex": "31.8 $\\mu$F"
+        },
+        {
+          "option": "D",
+          "text": "D.7.58 nF",
+          "latex": "7.58 nF"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "From the given below options, choose which of the following circuit is incorrectly matched with their name?",
+      "question_latex": "From the given below options, choose which of the following circuit is incorrectly matched with their name?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The voltage gain versus frequency curve of an op-amp is shown in figure.The gain Bandwidth product of the op-amp is ________ MHz.",
+      "question_latex": "The voltage gain versus frequency curve of an op-amp is shown in figure.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\nThe gain Bandwidth product of the op-amp is \\_\\_\\_\\_\\_\\_\\_\\_ MHz.",
+      "options": [],
+      "answer": "0.2",
+      "solution_text": "0.2 (0.2 - 0.2)",
+      "solution_latex": "0.2 (0.2 - 0.2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the difference amplifier shown below:The CMRR of the difference amplifier is _________ dB. (Rounded upto two decimal places)",
+      "question_latex": "Consider the difference amplifier shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\nThe CMRR of the difference amplifier is \\_\\_\\_\\_\\_\\_\\_\\_\\_ dB. (Rounded upto two decimal places)",
+      "options": [],
+      "answer": "28.46",
+      "solution_text": "28.46 (28.00 - 29.00)",
+      "solution_latex": "28.46 (28.00 - 29.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown below:If the inputsV1=V2= V; then the output of the op-amp is _________ volt.",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\nIf the inputs \\textit{V}\\textsubscript{1} = \\textit{V}\\textsubscript{2} = V; then the output of the op-amp is \\_\\_\\_\\_\\_\\_\\_\\_\\_ volt.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0)",
+      "solution_latex": "0 (0 - 0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For an ideal op-amp, which of the following properties is/are incorrect?",
+      "question_latex": "For an ideal op-amp, which of the following properties is/are incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ideal op-amp is a voltage controlled voltage source.",
+          "latex": "Ideal op-amp is a voltage controlled voltage source."
+        },
+        {
+          "option": "B",
+          "text": "B.Common Mode rejection ratio must be very large or infinite.",
+          "latex": "Common Mode rejection ratio must be very large or infinite."
+        },
+        {
+          "option": "C",
+          "text": "C.For an ideal op-amp, offset voltage must be infinite.",
+          "latex": "For an ideal op-amp, offset voltage must be infinite."
+        },
+        {
+          "option": "D",
+          "text": "D.Open loop voltage gain of an ideal op-amp must be finite.",
+          "latex": "Open loop voltage gain of an ideal op-amp must be finite."
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The common mode voltage is completely attenuated at the output of the differential given below:IfR1= 1 kΩ,R2= 10 kΩ,R3= 20 kΩ then the value of resistanceR4is ________ (MΩ).",
+      "question_latex": "The common mode voltage is completely attenuated at the output of the differential given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\nIf \\textit{R}\\textsubscript{1} = 1 k$\\Omega$, \\textit{R}\\textsubscript{2} = 10 k$\\Omega$, \\textit{R}\\textsubscript{3} = 20 k$\\Omega$ then the value of resistance \\textit{R}\\textsubscript{4} is \\_\\_\\_\\_\\_\\_\\_\\_ (M$\\Omega$).",
+      "options": [],
+      "answer": "0.2",
+      "solution_text": "0.2 (0.1 - 0.3)",
+      "solution_latex": "0.2 (0.1 - 0.3)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the op-amp circuit given below,If the slew rate of the op-amp is SR = 0.5 V/μsec, then the maximum frequency of the input signalpermissible for the distortionless output is _________ × 106rad/sec. (rounded upto two decimal places)",
+      "question_latex": "Consider the op-amp circuit given below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nIf the slew rate of the op-amp is SR = 0.5 V/$\\mu$sec, then the maximum frequency of the input signal \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}} permissible for the distortionless output is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{6} rad/sec. (rounded upto two decimal places)",
+      "options": [],
+      "answer": "2.5",
+      "solution_text": "2.50 (2.00 - 3.00)",
+      "solution_latex": "2.50 (2.00 - 3.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "To keep LED ON,must be greater than ________ volt.",
+      "question_latex": "To keep LED ON, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}} must be greater than \\_\\_\\_\\_\\_\\_\\_\\_ volt.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}",
+      "options": [],
+      "answer": "1.36",
+      "solution_text": "1.36 (1.20 - 1.50)",
+      "solution_latex": "1.36 (1.20 - 1.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An inverting amplifier with a d.c. source representing the input offset voltage in series with the non-inverting terminal is shown below:The maximum input offset voltage for the operational amplifier in the above circuit is 1 mV. IfR1= 1 kΩ andR2= 38 kΩ, then the worst case offset voltage at the output will be",
+      "question_latex": "An inverting amplifier with a d.c. source representing the input offset voltage in series with the non-inverting terminal is shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\nThe maximum input offset voltage for the operational amplifier in the above circuit is 1 mV. If \\textit{R}\\textsubscript{1} = 1 k$\\Omega$ and \\textit{R}\\textsubscript{2} = 38 k$\\Omega$, then the worst case offset voltage at the output will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.35.64 mV",
+          "latex": "35.64 mV"
+        },
+        {
+          "option": "B",
+          "text": "B.43.56 mV",
+          "latex": "43.56 mV"
+        },
+        {
+          "option": "C",
+          "text": "C.31.2 mV",
+          "latex": "31.2 mV"
+        },
+        {
+          "option": "D",
+          "text": "D.42.8 mV",
+          "latex": "42.8 mV"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The logarithmic amplifier circuit is shown in the figure below:The input voltage,Vin= 100 mV, R = 50 kΩ and diode reverse saturation current,nA at an ambient temperature of 23°C. The output of the above circuit will be",
+      "question_latex": "The logarithmic amplifier circuit is shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\nThe input voltage, \\textit{V}\\textsubscript{in} = 100 mV, R = 50 k$\\Omega$ and diode reverse saturation current, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}} nA at an ambient temperature of 23$^\\circ$C. The output of the above circuit will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3 Volt",
+          "latex": "3 Volt"
+        },
+        {
+          "option": "B",
+          "text": "B.–0.2 Volt",
+          "latex": "--0.2 Volt"
+        },
+        {
+          "option": "C",
+          "text": "C.–3 Volt",
+          "latex": "--3 Volt"
+        },
+        {
+          "option": "D",
+          "text": "D.–0.7 Volt",
+          "latex": "--0.7 Volt"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in figure below:Considering the cut-in voltage of diode is 0.7 V, for the given input the average output voltage (V0) is",
+      "question_latex": "Consider the circuit shown in figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n\n\n\n\nConsidering the cut-in voltage of diode is 0.7 V, for the given input the average output voltage (\\textit{V}\\textsubscript{0}) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–1 V",
+          "latex": "--1 V"
+        },
+        {
+          "option": "B",
+          "text": "B.–2 V",
+          "latex": "--2 V"
+        },
+        {
+          "option": "C",
+          "text": "C.–0.5 V",
+          "latex": "--0.5 V"
+        },
+        {
+          "option": "D",
+          "text": "D.–1.5 V",
+          "latex": "--1.5 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown below,For ideal diode, the 3 dB cut-off frequency and DC gain of the circuit are respectively",
+      "question_latex": "Consider the circuit shown below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\nFor ideal diode, the 3 dB cut-off frequency and DC gain of the circuit are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1000 rad/sec, 20 dB",
+          "latex": "1000 rad/sec, 20 dB"
+        },
+        {
+          "option": "B",
+          "text": "B.2000 rad/sec, 10 dB",
+          "latex": "2000 rad/sec, 10 dB"
+        },
+        {
+          "option": "C",
+          "text": "C.500 rad/sec, 20 dB",
+          "latex": "500 rad/sec, 20 dB"
+        },
+        {
+          "option": "D",
+          "text": "D.4000 rad/sec, 10 dB",
+          "latex": "4000 rad/sec, 10 dB"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the following circuit,Which of the following statement(s) is/are correct?",
+      "question_latex": "Consider the following circuit,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\nWhich of the following statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The value of current,= 2.385 mA",
+          "latex": "The value of current, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0044.png}} = 2.385 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.The output voltage,V0= –245.885 V",
+          "latex": "The output voltage, \\textit{V}\\textsubscript{0} = --245.885 V"
+        },
+        {
+          "option": "C",
+          "text": "C.The value of current,= 7.32 mA",
+          "latex": "The value of current, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}} = 7.32 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.The output voltage,V0= 10 V",
+          "latex": "The output voltage, \\textit{V}\\textsubscript{0} = 10 V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    }
+  ]
+}

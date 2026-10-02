@@ -1,0 +1,461 @@
+{
+  "num": 35,
+  "title": "Topicwise Test-9 Part Syllabus GATE 2026 EC Engineering Mathematics-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/098_Topicwise Test-9 Part Syllabus GATE 2026 EC Engineering Mathematics-1.html",
+  "question_count": 17,
+  "image_count": 58,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0",
+      "question_text": "Which of the following functions are continuous on (0, π)?",
+      "question_latex": "Which of the following functions are continuous on (0, $\\pi$)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.-2",
+          "latex": "-2"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0",
+      "question_text": "The area bounded by the curve x2= 4y and the straight line x = 4y – 2 is _____ unit2. (Correct upto three decimal places)",
+      "question_latex": "The area bounded by the curve x\\textsuperscript{2} = 4y and the straight line x = 4y -- 2 is \\_\\_\\_\\_\\_ unit\\textsuperscript{2}. (Correct upto three decimal places)",
+      "options": [],
+      "answer": "1.125",
+      "solution_text": "1.125 (1.120 - 1.130)",
+      "solution_latex": "1.125 (1.120 - 1.130)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0",
+      "question_text": "Consider the differential equation,is equal to ______.",
+      "question_latex": "Consider the differential equation, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3 (3 - 3)",
+      "solution_latex": "3 (3 - 3)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0",
+      "question_text": "If matrixis orthogonal, then the value ofis",
+      "question_latex": "If matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n is orthogonal, then the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n is",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1",
+      "solution_latex": "1\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "Letbe the identity matrix of order 3. IfQ= [qij] is a matrix, such thatequals",
+      "question_latex": "Let \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n be the identity matrix of order 3. If \\textit{Q} = [\\textit{q\\textsubscript{ij}}] is a matrix, such that\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n equals",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.52",
+          "latex": "52"
+        },
+        {
+          "option": "B",
+          "text": "B.103",
+          "latex": "103"
+        },
+        {
+          "option": "C",
+          "text": "C.201",
+          "latex": "201"
+        },
+        {
+          "option": "D",
+          "text": "D.205",
+          "latex": "205"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0",
+      "question_text": "LetMbe a 3 × 3 invertible matrix with real entries and letdenote the 3 × 3 identity matrix. If M–1= adj (adjM), then which of the following statement is/are always TRUE?",
+      "question_latex": "Let \\textit{M} be a 3 $\\times$ 3 invertible matrix with real entries and let \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}} denote the 3 $\\times$ 3 identity matrix. If M\\textsuperscript{--1} = adj (adj \\textit{M}), then which of the following statement is/are always TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}}"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0",
+      "question_text": "If A is a square matrix of order three with its characteristic equation:then its determinant is",
+      "question_latex": "If A is a square matrix of order three with its characteristic equation:\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} then its determinant is",
+      "options": [],
+      "answer": "-2",
+      "solution_text": "-2 (-2 - -2)",
+      "solution_latex": "-2 (-2 - -2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "The work done by the conservative vector fieldalong any smooth curveCjoining the point A(–1, 3, 9) to B(1, 6, –4) is",
+      "question_latex": "The work done by the conservative vector field \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}} along any smooth curve \\textit{C} joining the point A(--1, 3, 9) to B(1, 6, --4) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.4",
+          "latex": "4"
+        },
+        {
+          "option": "C",
+          "text": "C.6",
+          "latex": "6"
+        },
+        {
+          "option": "D",
+          "text": "D.12",
+          "latex": "12"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "The number of solutions of the system of equations:andis",
+      "question_latex": "The number of solutions of the system of equations: \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.Infinite",
+          "latex": "Infinite"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "The number of values of ‘c’ with reference to Lagrange’s mean value theorem for the functionis",
+      "question_latex": "The number of values of `c' with reference to Lagrange's mean value theorem for the function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Only one",
+          "latex": "Only one"
+        },
+        {
+          "option": "B",
+          "text": "B.At least one but finite",
+          "latex": "At least one but finite"
+        },
+        {
+          "option": "C",
+          "text": "C.Infinite",
+          "latex": "Infinite"
+        },
+        {
+          "option": "D",
+          "text": "D.Zero",
+          "latex": "Zero"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0",
+      "question_text": "The eigen vectors of matrixis/are",
+      "question_latex": "The eigen vectors of matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}\n is/are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "be continuous in [0, ∞), then the most suitable values of a and b are:",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n\n\n\n\nbe continuous in [0, $\\infty$), then the most suitable values of a and b are:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a= –1 andb= 1",
+          "latex": "\\textit{a} = --1 and \\textit{b} = 1"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.a= 1 andb= –1",
+          "latex": "\\textit{a} = 1 and \\textit{b} = --1"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "The function,has a local maximum value atequals to",
+      "question_latex": "The function, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0049.png}} has a local maximum value at \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0050.png}} equals to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.-2",
+          "latex": "-2"
+        },
+        {
+          "option": "B",
+          "text": "B.-1",
+          "latex": "-1"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0",
+      "question_text": "The directional derivative of the functionat the pointA(1, 2, 3) in the direction of the lineABwhereBis the point (5, 0, 4) is ______. (Correct to two decimal places)",
+      "question_latex": "The directional derivative of the function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0052.png}} at the point \\textit{A}(1, 2, 3) in the direction of the line \\textit{AB} where \\textit{B} is the point (5, 0, 4) is \\_\\_\\_\\_\\_\\_. (Correct to two decimal places)",
+      "options": [],
+      "answer": "2.61",
+      "solution_text": "2.61 (2.59 - 2.64)",
+      "solution_latex": "2.61 (2.59 - 2.64)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0",
+      "question_text": "The determinant of the given matrix is ____________.",
+      "question_latex": "The determinant of the given matrix is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}",
+      "options": [],
+      "answer": "12",
+      "solution_text": "12",
+      "solution_latex": "12\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRICAL ENGINEERING • +1 / -0.33",
+      "question_text": "The value ofC is the curve y2= 4 x in the x y-plane from (0, 0) to (4, 4), is",
+      "question_latex": "The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}\n C is the curve y\\textsuperscript{2} = 4 x in the x y-plane from (0, 0) to (4, 4), is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.66",
+          "latex": "66"
+        },
+        {
+          "option": "B",
+          "text": "B.132",
+          "latex": "132"
+        },
+        {
+          "option": "C",
+          "text": "C.264",
+          "latex": "264"
+        },
+        {
+          "option": "D",
+          "text": "D.528",
+          "latex": "528"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    }
+  ]
+}

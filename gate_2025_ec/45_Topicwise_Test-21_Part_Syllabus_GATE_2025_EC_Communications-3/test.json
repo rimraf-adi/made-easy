@@ -1,0 +1,461 @@
+{
+  "num": 45,
+  "title": "Topicwise Test-21 Part Syllabus GATE 2025 EC Communications-3",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/077_Topicwise Test-21 Part Syllabus GATE 2025 EC Communications-3.html",
+  "question_count": 17,
+  "image_count": 47,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In a PCM system with uniform quantization, increasing the number of bits from 9 to 11 will reduce the quantization noise power by a factor of",
+      "question_latex": "In a PCM system with uniform quantization, increasing the number of bits from 9 to 11 will reduce the quantization noise power by a factor of",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.4",
+          "latex": "4"
+        },
+        {
+          "option": "C",
+          "text": "C.16",
+          "latex": "16"
+        },
+        {
+          "option": "D",
+          "text": "D.8",
+          "latex": "8"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the constellation diagram of a signalling scheme shown below:The average transmitted symbol energy is",
+      "question_latex": "For the constellation diagram of a signalling scheme shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\nThe average transmitted symbol energy is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2a2",
+          "latex": "2\\textit{a}\\textsuperscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.4a2",
+          "latex": "4\\textit{a}\\textsuperscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For same probability of error among BPSK, QPSK and DPSK, the DPSK requires",
+      "question_latex": "For same probability of error among BPSK, QPSK and DPSK, the DPSK requires",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.minimum power",
+          "latex": "minimum power"
+        },
+        {
+          "option": "B",
+          "text": "B.minimum power",
+          "latex": "minimum power"
+        },
+        {
+          "option": "C",
+          "text": "C.same power",
+          "latex": "same power"
+        },
+        {
+          "option": "D",
+          "text": "D.power in between BPSK and QPSK",
+          "latex": "power in between BPSK and QPSK"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If G and H are generator and parity check matrices of a linear block code respectively, then which of the following relations is true?",
+      "question_latex": "If G and H are generator and parity check matrices of a linear block code respectively, then which of the following relations is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.G=HT",
+          "latex": "\\textit{G} = \\textit{H\\textsuperscript{T}}"
+        },
+        {
+          "option": "B",
+          "text": "B.GHT= 0",
+          "latex": "\\textit{GH\\textsuperscript{T}} = 0"
+        },
+        {
+          "option": "C",
+          "text": "C.GTHT= 0",
+          "latex": "\\textit{G\\textsuperscript{T}}\\textit{H\\textsuperscript{T}} = 0"
+        },
+        {
+          "option": "D",
+          "text": "D.GH= 0",
+          "latex": "\\textit{GH} = 0"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The coding efficiency of a (7, 4) hamming code is",
+      "question_latex": "The coding efficiency of a (7, 4) hamming code is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.75.00%",
+          "latex": "75.00\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.36.36%",
+          "latex": "36.36\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.42.86%",
+          "latex": "42.86\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.57.14%",
+          "latex": "57.14\\%"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "12 sinusoidal message signals each having frequency of 4 kHz are multiplexed by using TDM. Maximum possible quantization error should be atmost 1.1% of peak amplitude of message signal. Number of control bits added per frame are given as 3. Assuming the sampling rate as Nyquist rate, the bit rate of transmission is ___________ kbps.(Rounded off to one decimal place)",
+      "question_latex": "12 sinusoidal message signals each having frequency of 4 kHz are multiplexed by using TDM. Maximum possible quantization error should be atmost 1.1\\% of peak amplitude of message signal. Number of control bits added per frame are given as 3. Assuming the sampling rate as Nyquist rate, the bit rate of transmission is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ kbps.\n\\newline\n\n(Rounded off to one decimal place)",
+      "options": [],
+      "answer": "696",
+      "solution_text": "696 (690 - 700)",
+      "solution_latex": "696 (690 - 700)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For a minimum hamming distance of “4”, how many errors can be corrected?",
+      "question_latex": "For a minimum hamming distance of ``4'', how many errors can be corrected?",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 (1 - 1)",
+      "solution_latex": "1 (1 - 1)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A discrete memoryless source is generating 12 equiprobable symbols. If a source code scheme with 72% coding efficiency is adopted to encode the symbols, then the average codeword length that can be obtained using the selected source coding scheme is _______ bits/symbol.(Rounded off to integer value)",
+      "question_latex": "A discrete memoryless source is generating 12 equiprobable symbols. If a source code scheme with 72\\% coding efficiency is adopted to encode the symbols, then the average codeword length that can be obtained using the selected source coding scheme is \\_\\_\\_\\_\\_\\_\\_ bits/symbol.\n\\newline\n\n(Rounded off to integer value)",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5 (4.8 - 5.2)",
+      "solution_latex": "5 (4.8 - 5.2)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A delta modulator is tested with a 15 kHz sinusoidal signal with 2.5 V peak at input. The signal applied is sampled at 8 times the Nyquist rate, then which of the following statements is/are correct?",
+      "question_latex": "A delta modulator is tested with a 15 kHz sinusoidal signal with 2.5 V peak at input. The signal applied is sampled at 8 times the Nyquist rate, then which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.To avoid granular noise, the maximum step sizeVolts.",
+          "latex": "To avoid granular noise, the maximum step size \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}} Volts."
+        },
+        {
+          "option": "B",
+          "text": "B.To avoid slope overload distortion, the minimum step size;Volts.",
+          "latex": "To avoid slope overload distortion, the minimum step size; \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}Volts."
+        },
+        {
+          "option": "C",
+          "text": "C.To prevent slope overload distortion, the minimum step size;Volts.",
+          "latex": "To prevent slope overload distortion, the minimum step size; \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}} Volts."
+        },
+        {
+          "option": "D",
+          "text": "D.Signal to noise ratio for DM, (S/N) = 0.304.",
+          "latex": "Signal to noise ratio for DM, (\\textit{S}/\\textit{N}) = 0.304."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A source produces three equiprobable symbolswhich are transmitted on a channel shown in the figure below:If the maximum-liklyhood decision rule is used, then the minimum error probability of the channel is equal to",
+      "question_latex": "A source produces three equiprobable symbols \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}} which are transmitted on a channel shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\nIf the maximum-liklyhood decision rule is used, then the minimum error probability of the channel is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.4125",
+          "latex": "0.4125"
+        },
+        {
+          "option": "B",
+          "text": "B.0.6911",
+          "latex": "0.6911"
+        },
+        {
+          "option": "C",
+          "text": "C.0.533",
+          "latex": "0.533"
+        },
+        {
+          "option": "D",
+          "text": "D.0.919",
+          "latex": "0.919"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A bipolar binary signal si(t) is a +Aor –Avolt rectangular pulse in the interval 0 toT. An integrateand- dump type of detector is used. as shown in figure wherer(t) =s(t) +n(t).Assume additive white Gaussian noise with varianceThe optimum detection threshold if the a priori probability isP(s1) = 0.7.",
+      "question_latex": "A bipolar binary signal s\\textsubscript{i} (\\textit{t}) is a +\\textit{A} or --\\textit{A} volt rectangular pulse in the interval 0 to \\textit{T}. An integrateand- dump type of detector is used. as shown in figure where \\textit{r}(\\textit{t}) = \\textit{s}(\\textit{t}) + \\textit{n}(\\textit{t}).\n\\newline\n\nAssume additive white Gaussian noise with variance \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}}\n\\newline\n\nThe optimum detection threshold if the a priori probability is \\textit{P}(\\textit{s}\\textsubscript{1}) = 0.7.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An FSK system transmits binary data at the rate 3.5 × 106 bits per second. During the course of transmission, White Gaussian noise of zero mean and power spectral density 2 × 10–20Watt/Hz is added to the signal. In the absence of noise, the amplitude of the received sinusoidal wave for digit 1 or 0 is 1.5 μV. The average probability of symbol error is approximately to",
+      "question_latex": "An FSK system transmits binary data at the rate 3.5 $\\times$ 106 bits per second. During the course of transmission, White Gaussian noise of zero mean and power spectral density 2 $\\times$ 10\\textsuperscript{--20} Watt/Hz is added to the signal. In the absence of noise, the amplitude of the received sinusoidal wave for digit 1 or 0 is 1.5 $\\mu$V. The average probability of symbol error is approximately to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the application of a (7, 4) hamming code in digital communication system.Assume systematic encoding and the generator matrix asIf received wordwill be",
+      "question_latex": "Consider the application of a (7, 4) hamming code in digital communication system.\n\\newline\n\nAssume systematic encoding and the generator matrix as\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\nIf received word \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.[1 0 1 1 0 0 1]",
+          "latex": "[1 0 1 1 0 0 1]"
+        },
+        {
+          "option": "B",
+          "text": "B.[1 1 0 1 0 1 0]",
+          "latex": "[1 1 0 1 0 1 0]"
+        },
+        {
+          "option": "C",
+          "text": "C.[0 1 1 0 1 0 1]",
+          "latex": "[0 1 1 0 1 0 1]"
+        },
+        {
+          "option": "D",
+          "text": "D.[0 1 0 1 0 0 1]",
+          "latex": "[0 1 0 1 0 0 1]"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An analog signal) has a probability density function given asThe signal is applied to a quantizer with two quantization levels at ±0.5 Volts. The mean square quantization error is ________. (Rounded off to two decimal places)",
+      "question_latex": "An analog signal \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}}) has a probability density function given as\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\nThe signal is applied to a quantizer with two quantization levels at $\\pm$0.5 Volts. The mean square quantization error is \\_\\_\\_\\_\\_\\_\\_\\_. (Rounded off to two decimal places)",
+      "options": [],
+      "answer": "0.09",
+      "solution_text": "0.09 (0.06 - 0.12)",
+      "solution_latex": "0.09 (0.06 - 0.12)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a signal detector with an inputr= ±A+nwhere, +Aand –Aare equally probable signal levels at the input of the detector corresponding to transmitted binary data. Ifnis a noise variable with variance σ2, which is characterized by the probability density functionand the threshold used by the detector isrth= 0, then the minimum SNR (in dB) required at the input of the detector to achieve a maximum error probability of 2.5 × 10–5will be ___________.(Rounded off to one decimal place)",
+      "question_latex": "Consider a signal detector with an input \\textit{r} = $\\pm$ \\textit{A} + \\textit{n} where, +\\textit{A} and --\\textit{A} are equally probable signal levels at the input of the detector corresponding to transmitted binary data. If \\textit{n} is a noise variable with variance $\\sigma$\\textsuperscript{2}, which is characterized by the probability density function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n and the threshold used by the detector is \\textit{r}\\textsubscript{th} = 0, then the minimum SNR (in dB) required at the input of the detector to achieve a maximum error probability of 2.5 $\\times$ 10\\textsuperscript{--5} will be \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(Rounded off to one decimal place)",
+      "options": [],
+      "answer": "14.7",
+      "solution_text": "14.7 (12.5 - 17.3)",
+      "solution_latex": "14.7 (12.5 - 17.3)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Generate the CRC code for the data word 1011. The divisor polynomial isp3+p2+ 1. The decimal equivalent of transmitted codeword will be __________.",
+      "question_latex": "Generate the CRC code for the data word 1011. The divisor polynomial is \\textit{p}\\textsuperscript{3} + \\textit{p}\\textsuperscript{2} + 1. The decimal equivalent of transmitted codeword will be \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "92",
+      "solution_text": "92",
+      "solution_latex": "92\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Given an input signalg(t) to the matched filterThen which of the following options is/are correct about the matched filter?",
+      "question_latex": "Given an input signal \\textit{g}(\\textit{t}) to the matched filter\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\nThen which of the following options is/are correct about the matched filter?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)",
+      "solution_latex": "(b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    }
+  ]
+}

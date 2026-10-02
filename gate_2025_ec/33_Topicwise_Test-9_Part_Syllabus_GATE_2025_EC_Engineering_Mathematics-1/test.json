@@ -1,0 +1,503 @@
+{
+  "num": 33,
+  "title": "Topicwise Test-9 Part Syllabus GATE 2025 EC Engineering Mathematics-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/097_Topicwise Test-9 Part Syllabus GATE 2025 EC Engineering Mathematics-1.html",
+  "question_count": 17,
+  "image_count": 75,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +1 / -0",
+      "question_text": "The value ofwhereCis the square formed by lines,is ____.",
+      "question_latex": "The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n where \\textit{C} is the square formed by lines, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}} is \\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0",
+      "solution_latex": "0\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +1 / -0",
+      "question_text": "If the vector field,is an irrotational field, which of the following option(s) is/are correct?",
+      "question_latex": "If the vector field, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n is an irrotational field, which of the following option(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a= 2",
+          "latex": "\\textit{a} = 2"
+        },
+        {
+          "option": "B",
+          "text": "B.b= –2",
+          "latex": "\\textit{b} = --2"
+        },
+        {
+          "option": "C",
+          "text": "C.c= 4",
+          "latex": "\\textit{c} = 4"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +1 / -0.33",
+      "question_text": "If for a matrix, rank equals both the number of rows and number of columns, then the matrix is called",
+      "question_latex": "If for a matrix, rank equals both the number of rows and number of columns, then the matrix is called",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Non-singular",
+          "latex": "Non-singular"
+        },
+        {
+          "option": "B",
+          "text": "B.Singular",
+          "latex": "Singular"
+        },
+        {
+          "option": "C",
+          "text": "C.Transpose",
+          "latex": "Transpose"
+        },
+        {
+          "option": "D",
+          "text": "D.Minor",
+          "latex": "Minor"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +2 / -0",
+      "question_text": "If the matrixAis defined asA=the sum of eigen values ofis _______.",
+      "question_latex": "If the matrix \\textit{A} is defined as \\textit{A} = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n the sum of eigen values of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}} is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "124",
+      "solution_text": "124 (124 - 124)",
+      "solution_latex": "124 (124 - 124)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +2 / -0",
+      "question_text": "Consider the matrixEigen vectors of the matrixAis/are",
+      "question_latex": "Consider the matrix\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\nEigen vectors of the matrix \\textit{A} is/are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +2 / -0.66",
+      "question_text": "The value ofis",
+      "question_latex": "The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +2 / -0",
+      "question_text": "The maximum value of the functionin the interval [1, 5] will be equal to",
+      "question_latex": "The maximum value of the function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} in the interval [1, 5] will be equal to",
+      "options": [],
+      "answer": "57",
+      "solution_text": "57 (57 - 57)",
+      "solution_latex": "57 (57 - 57)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +2 / -0.66",
+      "question_text": "The value ofis[Represented in polar coordinates]",
+      "question_latex": "The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n[Represented in polar coordinates]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +2 / -0.66",
+      "question_text": "The area enclosed by the pair of curvesis",
+      "question_latex": "The area enclosed by the pair of curves \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +1 / -0.33",
+      "question_text": "The value ofis",
+      "question_latex": "The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +1 / -0.33",
+      "question_text": "The area of the region enclosed by the curveis",
+      "question_latex": "The area of the region enclosed by the curve \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0047.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0048.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0049.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +1 / -0.33",
+      "question_text": "Ifare two collinear vectors, then which of the following statements are incorrect?",
+      "question_latex": "If \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0052.png}} are two collinear vectors, then which of the following statements are incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0053.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0054.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +1 / -0.33",
+      "question_text": "Letwhere V is the volume enclosed by the unit cube defined by 0 ≤≤ 1, 0 ≤ y ≤ 1 and 0 ≤ z ≤ 1 is",
+      "question_latex": "Let \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}\n where V is the volume enclosed by the unit cube defined by 0 $\\le$ \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0060.png}} $\\le$ 1, 0 $\\le$ y $\\le$ 1 and 0 $\\le$ z $\\le$ 1 is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6",
+          "latex": "6"
+        },
+        {
+          "option": "B",
+          "text": "B.16",
+          "latex": "16"
+        },
+        {
+          "option": "C",
+          "text": "C.20",
+          "latex": "20"
+        },
+        {
+          "option": "D",
+          "text": "D.10",
+          "latex": "10"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +1 / -0",
+      "question_text": "The directional derivative ofat the point (2, 2, 2) in the direction of the vectoris _____. (Upto two decimal places)",
+      "question_latex": "The directional derivative of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0062.png}} at the point (2, 2, 2) in the direction of the vector \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0063.png}} is \\_\\_\\_\\_\\_. (Upto two decimal places)",
+      "options": [],
+      "answer": "16.5 to 17.5",
+      "solution_text": "16.97 (16.50 - 17.50)",
+      "solution_latex": "16.97 (16.50 - 17.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • Very Difficult • +2 / -0.66",
+      "question_text": "If the surfaceis orthogonal to the surfaceat the point (1, –1, 2) then the constants m and n are",
+      "question_latex": "If the surface \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0066.png}} is orthogonal to the surface \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0067.png}} at the point (1, --1, 2) then the constants m and n are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.m= 5 andn= 1",
+          "latex": "\\textit{m} = 5 and \\textit{n} = 1"
+        },
+        {
+          "option": "B",
+          "text": "B.m= 1 andn= 5",
+          "latex": "\\textit{m} = 1 and \\textit{n} = 5"
+        },
+        {
+          "option": "C",
+          "text": "C.m= 7 andn= 3",
+          "latex": "\\textit{m} = 7 and \\textit{n} = 3"
+        },
+        {
+          "option": "D",
+          "text": "D.m= 9 andn= 1",
+          "latex": "\\textit{m} = 9 and \\textit{n} = 1"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • Very Difficult • +2 / -0.66",
+      "question_text": "LetAn×nbe matrix of order n andbe the matrix obtained by interchanging the first and second rows of unit matrixis such that its first",
+      "question_latex": "Let \\textit{A}\\textsubscript{\\textit{n}$\\times$\\textit{n}} be matrix of order n and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0070.png}} be the matrix obtained by interchanging the first and second rows of unit matrix \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0071.png}} is such that its first",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.row is the same as its second row",
+          "latex": "row is the same as its second row"
+        },
+        {
+          "option": "B",
+          "text": "B.row is the same as second row of A",
+          "latex": "row is the same as second row of A"
+        },
+        {
+          "option": "C",
+          "text": "C.column is the same as the second column of A",
+          "latex": "column is the same as the second column of A"
+        },
+        {
+          "option": "D",
+          "text": "D.row is a zero row",
+          "latex": "row is a zero row"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • Very Difficult • +1 / -0.33",
+      "question_text": "The value offor which the system of equationshas no solution is equal to",
+      "question_latex": "The value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0073.png}} for which the system of equations \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}\n has no solution is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.–3",
+          "latex": "--3"
+        },
+        {
+          "option": "C",
+          "text": "C.2",
+          "latex": "2"
+        },
+        {
+          "option": "D",
+          "text": "D.–2",
+          "latex": "--2"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+    }
+  ]
+}

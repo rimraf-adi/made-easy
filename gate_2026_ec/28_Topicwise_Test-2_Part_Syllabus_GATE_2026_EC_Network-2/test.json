@@ -1,0 +1,461 @@
+{
+  "num": 28,
+  "title": "Topicwise Test-2 Part Syllabus GATE 2026 EC Network-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/074_Topicwise Test-2 Part Syllabus GATE 2026 EC Network-2.html",
+  "question_count": 17,
+  "image_count": 48,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "An R-L-C series circuit with a resistance of 10 Ω, inductance of 0.2 H and a capacitance of 40 μF is supplied with a 100 V supply at variable frequency. At the time of resonance, the voltage across inductor is",
+      "question_latex": "An R-L-C series circuit with a resistance of 10 $\\Omega$, inductance of 0.2 H and a capacitance of 40 $\\mu$F is supplied with a 100 V supply at variable frequency. At the time of resonance, the voltage across inductor is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–j707.1 V",
+          "latex": "--\\textit{j}707.1 V"
+        },
+        {
+          "option": "B",
+          "text": "B.j112.52 V",
+          "latex": "j112.52 V"
+        },
+        {
+          "option": "C",
+          "text": "C.j707.1 V",
+          "latex": "j707.1 V"
+        },
+        {
+          "option": "D",
+          "text": "D.–j112.52 V",
+          "latex": "--\\textit{j}112.52 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For a series resonant circuit at low frequency, circuit impedance is _________ and at high frequency,circuit impedance is ________.",
+      "question_latex": "For a series resonant circuit at low frequency, circuit impedance is \\_\\_\\_\\_\\_\\_\\_\\_\\_ and at high frequency,circuit impedance is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Capacitive, inductive",
+          "latex": "Capacitive, inductive"
+        },
+        {
+          "option": "B",
+          "text": "B.Inductive, capacitive",
+          "latex": "Inductive, capacitive"
+        },
+        {
+          "option": "C",
+          "text": "C.Resistive, inductive",
+          "latex": "Resistive, inductive"
+        },
+        {
+          "option": "D",
+          "text": "D.Capacitive, resistive",
+          "latex": "Capacitive, resistive"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In the circuit shown below, the switchSis closed att= 0. The magnitude of steady state voltage, in volts, across the 10 Ω resistor is",
+      "question_latex": "In the circuit shown below, the switch \\textit{S} is closed at \\textit{t} = 0. The magnitude of steady state voltage, in volts, across the 10 $\\Omega$ resistor is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0 V",
+          "latex": "0 V"
+        },
+        {
+          "option": "B",
+          "text": "B.–9.8 V",
+          "latex": "--9.8 V"
+        },
+        {
+          "option": "C",
+          "text": "C.9.8 V",
+          "latex": "9.8 V"
+        },
+        {
+          "option": "D",
+          "text": "D.12.2 V",
+          "latex": "12.2 V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "TheABCDparameters of an idealn: 1 transformer shown in the figure areThe value ofis",
+      "question_latex": "The \\textit{ABCD} parameters of an ideal \\textit{n} : 1 transformer shown in the figure are \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n The value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}} is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.n",
+          "latex": "\\textit{n}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.n2",
+          "latex": "\\textit{n}\\textsuperscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The short circuit admittance matrix of a two-port network isThe two-port network is",
+      "question_latex": "The short circuit admittance matrix of a two-port network is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n The two-port network is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.non-reciprocal and passive",
+          "latex": "non-reciprocal and passive"
+        },
+        {
+          "option": "B",
+          "text": "B.non-reciprocal and active",
+          "latex": "non-reciprocal and active"
+        },
+        {
+          "option": "C",
+          "text": "C.reciprocal and passive",
+          "latex": "reciprocal and passive"
+        },
+        {
+          "option": "D",
+          "text": "D.reciprocal and active",
+          "latex": "reciprocal and active"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For the periodic waveform shown below:If the difference between RMS and Average voltage is 2.9 Volt, then the value of ‘A’ is ________(rounded upto one decimal place)",
+      "question_latex": "For the periodic waveform shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\nIf the difference between RMS and Average voltage is 2.9 Volt, then the value of `\\textit{A}' is \\_\\_\\_\\_\\_\\_\\_\\_\n\\newline\n\n(rounded upto one decimal place)",
+      "options": [],
+      "answer": "19.9",
+      "solution_text": "19.9 (19.0 - 20.1)",
+      "solution_latex": "19.9 (19.0 - 20.1)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In the circuit shown in the figure, the value ofV0(t) (in volts) fort→ ∞ is __________ V. (rounded upto two decimal places)",
+      "question_latex": "In the circuit shown in the figure, the value of \\textit{V}\\textsubscript{0}(\\textit{t}) (in volts) for \\textit{t} $\\to$ $\\infty$ is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ V. (rounded upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}",
+      "options": [],
+      "answer": "42.86",
+      "solution_text": "42.86 (42.00 - 43.05)",
+      "solution_latex": "42.86 (42.00 - 43.05)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The input impedance parameter (Z11) for the network shown in figure is _________ Ω. (rounded upto two decimal places)",
+      "question_latex": "The input impedance parameter (Z\\textsubscript{11}) for the network shown in figure is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$. (rounded upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}",
+      "options": [],
+      "answer": "3.92",
+      "solution_text": "3.92 (3.50 - 4.00)",
+      "solution_latex": "3.92 (3.50 - 4.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The response of a series RLC circuit areWhere,VCandare the capacitor voltage and inductor current respectively.Choose the correct options for the given circuit.",
+      "question_latex": "The response of a series RLC circuit are\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\n\n\nWhere, \\textit{V\\textsubscript{C}} and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}} are the capacitor voltage and inductor current respectively.\n\\newline\n\nChoose the correct options for the given circuit.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Capacitor,C= 0.2 F",
+          "latex": "Capacitor, \\textit{C} = 0.2 F"
+        },
+        {
+          "option": "B",
+          "text": "B.The data is insufficient to calculate the value of Resistance and inductance.",
+          "latex": "The data is insufficient to calculate the value of Resistance and inductance."
+        },
+        {
+          "option": "C",
+          "text": "C.Capacitor,C= 0.2 mF",
+          "latex": "Capacitor, \\textit{C} = 0.2 mF"
+        },
+        {
+          "option": "D",
+          "text": "D.The value of inductor,L= 31. 2 mF",
+          "latex": "The value of inductor, \\textit{L} = 31. 2 mF"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "When a 250 V, 50 Hz supply is fed to a 12 Ω resistor in parallel, with an inductor, the total current is 25 A. What approximate value must the frequency have for the total current to be 30 A?",
+      "question_latex": "When a 250 V, 50 Hz supply is fed to a 12 $\\Omega$ resistor in parallel, with an inductor, the total current is 25 A. What approximate value must the frequency have for the total current to be 30 A?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.12 Hz",
+          "latex": "12 Hz"
+        },
+        {
+          "option": "B",
+          "text": "B.72 Hz",
+          "latex": "72 Hz"
+        },
+        {
+          "option": "C",
+          "text": "C.32 Hz",
+          "latex": "32 Hz"
+        },
+        {
+          "option": "D",
+          "text": "D.52 Hz",
+          "latex": "52 Hz"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the two-port network shown in the figure.The impedance parameters, in ohm’s are",
+      "question_latex": "Consider the two-port network shown in the figure.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\nThe impedance parameters, in ohm's are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.Can’t exist.",
+          "latex": "Can't exist."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the R-L circuit shown in figure below, the inputis",
+      "question_latex": "For the R-L circuit shown in figure below, the input \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}} is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "MatchColumn (I)[Network] withColumn (II)[Equivalent impedance] and select correct answer using the codes given below:",
+      "question_latex": "Match \\textbf{Column (I)} [Network] with \\textbf{Column (II)} [Equivalent impedance] and select correct answer using the codes given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A coil of 10 Ω resistance has an inductance of 0.1 H and is connected in parallel with a condenser of 100 μF capacitance.The frequency at which this circuit will behave as a non-inductive resistance is ________ Hz.(rounded upto two decimal places)",
+      "question_latex": "A coil of 10 $\\Omega$ resistance has an inductance of 0.1 H and is connected in parallel with a condenser of 100 $\\mu$F capacitance.\n\\newline\n\nThe frequency at which this circuit will behave as a non-inductive resistance is \\_\\_\\_\\_\\_\\_\\_\\_ Hz.\n\\newline\n\n(rounded upto two decimal places)",
+      "options": [],
+      "answer": "47.75",
+      "solution_text": "47.75 (47.00 - 48.00)",
+      "solution_latex": "47.75 (47.00 - 48.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the network shown, the switch is closed att= 0, thenV(t)|t= 1is ________ V. (rounded upto two decimal places)",
+      "question_latex": "In the network shown, the switch is closed at \\textit{t} = 0, then \\textit{V}(\\textit{t})|\\textsubscript{\\textit{t} = 1} is \\_\\_\\_\\_\\_\\_\\_\\_ V. (rounded upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}",
+      "options": [],
+      "answer": "0.37",
+      "solution_text": "0.37 (0.30 - 0.40)",
+      "solution_latex": "0.37 (0.30 - 0.40)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the Star-Delta pair shown below:The value ofis ________ μF. (correct to two decimal places)",
+      "question_latex": "Consider the Star-Delta pair shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\nThe value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0043.png}} is \\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$F. (correct to two decimal places)",
+      "options": [],
+      "answer": "17.08",
+      "solution_text": "17.08 (17.04 - 17.14)",
+      "solution_latex": "17.08 (17.04 - 17.14)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An R-L-C series circuit with a resistance of 5 kΩ has resonance phasor curve as shown below:Which of the following statement(s) is/are correct?",
+      "question_latex": "An R-L-C series circuit with a resistance of 5 k$\\Omega$ has resonance phasor curve as shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n\n\n\n\n\n\nWhich of the following statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The value of inductance,L= 53.05 mH",
+          "latex": "The value of inductance, \\textit{L} = 53.05 mH"
+        },
+        {
+          "option": "B",
+          "text": "B.The value off2= 20 kHz",
+          "latex": "The value of \\textit{f}\\textsubscript{2} = 20 kHz"
+        },
+        {
+          "option": "C",
+          "text": "C.Quality factor,Q= 0.667",
+          "latex": "Quality factor, \\textit{Q} = 0.667"
+        },
+        {
+          "option": "D",
+          "text": "D.The value of capacitance,C= 0.125 mH",
+          "latex": "The value of capacitance, \\textit{C} = 0.125 mH"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    }
+  ]
+}

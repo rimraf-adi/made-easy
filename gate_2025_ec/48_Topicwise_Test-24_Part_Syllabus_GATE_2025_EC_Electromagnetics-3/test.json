@@ -1,0 +1,461 @@
+{
+  "num": 48,
+  "title": "Topicwise Test-24 Part Syllabus GATE 2025 EC Electromagnetics-3",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/083_Topicwise Test-24 Part Syllabus GATE 2025 EC Electromagnetics-3.html",
+  "question_count": 17,
+  "image_count": 43,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For a parallel plate transmission line with perfectly conducting plates of widthand separated by a lossless dielectric slab of thickness d, the characteristic impedanceZoisptimes the intrinsic impedance η of the dielectric medium, where",
+      "question_latex": "For a parallel plate transmission line with perfectly conducting plates of width \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} and separated by a lossless dielectric slab of thickness d, the characteristic impedance \\textit{Z\\textsubscript{o}} is \\textit{p} times the intrinsic impedance $\\eta$ of the dielectric medium, where",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the complex impedance arcs represented in the Smith chart shown below:Which of the following options are correctly represents complex impedances at pointA,B,CandD?",
+      "question_latex": "Consider the complex impedance arcs represented in the Smith chart shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nWhich of the following options are correctly represents complex impedances at point \\textit{A}, \\textit{B}, \\textit{C} and \\textit{D}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.C =0– j6 Ω",
+          "latex": "\\textit{C = }0\\textit{ -- j}6 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.D= 0.2 +j0 Ω",
+          "latex": "\\textit{D} = 0.2 + \\textit{j}0 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.A= 1 +j0.7 Ω",
+          "latex": "\\textit{A} = 1 + \\textit{j}0.7 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.B= 3.0 –j1.0 Ω",
+          "latex": "\\textit{B} = 3.0 -- \\textit{j}1.0 $\\Omega$"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A line of 300 Ω characteristic impedance is terminated in an admittance (0.01 +j0.02)The magnitude of reflection coefficient at the load-end is _______.(upto two decimal places)",
+      "question_latex": "A line of 300 $\\Omega$ characteristic impedance is terminated in an admittance (0.01 + \\textit{j} 0.02) \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} The magnitude of reflection coefficient at the load-end is \\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "0.85 to 0.89",
+      "solution_text": "0.877 (0.85 - 0.89)",
+      "solution_latex": "0.877 (0.85 - 0.89)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A transmission line has primary constantsR= 0.2 Ω/m,G= 0.02L = 0.01 μH/m andC= 100 pF/m, then the characteristic impedance of the line at 1 GHz is",
+      "question_latex": "A transmission line has primary constants \\textit{R} = 0.2 $\\Omega$/m, \\textit{G} = 0.02 \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}} L = 0.01 $\\mu$H/m and \\textit{C} = 100 pF/m, then the characteristic impedance of the line at 1 GHz is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An antenna has directive gain of 24 and power gain of 20. Then, the ratio of radiation resistance (R1) to loss resistance (R2) is ________.",
+      "question_latex": "An antenna has directive gain of 24 and power gain of 20. Then, the ratio of radiation resistance (\\textit{R}\\textsubscript{1}) to loss resistance (\\textit{R}\\textsubscript{2}) is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5 (5 - 5)",
+      "solution_latex": "5 (5 - 5)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For a lossless transmission line,cm at 2 GHz. Then the relative permittivity (∈r) of insulating material used for the above transmission line is __________.(Rounded off to two decimal places)",
+      "question_latex": "For a lossless transmission line, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}} cm at 2 GHz. Then the relative permittivity ($\\in$\\textit{\\textsubscript{r}}) of insulating material used for the above transmission line is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n\t(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "1.94 to 1.98",
+      "solution_text": "1.97 (1.94 - 1.98)",
+      "solution_latex": "1.97 (1.94 - 1.98)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A complex load stub is shunt connected to a transmission line as shown in figure. If Z0= 50 Ω, the admittance seen at the junction of the stub and the transmission line is",
+      "question_latex": "A complex load stub is shunt connected to a transmission line as shown in figure. If Z\\textsubscript{0} = 50 $\\Omega$, the admittance seen at the junction of the stub and the transmission line is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A small dipole of lengthis excited with a peak current of 5 A. The power radiated by the antenna is",
+      "question_latex": "A small dipole of length \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} is excited with a peak current of 5 A. The power radiated by the antenna is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.125.66 W",
+          "latex": "125.66 W"
+        },
+        {
+          "option": "B",
+          "text": "B.251.32 W",
+          "latex": "251.32 W"
+        },
+        {
+          "option": "C",
+          "text": "C.395 W",
+          "latex": "395 W"
+        },
+        {
+          "option": "D",
+          "text": "D.98.7 W",
+          "latex": "98.7 W"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A Hertzian dipole antenna operating at 300 MHz is used to send a message to a satellite in space.For the radiation resistance of 2 Ω, then the length of the antenna must approximately be equal to",
+      "question_latex": "A Hertzian dipole antenna operating at 300 MHz is used to send a message to a satellite in space.\n\\newline\n\n\tFor the radiation resistance of 2 $\\Omega$, then the length of the antenna must approximately be equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10 mm",
+          "latex": "10 mm"
+        },
+        {
+          "option": "B",
+          "text": "B.25 mm",
+          "latex": "25 mm"
+        },
+        {
+          "option": "C",
+          "text": "C.50 mm",
+          "latex": "50 mm"
+        },
+        {
+          "option": "D",
+          "text": "D.100 mm",
+          "latex": "100 mm"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A voltage wave at 1.5 GHz is travelling on a transmission line in +x direction. The primary constants of the line are,R= 0.75 Ω/m,L= 0.25 μH/m, G = 0.1C= 100 pF/m. The wave has 45° phase att= 0 and= 0, then the phase of the wave at= 50 cm andt= 2 μsec is ________ × 106degree.(upto two decimal places)",
+      "question_latex": "A voltage wave at 1.5 GHz is travelling on a transmission line in +x direction. The primary constants of the line are, \\textit{R} = 0.75 $\\Omega$/m, \\textit{L} = 0.25 $\\mu$H/m, G = 0.1 \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}} \\textit{C} = 100 pF/m. The wave has 45$^\\circ$ phase at \\textit{t} = 0 and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}} = 0, then the phase of the wave at \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}} = 50 cm and \\textit{t} = 2 $\\mu$sec is \\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{6} degree.\n\\newline\n\n\t(upto two decimal places)",
+      "options": [],
+      "answer": "1.01 to 1.15",
+      "solution_text": "1.08 (1.01 - 1.15)",
+      "solution_latex": "1.08 (1.01 - 1.15)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The conditions which guarantee a distortionless transmission line is",
+      "question_latex": "The conditions which guarantee a distortionless transmission line is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.at low frequencies,R>> ωLandG>> ωC.",
+          "latex": "at low frequencies, \\textit{R} >> $\\omega$\\textit{L} and \\textit{G} >> $\\omega$\\textit{C}."
+        },
+        {
+          "option": "B",
+          "text": "B.at high frequencies,R<<< ωLandG<<< ωC.",
+          "latex": "at high frequencies, \\textit{R} <<< $\\omega$\\textit{L} and \\textit{G} <<< $\\omega$\\textit{C}."
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0034.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.R=G= 0",
+          "latex": "\\textit{R} = \\textit{G} = 0"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A vertical mono-pole antenna of 50 m height is used to broadcast an AM radio station at 200 m band. The AM station must provide a minimum electric field strength of 25 mV/m at a distance of 30 km on the ground. The minimum power radiated by the antenna is",
+      "question_latex": "A vertical mono-pole antenna of 50 m height is used to broadcast an AM radio station at 200 m band. The AM station must provide a minimum electric field strength of 25 mV/m at a distance of 30 km on the ground. The minimum power radiated by the antenna is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.85 kW",
+          "latex": "2.85 kW"
+        },
+        {
+          "option": "B",
+          "text": "B.28.5 W",
+          "latex": "28.5 W"
+        },
+        {
+          "option": "C",
+          "text": "C.57 kW",
+          "latex": "57 kW"
+        },
+        {
+          "option": "D",
+          "text": "D.14.25 kW",
+          "latex": "14.25 kW"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In a lossless transmission line, the return loss due to load mismatch is 7 dB. Then the voltage standing wave ratio (VSWR) on the line is equal to",
+      "question_latex": "In a lossless transmission line, the return loss due to load mismatch is 7 dB. Then the voltage standing wave ratio (VSWR) on the line is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.∞",
+          "latex": "$\\infty$"
+        },
+        {
+          "option": "C",
+          "text": "C.2.64",
+          "latex": "2.64"
+        },
+        {
+          "option": "D",
+          "text": "D.0.45",
+          "latex": "0.45"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The radiation intensity of an antenna in spherical co-ordinates is given byIf the directivity of the antenna is 10 dB, then the value ofnis _______.",
+      "question_latex": "The radiation intensity of an antenna in spherical co-ordinates is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n\n\n\n\nIf the directivity of the antenna is 10 dB, then the value of \\textit{n} is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which point on the Smith chart represents a purely resistive impedance?",
+      "question_latex": "Which point on the Smith chart represents a purely resistive impedance?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Along the vertical diagonal of the unit circle.",
+          "latex": "Along the vertical diagonal of the unit circle."
+        },
+        {
+          "option": "B",
+          "text": "B.Along the horizontal diagonal of the unit circle.",
+          "latex": "Along the horizontal diagonal of the unit circle."
+        },
+        {
+          "option": "C",
+          "text": "C.Along the unit circle.",
+          "latex": "Along the unit circle."
+        },
+        {
+          "option": "D",
+          "text": "D.Along the vertical axis.",
+          "latex": "Along the vertical axis."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A radio transmitter is connected to an antenna having an impedance 40 +j20 Ω with a 50 Ω coaxial cable. If the 50 Ω transmitter can deliver 20 W when connected to a 50 Ω load, then the power delivered to antenna is",
+      "question_latex": "A radio transmitter is connected to an antenna having an impedance 40 + \\textit{j}20 $\\Omega$ with a 50 $\\Omega$ coaxial cable. If the 50 $\\Omega$ transmitter can deliver 20 W when connected to a 50 $\\Omega$ load, then the power delivered to antenna is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.5 W",
+          "latex": "5 W"
+        },
+        {
+          "option": "B",
+          "text": "B.15 W",
+          "latex": "15 W"
+        },
+        {
+          "option": "C",
+          "text": "C.18.82 W",
+          "latex": "18.82 W"
+        },
+        {
+          "option": "D",
+          "text": "D.22 W",
+          "latex": "22 W"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A 1 m-long lossless transmission line with Zo= 50 Ω operating at 3 MHz is terminated with a loadZL= (70 +j35)Ω. If phase velocity v = 0.5 c on the line, then the magnitude of input impedance of transmission line is ______ Ω.(Rounded off to two decimal place)",
+      "question_latex": "A 1 m-long lossless transmission line with Z\\textsubscript{o} = 50 $\\Omega$ operating at 3 MHz is terminated with a load \\textit{Z\\textsubscript{L}} = (70 + \\textit{j}35)$\\Omega$. If phase velocity v = 0.5 c on the line, then the magnitude of input impedance of transmission line is \\_\\_\\_\\_\\_\\_ $\\Omega$.\n\\newline\n\n\t(Rounded off to two decimal place)",
+      "options": [],
+      "answer": "86 to 89",
+      "solution_text": "87.78 (86 - 89)",
+      "solution_latex": "87.78 (86 - 89)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    }
+  ]
+}

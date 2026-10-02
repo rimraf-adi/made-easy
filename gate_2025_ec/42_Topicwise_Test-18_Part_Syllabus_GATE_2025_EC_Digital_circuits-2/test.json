@@ -1,0 +1,461 @@
+{
+  "num": 42,
+  "title": "Topicwise Test-18 Part Syllabus GATE 2025 EC Digital circuits-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/069_Topicwise Test-18 Part Syllabus GATE 2025 EC Digital circuits-2.html",
+  "question_count": 17,
+  "image_count": 47,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Select the circuit which will produce the given outputQfor the input signalsX1andX2given in the figure",
+      "question_latex": "Select the circuit which will produce the given output \\textit{Q} for the input signals \\textit{X}\\textsubscript{1} and \\textit{X}\\textsubscript{2} given in the figure\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For a flip-flop with provisions for preset and clear.",
+      "question_latex": "For a flip-flop with provisions for preset and clear.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Preset and clear operations are performed simultaneously",
+          "latex": "Preset and clear operations are performed simultaneously"
+        },
+        {
+          "option": "B",
+          "text": "B.While presetting, clear is disabled.",
+          "latex": "While presetting, clear is disabled."
+        },
+        {
+          "option": "C",
+          "text": "C.While clearing, preset is disabled.",
+          "latex": "While clearing, preset is disabled."
+        },
+        {
+          "option": "D",
+          "text": "D.Both (b) and (c) are true.",
+          "latex": "Both (b) and (c) are true."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)The preset input drives the flip-flop to a set state while the clear input drives it to a reset state. Hence, both are disabled or only one is enabled at a time.",
+      "solution_latex": "(d)\n\\newline\n\n\tThe preset input drives the flip-flop to a set state while the clear input drives it to a reset state. Hence, both are disabled or only one is enabled at a time."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A binary ripple counter is required to count upto 6553610. If the clock frequency is 25 MHz, the frequency at the output of MSB (fMSB) and number of flip-flopsNrequired are respectively",
+      "question_latex": "A binary ripple counter is required to count upto 65536\\textsubscript{10}. If the clock frequency is 25 MHz, the frequency at the output of MSB ( \\textit{f}\\textsubscript{MSB} ) and number of flip-flops \\textit{N} required are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.331.325 kHz and 17",
+          "latex": "331.325 kHz and 17"
+        },
+        {
+          "option": "B",
+          "text": "B.375.135 kHz and 15",
+          "latex": "375.135 kHz and 15"
+        },
+        {
+          "option": "C",
+          "text": "C.381.463 kHz and 17",
+          "latex": "381.463 kHz and 17"
+        },
+        {
+          "option": "D",
+          "text": "D.305.256 kHz and 16",
+          "latex": "305.256 kHz and 16"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A twisted ring counter consists of 4 flip-flops. Number of used states and duty cycle at the output of the MSB flip-flop are respectively",
+      "question_latex": "A twisted ring counter consists of 4 flip-flops. Number of used states and duty cycle at the output of the MSB flip-flop are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4 states and 25%",
+          "latex": "4 states and 25\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.8 states and 50%",
+          "latex": "8 states and 50\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.24states and 100%",
+          "latex": "2\\textsuperscript{4} states and 100\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.8 states and 12.5%",
+          "latex": "8 states and 12.5\\%"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The table which shows the necessary levels atJandKinputs to produce every possible flip-flop state transition is called",
+      "question_latex": "The table which shows the necessary levels at \\textit{J} and \\textit{K} inputs to produce every possible flip-flop state transition is called",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Truth table (J-K)",
+          "latex": "Truth table (\\textit{J}-\\textit{K})"
+        },
+        {
+          "option": "B",
+          "text": "B.State transition table (J-K)",
+          "latex": "State transition table (J-K)"
+        },
+        {
+          "option": "C",
+          "text": "C.Excitation table (J-K)",
+          "latex": "Excitation table (\\textit{J}-\\textit{K})"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)The excitation table of the flip-flop shows the required excitation to the flip-flop, or the required input to the flip-flop, to go from the given state to the next particular state.",
+      "solution_latex": "(c)\n\\newline\n\n\tThe excitation table of the flip-flop shows the required excitation to the flip-flop, or the required input to the flip-flop, to go from the given state to the next particular state."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For a 20-bit counter type A/D converter using a 2.5 MHz clock, the minimum conversion rate is ________ conversions/sec(Rounded off to two decimal places)",
+      "question_latex": "For a 20-bit counter type A/D converter using a 2.5 MHz clock, the minimum conversion rate is \\_\\_\\_\\_\\_\\_\\_\\_ conversions/sec\n\\newline\n\n\t(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "2.35 to 2.43",
+      "solution_text": "2.38 (2.35 - 2.43)",
+      "solution_latex": "2.38 (2.35 - 2.43)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Given 4-stage ladder DAC using. 15 kΩ and 30 kΩ resistors. For a reference voltage of 5 V, the output voltage for an input of 1011 to the circuit is ______.(Rounded off to two decimal places)(Rounded off to two decimal places)",
+      "question_latex": "Given 4-stage ladder DAC using. 15 k$\\Omega$ and 30 k$\\Omega$ resistors. For a reference voltage of 5 V, the output voltage for an input of 1011 to the circuit is \\_\\_\\_\\_\\_\\_.\n\\newline\n\n(Rounded off to two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\n(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "10.33",
+      "solution_text": "10.33 (8.25 - 12.36)",
+      "solution_latex": "10.33 (8.25 - 12.36)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 5-bit shift register circuit configured for right-shift operation, i.e. Din → A, A → B, B → C, C → D, D → E is shown. If the present state of the shift register isABCDE= 10110, the number of clock cycles required to reach the stateABCDE= 11111 is _______.",
+      "question_latex": "A 5-bit shift register circuit configured for right-shift operation, i.e. Din $\\to$ A, A $\\to$ B, B $\\to$ C, C $\\to$ D, D $\\to$ E is shown. If the present state of the shift register is \\textit{ABCDE} = 10110, the number of clock cycles required to reach the state \\textit{ABCDE} = 11111 is \\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4 (4 - 4)",
+      "solution_latex": "4 (4 - 4)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the given circuitIn this circuitthen which of the following statements is/are correct?",
+      "question_latex": "Consider the given circuit\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n\n\n\n\nIn this circuit \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}} then which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Race around does not occur.",
+          "latex": "Race around does not occur."
+        },
+        {
+          "option": "B",
+          "text": "B.Race around occurs when CLK = 1 and A = B = 1.",
+          "latex": "Race around occurs when CLK = 1 and A = B = 1."
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)",
+      "solution_latex": "(b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider given sequence diagram as shown below,Which of the following logic circuit represents the given sequential circuit?",
+      "question_latex": "Consider given sequence diagram as shown below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\n\n\nWhich of the following logic circuit represents the given sequential circuit?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The a circuit realisation of a combinational logic block as shown in figure to obtain the following truth table involves",
+      "question_latex": "The a circuit realisation of a combinational logic block as shown in figure to obtain the following truth table involves\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.NOT and EX-OR gate.",
+          "latex": "NOT and EX-OR gate."
+        },
+        {
+          "option": "B",
+          "text": "B.NOT and EX-NOR gate.",
+          "latex": "NOT and EX-NOR gate."
+        },
+        {
+          "option": "C",
+          "text": "C.OR and NAND gate.",
+          "latex": "OR and NAND gate."
+        },
+        {
+          "option": "D",
+          "text": "D.Only EX-OR gates.",
+          "latex": "Only EX-OR gates."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a negative edge triggeredJ-Kflip-flop with inputsJandKas shown in the figure below:The input to the LED is connected to theof the flip-flop (assuming that initially the flip-flop was reset). The duration for which the LED will be ON in the time duration ofTsec is",
+      "question_latex": "Consider a negative edge triggered \\textit{J}-\\textit{K} flip-flop with inputs \\textit{J} and \\textit{K} as shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\nThe input to the LED is connected to the \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}} of the flip-flop (assuming that initially the flip-flop was reset). The duration for which the LED will be ON in the time duration of \\textit{T} sec is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 sec",
+          "latex": "1 sec"
+        },
+        {
+          "option": "B",
+          "text": "B.2 sec",
+          "latex": "2 sec"
+        },
+        {
+          "option": "C",
+          "text": "C.3 sec",
+          "latex": "3 sec"
+        },
+        {
+          "option": "D",
+          "text": "D.5 sec",
+          "latex": "5 sec"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Out of the given state diagram of a Moore type sequence detector, which of it represents a “101” sequence detector?",
+      "question_latex": "Out of the given state diagram of a Moore type sequence detector, which of it represents a ``101'' sequence detector?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "If the initial state (Q2,Q1,Q0) of the following counter is (000), the modulus of the counter is ________.v",
+      "question_latex": "If the initial state (\\textit{Q}\\textsubscript{2}, \\textit{Q}\\textsubscript{1}, \\textit{Q}\\textsubscript{0}) of the following counter is (000), the modulus of the counter is \\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\nv",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A dual-slope A/D converter has a resolution of 8-bits. The clock rate is 4.8 kHz. The maximum rate of sample conversion is ______ samples/sec.(Rounded off to two decimal places)",
+      "question_latex": "A dual-slope A/D converter has a resolution of 8-bits. The clock rate is 4.8 kHz. The maximum rate of sample conversion is \\_\\_\\_\\_\\_\\_ samples/sec.\n\\newline\n\n\t(Rounded off to two decimal places)",
+      "options": [],
+      "answer": "9.2 to 9.6",
+      "solution_text": "9.37 (9.20 - 9.60)",
+      "solution_latex": "9.37 (9.20 - 9.60)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The exponential F.S. coefficient of outputVo(assumeVCC= 10 V) considering the hold time asTandis given by ________.Assume the clock ON time to be negligible.",
+      "question_latex": "The exponential F.S. coefficient of output \\textit{V\\textsubscript{o}} (assume \\textit{V\\textsubscript{CC}} = 10 V) considering the hold time as \\textit{T }and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n is given by \\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n\tAssume the clock ON time to be negligible.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0)",
+      "solution_latex": "0 (0 - 0)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The digital logic shown in the figure satisfies the given state diagram whenQ2is connected to input A of the X-NOR gateSuppose the XNOR gate is replaced by an XOR gate. Which one of the following options preserve the state diagram?",
+      "question_latex": "The digital logic shown in the figure satisfies the given state diagram when \\textit{Q}\\textsubscript{2} is connected to input A of the X-NOR gate\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n\n\n\n\nSuppose the XNOR gate is replaced by an XOR gate. Which one of the following options preserve the state diagram?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.InputAis connected toQ2.",
+          "latex": "Input \\textit{A} is connected to \\textit{Q}\\textsubscript{2} ."
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.InputAis connected toQ2and S is complemented.",
+          "latex": "Input \\textit{A} is connected to \\textit{Q}\\textsubscript{2} and S is complemented."
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "num": 23,
+  "title": "Subjectwise Test-11 Part Syllabus GATE 2025 EC Electromagnetics",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/031_Subjectwise Test-11 Part Syllabus GATE 2025 EC Electromagnetics.html",
+  "question_count": 33,
+  "image_count": 112,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Electromagnetic wave penetration abilities and conducting properties of material are always dependent onPick the correct option among the following",
+      "question_latex": "Electromagnetic wave penetration abilities and conducting properties of material are always dependent on\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nPick the correct option among the following",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 and 2 only",
+          "latex": "1 and 2 only"
+        },
+        {
+          "option": "B",
+          "text": "B.1, 2 and 3 only",
+          "latex": "1, 2 and 3 only"
+        },
+        {
+          "option": "C",
+          "text": "C.1 only",
+          "latex": "1 only"
+        },
+        {
+          "option": "D",
+          "text": "D.1, 2, 3 and 4",
+          "latex": "1, 2, 3 and 4"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "If the magnetic field of a plane EM wave propagating in certain medium isTesla, which of the following facts is/are correct?",
+      "question_latex": "If the magnetic field of a plane EM wave propagating in certain medium is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n Tesla, which of the following facts is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Wavelength of the EM wave,",
+          "latex": "Wavelength of the EM wave, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.EM wave propagates in free space.",
+          "latex": "EM wave propagates in free space."
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.Given EM wave travels indirection.",
+          "latex": "Given EM wave travels in \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}} direction."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a lossy medium a plane wave has its wavelength equal totimes the skin depth. The intrinsic impedance of the medium has a phase angle of _____ degree.",
+      "question_latex": "In a lossy medium a plane wave has its wavelength equal to \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} times the skin depth. The intrinsic impedance of the medium has a phase angle of \\_\\_\\_\\_\\_ degree.",
+      "options": [],
+      "answer": "45",
+      "solution_text": "45 (44 - 46)",
+      "solution_latex": "45 (44 - 46)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A certain linear, homogeneous, isotropic dielectric material has a relative permittivity of 1.8. If the potential V = –400y V in the material, then the electric flux density is",
+      "question_latex": "A certain linear, homogeneous, isotropic dielectric material has a relative permittivity of 1.8. If the potential V = --400y V in the material, then the electric flux density is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A metallic hollow waveguide has a cut-off frequency of 2 GHz for its dominant mode of operation.If the guide dimensions for its cross-section are in the ratio 1 : 2, the first degenerate TE and TM modes have a cutoff frequency of _____ GHz.(upto two decimal places)",
+      "question_latex": "A metallic hollow waveguide has a cut-off frequency of 2 GHz for its dominant mode of operation.\n\\newline\n\nIf the guide dimensions for its cross-section are in the ratio 1 : 2, the first degenerate TE and TM modes have a cutoff frequency of \\_\\_\\_\\_\\_ GHz.\n\n\n\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "4.472",
+      "solution_text": "4.472 (4.20 - 4.80)",
+      "solution_latex": "4.472 (4.20 - 4.80)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The volume charge density on a material is known to vary with time obeying the differential equation",
+      "question_latex": "The volume charge density on a material is known to vary with time obeying the differential equation",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Which of the below statements are correct regarding electromagnetic theory?",
+      "question_latex": "Which of the below statements are correct regarding electromagnetic theory?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Electric field intensity at any point is the negative of the potential gradient at that point.",
+          "latex": "Electric field intensity at any point is the negative of the potential gradient at that point."
+        },
+        {
+          "option": "B",
+          "text": "B.Electric field due to a finite line charge at a point is independent of the length of the line charge.",
+          "latex": "Electric field due to a finite line charge at a point is independent of the length of the line charge."
+        },
+        {
+          "option": "C",
+          "text": "C.The direction of the electrostatic potential gradient at a point is opposite to the direction of the electric field at that point.",
+          "latex": "The direction of the electrostatic potential gradient at a point is opposite to the direction of the electric field at that point."
+        },
+        {
+          "option": "D",
+          "text": "D.Electric field due to an infinite line of charge at a point is inversely proportional to the square of the distance of the point from the line charge.",
+          "latex": "Electric field due to an infinite line of charge at a point is inversely proportional to the square of the distance of the point from the line charge."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Region y ≤ 0 consists of a perfect conductor while region y > 0 is a dielectric medium with εr= 4.If there is a surface charge of 5 nC/m2on the conductor, then the electric field intensity at (–4, 1, 5) will be",
+      "question_latex": "Region y $\\le$ 0 consists of a perfect conductor while region y > 0 is a dielectric medium with $\\epsilon$\\textit{\\textsubscript{r}} = 4.\n\\newline\n\n\tIf there is a surface charge of 5 nC/m\\textsuperscript{2} on the conductor, then the electric field intensity at (--4, 1, 5) will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "If an antenna’s revolution time is 10 sec and 3 dB beamwidth duration is 150 msec, then the antenna beamwidth is __________ (in degrees)",
+      "question_latex": "If an antenna's revolution time is 10 sec and 3 dB beamwidth duration is 150 msec, then the antenna beamwidth is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (in degrees)",
+      "options": [],
+      "answer": "5.4",
+      "solution_text": "5.4 (5.00 - 5.70)",
+      "solution_latex": "5.4 (5.00 - 5.70)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A conductor has a high frequency EM wave propagating inside it. If σ is conductivity andis skin depth of the material, the wave has an intrinsic impedance η given by",
+      "question_latex": "A conductor has a high frequency EM wave propagating inside it. If $\\sigma$ is conductivity and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}} is skin depth of the material, the wave has an intrinsic impedance $\\eta$ given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the following transmission line, with characteristic impedance of 50 Ω, terminated by a load ofj50 Ω. The line is excited by a 30 MHz source and phase velocity is 3 × 108m/s.The distance of the first voltage maxima from the load towards source is __________ cm.",
+      "question_latex": "Consider the following transmission line, with characteristic impedance of 50 $\\Omega$, terminated by a load of \\textit{j} 50 $\\Omega$. The line is excited by a 30 MHz source and phase velocity is 3 $\\times$ 10\\textsuperscript{8} m/s.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\nThe distance of the first voltage maxima from the load towards source is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ cm.",
+      "options": [],
+      "answer": "125",
+      "solution_text": "125 (120 - 130)",
+      "solution_latex": "125 (120 - 130)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following EM waves have s-polarization with respect to inclined incidence and reflection at dielectric-dielectric boundary? Assume standard notations for ω and β.",
+      "question_latex": "Which of the following EM waves have s-polarization with respect to inclined incidence and reflection at dielectric-dielectric boundary? Assume standard notations for $\\omega$ and $\\beta$.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "An air-dielectric boundary has the following fields:If the dielectric hasin dielectric has a value of ________ V/m. (upto two decimal places)",
+      "question_latex": "An air-dielectric boundary has the following fields:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\nIf the dielectric has \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0042.png}} in dielectric has a value of \\_\\_\\_\\_\\_\\_\\_\\_ V/m. (upto two decimal places)",
+      "options": [],
+      "answer": "15.008",
+      "solution_text": "15.008 (14.80 – 15.20)",
+      "solution_latex": "15.008 (14.80 -- 15.20)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following Harmonic represents a valid E field component of a dispersive beam in a rectangular waveguide along its guide axis in z direction? Assume the mode of operation to be dominant mode ofa>bguide.",
+      "question_latex": "Which of the following Harmonic represents a valid E field component of a dispersive beam in a rectangular waveguide along its guide axis in z direction? Assume the mode of operation to be dominant mode of \\textit{a} > \\textit{b} guide.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An EM wave travels in a certain medium with a harmonic expression of the electric field,Which of the following relationships holds true?",
+      "question_latex": "An EM wave travels in a certain medium with a harmonic expression of the electric field,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n\n\n\n\nWhich of the following relationships holds true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0050.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0051.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Given a lossless non-magnetic dielectric material with ∈R = 36π having an EM wave travelling with an amplitude of 5 V/m. The average magnetic energy density of the field is expected to be _______ nano Joules.",
+      "question_latex": "Given a lossless non-magnetic dielectric material with $\\in$R = 36$\\pi$ having an EM wave travelling with an amplitude of 5 V/m. The average magnetic energy density of the field is expected to be \\_\\_\\_\\_\\_\\_\\_ nano Joules.",
+      "options": [],
+      "answer": "12.5",
+      "solution_text": "12.5 (12.0 – 13.0)",
+      "solution_latex": "12.5 (12.0 -- 13.0)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The electric field intensity vector of a plane wave propagating in lossless medium is given byThe polarization of the wave is",
+      "question_latex": "The electric field intensity vector of a plane wave propagating in lossless medium is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}\n\n\n\n\nThe polarization of the wave is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Linear",
+          "latex": "Linear"
+        },
+        {
+          "option": "B",
+          "text": "B.Left circular",
+          "latex": "Left circular"
+        },
+        {
+          "option": "C",
+          "text": "C.Right circular",
+          "latex": "Right circular"
+        },
+        {
+          "option": "D",
+          "text": "D.Elliptical",
+          "latex": "Elliptical"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A lossless dielectric medium has σ = 0, μr= 1 and εr= 3. An electromagnetic wave has magnetic field component expressed asThe angular frequency of the wave is ___________ × 108rad/sec.",
+      "question_latex": "A lossless dielectric medium has $\\sigma$ = 0, $\\mu$\\textit{\\textsubscript{r }}= 1 and $\\epsilon$\\textit{\\textsubscript{r}} = 3. An electromagnetic wave has magnetic field component expressed as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}\n The angular frequency of the wave is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{8} rad/sec.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3 (2 - 4)",
+      "solution_latex": "3 (2 - 4)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An EM wave have its E field harmonic defined asIts polarization and amplitude are respectively",
+      "question_latex": "An EM wave have its E field harmonic defined as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}\n Its polarization and amplitude are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.circular, 15 V/m",
+          "latex": "circular, 15 V/m"
+        },
+        {
+          "option": "B",
+          "text": "B.circular, 11.18 V/m",
+          "latex": "circular, 11.18 V/m"
+        },
+        {
+          "option": "C",
+          "text": "C.elliptical, 15 V/m",
+          "latex": "elliptical, 15 V/m"
+        },
+        {
+          "option": "D",
+          "text": "D.elliptical, 11.18 V/m",
+          "latex": "elliptical, 11.18 V/m"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Given a vectorin spherical coordinates asThe divergence ofi.e.is ______",
+      "question_latex": "Given a vector \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0062.png}} in spherical coordinates as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}\n The divergence of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0064.png}} i.e. \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_",
+      "options": [],
+      "answer": "2.5",
+      "solution_text": "2.5 (2.40 - 2.60)",
+      "solution_latex": "2.5 (2.40 - 2.60)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The direction of the first minor lobe of 4 element isotropic broadside array separated byis",
+      "question_latex": "The direction of the first minor lobe of 4 element isotropic broadside array separated by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.23.2°",
+          "latex": "23.2$^\\circ$"
+        },
+        {
+          "option": "B",
+          "text": "B.34.6°",
+          "latex": "34.6$^\\circ$"
+        },
+        {
+          "option": "C",
+          "text": "C.38.9°",
+          "latex": "38.9$^\\circ$"
+        },
+        {
+          "option": "D",
+          "text": "D.41.4°",
+          "latex": "41.4$^\\circ$"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider “n” 50 Ω andlength lossless lines as shown in the figure below. All are connected and terminated by loads given by ZL1= 25 Ω, ZL2= 50 Ω, ZL3= 75 Ω, ZL4= 100 Ω, … ZLn= (25 n) Ω.Ifthen the value of “n” is _______",
+      "question_latex": "Consider ``\\textit{n}'' 50 $\\Omega$ and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}\n length lossless lines as shown in the figure below. All are connected and terminated by loads given by Z\\textsubscript{L1} = 25 $\\Omega$, Z\\textsubscript{L2} = 50 $\\Omega$, Z\\textsubscript{L3} = 75 $\\Omega$, Z\\textsubscript{L4} = 100 $\\Omega$, \\dots Z\\textsubscript{Ln} = (25 n) $\\Omega$.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}\n\n\n\n\n\n\nIf \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0071.png}} then the value of ``n'' is \\_\\_\\_\\_\\_\\_\\_",
+      "options": [],
+      "answer": "15",
+      "solution_text": "15 (15 - 15)",
+      "solution_latex": "15 (15 - 15)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following conditions cannot have a defined Brewster’s angle for an electromagnetic wave travelling from Region-1 to Region-2 having an inclined incidence at boundary?",
+      "question_latex": "Which of the following conditions cannot have a defined Brewster's angle for an electromagnetic wave travelling from Region-1 to Region-2 having an inclined incidence at boundary?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following expressions is/are not Maxwell’s equations for time varying fields?",
+      "question_latex": "Which of the following expressions is/are not Maxwell's equations for time varying fields?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0079.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following field harmonics are out of phase by 180° with respect to electromagnetic waves travelling in materials?",
+      "question_latex": "Which of the following field harmonics are out of phase by 180$^\\circ$ with respect to electromagnetic waves travelling in materials?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.E incidence from a dielectric ofto reflected E from free space adjacent region",
+          "latex": "E incidence from a dielectric of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0083.png}} to reflected E from free space adjacent region"
+        },
+        {
+          "option": "B",
+          "text": "B.E incidence from free space to reflected E field from conductor.",
+          "latex": "E incidence from free space to reflected E field from conductor."
+        },
+        {
+          "option": "C",
+          "text": "C.H incidence from a free space material to reflected H from a dielectric of",
+          "latex": "H incidence from a free space material to reflected H from a dielectric of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0084.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.Power incidence from air to transmitted power to dielectric of",
+          "latex": "Power incidence from air to transmitted power to dielectric of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0085.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The power radiated from the half wave dipole at 2 km away with magnetic field at pointas 10 μ A/m is _________ Watts. (upto three decimal places)",
+      "question_latex": "The power radiated from the half wave dipole at 2 km away with magnetic field at point \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}\n  as 10 $\\mu$ A/m is \\_\\_\\_\\_\\_\\_\\_\\_\\_ Watts. (upto three decimal places)",
+      "options": [],
+      "answer": "0.576",
+      "solution_text": "0.576 (0.450 - 0.650)",
+      "solution_latex": "0.576 (0.450 - 0.650)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A non-magnetic good conductor supports a uniform plane wave travelling with a velocity of 1.8 × 106m/s. If the wavelength= 0.28 mm, then the conductivity of this non-magnetic medium is",
+      "question_latex": "A non-magnetic good conductor supports a uniform plane wave travelling with a velocity of 1.8 $\\times$ 10\\textsuperscript{6} m/s. If the wavelength \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0089.png}} = 0.28 mm, then the conductivity of this non-magnetic medium is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0090.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0091.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0092.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0093.png}}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0094.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a lossless non-magnetic medium, the peak value of electric field is given as 12 V/m . If the relative permittivity is given asthen the time averaged power (in W/m2) will be _________. (upto two decimal places)",
+      "question_latex": "In a lossless non-magnetic medium, the peak value of electric field is given as 12 V/m . If the relative permittivity is given as \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0095.png}} then the time averaged power (in W/m\\textsuperscript{2}) will be \\_\\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)",
+      "options": [],
+      "answer": "0.61",
+      "solution_text": "0.61 (0.58 - 0.64)",
+      "solution_latex": "0.61 (0.58 - 0.64)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0096.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "It is required to propagate 30 GHz signal in an air-filled rectangular waveguide in TE01mode in such a way thatIf the dimensions of the waveguide are(a×b) anda>b, then the narrow wall dimension of the waveguide is",
+      "question_latex": "It is required to propagate 30 GHz signal in an air-filled rectangular waveguide in TE\\textsubscript{01} mode in such a way that \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}\n If the dimensions of the waveguide are\n\n\n\n\n(\\textit{a} $\\times$ \\textit{b}) and \\textit{a} > \\textit{b}, then the narrow wall dimension of the waveguide is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.83 cm",
+          "latex": "0.83 cm"
+        },
+        {
+          "option": "B",
+          "text": "B.0.36 cm",
+          "latex": "0.36 cm"
+        },
+        {
+          "option": "C",
+          "text": "C.1.2 cm",
+          "latex": "1.2 cm"
+        },
+        {
+          "option": "D",
+          "text": "D.2.4 cm",
+          "latex": "2.4 cm"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following condition is true for boundary conditions between conductor and a perfect dielectric?(Assume the interface has charge density ρs)",
+      "question_latex": "Which of the following condition is true for boundary conditions between conductor and a perfect dielectric?\n\\newline\n\n\t(Assume the interface has charge density $\\rho$\\textsubscript{s})",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0099.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0100.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0101.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0102.png}}"
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0103.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A uniform plane wave in air is normally incident on a dielectric material (σ = 0, μr= 1, ∈r= 3). The electric field of the transmitted wave is given byThe electric field expression of the incident wave is",
+      "question_latex": "A uniform plane wave in air is normally incident on a dielectric material ($\\sigma$ = 0, $\\mu$\\textit{\\textsubscript{r}} = 1, $\\in$\\textit{\\textsubscript{r}} = 3). The electric field of the transmitted wave is given by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0104.png}\\end{center}\n The electric field expression of the incident wave is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0105.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0106.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0107.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0108.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0109.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a non-magnetic medium,The intrinsic impedance of the medium is ________ Ω. (upto two decimal places)",
+      "question_latex": "In a non-magnetic medium,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0110.png}\\end{center}\n\n\n\n\nThe intrinsic impedance of the medium is \\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$. (upto two decimal places)",
+      "options": [],
+      "answer": "112.79",
+      "solution_text": "112.79 (112.50 - 113.00)",
+      "solution_latex": "112.79 (112.50 - 113.00)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0111.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Two lossless dielectric materials have a boundary defined by the zx plane. If an electromagnetic wave is incident from one side to other and Brewster’s angle is 30° for the media, the corresponding critical angle θcfor the given pair of media is _____ degrees. (upto two decimal places)",
+      "question_latex": "Two lossless dielectric materials have a boundary defined by the zx plane. If an electromagnetic wave is incident from one side to other and Brewster's angle is 30$^\\circ$ for the media, the corresponding critical angle $\\theta$\\textsubscript{c} for the given pair of media is \\_\\_\\_\\_\\_ degrees. (upto two decimal places)",
+      "options": [],
+      "answer": "35.26",
+      "solution_text": "35.26 (34.50 - 35.50)",
+      "solution_latex": "35.26 (34.50 - 35.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0112.png}\\end{center}"
+    }
+  ]
+}

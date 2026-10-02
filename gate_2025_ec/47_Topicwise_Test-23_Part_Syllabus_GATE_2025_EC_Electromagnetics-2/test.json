@@ -1,0 +1,461 @@
+{
+  "num": 47,
+  "title": "Topicwise Test-23 Part Syllabus GATE 2025 EC Electromagnetics-2",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/081_Topicwise Test-23 Part Syllabus GATE 2025 EC Electromagnetics-2.html",
+  "question_count": 17,
+  "image_count": 40,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A TE10wave at 10 GHz propagates in a dielectric (∈r= 2.25, μr= 1) filled rectangular waveguide with inner dimensionsa= 1.5 cm andb= 0.6 cm. Then the wave impedanceis _______ Ω. (Rounded off to one decimal place)",
+      "question_latex": "A TE\\textsubscript{10} wave at 10 GHz propagates in a dielectric ($\\in$\\textit{\\textsubscript{r}} = 2.25, $\\mu$\\textit{\\textsubscript{r}} = 1) filled rectangular waveguide with inner dimensions \\textit{a} = 1.5 cm and \\textit{b} = 0.6 cm. Then the wave impedance \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} is \\_\\_\\_\\_\\_\\_\\_ $\\Omega$. (Rounded off to one decimal place)",
+      "options": [],
+      "answer": "335 to 340",
+      "solution_text": "337.4 (335 - 340)",
+      "solution_latex": "337.4 (335 - 340)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A uniform plane wave with 25 V/m electric field is normally incident on an infinitely thick slab of a material of dielectric constant 5. How much power (in W/m2) penetrates the material slab? (upto three decimal places)",
+      "question_latex": "A uniform plane wave with 25 V/m electric field is normally incident on an infinitely thick slab of a material of dielectric constant 5. How much power (in W/m\\textsuperscript{2}) penetrates the material slab? (upto three decimal places)",
+      "options": [],
+      "answer": "0.5 to 0.9",
+      "solution_text": "0.708 (0.500 - 0.900)",
+      "solution_latex": "0.708 (0.500 - 0.900)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A uniform plane wave travelling in a medium having dielectric constant 9, has peak electric field of 10 V/m. The frequency of the wave is 1 GHz. The wavelength of the wave is",
+      "question_latex": "A uniform plane wave travelling in a medium having dielectric constant 9, has peak electric field of 10 V/m. The frequency of the wave is 1 GHz. The wavelength of the wave is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.20 m",
+          "latex": "20 m"
+        },
+        {
+          "option": "B",
+          "text": "B.0.2 m",
+          "latex": "0.2 m"
+        },
+        {
+          "option": "C",
+          "text": "C.0.1 m",
+          "latex": "0.1 m"
+        },
+        {
+          "option": "D",
+          "text": "D.5 m",
+          "latex": "5 m"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following statements is/are correct regarding TE mode?",
+      "question_latex": "Which of the following statements is/are correct regarding TE mode?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.TE fields exist in discrete field patterns called the transverse electric modes of the waveguide.",
+          "latex": "TE fields exist in discrete field patterns called the transverse electric modes of the waveguide."
+        },
+        {
+          "option": "B",
+          "text": "B.Sinusoidal functions for electric and magnetic fields are shifted with respect to each other in space by quarter cycle.",
+          "latex": "Sinusoidal functions for electric and magnetic fields are shifted with respect to each other in space by quarter cycle."
+        },
+        {
+          "option": "C",
+          "text": "C.Eithermornhas to be non-zero for atleast some of the transverse fields to be non-zero.",
+          "latex": "Either \\textit{m} or \\textit{n} has to be non-zero for atleast some of the transverse fields to be non-zero."
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Just outside a train compartment, the field strength of a radio station is 0.1 V/m. What is the approximate field strength inside the compartment? Assume the compartment to be a closed box of metal having conductivity 5 × 106The thickness of the compartment wall is 5 mm. Frequency of radio station is 600 kHz.",
+      "question_latex": "Just outside a train compartment, the field strength of a radio station is 0.1 V/m. What is the approximate field strength inside the compartment? Assume the compartment to be a closed box of metal having conductivity 5 $\\times$ 10\\textsuperscript{6} \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}} The thickness of the compartment wall is 5 mm. Frequency of radio station is 600 kHz.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 × 10–2V/m",
+          "latex": "2 $\\times$ 10\\textsuperscript{--2} V/m"
+        },
+        {
+          "option": "B",
+          "text": "B.34.4 × 10–9V/m",
+          "latex": "34.4 $\\times$ 10\\textsuperscript{--9} V/m"
+        },
+        {
+          "option": "C",
+          "text": "C.9 × 10–5V/m",
+          "latex": "9 $\\times$ 10\\textsuperscript{--5} V/m"
+        },
+        {
+          "option": "D",
+          "text": "D.3.38 × 10–9V/m",
+          "latex": "3.38 $\\times$ 10\\textsuperscript{--9} V/m"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A uniform plane wave travels indirection. The phasor electric field for the wave isThe wave is",
+      "question_latex": "A uniform plane wave travels in \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} direction. The phasor electric field for the wave is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}} The wave is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Right circularly polarized",
+          "latex": "Right circularly polarized"
+        },
+        {
+          "option": "B",
+          "text": "B.Left circularly polarized",
+          "latex": "Left circularly polarized"
+        },
+        {
+          "option": "C",
+          "text": "C.Left elliptically polarized",
+          "latex": "Left elliptically polarized"
+        },
+        {
+          "option": "D",
+          "text": "D.Right elliptically polarized",
+          "latex": "Right elliptically polarized"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A parallel plane waveguide has 0.05 m height and is filled with material having relative permittivity 2.4. If the magnetic field for the mode is 0.1 A/m. Then the magnitude of electric field inside the waveguide is __________ V/m. (upto two decimal places)",
+      "question_latex": "A parallel plane waveguide has 0.05 m height and is filled with material having relative permittivity 2.4. If the magnetic field for the mode is 0.1 A/m. Then the magnitude of electric field inside the waveguide is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ V/m. (upto two decimal places)",
+      "options": [],
+      "answer": "23.5 to 25.5",
+      "solution_text": "24.33 (23.50 - 25.50)",
+      "solution_latex": "24.33 (23.50 - 25.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "An air filled parallel plane waveguide has 10 cm height. If the frequency of the wave is 3 GHz and the waveguide is excited in TE1mode, the phase constant of the mode is",
+      "question_latex": "An air filled parallel plane waveguide has 10 cm height. If the frequency of the wave is 3 GHz and the waveguide is excited in TE\\textsubscript{1} mode, the phase constant of the mode is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The cross section of an air-filled rectangular waveguide is 20 cm × 5 cm. At a frequency of 3 GHz, the number of modes which will propagate on the waveguide is _______.",
+      "question_latex": "The cross section of an air-filled rectangular waveguide is 20 cm $\\times$ 5 cm. At a frequency of 3 GHz, the number of modes which will propagate on the waveguide is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3 (3 - 3)",
+      "solution_latex": "3 (3 - 3)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "An electromagnetic wave is propagated in an air-filled waveguide. Wave angle with the waveguide axis is 60°. The phase velocity of wave inside waveguide is",
+      "question_latex": "An electromagnetic wave is propagated in an air-filled waveguide. Wave angle with the waveguide axis is 60$^\\circ$. The phase velocity of wave inside waveguide is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3 × 108m/s",
+          "latex": "3 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "B",
+          "text": "B.4.5 × 108m/s",
+          "latex": "4.5 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "C",
+          "text": "C.6 × 108m/s",
+          "latex": "6 $\\times$ 10\\textsuperscript{8} m/s"
+        },
+        {
+          "option": "D",
+          "text": "D.7.5 × 108m/s",
+          "latex": "7.5 $\\times$ 10\\textsuperscript{8} m/s"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A rectangular waveguide made of copper has 7 cm × 4 cm cross-section. The waveguide is filled with a material with dielectric constant 3 and loss tangent 10–5. All the modes are propagating at 3 GHz. The attenuation constant due to dielectric loss for the dominant mode is ________ 10–3nepers/m. (upto two decimal places)",
+      "question_latex": "A rectangular waveguide made of copper has 7 cm $\\times$ 4 cm cross-section. The waveguide is filled with a material with dielectric constant 3 and loss tangent 10\\textsuperscript{--5}. All the modes are propagating at 3 GHz. The attenuation constant due to dielectric loss for the dominant mode is \\_\\_\\_\\_\\_\\_\\_\\_ 10\\textsuperscript{--3} nepers/m. (upto two decimal places)",
+      "options": [],
+      "answer": "0.45 to 0.75",
+      "solution_text": "0.6 (0.45 - 0.75)",
+      "solution_latex": "0.6 (0.45 - 0.75)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following statements is correct?",
+      "question_latex": "Which of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The dominant mode in a rectangular waveguide is TE10, and in a circular waveguide is TE01.",
+          "latex": "The dominant mode in a rectangular waveguide is TE\\textsubscript{10}, and in a circular waveguide is TE\\textsubscript{01}."
+        },
+        {
+          "option": "B",
+          "text": "B.For TE11mode in circular waveguide,= 1.706D, whereDis the diameter of the waveguide.",
+          "latex": "For TE\\textsubscript{11} mode in circular waveguide, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}} = 1.706\\textit{D}, where \\textit{D} is the diameter of the waveguide."
+        },
+        {
+          "option": "C",
+          "text": "C.The field configuration in the circular waveguide does not follow a sine wave pattern.",
+          "latex": "The field configuration in the circular waveguide does not follow a sine wave pattern."
+        },
+        {
+          "option": "D",
+          "text": "D.Transverse Electric (TE) and Transverse Magnetic (TM) waves propagated in circular waveguide is different from the rectangular waveguide.",
+          "latex": "Transverse Electric (TE) and Transverse Magnetic (TM) waves propagated in circular waveguide is different from the rectangular waveguide."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A dielectric material has relative permittivity 18 and loss tangent 10–3at 100 MHz. The distance over which the wave amplitude reduces toof its original amplitude is",
+      "question_latex": "A dielectric material has relative permittivity 18 and loss tangent 10\\textsuperscript{--3} at 100 MHz. The distance over which the wave amplitude reduces to \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n of its original amplitude is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.225.08 m",
+          "latex": "225.08 m"
+        },
+        {
+          "option": "B",
+          "text": "B.100 m",
+          "latex": "100 m"
+        },
+        {
+          "option": "C",
+          "text": "C.444 m",
+          "latex": "444 m"
+        },
+        {
+          "option": "D",
+          "text": "D.10–4m",
+          "latex": "10\\textsuperscript{--4} m"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The magnetic field at the surface of a good conductor is 2 A/m. The frequency of the field is 600 MHz. If the conductivity of the conductor is 107the surface impedance is",
+      "question_latex": "The magnetic field at the surface of a good conductor is 2 A/m. The frequency of the field is 600 MHz. If the conductivity of the conductor is 10\\textsuperscript{7} \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}} the surface impedance is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Zs= (6.5 +j6.5) × 10–3Ω",
+          "latex": "Z\\textsubscript{s} = (6.5 + \\textit{j}6.5) $\\times$ 10\\textsuperscript{--3} $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.Zs= (15.39 +j15.39) Ω",
+          "latex": "Z\\textsubscript{s} = (15.39 + \\textit{j}15.39) $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.Zs= (6.5 +j6.5) Ω",
+          "latex": "Z\\textsubscript{s} = (6.5 + \\textit{j}6.5) $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.Zs= (15.39 +j15.39) × 10–3Ω",
+          "latex": "Z\\textsubscript{s} = (15.39 + \\textit{j}15.39) $\\times$ 10\\textsuperscript{--3} $\\Omega$"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A uniform plane wave having power density 20 W/m2is incident from air at air-dielectric interface at an angle of incidence 45°. The electric field vector for the wave lies perpendicular to the plane of incidence. The reflected wave magnitude is ______ V/m. (upto one decimal place). Assume the relative permittivity of dielectric medium is 25 and the frequency of the wave is 100 MHz.",
+      "question_latex": "A uniform plane wave having power density 20 W/m\\textsuperscript{2} is incident from air at air-dielectric interface at an angle of incidence 45$^\\circ$. The electric field vector for the wave lies perpendicular to the plane of incidence. The reflected wave magnitude is \\_\\_\\_\\_\\_\\_ V/m. (upto one decimal place). Assume the relative permittivity of dielectric medium is 25 and the frequency of the wave is 100 MHz.",
+      "options": [],
+      "answer": "89.5 to 94.5",
+      "solution_text": "92.1 (89.5 - 94.5)",
+      "solution_latex": "92.1 (89.5 - 94.5)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A uniform plane wave travelling in +z direction has two components,andAt some instant say t = 0, thecomponent is maximum. If the frequency of the wave is 2 GHz, the magnitude of the field att= 0.1 nsec is",
+      "question_latex": "A uniform plane wave travelling in +z direction has two components,\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n At some instant say t = 0, the  \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}} component is maximum. If the frequency of the wave is 2 GHz, the magnitude of the field at \\textit{t} = 0.1 nsec is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 V/m",
+          "latex": "2 V/m"
+        },
+        {
+          "option": "B",
+          "text": "B.2.59 V/m",
+          "latex": "2.59 V/m"
+        },
+        {
+          "option": "C",
+          "text": "C.1.54 V/m",
+          "latex": "1.54 V/m"
+        },
+        {
+          "option": "D",
+          "text": "D.5 V/m",
+          "latex": "5 V/m"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In a region, thefields are given asThe average power density and direction of power flow in the region is",
+      "question_latex": "In a region, the \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}} fields are given as\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\nThe average power density and direction of power flow in the region is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.power density is 100 W/m2",
+          "latex": "power density is 100 W/m\\textsuperscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    }
+  ]
+}

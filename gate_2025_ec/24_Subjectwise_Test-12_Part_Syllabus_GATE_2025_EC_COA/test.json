@@ -1,0 +1,900 @@
+{
+  "num": 24,
+  "title": "Subjectwise Test-12 Part Syllabus GATE 2025 EC COA",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/033_Subjectwise Test-12 Part Syllabus GATE 2025 EC COA.html",
+  "question_count": 33,
+  "image_count": 32,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Assembler converts source code to machine code by scanning it",
+      "question_latex": "Assembler converts source code to machine code by scanning it",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.only once",
+          "latex": "only once"
+        },
+        {
+          "option": "B",
+          "text": "B.twice",
+          "latex": "twice"
+        },
+        {
+          "option": "C",
+          "text": "C.thrice",
+          "latex": "thrice"
+        },
+        {
+          "option": "D",
+          "text": "D.none",
+          "latex": "none"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Assembler → A.L.L → Machine codeit scans i/p twice.1. First pass → generates a table which correlates user defined addresses with equivalent binary values.2. Second pass → Translates anything to machine codes.",
+      "solution_latex": "(b)\n\\newline\n\n\tAssembler $\\to$ A.L.L $\\to$ Machine code\n\\newline\n\n\tit scans i/p twice.\n\\newline\n\n\t1. First pass $\\to$ generates a table which correlates user defined addresses with equivalent binary values.\n\\newline\n\n\t2. Second pass $\\to$ Translates anything to machine codes."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following statements:(i) An interrupt that can be temporarily ignored by the system is known as Maskable interrupt.(ii) Horizontal microprogramming uses one bit for each control signal.(iii) Computer organization deals with structural relationships that are not visible to theprogrammer whereas computer architecture deals with the functional behaviour of a computer system as viewed by programmer.Which of the above statements are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\t(i) An interrupt that can be temporarily ignored by the system is known as Maskable interrupt.\n\\newline\n\n\t(ii) Horizontal microprogramming uses one bit for each control signal.\n\\newline\n\n\t(iii) Computer organization deals with structural relationships that are not visible to the\n\\newline\n\n\tprogrammer whereas computer architecture deals with the functional behaviour of a computer system as viewed by programmer.\n\\newline\n\n\tWhich of the above statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(i) and (ii) only",
+          "latex": "(i) and (ii) only"
+        },
+        {
+          "option": "B",
+          "text": "B.(i) and (iii) only",
+          "latex": "(i) and (iii) only"
+        },
+        {
+          "option": "C",
+          "text": "C.(ii) and (iii) only",
+          "latex": "(ii) and (iii) only"
+        },
+        {
+          "option": "D",
+          "text": "D.(i), (ii) and (iii)",
+          "latex": "(i), (ii) and (iii)"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• A maskable interrupt can be temporarily disabled by setting a specific bit in a control register.• In horizontal microprogramming, each bit is identified specifically with a single control point, which indicates the corresponding micro-operation to be executed.• Computer architecture is focused on the design of the internal workings of a computer system, while computer organization is focused on the implementation of that design.All the statements are correct. Hence, option (d) is correct.",
+      "solution_latex": "(d)\n\\newline\n\n\t$\\bullet$ A maskable interrupt can be temporarily disabled by setting a specific bit in a control register.\n\\newline\n\n\t$\\bullet$ In horizontal microprogramming, each bit is identified specifically with a single control point, which indicates the corresponding micro-operation to be executed.\n\\newline\n\n\t$\\bullet$ Computer architecture is focused on the design of the internal workings of a computer system, while computer organization is focused on the implementation of that design.\n\\newline\n\n\tAll the statements are correct. Hence, option (d) is correct."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Relative addressing mode is used to write position-independent code because",
+      "question_latex": "Relative addressing mode is used to write position-independent code because",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The code in this mode is easy to atomize.",
+          "latex": "The code in this mode is easy to atomize."
+        },
+        {
+          "option": "B",
+          "text": "B.The code in this mode is easy to relocate in the memory.",
+          "latex": "The code in this mode is easy to relocate in the memory."
+        },
+        {
+          "option": "C",
+          "text": "C.The code in this mode is easy to make resident.",
+          "latex": "The code in this mode is easy to make resident."
+        },
+        {
+          "option": "D",
+          "text": "D.Codes executes faster in this mode.",
+          "latex": "Codes executes faster in this mode."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)The address reference is not absolute, it is relative to current location and therefore these programs are easy to relocate in the memory of the computer.",
+      "solution_latex": "(b)\n\\newline\n\n\tThe address reference is not absolute, it is relative to current location and therefore these programs are easy to relocate in the memory of the computer."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Halt operation comes under",
+      "question_latex": "Halt operation comes under",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Data transfer",
+          "latex": "Data transfer"
+        },
+        {
+          "option": "B",
+          "text": "B.Control transfer",
+          "latex": "Control transfer"
+        },
+        {
+          "option": "C",
+          "text": "C.Conversion",
+          "latex": "Conversion"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)The halt operation is an unconditional control transfer instruction that stops the execution of a program.",
+      "solution_latex": "(b)\n\\newline\n\n\tThe halt operation is an unconditional control transfer instruction that stops the execution of a program."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a case where k-segment pipeline with a clock cycle time 20 ns in each sub operation execute ‘n’ tasks. Assume that a non-pipeline unit that can perform the same operation takes 8000 ns and after pipelining is performed, the operation is speed up by the factor of 3.88, then the value of ‘n+k’ is",
+      "question_latex": "Consider a case where k-segment pipeline with a clock cycle time 20 ns in each sub operation execute `\\textit{n}' tasks. Assume that a non-pipeline unit that can perform the same operation takes 8000 ns and after pipelining is performed, the operation is speed up by the factor of 3.88, then the value of `\\textit{n} + \\textit{k}' is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.104",
+          "latex": "104"
+        },
+        {
+          "option": "B",
+          "text": "B.106",
+          "latex": "106"
+        },
+        {
+          "option": "C",
+          "text": "C.103",
+          "latex": "103"
+        },
+        {
+          "option": "D",
+          "text": "D.107",
+          "latex": "107"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following statements:(i) In case of pipeline processor, loop buffer is very high speed memory maintained by instruction fetch.(ii) The process of fetching and executing instructions one at a time, in the order of increasing addresses is known as straight line sequencing.(iii) In RISC instruction set, all arithmetic/logic instructions must be register based.Which of the above statements are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\t(i) In case of pipeline processor, loop buffer is very high speed memory maintained by instruction fetch.\n\\newline\n\n\t(ii) The process of fetching and executing instructions one at a time, in the order of increasing addresses is known as straight line sequencing.\n\\newline\n\n\t(iii) In RISC instruction set, all arithmetic/logic instructions must be register based.\n\\newline\n\n\tWhich of the above statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(i) and (ii) only",
+          "latex": "(i) and (ii) only"
+        },
+        {
+          "option": "B",
+          "text": "B.(i) and (iii) only",
+          "latex": "(i) and (iii) only"
+        },
+        {
+          "option": "C",
+          "text": "C.(i), (ii) and (iii)",
+          "latex": "(i), (ii) and (iii)"
+        },
+        {
+          "option": "D",
+          "text": "D.(ii) and (iii) only",
+          "latex": "(ii) and (iii) only"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• A loop buffer is a small, very-high-speed memory maintained by the instruction fetch stage of the pipeline and containing the ‘n’ most recently fetched instructions, in sequence. The instructions fetched in sequence will be available without the usual memory access time well suited to dealing with loops.• In straight line sequencing, the instruction of a program is executed in a sequential manner (i.e. every time PC is incremented by a fixed offset).• RISC architectures rely on registers for operand storage and manipulation, reducing memory access overhead. Therefore, the arithmetic/logic instructions are register based.Hence, all the above statements are correct.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ A loop buffer is a small, very-high-speed memory maintained by the instruction fetch stage of the pipeline and containing the `n' most recently fetched instructions, in sequence. The instructions fetched in sequence will be available without the usual memory access time well suited to dealing with loops.\n\\newline\n\n\t$\\bullet$ In straight line sequencing, the instruction of a program is executed in a sequential manner (i.e. every time PC is incremented by a fixed offset).\n\\newline\n\n\t$\\bullet$ RISC architectures rely on registers for operand storage and manipulation, reducing memory access overhead. Therefore, the arithmetic/logic instructions are register based.\n\\newline\n\n\tHence, all the above statements are correct."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For a memory chip size of 256 × 1 bits, ‘n’ number of these chips are used to make up 1 kB of memory. Considering the number of chips (n) as base, the decimal form of (50)nis",
+      "question_latex": "For a memory chip size of 256 $\\times$ 1 bits, `\\textit{n}' number of these chips are used to make up 1 kB of memory. Considering the number of chips (n) as base, the decimal form of (50)\\textsubscript{n} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.40",
+          "latex": "40"
+        },
+        {
+          "option": "B",
+          "text": "B.80",
+          "latex": "80"
+        },
+        {
+          "option": "C",
+          "text": "C.120",
+          "latex": "120"
+        },
+        {
+          "option": "D",
+          "text": "D.160",
+          "latex": "160"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A CPU has 32-bit instruction. A program starts at address (404)10. Which one of the following is a legal program counter?",
+      "question_latex": "A CPU has 32-bit instruction. A program starts at address (404)\\textsubscript{10}. Which one of the following is a legal program counter?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(425)10",
+          "latex": "(425)\\textsubscript{10}"
+        },
+        {
+          "option": "B",
+          "text": "B.(634)10",
+          "latex": "(634)\\textsubscript{10}"
+        },
+        {
+          "option": "C",
+          "text": "C.(520)10",
+          "latex": "(520)\\textsubscript{10}"
+        },
+        {
+          "option": "D",
+          "text": "D.(638)10",
+          "latex": "(638)\\textsubscript{10}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider ‘n’ bit CPU which contains ‘m’ bit address space. For CPU supporting byte addressable memory and word addressable memory, the memory size are 256 MB and 1 GB respectively. Then, the value of ‘n’ is _______.",
+      "question_latex": "Consider `\\textit{n}' bit CPU which contains `\\textit{m}' bit address space. For CPU supporting byte addressable memory and word addressable memory, the memory size are 256 MB and 1 GB respectively. Then, the value of `\\textit{n}' is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "32",
+      "solution_text": "32 (32 - 32)",
+      "solution_latex": "32 (32 - 32)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Number of 128 × 8 bit RAMs required to design 32 K × 32 bit RAM is ________.",
+      "question_latex": "Number of 128 $\\times$ 8 bit RAMs required to design 32 K $\\times$ 32 bit RAM is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1024",
+      "solution_text": "1024 (1024 - 1024)",
+      "solution_latex": "1024 (1024 - 1024)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which pseudo instruction is used to initialize location counter in first pass, w.r.t assembler.",
+      "question_latex": "Which pseudo instruction is used to initialize location counter in first pass, w.r.t assembler.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.END",
+          "latex": "END"
+        },
+        {
+          "option": "B",
+          "text": "B.ORG",
+          "latex": "ORG"
+        },
+        {
+          "option": "C",
+          "text": "C.EQU",
+          "latex": "EQU"
+        },
+        {
+          "option": "D",
+          "text": "D.none",
+          "latex": "none"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "L1andL2are two caches used for a CPU. Their hit ratios are 75% and 90% and respective accesses times are 4 ns and 6 ns. If the memory access time is 15 ns, then, the average access time is ________ nsec. (rounded upto three decimal places)",
+      "question_latex": "\\textit{L}\\textsubscript{1} and \\textit{L}\\textsubscript{2} are two caches used for a CPU. Their hit ratios are 75\\% and 90\\% and respective accesses times are 4 ns and 6 ns. If the memory access time is 15 ns, then, the average access time is \\_\\_\\_\\_\\_\\_\\_\\_ nsec. (rounded upto three decimal places)",
+      "options": [],
+      "answer": "4 to 4.9",
+      "solution_text": "4.725 (4.000 - 4.900)",
+      "solution_latex": "4.725 (4.000 - 4.900)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Overflow flag status after adding two 16 bit signed data numbers F965 H and 7328 H.",
+      "question_latex": "Overflow flag status after adding two 16 bit signed data numbers F965 H and 7328 H.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0",
+      "solution_latex": "0\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The average memory access time for a machine with a cache hit rate of 90% and the cache access time of 10 nsec and the memory access time of 100 ns is _________ nsec.",
+      "question_latex": "The average memory access time for a machine with a cache hit rate of 90\\% and the cache access time of 10 nsec and the memory access time of 100 ns is \\_\\_\\_\\_\\_\\_\\_\\_\\_ nsec.",
+      "options": [],
+      "answer": "20",
+      "solution_text": "20 (20 - 20)",
+      "solution_latex": "20 (20 - 20)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Instructions for stack based CPU to implement the expressionX= (A∗B) –C",
+      "question_latex": "Instructions for stack based CPU to implement the expression \\textit{X} = (\\textit{A} ∗ \\textit{B}) -- \\textit{C}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.none",
+          "latex": "none"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following statement(s) is/are true with regard to instruction pipelining?",
+      "question_latex": "Which of the following statement(s) is/are true with regard to instruction pipelining?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The basic goal of instruction pipelining is to achieve a CPI of 1.",
+          "latex": "The basic goal of instruction pipelining is to achieve a CPI of 1."
+        },
+        {
+          "option": "B",
+          "text": "B.Instruction set architecture having simple register addressing modes can be easily pipelined than those having complex addressing modes.",
+          "latex": "Instruction set architecture having simple register addressing modes can be easily pipelined than those having complex addressing modes."
+        },
+        {
+          "option": "C",
+          "text": "C.By the use of hardware special features and compiler design techniques, pipeline hazards can be removed.",
+          "latex": "By the use of hardware special features and compiler design techniques, pipeline hazards can be removed."
+        },
+        {
+          "option": "D",
+          "text": "D.The basic goal of instruction pipelining is to achieve a CPI of more than 1.",
+          "latex": "The basic goal of instruction pipelining is to achieve a CPI of more than 1."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)The primary goal of instruction pipelining is to achieve a CPI of 1 but not more than 1 so that one instruction is completed per clock cycle. Hence, option (d) is incorrect.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n\tThe primary goal of instruction pipelining is to achieve a CPI of 1 but not more than 1 so that one instruction is completed per clock cycle. Hence, option (d) is incorrect."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a high-level language statement “whileWhich addressing mode is suitable for it?",
+      "question_latex": "Consider a high-level language statement ``while \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}} Which addressing mode is suitable for it?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Auto increment",
+          "latex": "Auto increment"
+        },
+        {
+          "option": "B",
+          "text": "B.Indexed",
+          "latex": "Indexed"
+        },
+        {
+          "option": "C",
+          "text": "C.Displacement",
+          "latex": "Displacement"
+        },
+        {
+          "option": "D",
+          "text": "D.Auto decrement",
+          "latex": "Auto decrement"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)In given while loop, i is a pointer variable which represents the address of the data and isincremented by one in every loop. Thus, for the given operation, auto decrement addressing mode is suitable.",
+      "solution_latex": "(d)\n\\newline\n\n\tIn given while loop, i is a pointer variable which represents the address of the data and is\n\\newline\n\n\tincremented by one in every loop. Thus, for the given operation, auto decrement addressing mode is suitable."
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The following diagram shows, which addressing mode for 6802 MPU?",
+      "question_latex": "The following diagram shows, which addressing mode for 6802 MPU?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Immediate addressing mode",
+          "latex": "Immediate addressing mode"
+        },
+        {
+          "option": "B",
+          "text": "B.Indirect addressing mode",
+          "latex": "Indirect addressing mode"
+        },
+        {
+          "option": "C",
+          "text": "C.Extended addressing mode",
+          "latex": "Extended addressing mode"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)For 6802 MPU, in direct addressing, the address of the operand is contained in the second byte of the instruction. Direct addressing allows the user to directly address the lowest 256 bytes of the memory, i.e, locations 0 through 255. Enhanced execution times are achieved by storing data in these locations. In extended addressing mode, the address contained in the second byte of the instruction is used as the higher eight bits of the address of the operand. The third byte of the instruction is used as the lower eight bits of the address for the operand. Thus, the given diagram represents extended addressing mode.",
+      "solution_latex": "(c)\n\\newline\n\n\tFor 6802 MPU, in direct addressing, the address of the operand is contained in the second byte of the instruction. Direct addressing allows the user to directly address the lowest 256 bytes of the memory, i.e, locations 0 through 255. Enhanced execution times are achieved by storing data in these locations. In extended addressing mode, the address contained in the second byte of the instruction is used as the higher eight bits of the address of the operand. The third byte of the instruction is used as the lower eight bits of the address for the operand. Thus, the given diagram represents extended addressing mode."
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Memory mappedinvolves",
+      "question_latex": "Memory mapped \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}} involves",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Transferring information between memory locations.",
+          "latex": "Transferring information between memory locations."
+        },
+        {
+          "option": "B",
+          "text": "B.Transferring information between registers and memory.",
+          "latex": "Transferring information between registers and memory."
+        },
+        {
+          "option": "C",
+          "text": "C.Transferring information between the CPU anddevices in the same way as between the CPU and memory.",
+          "latex": "Transferring information between the CPU and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}} devices in the same way as between the CPU and memory."
+        },
+        {
+          "option": "D",
+          "text": "D.Transferring information betweendevices and memory.",
+          "latex": "Transferring information between \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} devices and memory."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Pis a 16-bit signed integer. If the 2’s complement representation ofPis (F87B)16, the 16-bit 2’s complement representation of 8 ×Pis",
+      "question_latex": "\\textit{P} is a 16-bit signed integer. If the 2's complement representation of \\textit{P} is (F87B)\\textsubscript{16}, the 16-bit 2's complement representation of 8 $\\times$ \\textit{P} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(C3D8)16",
+          "latex": "(C3D8)\\textsubscript{16}"
+        },
+        {
+          "option": "B",
+          "text": "B.(187B)16",
+          "latex": "(187B)\\textsubscript{16}"
+        },
+        {
+          "option": "C",
+          "text": "C.(F878)16",
+          "latex": "(F878)\\textsubscript{16}"
+        },
+        {
+          "option": "D",
+          "text": "D.(987B)16",
+          "latex": "(987B)\\textsubscript{16}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In the instruction ADD R2, @ 1000 for a hypothetical CPU. Effective address of second operand is given as",
+      "question_latex": "In the instruction ADD R2, @ 1000 for a hypothetical CPU. Effective address of second operand is given as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.E.A = 1000",
+          "latex": "E.A = 1000"
+        },
+        {
+          "option": "B",
+          "text": "B.E.A = R2",
+          "latex": "E.A = R2"
+        },
+        {
+          "option": "C",
+          "text": "C.E.A = M[1000]",
+          "latex": "E.A = M[1000]"
+        },
+        {
+          "option": "D",
+          "text": "D.E.A = M[M[1000]]",
+          "latex": "E.A = M[M[1000]]"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which among the following interrupts, are considered as Internal hardware interrupts.1. Power failure related2. Register overflow3. Attempt to divide by 04. Invalid opcode",
+      "question_latex": "Which among the following interrupts, are considered as Internal hardware interrupts.\n\\newline\n\n\t1. Power failure related\n\\newline\n\n\t2. Register overflow\n\\newline\n\n\t3. Attempt to divide by 0\n\\newline\n\n\t4. Invalid opcode",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1, 2, 3 and 4",
+          "latex": "1, 2, 3 and 4"
+        },
+        {
+          "option": "B",
+          "text": "B.1, 2 and 3 only",
+          "latex": "1, 2 and 3 only"
+        },
+        {
+          "option": "C",
+          "text": "C.2, 3 and 4 only",
+          "latex": "2, 3 and 4 only"
+        },
+        {
+          "option": "D",
+          "text": "D.2 and 4 only",
+          "latex": "2 and 4 only"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In a RISC CPU overlapped register windows are used whereGlobal registers are 12Local registers are 8Common registers are 6Windows are 5Total number of registers in register file are",
+      "question_latex": "In a RISC CPU overlapped register windows are used where\n\\newline\n\n\tGlobal registers are 12\n\\newline\n\n\tLocal registers are 8\n\\newline\n\n\tCommon registers are 6\n\\newline\n\n\tWindows are 5\n\\newline\n\n\tTotal number of registers in register file are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.31",
+          "latex": "31"
+        },
+        {
+          "option": "B",
+          "text": "B.32",
+          "latex": "32"
+        },
+        {
+          "option": "C",
+          "text": "C.82",
+          "latex": "82"
+        },
+        {
+          "option": "D",
+          "text": "D.168",
+          "latex": "168"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Auto-increment and auto-decrement addressing modes are used for implementing instructions.1. Exchange data of registers w.r.t stack data.2. PUSH3. POP4. Load and store instructions",
+      "question_latex": "Auto-increment and auto-decrement addressing modes are used for implementing instructions.\n\\newline\n\n\t1. Exchange data of registers w.r.t stack data.\n\\newline\n\n\t2. PUSH\n\\newline\n\n\t3. POP\n\\newline\n\n\t4. Load and store instructions",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1, 2, 4 only",
+          "latex": "1, 2, 4 only"
+        },
+        {
+          "option": "B",
+          "text": "B.2 and 3 only",
+          "latex": "2 and 3 only"
+        },
+        {
+          "option": "C",
+          "text": "C.1 and 4 only",
+          "latex": "1 and 4 only"
+        },
+        {
+          "option": "D",
+          "text": "D.1, 2 and 3 only",
+          "latex": "1, 2 and 3 only"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a 32 bit hypothetical processor which supports 1 word instruction with 8-bit opcode, register operand, memory operand and immediate field. The processor has 60 registers and 18 kB memory space. The largest unsigned constant possible in the instruction is ________.",
+      "question_latex": "Consider a 32 bit hypothetical processor which supports 1 word instruction with 8-bit opcode, register operand, memory operand and immediate field. The processor has 60 registers and 18 kB memory space. The largest unsigned constant possible in the instruction is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "31",
+      "solution_text": "31 (31 - 31)",
+      "solution_latex": "31 (31 - 31)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a 1.75 nsec clock cycle processor consumes 10 cycles for ‘load and store instruction’, 8 cycles for ‘ALU instruction’ and 4 cycles for ‘branch instruction’. If relative frequency of these instructions are 40%, 40% and 20% respectively for ‘load and store instructions’, ‘ALU instructions’, and ‘branch instructions’, then the performance of CPU in terms of MIPS (Million instructions per second) is __________. (rounded up to two decimal place)",
+      "question_latex": "Consider a 1.75 nsec clock cycle processor consumes 10 cycles for `load and store instruction', 8 cycles for `ALU instruction' and 4 cycles for `branch instruction'. If relative frequency of these instructions are 40\\%, 40\\% and 20\\% respectively for `load and store instructions', `ALU instructions', and `branch instructions', then the performance of CPU in terms of MIPS (Million instructions per second) is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (rounded up to two decimal place)",
+      "options": [],
+      "answer": "71.41 to 71.44",
+      "solution_text": "71.43 (71.41 - 71.44)",
+      "solution_latex": "71.43 (71.41 - 71.44)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider two pipelinesAandBwhere pipelineAis having ‘N’ number of stages of uniform delay of 2 nsec. Whereas pipelineBhas 5 stages with a respective delays of 2, 6, 5, 4 and 1 nsec. While executing 100 tasks using pipelineAas compared to pipelineB, we saved 410 nsec, then the value ofNis _________.",
+      "question_latex": "Consider two pipelines \\textit{A} and \\textit{B} where pipeline \\textit{A} is having `\\textit{N}' number of stages of uniform delay of 2 nsec. Whereas pipeline \\textit{B} has 5 stages with a respective delays of 2, 6, 5, 4 and 1 nsec. While executing 100 tasks using pipeline \\textit{A} as compared to pipeline \\textit{B}, we saved 410 nsec, then the value of \\textit{N} is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "8",
+      "solution_text": "8 (8 - 8)",
+      "solution_latex": "8 (8 - 8)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A hypothetical control units supports 5 groups of mutually exclusive control signals described below:The number of bits that are saved using vertical microprogramming over horizontal microprogamming is ____________.",
+      "question_latex": "A hypothetical control units supports 5 groups of mutually exclusive control signals described below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\n\n\nThe number of bits that are saved using vertical microprogramming over horizontal microprogamming is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "80",
+      "solution_text": "80 (80 - 80)",
+      "solution_latex": "80 (80 - 80)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A number is single floating point number representation as (C1C40000)H, then the decimal equivalent of number is ___________.",
+      "question_latex": "A number is single floating point number representation as (C1C40000)\\textsubscript{H}, then the decimal equivalent of number is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The pipeline shown in the figure below has the following propagation times: 30 nsec for the operands to be read from memory into registersR1andR2, 40 nsec for the signal to propagate through the multiplier, 5 ns for the transfer intoR3and 12 nsec to add the 2 numbers intoR5. Then the minimum clock cycle time that can be used is ________ nsec.",
+      "question_latex": "The pipeline shown in the figure below has the following propagation times: 30 nsec for the operands to be read from memory into registers \\textit{R}\\textsubscript{1} and \\textit{R}\\textsubscript{2}, 40 nsec for the signal to propagate through the multiplier, 5 ns for the transfer into \\textit{R}\\textsubscript{3} and 12 nsec to add the 2 numbers into \\textit{R}\\textsubscript{5}. Then the minimum clock cycle time that can be used is \\_\\_\\_\\_\\_\\_\\_\\_ nsec.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}",
+      "options": [],
+      "answer": "45",
+      "solution_text": "45 (45 - 45)",
+      "solution_latex": "45 (45 - 45)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "+(2024)10is represented in single precision floating point number as",
+      "question_latex": "+(2024)\\textsubscript{10} is represented in single precision floating point number as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(44FD0000)H",
+          "latex": "(44FD0000)\\textsubscript{H}"
+        },
+        {
+          "option": "B",
+          "text": "B.(45FD0000)H",
+          "latex": "(45FD0000)\\textsubscript{H}"
+        },
+        {
+          "option": "C",
+          "text": "C.(44ED0000)H",
+          "latex": "(44ED0000)\\textsubscript{H}"
+        },
+        {
+          "option": "D",
+          "text": "D.(44EE0000)H",
+          "latex": "(44EE0000)\\textsubscript{H}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Which of the below statement(s) is/are correct?",
+      "question_latex": "Which of the below statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The symbols whose values can be varied while running a program is called variable.",
+          "latex": "The symbols whose values can be varied while running a program is called variable."
+        },
+        {
+          "option": "B",
+          "text": "B.Local variables are recognised only within the single function whereas global variables are recognised throughout the entire program.",
+          "latex": "Local variables are recognised only within the single function whereas global variables are recognised throughout the entire program."
+        },
+        {
+          "option": "C",
+          "text": "C.Machine cycle is defined as the time required to complete one operation of accessing memory.",
+          "latex": "Machine cycle is defined as the time required to complete one operation of accessing memory."
+        },
+        {
+          "option": "D",
+          "text": "D.Instruction cycle is defined as the time required to complete the execution of an instruction.",
+          "latex": "Instruction cycle is defined as the time required to complete the execution of an instruction."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a, b, c, d)All the statements are correct.",
+      "solution_latex": "(a, b, c, d)\n\\newline\n\n\tAll the statements are correct."
+    },
+    {
+      "qnum": "33",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Given below are some statements associated with the registers of a CPU. Identify the true statements(s):",
+      "question_latex": "Given below are some statements associated with the registers of a CPU. Identify the true statements(s):",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The program counter holds the memory address of the instruction in execution.",
+          "latex": "The program counter holds the memory address of the instruction in execution."
+        },
+        {
+          "option": "B",
+          "text": "B.Only opcode is transferred to the control unit.",
+          "latex": "Only opcode is transferred to the control unit."
+        },
+        {
+          "option": "C",
+          "text": "C.An instruction in the instruction register consists of the opcode and the operand.",
+          "latex": "An instruction in the instruction register consists of the opcode and the operand."
+        },
+        {
+          "option": "D",
+          "text": "D.The value of the program counter is incremented by 1 once its value has been read to the memory address register.",
+          "latex": "The value of the program counter is incremented by 1 once its value has been read to the memory address register."
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)• Program counter contain the address of next instruction to be fetched but not address of executed instruction. Hence, option (a) is incorrect.• The instruction in the instruction register, includes the opcode and operand. The control unit decodes the instruction based on the opcode. Hence, only opcode is transferred to the control unit.• After the CPU fetches the instruction, it increases the program counter by 1 to point to the next instruction in the program's sequence.Hence, options (b), (c) and (d) are correct.",
+      "solution_latex": "(b, c, d)\n\\newline\n\n\t$\\bullet$ Program counter contain the address of next instruction to be fetched but not address of executed instruction. Hence, option (a) is incorrect.\n\\newline\n\n\t$\\bullet$ The instruction in the instruction register, includes the opcode and operand. The control unit decodes the instruction based on the opcode. Hence, only opcode is transferred to the control unit.\n\\newline\n\n\t$\\bullet$ After the CPU fetches the instruction, it increases the program counter by 1 to point to the next instruction in the program's sequence.\n\\newline\n\n\tHence, options (b), (c) and (d) are correct."
+    }
+  ]
+}

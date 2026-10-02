@@ -1,0 +1,461 @@
+{
+  "num": 39,
+  "title": "Topicwise Test-13 Part Syllabus GATE 2026 EC Analog circuit-1",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/060_Topicwise Test-13 Part Syllabus GATE 2026 EC Analog circuit-1.html",
+  "question_count": 17,
+  "image_count": 52,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A single phase full wave rectifier uses semiconductor diodes. The transformer voltage is 40 V rms with center tap. The load consists of a 45 μF capacitor in parallel with a 300 Ω resistor. The diode and transformer resistances and leakage reactance are neglected. If the power line frequency is 60 Hz, the dc current in the circuit will be",
+      "question_latex": "A single phase full wave rectifier uses semiconductor diodes. The transformer voltage is 40 V rms with center tap. The load consists of a 45 $\\mu$F capacitor in parallel with a 300 $\\Omega$ resistor. The diode and transformer resistances and leakage reactance are neglected. If the power line frequency is 60 Hz, the dc current in the circuit will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.264.12 mA",
+          "latex": "264.12 mA"
+        },
+        {
+          "option": "B",
+          "text": "B.288.18 mA",
+          "latex": "288.18 mA"
+        },
+        {
+          "option": "C",
+          "text": "C.132.05 mA",
+          "latex": "132.05 mA"
+        },
+        {
+          "option": "D",
+          "text": "D.144.08 mA",
+          "latex": "144.08 mA"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A sinusoidal input is given to the network shown below. The output waveform is",
+      "question_latex": "A sinusoidal input is given to the network shown below. The output waveform is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A signal 30 sin ωt V is applied acrossAB. Assuming ideal diodes, the output measured acrossWXis",
+      "question_latex": "A signal 30 sin $\\omega$t V is applied across \\textit{AB}. Assuming ideal diodes, the output measured across \\textit{WX} is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.sin ωtV",
+          "latex": "sin $\\omega$\\textit{t} V"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.0 V",
+          "latex": "0 V"
+        },
+        {
+          "option": "D",
+          "text": "D.60 V",
+          "latex": "60 V"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In the given circuit, assume Pz max= 2 Watt and Vz= 5 V for the zener diode. If Vi=12 sin ωt volt, then the minimum value ofRsto prevent the burn out of the Zener diode is",
+      "question_latex": "In the given circuit, assume P\\textsubscript{z max} = 2 Watt and V\\textsubscript{z} = 5 V for the zener diode. If V\\textsubscript{i} =12 sin $\\omega$t volt, then the minimum value of \\textit{R\\textsubscript{s}} to prevent the burn out of the Zener diode is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.25 Ω",
+          "latex": "25 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.17.5 Ω",
+          "latex": "17.5 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.20 Ω",
+          "latex": "20 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.35 Ω",
+          "latex": "35 $\\Omega$"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a p-n-p common emitter amplifier shown in the figure below:The transfer characteristics of the circuit can be approximately represented as",
+      "question_latex": "Consider a p-n-p common emitter amplifier shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\nThe transfer characteristics of the circuit can be approximately represented as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below:Assuming the |VBE(on)| = 0.7 V, then the value of output voltageV0is equal to _________ V.(Rounded upto 2 decimal places)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\nAssuming the |\\textit{V}\\textsubscript{\\textit{BE}(on)}| = 0.7 V, then the value of output voltage \\textit{V}\\textsubscript{0} is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_ V.\n\\newline\n\n(Rounded upto 2 decimal places)",
+      "options": [],
+      "answer": "-5.15",
+      "solution_text": "-5.15 (-5.52 - - 4.98)",
+      "solution_latex": "-5.15 (-5.52 - - 4.98)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 750 mW maximum power dissipation diode at 25°C has 6 mW/°C de-rating factor. If the forward voltage drop remains constant at 0.7 V, the maximum forward current at 73°C is _______ mA.(Rounded upto nearest integer)",
+      "question_latex": "A 750 mW maximum power dissipation diode at 25$^\\circ$C has 6 mW/$^\\circ$C de-rating factor. If the forward voltage drop remains constant at 0.7 V, the maximum forward current at 73$^\\circ$C is \\_\\_\\_\\_\\_\\_\\_ mA.\n\\newline\n\n(Rounded upto nearest integer)",
+      "options": [],
+      "answer": "660",
+      "solution_text": "660 (658 - 662)",
+      "solution_latex": "660 (658 - 662)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In the given circuit, diodesD1andD2are ideal andVi(t) = 9 sin (ωt) volt.The average steady-state voltage across diodeD2(with polarity as mentioned) is _________ volt.(Rounded upto nearest integer)",
+      "question_latex": "In the given circuit, diodes \\textit{D}\\textsubscript{1} and \\textit{D}\\textsubscript{2} are ideal and \\textit{V\\textsubscript{i}}(\\textit{t}) = 9 sin ($\\omega$\\textit{t}) volt.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\n\n\nThe average steady-state voltage across diode \\textit{D}\\textsubscript{2} (with polarity as mentioned) is \\_\\_\\_\\_\\_\\_\\_\\_\\_ volt.\n\\newline\n\n(Rounded upto nearest integer)",
+      "options": [],
+      "answer": "-9",
+      "solution_text": "-9  (-9 - -9)",
+      "solution_latex": "-9  (-9 - -9)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Select the correct option(s) regarding clipper circuits:",
+      "question_latex": "Select the correct option(s) regarding clipper circuits:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Clipper circuits serve to protect circuit from damage as a result of over-voltage condition.",
+          "latex": "Clipper circuits serve to protect circuit from damage as a result of over-voltage condition."
+        },
+        {
+          "option": "B",
+          "text": "B.Clipper circuits are also known as D.C. restorer.",
+          "latex": "Clipper circuits are also known as D.C. restorer."
+        },
+        {
+          "option": "C",
+          "text": "C.Clipper circuits are also called wave shaping circuits.",
+          "latex": "Clipper circuits are also called wave shaping circuits."
+        },
+        {
+          "option": "D",
+          "text": "D.Clipper circuits cannot be designed by using op-amps.",
+          "latex": "Clipper circuits cannot be designed by using op-amps."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• Clipping circuits are wave shaping circuits, used to clip off the portions of an input waveform.They can be used to limit the amplitude of a waveform to a certain level, thus protectingcircuit from damage as a result of over-voltage condition.• Clipper circuits can also be designed using op-amps.• Clamper circuits are known as D.C. restorer as they adjust the DC level of the waveform.Thus, options (a) and (c) are correct.",
+      "solution_latex": "(a, c)\n\\newline\n\n$\\bullet$ Clipping circuits are wave shaping circuits, used to clip off the portions of an input waveform.\n\\newline\n\nThey can be used to limit the amplitude of a waveform to a certain level, thus protecting\n\\newline\n\ncircuit from damage as a result of over-voltage condition.\n\\newline\n\n$\\bullet$ Clipper circuits can also be designed using op-amps.\n\\newline\n\n$\\bullet$ Clamper circuits are known as D.C. restorer as they adjust the DC level of the waveform.\n\\newline\n\nThus, options (a) and (c) are correct."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the MOS transistor circuit shown in the figure below:The two N-MOS transistors are identical with threshold voltageVT= 1 V andAssuming the value of λ = 0, the value of drain to source voltage for transistorT2(VDS2) is equal to",
+      "question_latex": "Consider the MOS transistor circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n\n\n\n\nThe two N-MOS transistors are identical with threshold voltage \\textit{V\\textsubscript{T}} = 1 V and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n Assuming the value of $\\lambda$ = 0, the value of drain to source voltage for transistor \\textit{T}\\textsubscript{2} (\\textit{V}\\textsubscript{\\textit{DS}2}) is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6 V",
+          "latex": "6 V"
+        },
+        {
+          "option": "B",
+          "text": "B.5 V",
+          "latex": "5 V"
+        },
+        {
+          "option": "C",
+          "text": "C.9 V",
+          "latex": "9 V"
+        },
+        {
+          "option": "D",
+          "text": "D.7 V",
+          "latex": "7 V"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The correct waveform for output (V0) for below network is [Assume cut-in voltage of the diode,Vd= 0.7 V]",
+      "question_latex": "The correct waveform for output (\\textit{V}\\textsubscript{0}) for below network is [Assume cut-in voltage of the diode, \\textit{V\\textsubscript{d}} = 0.7 V]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below:The npn transistor has β = 50,VCE(sat)= 0.5 V andVBE(ON)= 0.7 V. If the maximum output voltage that can appear is 4.6 V, then the range of input voltage for which the transistor will work in active region is",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n\n\n\n\nThe npn transistor has $\\beta$ = 50, \\textit{V}\\textsubscript{\\textit{CE}(sat)} = 0.5 V and \\textit{V}\\textsubscript{\\textit{BE} (ON)} = 0.7 V. If the maximum output voltage that can appear is 4.6 V, then the range of input voltage for which the transistor will work in active region is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.7 V ≤Vin≤ 4.5 V",
+          "latex": "0.7 V $\\le$ \\textit{V}\\textsubscript{in} $\\le$ 4.5 V"
+        },
+        {
+          "option": "B",
+          "text": "B.1.86 V ≤Vin ≤ 4.225 V",
+          "latex": "1.86 V $\\le$ \\textit{V}in $\\le$ 4.225 V"
+        },
+        {
+          "option": "C",
+          "text": "C.1.025 V <Vin≤ 1.512 V",
+          "latex": "1.025 V < \\textit{V}\\textsubscript{in} $\\le$ 1.512 V"
+        },
+        {
+          "option": "D",
+          "text": "D.2.041 V <Vin< 3.025 V",
+          "latex": "2.041 V < \\textit{V}\\textsubscript{in} < 3.025 V"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A DC current of 31 μA flows through the circuit shown. The diode in the circuit is forward biased and it has an ideality factor of two. At the quiescent point, the diode has a junction capacitance of 0.8 nF. Its neutral region resistances can be neglected. Assume that the room temperature thermal equivalent voltage is 26 mV.For ω = 3 × 106rad/s, the amplitude of the small signal component of diode current is",
+      "question_latex": "A DC current of 31 $\\mu$A flows through the circuit shown. The diode in the circuit is forward biased and it has an ideality factor of two. At the quiescent point, the diode has a junction capacitance of 0.8 nF. Its neutral region resistances can be neglected. Assume that the room temperature thermal equivalent voltage is 26 mV.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\nFor $\\omega$ = 3 $\\times$ 10\\textsuperscript{6} rad/s, the amplitude of the small signal component of diode current is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6.402 μA",
+          "latex": "6.402 $\\mu$A"
+        },
+        {
+          "option": "B",
+          "text": "B.17.637 μA",
+          "latex": "17.637 $\\mu$A"
+        },
+        {
+          "option": "C",
+          "text": "C.5.724 μA",
+          "latex": "5.724 $\\mu$A"
+        },
+        {
+          "option": "D",
+          "text": "D.22.896 μA",
+          "latex": "22.896 $\\mu$A"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown in the figure below:Assume that the cut-in voltage of the BJT |VBE| = 0.7 V and β = 80. Then the value ofVCEQis________ V. (Rounded upto three decimal places)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\nAssume that the cut-in voltage of the BJT |\\textit{V\\textsubscript{BE}}| = 0.7 V and $\\beta$ = 80. Then the value of \\textit{V\\textsubscript{CEQ}} is\n\\newline\n\n\\_\\_\\_\\_\\_\\_\\_\\_ V. (Rounded upto three decimal places)",
+      "options": [],
+      "answer": "-17.436",
+      "solution_text": "-17.436 (-17.865 - -17.065)",
+      "solution_latex": "-17.436 (-17.865 - -17.065)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown in the figure below:Assume all the transistors to be matched and working in active region with β = β1= β2= 100, β3= 99 and VBE(on)= 0.7 V. If the value of= 120 mA, then the value of resistance R1is equal to _________ Ω. (Rounded upto two decimal places)",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n\n\n\n\nAssume all the transistors to be matched and working in active region with $\\beta$ = $\\beta$\\textsubscript{1} = $\\beta$\\textsubscript{2} = 100, $\\beta$\\textsubscript{3} = 99 and V\\textsubscript{BE(on)} = 0.7 V. If the value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}} = 120 mA, then the value of resistance R\\textsubscript{1} is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$. (Rounded upto two decimal places)",
+      "options": [],
+      "answer": "104.98",
+      "solution_text": "104.98 (104.93 - 105.02)",
+      "solution_latex": "104.98 (104.93 - 105.02)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the class-B output stage with complementary MOSFETs shown in the figure below:Assuming that theVTNandVTPvalues can be neglected for large signal analysis andThe maximum output voltage such thatQnremains biased in saturation region is equal to _________ V.(Rounded upto 2 decimal places)",
+      "question_latex": "Consider the class-B output stage with complementary MOSFETs shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\nAssuming that the \\textit{V\\textsubscript{TN}} and \\textit{V\\textsubscript{TP}} values can be neglected for large signal analysis and\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n The maximum output voltage such that \\textit{Q\\textsubscript{n}} remains biased in saturation region is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_ V.\n\n\n\n\n(Rounded upto 2 decimal places)",
+      "options": [],
+      "answer": "10.67",
+      "solution_text": "10.67 (10.40 - 10.80)",
+      "solution_latex": "10.67 (10.40 - 10.80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the regulator circuit shown below,Vz= 15 V, β = 60 andVBE= 0.7 VThen which of the following statements is/are correct?",
+      "question_latex": "In the regulator circuit shown below, \\textit{V\\textsubscript{z}} = 15 V, $\\beta$ = 60 and \\textit{V\\textsubscript{BE}} = 0.7 V\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}\n\n\n\n\nThen which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Current through zener diode is 14.3 mA.",
+          "latex": "Current through zener diode is 14.3 mA."
+        },
+        {
+          "option": "B",
+          "text": "B.Output voltage (V0) is 14.3 V.",
+          "latex": "Output voltage (\\textit{V}\\textsubscript{0}) is 14.3 V."
+        },
+        {
+          "option": "C",
+          "text": "C.Current through zener diode is 4.233 mA.",
+          "latex": "Current through zener diode is 4.233 mA."
+        },
+        {
+          "option": "D",
+          "text": "D.Output voltage (V0) is 1.7 V.",
+          "latex": "Output voltage (\\textit{V}\\textsubscript{0}) is 1.7 V."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    }
+  ]
+}

@@ -1,0 +1,1673 @@
+{
+  "num": 6,
+  "title": "Basic Level Test-2 Full Syllabus GATE 2026 EC",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/012_Basic Level Test-2 Full Syllabus GATE 2026 EC.html",
+  "question_count": 65,
+  "image_count": 179,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0.33",
+      "question_text": "There are four types of candidates in an institute preparing for the UPSC. The number of students of Engineering, Science, Commerce and Humanities is 40, 60, 50 and 30 respectively and the respective percentage of students who qualified the UPSC is 80%, 75%, 60% and 50% respectively. The overall percentage of successful candidates in the institute is :",
+      "question_latex": "There are four types of candidates in an institute preparing for the UPSC. The number of students of Engineering, Science, Commerce and Humanities is 40, 60, 50 and 30 respectively and the respective percentage of students who qualified the UPSC is 80\\%, 75\\%, 60\\% and 50\\% respectively. The overall percentage of successful candidates in the institute is :",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.67.77%",
+          "latex": "67.77\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.66.66%",
+          "latex": "66.66\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.68.5%",
+          "latex": "68.5\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0",
+      "question_text": "The number 12375 is divisible by",
+      "question_latex": "The number 12375 is divisible by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.9",
+          "latex": "9"
+        },
+        {
+          "option": "C",
+          "text": "C.11",
+          "latex": "11"
+        },
+        {
+          "option": "D",
+          "text": "D.7",
+          "latex": "7"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• For a number to be divisible by 3 and 9, the sum of its digits should be divisible by 3 and 9respectively. Here, 1 + 2 + 3 + 7 + 5 = 18, which is divisible 3 and 9 both. Hence, the number isdivisible by both 3 and 9.• For a number to be divisible by 11, the difference between the sum of digits in the oddpositions and even positions must be a multiple of 11 or 0. Here, (5 + 3 + 1) – (7 + 2) = 0. Hence,the number is divisible by 11.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n$\\bullet$ For a number to be divisible by 3 and 9, the sum of its digits should be divisible by 3 and 9\n\\newline\n\nrespectively. Here, 1 + 2 + 3 + 7 + 5 = 18, which is divisible 3 and 9 both. Hence, the number is\n\\newline\n\ndivisible by both 3 and 9.\n\\newline\n\n$\\bullet$ For a number to be divisible by 11, the difference between the sum of digits in the odd\n\\newline\n\npositions and even positions must be a multiple of 11 or 0. Here, (5 + 3 + 1) -- (7 + 2) = 0. Hence,\n\\newline\n\nthe number is divisible by 11."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0.66",
+      "question_text": "Number of even divisor of 5400.",
+      "question_latex": "Number of even divisor of 5400.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.36",
+          "latex": "36"
+        },
+        {
+          "option": "B",
+          "text": "B.48",
+          "latex": "48"
+        },
+        {
+          "option": "C",
+          "text": "C.24",
+          "latex": "24"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0.33",
+      "question_text": "In the given figure, ∠BAC and ∠BDC are the angles of same segments, ∠DBC = 30° and ∠BCD = 110°. ∠BAC is equal to",
+      "question_latex": "In the given figure, $\\angle$BAC and $\\angle$BDC are the angles of same segments, $\\angle$DBC = 30$^\\circ$ and $\\angle$BCD = 110$^\\circ$. $\\angle$BAC is equal to\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.35°",
+          "latex": "35$^\\circ$"
+        },
+        {
+          "option": "B",
+          "text": "B.40°",
+          "latex": "40$^\\circ$"
+        },
+        {
+          "option": "C",
+          "text": "C.55°",
+          "latex": "55$^\\circ$"
+        },
+        {
+          "option": "D",
+          "text": "D.60°",
+          "latex": "60$^\\circ$"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0.66",
+      "question_text": "Sum of all numbers n such that n! ends with 30 zeros.",
+      "question_latex": "Sum of all numbers n such that n! ends with 30 zeros.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.610",
+          "latex": "610"
+        },
+        {
+          "option": "B",
+          "text": "B.590",
+          "latex": "590"
+        },
+        {
+          "option": "C",
+          "text": "C.614",
+          "latex": "614"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)124! ends with 28 zeros and 125! ends with 31 zeros.Therefore, there is no integer n with n! ending in exactly 30 zeros.",
+      "solution_latex": "(d)\n\\newline\n\n124! ends with 28 zeros and 125! ends with 31 zeros.\n\\newline\n\nTherefore, there is no integer n with n! ending in exactly 30 zeros."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0",
+      "question_text": "",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0.66",
+      "question_text": "Consider the diagram given below:Five hundred candidates appeared in an examination comprising of tests in English, Hindi and Mathematics. The diagram gives the number of candidates who failed in different tests. The percentage of candidates who failed in at least two subjects is",
+      "question_latex": "Consider the diagram given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nFive hundred candidates appeared in an examination comprising of tests in English, Hindi and Mathematics. The diagram gives the number of candidates who failed in different tests. The percentage of candidates who failed in at least two subjects is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.078",
+          "latex": "0.078"
+        },
+        {
+          "option": "B",
+          "text": "B.1.0",
+          "latex": "1.0"
+        },
+        {
+          "option": "C",
+          "text": "C.6.8",
+          "latex": "6.8"
+        },
+        {
+          "option": "D",
+          "text": "D.7.8",
+          "latex": "7.8"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0.33",
+      "question_text": "For the mirror represented by a lineMN, choose the correct mirror-image of the figure, from amongst the four alternatives (a), (b), (c) and (d) given along with it.",
+      "question_latex": "For the mirror represented by a line \\textit{MN}, choose the correct mirror-image of the figure, from amongst the four alternatives (a), (b), (c) and (d) given along with it.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0.66",
+      "question_text": "Read the passage carefully and choose the best answer to the following question from the four alternatives given below.Among the natural resources which can be called upon in national plan for development, possiblythe most important is human labour; without productive labour force, including effective leadershipand intelligent middle management, no amount of foreign assistance or natural wealth can ensuresuccessful development and modernisation. One essential factor is usually overlooked or ignored.The forgotten factor is the role of women. Development will be handicapped as long as womenremain second-class citizens, uneducated, without any voice in family or community decisions,without legal or economic status, married when they are still practically children, and thenceforthproducing one baby after another, often only to see half of them die before they are of school age.We can enhance development by improving ‘woman power’ by giving women opportunity to develop themselves.The most important natural resource for national development is",
+      "question_latex": "Read the passage carefully and choose the best answer to the following question from the four alternatives given below.\n\\newline\n\nAmong the natural resources which can be called upon in national plan for development, possibly\n\\newline\n\nthe most important is human labour; without productive labour force, including effective leadership\n\\newline\n\nand intelligent middle management, no amount of foreign assistance or natural wealth can ensure\n\\newline\n\nsuccessful development and modernisation. One essential factor is usually overlooked or ignored.\n\\newline\n\nThe forgotten factor is the role of women. Development will be handicapped as long as women\n\\newline\n\nremain second-class citizens, uneducated, without any voice in family or community decisions,\n\\newline\n\nwithout legal or economic status, married when they are still practically children, and thenceforth\n\\newline\n\nproducing one baby after another, often only to see half of them die before they are of school age.\n\\newline\n\nWe can enhance development by improving `woman power' by giving women opportunity to develop themselves.\n\\newline\n\nThe most important natural resource for national development is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.human labour",
+          "latex": "human labour"
+        },
+        {
+          "option": "B",
+          "text": "B.effective leadership",
+          "latex": "effective leadership"
+        },
+        {
+          "option": "C",
+          "text": "C.intelligent middle management",
+          "latex": "intelligent middle management"
+        },
+        {
+          "option": "D",
+          "text": "D.foreign assistance",
+          "latex": "foreign assistance"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)The passage clearly states that among natural resources, human labour is the most important for national development.",
+      "solution_latex": "(a)\n\\newline\n\nThe passage clearly states that among natural resources, human labour is the most important for national development."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0.33",
+      "question_text": "In the following question, a part of the sentence is given in bold. Choose the correct alternative that best improves the bold part. If no improvement is needed, select “No improvement.”He likes to drive his car at a speed of eighty kilometreseach hour.",
+      "question_latex": "In the following question, a part of the sentence is given in bold. Choose the correct alternative that best improves the bold part. If no improvement is needed, select ``No improvement.''\n\\newline\n\nHe likes to drive his car at a speed of eighty kilometres \\textbf{each hour.}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.in every hour",
+          "latex": "in every hour"
+        },
+        {
+          "option": "B",
+          "text": "B.an hour",
+          "latex": "an hour"
+        },
+        {
+          "option": "C",
+          "text": "C.hourly",
+          "latex": "hourly"
+        },
+        {
+          "option": "D",
+          "text": "D.No improvement",
+          "latex": "No improvement"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)The correct expression is “eighty kilometres an hour” (or per hour). The word “each” isgrammatically incorrect in this context. “Correct sentence: “He likes to drive his car at a speed ofeighty kilometres an hour.”",
+      "solution_latex": "(b)\n\\newline\n\nThe correct expression is ``eighty kilometres an hour'' (or per hour). The word ``each'' is\n\\newline\n\ngrammatically incorrect in this context. ``Correct sentence: ``He likes to drive his car at a speed of\n\\newline\n\neighty kilometres an hour.''"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Duality of DFT is expressed as",
+      "question_latex": "Duality of DFT is expressed as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For an AM signal, what is the modulation percentage if the amplitude of sinusoidal modulating signal is 8 V and that of carrier is 12 V?",
+      "question_latex": "For an AM signal, what is the modulation percentage if the amplitude of sinusoidal modulating signal is 8 V and that of carrier is 12 V?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.50",
+          "latex": "50"
+        },
+        {
+          "option": "B",
+          "text": "B.67",
+          "latex": "67"
+        },
+        {
+          "option": "C",
+          "text": "C.150",
+          "latex": "150"
+        },
+        {
+          "option": "D",
+          "text": "D.33",
+          "latex": "33"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the system shown below:This system is stable for",
+      "question_latex": "Consider the system shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\nThis system is stable for",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.0 <K< 20",
+          "latex": "0 < \\textit{K} < 20"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.K> 20",
+          "latex": "\\textit{K} > 20"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The range of numbers that can be represented by 6-bit 2’s complement number is",
+      "question_latex": "The range of numbers that can be represented by 6-bit 2's complement number is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–31 to 31",
+          "latex": "--31 to 31"
+        },
+        {
+          "option": "B",
+          "text": "B.–32 to 31",
+          "latex": "--32 to 31"
+        },
+        {
+          "option": "C",
+          "text": "C.–63 to 63",
+          "latex": "--63 to 63"
+        },
+        {
+          "option": "D",
+          "text": "D.–64 to 63",
+          "latex": "--64 to 63"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "LetX(z) be the Z-transform of a discrete time sequencex[n] = (–2)–nu[n]. Consider another signaly[n] and its Z-transform isY(z), given as Y(z) = X(z–2). Then the value of y[n] at n = –2 is _______.",
+      "question_latex": "Let \\textit{X}(\\textit{z}) be the Z-transform of a discrete time sequence \\textit{x}[\\textit{n}] = (--2)\\textsuperscript{--n} \\textit{u}[\\textit{n}]. Consider another signal \\textit{y}[\\textit{n}] and its Z-transform is \\textit{Y}(z), given as Y(z) = X(z\\textsuperscript{--2}). Then the value of y[n] at n = --2 is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "-0.5",
+      "solution_text": "-0.5 (-0.80 - -0.30)",
+      "solution_latex": "-0.5 (-0.80 - -0.30)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below.The characteristic equation of the BJT can be given asIf the transistor isbiased with= 3 mA, then the value of small signal output resistance,r0is equal to ___________. (upto two decimal places)(Assume no early effect and VT= 25 mV)",
+      "question_latex": "Consider the circuit shown in the figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\n\n\n\n\nThe characteristic equation of the BJT can be given as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\nIf the transistor is\n\\newline\n\nbiased with \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}} = 3 mA, then the value of small signal output resistance, \\textit{r}\\textsubscript{0} is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)\n\\newline\n\n(Assume no early effect and V\\textsubscript{T} = 25 mV)",
+      "options": [],
+      "answer": "12.34",
+      "solution_text": "12.34 (10.00 - 15.00)",
+      "solution_latex": "12.34 (10.00 - 15.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "If an n-channel E-MOSFET hasand the over drive voltage required to operate the MOSFET in saturation region is 4 V, then the drain current produced by the E-MOSFET is __________ mA. (upto 1 decimal place)",
+      "question_latex": "If an n-channel E-MOSFET has \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n and the over drive voltage required to operate the MOSFET in saturation region is 4 V, then the drain current produced by the E-MOSFET is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ mA. (upto 1 decimal place)",
+      "options": [],
+      "answer": "3.2",
+      "solution_text": "3.2 (2.8 - 4.0)",
+      "solution_latex": "3.2 (2.8 - 4.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The fermi potential of ap-type substrate of a MOS capacitor at equilibrium isWhat happens when surface potential equal to",
+      "question_latex": "The fermi potential of a \\textit{p}-type substrate of a MOS capacitor at equilibrium is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n What happens when surface potential equal to \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0034.png}}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The majority carrier concentration at the surface equal to the majority carrier concentration in the bulk.",
+          "latex": "The majority carrier concentration at the surface equal to the majority carrier concentration in the bulk."
+        },
+        {
+          "option": "B",
+          "text": "B.The minority carrier concentration at the surface equal to the intrinsic carrier concentration.",
+          "latex": "The minority carrier concentration at the surface equal to the intrinsic carrier concentration."
+        },
+        {
+          "option": "C",
+          "text": "C.The minority carrier concentration at the surface equal to the majority carrier concentration in the bulk.",
+          "latex": "The minority carrier concentration at the surface equal to the majority carrier concentration in the bulk."
+        },
+        {
+          "option": "D",
+          "text": "D.The minority carrier concentration at the surface equal to the minority carrier concentration in the bulk.",
+          "latex": "The minority carrier concentration at the surface equal to the minority carrier concentration in the bulk."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A transmission line filled with lossless dielectric has characteristic impedance of 50 Ω. If the capacitance per unit length is 0.10 nF/m, then relative dielectric constant of the dielectric is",
+      "question_latex": "A transmission line filled with lossless dielectric has characteristic impedance of 50 $\\Omega$. If the capacitance per unit length is 0.10 nF/m, then relative dielectric constant of the dielectric is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.25",
+          "latex": "2.25"
+        },
+        {
+          "option": "B",
+          "text": "B.5.06",
+          "latex": "5.06"
+        },
+        {
+          "option": "C",
+          "text": "C.1.25",
+          "latex": "1.25"
+        },
+        {
+          "option": "D",
+          "text": "D.1.5",
+          "latex": "1.5"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For the derivation of expression for peak percent overshoot:which of the following conditions is not required?",
+      "question_latex": "For the derivation of expression for peak percent overshoot:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}\n\n\n\n\nwhich of the following conditions is not required?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.System is linear and time invariant.",
+          "latex": "System is linear and time invariant."
+        },
+        {
+          "option": "B",
+          "text": "B.The system transfer function has a pair of complex conjugate poles and no zeroes.",
+          "latex": "The system transfer function has a pair of complex conjugate poles and no zeroes."
+        },
+        {
+          "option": "C",
+          "text": "C.There is no transportation delay in the system.",
+          "latex": "There is no transportation delay in the system."
+        },
+        {
+          "option": "D",
+          "text": "D.The system has zero initial conditions.",
+          "latex": "The system has zero initial conditions."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "If A is a matrix such thatA2+A+ 2I= 0, then which of the following is/are true?",
+      "question_latex": "If A is a matrix such that \\textit{A}\\textsuperscript{2} + \\textit{A} + 2\\textit{I} = 0, then which of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A is non singular",
+          "latex": "A is non singular"
+        },
+        {
+          "option": "B",
+          "text": "B.A is symmetric",
+          "latex": "A is symmetric"
+        },
+        {
+          "option": "C",
+          "text": "C.A cannot be skew-symmetric",
+          "latex": "A cannot be skew-symmetric"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A fair coin is tossed 100 times. The probability of getting tails 1, 3, _ _ _ _ _ 49 times is",
+      "question_latex": "A fair coin is tossed 100 times. The probability of getting tails 1, 3, \\_ \\_ \\_ \\_ \\_ 49 times is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the discrete memoryless channel shown below:The probabilitiesP(x1) = 0.40 andP(x0) = 0.60. If it is known that the transmitted symbol isx1, then the average information that can be obtained by reading the corresponding output symbols is __________ bits/symbol. (upto two decimal places)",
+      "question_latex": "Consider the discrete memoryless channel shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\nThe probabilities \\textit{P}(\\textit{x}\\textsubscript{1}) = 0.40 and \\textit{P}(\\textit{x}\\textsubscript{0}) = 0.60. If it is known that the transmitted symbol is \\textit{x}\\textsubscript{1}, then the average information that can be obtained by reading the corresponding output symbols is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ bits/symbol. (upto two decimal places)",
+      "options": [],
+      "answer": "0.97",
+      "solution_text": "0.97 (0.95 - 0.99)",
+      "solution_latex": "0.97 (0.95 - 0.99)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "In a 9-stage ripple counter, the propagation delay of a flip-flop is 10 ns. If the pulse width of the strobe pulse is 15 ns, then the maximum frequency at which the counter will operate reliably is __________ MHz. (upto 1 decimal place)",
+      "question_latex": "In a 9-stage ripple counter, the propagation delay of a flip-flop is 10 ns. If the pulse width of the strobe pulse is 15 ns, then the maximum frequency at which the counter will operate reliably is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ MHz. (upto 1 decimal place)",
+      "options": [],
+      "answer": "9.5",
+      "solution_text": "9.5 (9.0 - 10.0)",
+      "solution_latex": "9.5 (9.0 - 10.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For an OP-amp having a slew rate of 3 V/μsec, what is the maximum closed loop voltage gain that can be used when the input signal varies by 0.4 V in 12 μsec?",
+      "question_latex": "For an OP-amp having a slew rate of 3 V/$\\mu$sec, what is the maximum closed loop voltage gain that can be used when the input signal varies by 0.4 V in 12 $\\mu$sec?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.60",
+          "latex": "60"
+        },
+        {
+          "option": "B",
+          "text": "B.30",
+          "latex": "30"
+        },
+        {
+          "option": "C",
+          "text": "C.40",
+          "latex": "40"
+        },
+        {
+          "option": "D",
+          "text": "D.90",
+          "latex": "90"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Let the Fourier transform of a signalx(t) is represented asthen the value ofx(t) at t = 0 will be _____________.",
+      "question_latex": "Let the Fourier transform of a signal \\textit{x}(\\textit{t}) is represented as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}\n then the value of \\textit{x}(\\textit{t}) at t = 0 will be \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0 (0 - 0)",
+      "solution_latex": "0 (0 - 0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the circuit shown in the figure below.The transistor hasgm= 2 mA/V and value ofRDandRsis equal to 20 kΩ and 4 kΩ respectively.Then the value ofis equal to ___________.",
+      "question_latex": "Consider the circuit shown in the figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}\n\n\n\n\n\n\nThe transistor has \\textit{g\\textsubscript{m}} = 2 mA/V and value of \\textit{R\\textsubscript{D}} and \\textit{R\\textsubscript{s}} is equal to 20 k$\\Omega$ and 4 k$\\Omega$ respectively.\n\\newline\n\nThen the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "-5",
+      "solution_text": "-5 (-6 - -4)",
+      "solution_latex": "-5 (-6 - -4)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Let a memory chip is represented as 8192 × 64. If there are A number of address lines andBnumber of data lines in the chip, thenA+Bis __________.",
+      "question_latex": "Let a memory chip is represented as 8192 $\\times$ 64. If there are A number of address lines and \\textit{B }number of data lines in the chip, then \\textit{A} + \\textit{B} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "77",
+      "solution_text": "77 (77 - 77)",
+      "solution_latex": "77 (77 - 77)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Letx(t) be a signal with its Fourier transformX(jω). Suppose we are given the following facts:Then the closed form expression forx(t) is",
+      "question_latex": "Let \\textit{x}(\\textit{t}) be a signal with its Fourier transform \\textit{X}(\\textit{j}$\\omega$). Suppose we are given the following facts:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}\n\n\n\n\n\n\nThen the closed form expression for \\textit{x}(\\textit{t}) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0059.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0060.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A DSB-SC signal is generated by using the modulator shown below.Here,m(t) is a message signal which is band-limited tofm. The bandpass filter is ideal with a bandwidth of B centered around fc. The carrier generator generates cos3(2π fct), but not cos(2πfct).Iffc= 10fm, then for proper production of the DSB-SC signal with a carrier frequency of fc at the output, the condition to be satisfied is",
+      "question_latex": "A DSB-SC signal is generated by using the modulator shown below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}\n\n\n\n\nHere, \\textit{m}(\\textit{t}) is a message signal which is band-limited to \\textit{f\\textsubscript{m}}. The bandpass filter is ideal with a bandwidth of B centered around fc. The carrier generator generates cos\\textsuperscript{3}(2$\\pi$ f\\textsubscript{c}t), but not cos(2$\\pi$ \\textit{f\\textsubscript{c}t}).\n\\newline\n\nIf \\textit{f\\textsubscript{c}} = 10 \\textit{f\\textsubscript{m}}, then for proper production of the DSB-SC signal with a carrier frequency of fc at the output, the condition to be satisfied is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0066.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0067.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The closed-loop transfer function of a system is given by,For this system, the maximum peak overshoot of the unit step response exists at",
+      "question_latex": "The closed-loop transfer function of a system is given by,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}\n\n\n\n\nFor this system, the maximum peak overshoot of the unit step response exists at",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown below:If the voltage acrossZLis to be independent of the value ofZL, then the value ofCshould be",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}\n\n\n\n\nIf the voltage across \\textit{Z\\textsubscript{L}} is to be independent of the value of \\textit{Z\\textsubscript{L}}, then the value of \\textit{C} should be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.785 μF",
+          "latex": "1.785 $\\mu$F"
+        },
+        {
+          "option": "B",
+          "text": "B.2.325 μF",
+          "latex": "2.325 $\\mu$F"
+        },
+        {
+          "option": "C",
+          "text": "C.3.125 μF",
+          "latex": "3.125 $\\mu$F"
+        },
+        {
+          "option": "D",
+          "text": "D.4.505 μF",
+          "latex": "4.505 $\\mu$F"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the circuit shown in the figure below:If= 18sin(2t) A, then the voltageacross the 2 H inductor will be",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}\n\n\n\n\nIf \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0081.png}} = 18sin(2t) A, then the voltage \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0082.png}} across the 2 H inductor will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10sin(2t) V",
+          "latex": "10sin(2\\textit{t}) V"
+        },
+        {
+          "option": "B",
+          "text": "B.12cos(2t) V",
+          "latex": "12cos(2\\textit{t}) V"
+        },
+        {
+          "option": "C",
+          "text": "C.15sin(2t) V",
+          "latex": "15sin(2\\textit{t}) V"
+        },
+        {
+          "option": "D",
+          "text": "D.18sin(2t) V",
+          "latex": "18sin(2\\textit{t}) V"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+    },
+    {
+      "qnum": "34",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The samples of a message signalX(t) are applied to a 16-level uniform mid-rise quantizer. The peak and rms values of the message signal are xmaxand xrmsrespectively. The dynamic range of the quantizer is from –xmaxto +xmax. The quantization error is uniformly distributed overwhere Δ is the uniform step-size. If the signal-to-quantization noise ratio at the output of the quantizer is 25 dB, then the value of the crest or peak factorof the message signal is _________. (upto two decimal places)",
+      "question_latex": "The samples of a message signal \\textit{X}(\\textit{t}) are applied to a 16-level uniform mid-rise quantizer. The peak and rms values of the message signal are x\\textsubscript{max} and x\\textsubscript{rms} respectively. The dynamic range of the quantizer is from --x\\textsubscript{max} to +x\\textsubscript{max}. The quantization error is uniformly distributed over \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}\nwhere $\\Delta$ is the uniform step-size. If the signal-to-quantization noise ratio at the output of the quantizer is 25 dB, then the value of the crest or peak factor \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}\nof the message signal is \\_\\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)",
+      "options": [],
+      "answer": "1.56",
+      "solution_text": "1.56 (1.40 - 1.70)",
+      "solution_latex": "1.56 (1.40 - 1.70)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}"
+    },
+    {
+      "qnum": "35",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Thenf(x) is continuous atx= 4 when",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}\n\n\n\n\nThen \\textit{f} (\\textit{x}) is continuous at \\textit{x} = 4 when",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a= 0,b= 0",
+          "latex": "\\textit{a} = 0, \\textit{b} = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.a= 1,b= 1",
+          "latex": "\\textit{a} = 1, \\textit{b} = 1"
+        },
+        {
+          "option": "C",
+          "text": "C.a= –1,b= 1",
+          "latex": "\\textit{a} = --1, \\textit{b} = 1"
+        },
+        {
+          "option": "D",
+          "text": "D.a= 1,b= –1",
+          "latex": "\\textit{a} = 1, \\textit{b} = --1"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}"
+    },
+    {
+      "qnum": "36",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The received signal isr(t) =s(t) +n(t) wheres(t) is the signal andn(t) is the noise signal. The signals(t) is a random process with an auto-correlationRs(τ) = 5e–|τ|. The noisen(t) is a sample function of a random process with auto-correlationRn(τ) = e–5|τ|. If the two processes are having zero mean value and are independent of each other, the total power ofr(t) is _________.",
+      "question_latex": "The received signal is \\textit{r}(\\textit{t}) = \\textit{s}(\\textit{t}) + \\textit{n}(\\textit{t}) where \\textit{s}(\\textit{t}) is the signal and \\textit{n}(\\textit{t}) is the noise signal. The signal \\textit{s}(\\textit{t}) is a random process with an auto-correlation \\textit{R\\textsubscript{s}}($\\tau$) = 5\\textsubscript{e}--|$\\tau$|. The noise \\textit{n}(\\textit{t}) is a sample function of a random process with auto-correlation \\textit{R\\textsubscript{n}}($\\tau$) = e\\textsuperscript{--5}|$\\tau$|. If the two processes are having zero mean value and are independent of each other, the total power of \\textit{r}(\\textit{t}) is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "6",
+      "solution_text": "6 (5 - 7)",
+      "solution_latex": "6 (5 - 7)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}"
+    },
+    {
+      "qnum": "37",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The carrier concentration in an instrinsic semiconductor at 300 K is 1.5 × 1010cm–3. If donor impurities are introduced with a concentration of 1018cm–3, then the new electron concentration per cm–3at 300 K will be",
+      "question_latex": "The carrier concentration in an instrinsic semiconductor at 300 K is 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3}. If donor impurities are introduced with a concentration of 10\\textsuperscript{18} cm--3, then the new electron concentration per cm\\textsuperscript{--3} at 300 K will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3 × 1018cm–3",
+          "latex": "3 $\\times$ 10\\textsuperscript{18} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "B",
+          "text": "B.4 × 1018cm–3",
+          "latex": "4 $\\times$ 10\\textsuperscript{18} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "C",
+          "text": "C.1 × 1018cm–3",
+          "latex": "1 $\\times$ 10\\textsuperscript{18} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "D",
+          "text": "D.6 × 1018cm–3",
+          "latex": "6 $\\times$ 10\\textsuperscript{18} cm\\textsuperscript{--3}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}"
+    },
+    {
+      "qnum": "38",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The number of 2 input NOR gates required to design a 4 bit even parity generator are ___________.",
+      "question_latex": "The number of 2 input NOR gates required to design a 4 bit even parity generator are \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "15",
+      "solution_text": "15 (15 - 15)",
+      "solution_latex": "15 (15 - 15)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0094.png}\\end{center}"
+    },
+    {
+      "qnum": "39",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the circuit shown in the figure below.The circuit is a current amplifier with amplification factorIf the op-amp is ideal, then the value of resistanceRis equal to",
+      "question_latex": "Consider the circuit shown in the figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}\n\n\n\n\n\n\nThe circuit is a current amplifier with amplification factor \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0096.png}\\end{center}\n If the op-amp is ideal, then the value of resistance \\textit{R} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.500 Ω",
+          "latex": "500 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.0.33 kΩ",
+          "latex": "0.33 k$\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.1.5 kΩ",
+          "latex": "1.5 k$\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.2 kΩ",
+          "latex": "2 k$\\Omega$"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}"
+    },
+    {
+      "qnum": "40",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The Norton’s equivalent resistance across the terminalsAandBfor the circuit shown in the figure below is ________ Ω.(upto two decimal places)",
+      "question_latex": "The Norton's equivalent resistance across the terminals \\textit{A} and \\textit{B} for the circuit shown in the figure below is \\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$.\n\n\n\n\n(upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}",
+      "options": [],
+      "answer": "2.72",
+      "solution_text": "2.72 (2.00 - 3.00)",
+      "solution_latex": "2.72 (2.00 - 3.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0099.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}"
+    },
+    {
+      "qnum": "41",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the MOS transistor shown in the figure below:Both transistorsM1andM2haveVTN= 0.8 V and μnCox= 30 μA/V2. If the value of V0= 2.91 V, then the ratio ofis equal to ________ (upto 2 decimal places)",
+      "question_latex": "Consider the MOS transistor shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}\n\n\n\n\nBoth transistors \\textit{M}\\textsubscript{1} and \\textit{M}\\textsubscript{2} have \\textit{V\\textsubscript{TN}} = 0.8 V and $\\mu$\\textsubscript{n}C\\textsubscript{ox} = 30 $\\mu$A/V\\textsuperscript{2}. If the value of V\\textsubscript{0} = 2.91 V, then the ratio of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0102.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_ (upto 2 decimal places)",
+      "options": [],
+      "answer": "2.67",
+      "solution_text": "2.67 (2.00 - 3.00)",
+      "solution_latex": "2.67 (2.00 - 3.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0103.png}\\end{center}"
+    },
+    {
+      "qnum": "42",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the signal flow graph shown in the figure below:The gainis equal to __________. (upto two decimal places)",
+      "question_latex": "Consider the signal flow graph shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0104.png}\\end{center}\n\n\n\n\nThe gain \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0105.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)",
+      "options": [],
+      "answer": "4.27",
+      "solution_text": "4.27 (4.25 - 4.29)",
+      "solution_latex": "4.27 (4.25 - 4.29)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0106.png}\\end{center}"
+    },
+    {
+      "qnum": "43",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which one of the following statements is correct?When an electromagnetic wave strikes the air dielectric interface at an angle,",
+      "question_latex": "Which one of the following statements is correct?\n\\newline\n\nWhen an electromagnetic wave strikes the air dielectric interface at an angle,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.the electromagnetic wave is diffracted.",
+          "latex": "the electromagnetic wave is diffracted."
+        },
+        {
+          "option": "B",
+          "text": "B.the electromagnetic wave is reflected back according to Snell’s law.",
+          "latex": "the electromagnetic wave is reflected back according to Snell's law."
+        },
+        {
+          "option": "C",
+          "text": "C.the tangential magnetic flux density components are continuous.",
+          "latex": "the tangential magnetic flux density components are continuous."
+        },
+        {
+          "option": "D",
+          "text": "D.the normal electric flux density components have same value.",
+          "latex": "the normal electric flux density components have same value."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0107.png}\\end{center}"
+    },
+    {
+      "qnum": "44",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The output y[n] of a discrete time LTI system is found to bewhen inputx[n] is u[n].The output y[n] isThen the value of (k1+k2)is __________",
+      "question_latex": "The output y[n] of a discrete time LTI system is found to be \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0108.png}\\end{center}\n when input \\textit{x}[\\textit{n}] is u[n].\n\\newline\n\nThe output y[n] is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0109.png}\\end{center}\n Then the value of (\\textit{k}\\textsubscript{1} + \\textit{k}\\textsubscript{2})\n\\newline\n\nis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0110.png}\\end{center}"
+    },
+    {
+      "qnum": "45",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A zero mean white Gaussian random processX(t) is passed through an LTI system whose impulse responseh(t) is shown below.If the two-sided PSD of the input processX(t) is 3 W/Hz, then the variance of the output process of the system will be ____________.",
+      "question_latex": "A zero mean white Gaussian random process \\textit{X}(\\textit{t}) is passed through an LTI system whose impulse response \\textit{h}(\\textit{t}) is shown below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0111.png}\\end{center}\n\n\n\n\nIf the two-sided PSD of the input process \\textit{X}(\\textit{t}) is 3 W/Hz, then the variance of the output process of the system will be \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0112.png}\\end{center}"
+    },
+    {
+      "qnum": "46",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A code is said to be self-complementing, if the code word of 9’s complementNcan be obtained by the 1’s complement of the code word of N.",
+          "latex": "A code is said to be self-complementing, if the code word of 9's complement \\textit{N} can be obtained by the 1's complement of the code word of N."
+        },
+        {
+          "option": "B",
+          "text": "B.Cyclic codes generally have unit distance between two consecutive codes.",
+          "latex": "Cyclic codes generally have unit distance between two consecutive codes."
+        },
+        {
+          "option": "C",
+          "text": "C.4221 and 5211 are examples of sequential codes.",
+          "latex": "4221 and 5211 are examples of sequential codes."
+        },
+        {
+          "option": "D",
+          "text": "D.Adding a parity bit can also detect position of a single bit error.",
+          "latex": "Adding a parity bit can also detect position of a single bit error."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)• A code is said to be self - complementing, if code word of the 9’s complement of N [i.e (9-N)]can be obtained from the code word of N by interchanging 0’s and 1’s i.e. by taking the 1’scomplement of the code word of N.• A cyclic code is a block code, where the circular shifts of each codeword gives another wordthat belongs to the code. Thus, they generally have unit distance between two consecutivecodes.• In sequential codes, each succeeding code is one binary number greater than its precedingcode. 4221 and 5211 binary codes are as given below:",
+      "solution_latex": "(a, b)\n\\newline\n\n$\\bullet$ A code is said to be self - complementing, if code word of the 9's complement of N [i.e (9-N)]\n\\newline\n\ncan be obtained from the code word of N by interchanging 0's and 1's i.e. by taking the 1's\n\\newline\n\ncomplement of the code word of N.\n\\newline\n\n$\\bullet$ A cyclic code is a block code, where the circular shifts of each codeword gives another word\n\\newline\n\nthat belongs to the code. Thus, they generally have unit distance between two consecutive\n\\newline\n\ncodes.\n\\newline\n\n$\\bullet$ In sequential codes, each succeeding code is one binary number greater than its preceding\n\\newline\n\ncode. 4221 and 5211 binary codes are as given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0113.png}\\end{center}"
+    },
+    {
+      "qnum": "47",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The area enclosed between the curvesis",
+      "question_latex": "The area enclosed between the curves \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0114.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0115.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0116.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0117.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0118.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0119.png}\\end{center}"
+    },
+    {
+      "qnum": "48",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The solution ofsatisfying y(1) = 1 is given by",
+      "question_latex": "The solution of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0120.png}\\end{center}\n satisfying y(1) = 1 is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a system of parabolas",
+          "latex": "a system of parabolas"
+        },
+        {
+          "option": "B",
+          "text": "B.a system of circles",
+          "latex": "a system of circles"
+        },
+        {
+          "option": "C",
+          "text": "C.y2=x(1 + x) – 1",
+          "latex": "y\\textsuperscript{2} = \\textit{x}(1 + x) -- 1"
+        },
+        {
+          "option": "D",
+          "text": "D.(x– 2)2+ (y – 3)2= 5",
+          "latex": "(\\textit{x} -- 2)\\textsuperscript{2} + (y -- 3)\\textsuperscript{2} = 5"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0121.png}\\end{center}"
+    },
+    {
+      "qnum": "49",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The open-loop transfer function of a system with unity negative feedback is given by,The value ofKfor which all the closed-loop poles exist at single point in the s-plane is ___________.",
+      "question_latex": "The open-loop transfer function of a system with unity negative feedback is given by,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0122.png}\\end{center}\n\n\n\n\nThe value of \\textit{K} for which all the closed-loop poles exist at single point in the s-plane is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "16",
+      "solution_text": "16 (16 - 16)",
+      "solution_latex": "16 (16 - 16)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0123.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0124.png}\\end{center}"
+    },
+    {
+      "qnum": "50",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown below,If the average power delivered to the 5 Ω resistor is 45.24 W then the mutual reactanceXmis __________ Ω. (upto two decimal places)",
+      "question_latex": "Consider the circuit shown below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0125.png}\\end{center}\n\n\n\n\n\n\nIf the average power delivered to the 5 $\\Omega$ resistor is 45.24 W then the mutual reactance \\textit{X\\textsubscript{m }}is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$. (upto two decimal places)",
+      "options": [],
+      "answer": "2.9",
+      "solution_text": "2.90 (2.50 - 3.50)",
+      "solution_latex": "2.90 (2.50 - 3.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0126.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0127.png}\\end{center}"
+    },
+    {
+      "qnum": "51",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown in the circuit below,The MOS transistor serves as an electronic switch. AssumeVin≈ 0,VG= 1.8 V, andRL= 100 Ω. If the circuit is designed to attenuate an incoming small signal by 5%, then the value ofis equal to __________ . (upto two decimal places)[Assume VT= 0.4 V and μnCox= 200 μA/V2]",
+      "question_latex": "Consider the circuit shown in the circuit below,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0128.png}\\end{center}\n\n\n\n\nThe MOS transistor serves as an electronic switch. Assume \\textit{V}\\textsubscript{in} $\\approx$ 0, \\textit{V\\textsubscript{G}} = 1.8 V, and \\textit{R\\textsubscript{L}} = 100 $\\Omega$. If the circuit is designed to attenuate an incoming small signal by 5\\%, then the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0129.png}\\end{center}\n is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ . (upto two decimal places)\n\\newline\n\n[Assume V\\textsubscript{T} = 0.4 V and $\\mu$\\textsubscript{n}C\\textsubscript{ox} = 200 $\\mu$A/V\\textsuperscript{2}]",
+      "options": [],
+      "answer": "678.57",
+      "solution_text": "678.57 (660.00 - 690.00)",
+      "solution_latex": "678.57 (660.00 - 690.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0130.png}\\end{center}"
+    },
+    {
+      "qnum": "52",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For a certain transistor, β = 100,= 1.51 mA and= 1.515 mA. Then the value ofis ________ mA. (upto two decimal places)",
+      "question_latex": "For a certain transistor, $\\beta$ = 100, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0131.png}}= 1.51 mA and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0132.png}} = 1.515 mA. Then the value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0133.png}} is \\_\\_\\_\\_\\_\\_\\_\\_ mA. (upto two decimal places)",
+      "options": [],
+      "answer": "1.01",
+      "solution_text": "1.01 (0.95 - 1.05)",
+      "solution_latex": "1.01 (0.95 - 1.05)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0134.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0135.png}\\end{center}"
+    },
+    {
+      "qnum": "53",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A parabolic reflector antenna is designed to have a directivity of 20 dB at 100 MHz. If the antenna aperture efficiency is 80%, then the required diameter of the antenna will be",
+      "question_latex": "A parabolic reflector antenna is designed to have a directivity of 20 dB at 100 MHz. If the antenna aperture efficiency is 80\\%, then the required diameter of the antenna will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.71 m",
+          "latex": "2.71 m"
+        },
+        {
+          "option": "B",
+          "text": "B.3.33 m",
+          "latex": "3.33 m"
+        },
+        {
+          "option": "C",
+          "text": "C.4.86 m",
+          "latex": "4.86 m"
+        },
+        {
+          "option": "D",
+          "text": "D.10.67 m",
+          "latex": "10.67 m"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0136.png}\\end{center}"
+    },
+    {
+      "qnum": "54",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the circuit shown below, the switch has been in position ‘a’ for a long time beforet= 2 sec. Att= 2 sec, the switch moves instantaneously to position ‘b’. The voltage across capacitor att= 5 sec will be ____________ V. (upto two decimal places)",
+      "question_latex": "In the circuit shown below, the switch has been in position `a' for a long time before \\textit{t} = 2 sec. At \\textit{t} = 2 sec, the switch moves instantaneously to position `\\textit{b}'. The voltage across capacitor at \\textit{t} = 5 sec will be \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ V. (upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0137.png}\\end{center}",
+      "options": [],
+      "answer": "14.84",
+      "solution_text": "14.84 (14.00 - 15.00)",
+      "solution_latex": "14.84 (14.00 - 15.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0138.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0139.png}\\end{center}"
+    },
+    {
+      "qnum": "55",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the discrete memoryless channel shown in the figure below:A decision device is connected at the receiving end of this channel, which makes the decision in favour ofm0when the received symbol isr0and in favour ofm1when the received symbol isr1. If this decision device is said to be optimized according to MAP criteria, then the sufficient condition to be satisfied will be",
+      "question_latex": "Consider the discrete memoryless channel shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0140.png}\\end{center}\n\n\n\n\nA decision device is connected at the receiving end of this channel, which makes the decision in favour of \\textit{m}\\textsubscript{0} when the received symbol is \\textit{r}\\textsubscript{0} and in favour of \\textit{m}\\textsubscript{1} when the received symbol is \\textit{r}\\textsubscript{1}. If this decision device is said to be optimized according to MAP criteria, then the sufficient condition to be satisfied will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.7p+ 3q< 7",
+          "latex": "7\\textit{p} + 3\\textit{q} < 7"
+        },
+        {
+          "option": "B",
+          "text": "B.7p+ 3q< 3",
+          "latex": "7\\textit{p} + 3\\textit{q} < 3"
+        },
+        {
+          "option": "C",
+          "text": "C.3p+ 7q< 7",
+          "latex": "3\\textit{p} + 7\\textit{q} < 7"
+        },
+        {
+          "option": "D",
+          "text": "D.3p+ 7q< 3",
+          "latex": "3\\textit{p} + 7\\textit{q} < 3"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0141.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0142.png}\\end{center}"
+    },
+    {
+      "qnum": "56",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A short circuited stub is connected to a transmission line as shown in the figure below. If Z0= 60 Ω, the magnitude of reflection coefficient at the left of the junction of stub and line will be _________.(upto two decimal places)",
+      "question_latex": "A short circuited stub is connected to a transmission line as shown in the figure below. If Z\\textsubscript{0} = 60 $\\Omega$, the magnitude of reflection coefficient at the left of the junction of stub and line will be \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0143.png}\\end{center}",
+      "options": [],
+      "answer": "0.46",
+      "solution_text": "0.46 (0.44 - 0.48)",
+      "solution_latex": "0.46 (0.44 - 0.48)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0144.png}\\end{center}"
+    },
+    {
+      "qnum": "57",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An abruptpnjunction atT= 300 K and at zero bias has fermi-level in n-side is 4 kT above the intrinsic fermi-level, then the value of donor concentration will be(Assume ni= 1.5 × 1010cm–3)",
+      "question_latex": "An abrupt \\textit{pn} junction at \\textit{T} = 300 K and at zero bias has fermi-level in n-side is 4 kT above the intrinsic fermi-level, then the value of donor concentration will be\n\\newline\n\n(Assume n\\textsubscript{i} = 1.5 $\\times$ 10\\textsuperscript{10} cm\\textsuperscript{--3})",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.5 × 1012cm–3",
+          "latex": "1.5 $\\times$ 10\\textsuperscript{12} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "B",
+          "text": "B.1.72 × 1014cm–3",
+          "latex": "1.72 $\\times$ 10\\textsuperscript{14} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "C",
+          "text": "C.2.23 × 1012cm–3",
+          "latex": "2.23 $\\times$ 10\\textsuperscript{12} cm\\textsuperscript{--3}"
+        },
+        {
+          "option": "D",
+          "text": "D.8.18 × 1011cm–3",
+          "latex": "8.18 $\\times$ 10\\textsuperscript{11} cm\\textsuperscript{--3}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0145.png}\\end{center}"
+    },
+    {
+      "qnum": "58",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A dielectric interface is defined by 2x+ 3y= 5 m. The region including the origin is free space whereIn the other region, εr2= 4.2. The electric flux densityin this region will be",
+      "question_latex": "A dielectric interface is defined by 2\\textsubscript{x} + 3\\textit{y} = 5 m. The region including the origin is free space where \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0146.png}\\end{center}\n In the other region, $\\epsilon$\\textsubscript{\\textit{r}2} = 4.2. The electric flux density \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0147.png}\\end{center}\n in this region will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0148.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0149.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0150.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0151.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0152.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0153.png}\\end{center}"
+    },
+    {
+      "qnum": "59",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The open-loop transfer function of a closed-loop system with unity negative feedback is given by,It is known that the point “–1 +j0” inG(s)-plane is encircled by the Nyquist plot of the system for two times in counterclockwise direction, then the possible range of the value ofKis",
+      "question_latex": "The open-loop transfer function of a closed-loop system with unity negative feedback is given by,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0154.png}\\end{center}\n\n\n\n\nIt is known that the point ``--1 + \\textit{j}0'' in \\textit{G}(\\textit{s})-plane is encircled by the Nyquist plot of the system for two times in counterclockwise direction, then the possible range of the value of \\textit{K} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0 <K< 0.75",
+          "latex": "0 < \\textit{K} < 0.75"
+        },
+        {
+          "option": "B",
+          "text": "B.K> 0.75",
+          "latex": "\\textit{K} > 0.75"
+        },
+        {
+          "option": "C",
+          "text": "C.0 <K< 0.53",
+          "latex": "0 < \\textit{K} < 0.53"
+        },
+        {
+          "option": "D",
+          "text": "D.K> 0.53",
+          "latex": "\\textit{K} > 0.53"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0155.png}\\end{center}"
+    },
+    {
+      "qnum": "60",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "When one port of a two port network is open circuited,V1= 4V2and= 0.25V2, then which of thefollowing is/are correct regarding the two-port parameters?",
+      "question_latex": "When one port of a two port network is open circuited, \\textit{V}\\textsubscript{1} = 4\\textit{V}\\textsubscript{2} and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0156.png}\\end{center}\n = 0.25\\textit{V}\\textsubscript{2}, then which of the\n\\newline\n\nfollowing is/are correct regarding the two-port parameters?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.z22= 4 Ω",
+          "latex": "z\\textsubscript{22} = 4 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.z12= 8 Ω",
+          "latex": "z\\textsubscript{12} = 8 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.h12= 16",
+          "latex": "h\\textsubscript{12} = 16"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0157.png}}"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0158.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0159.png}\\end{center}"
+    },
+    {
+      "qnum": "61",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For the Bode asymptotic magnitude plot of a minimum phase system shown in figure. The DC gain of the system is ________. (upto two decimal places)",
+      "question_latex": "For the Bode asymptotic magnitude plot of a minimum phase system shown in figure. The DC gain of the system is \\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0160.png}\\end{center}",
+      "options": [],
+      "answer": "0.125",
+      "solution_text": "0.125 (0.120 - 0.130)",
+      "solution_latex": "0.125 (0.120 - 0.130)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0161.png}\\end{center}"
+    },
+    {
+      "qnum": "62",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The average power delivered to the impedanceA is ________ W.(upto 2 decimal places)",
+      "question_latex": "The average power delivered to the impedance \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0162.png}\\end{center}\n A is \\_\\_\\_\\_\\_\\_\\_\\_ W.\n\n\n\n\n(upto 2 decimal places)",
+      "options": [],
+      "answer": "43.49",
+      "solution_text": "43.49 (42.00 - 44.00)",
+      "solution_latex": "43.49 (42.00 - 44.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0163.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0164.png}\\end{center}"
+    },
+    {
+      "qnum": "63",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "In what direction from (3, 1, –2), the directional derivative ofis maximum?",
+      "question_latex": "In what direction from (3, 1, --2), the directional derivative of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0165.png}\\end{center}\n is maximum?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0166.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0167.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0168.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0169.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0170.png}\\end{center}"
+    },
+    {
+      "qnum": "64",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The eigen values of the following matrix are represented by λ1and λ2The value ofis ________. [Correct upto two decimal places]",
+      "question_latex": "The eigen values of the following matrix are represented by $\\lambda$\\textsubscript{1} and $\\lambda$\\textsubscript{2}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0171.png}\\end{center}\n\n\n\n\nThe value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0172.png}\\end{center}\n  is \\_\\_\\_\\_\\_\\_\\_\\_. [Correct upto two decimal places]",
+      "options": [],
+      "answer": "0.33",
+      "solution_text": "0.33 (0.30 - 0.35)",
+      "solution_latex": "0.33 (0.30 - 0.35)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0173.png}\\end{center}"
+    },
+    {
+      "qnum": "65",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The value of the integralwhere c is |z – i| = 1 is",
+      "question_latex": "The value of the integral \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0174.png}\\end{center}\n where c is |z -- i| = 1 is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0175.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0176.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0177.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0178.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0179.png}\\end{center}"
+    }
+  ]
+}

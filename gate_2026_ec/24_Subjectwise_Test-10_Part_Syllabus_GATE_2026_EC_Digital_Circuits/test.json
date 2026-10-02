@@ -1,0 +1,837 @@
+{
+  "num": 24,
+  "title": "Subjectwise Test-10 Part Syllabus GATE 2026 EC Digital Circuits",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/030_Subjectwise Test-10 Part Syllabus GATE 2026 EC Digital Circuits.html",
+  "question_count": 33,
+  "image_count": 88,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the combinational circuit using full adder shown below:where,SandCare sum and carry of full adder.The logic expression forSandCrespectively are,",
+      "question_latex": "Consider the combinational circuit using full adder shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nwhere, \\textit{S} and \\textit{C} are sum and carry of full adder.\n\\newline\n\nThe logic expression for \\textit{S} and \\textit{C} respectively are,",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The base (x) of the number system for which the below equation holds good is ________.",
+      "question_latex": "The base (\\textit{x}) of the number system for which the below equation holds good is \\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}",
+      "options": [],
+      "answer": "8",
+      "solution_text": "8 (8 - 8)",
+      "solution_latex": "8 (8 - 8)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider PLA circuit shown in the figure below:The outputf(A,B,C) is equal to",
+      "question_latex": "Consider PLA circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\nThe output \\textit{f} (\\textit{A}, \\textit{B}, \\textit{C}) is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the combinational circuit shown belowIf outputF= 1, the possible input combinationsis/are",
+      "question_latex": "Consider the combinational circuit shown below\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n\n\n\n\nIf output \\textit{F} = 1, the possible input combinations \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}} is/are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0000, 0101",
+          "latex": "0000, 0101"
+        },
+        {
+          "option": "B",
+          "text": "B.0101, 1110, 1010",
+          "latex": "0101, 1110, 1010"
+        },
+        {
+          "option": "C",
+          "text": "C.0000, 0010",
+          "latex": "0000, 0010"
+        },
+        {
+          "option": "D",
+          "text": "D.1111, 1000",
+          "latex": "1111, 1000"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the combinational circuit shown below:WithW1andW2as inputs, the given circuit implements a",
+      "question_latex": "Consider the combinational circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\nWith \\textit{W}\\textsubscript{1} and \\textit{W}\\textsubscript{2} as inputs, the given circuit implements a",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.EX-OR logic",
+          "latex": "EX-OR logic"
+        },
+        {
+          "option": "B",
+          "text": "B.EX-NOR logic",
+          "latex": "EX-NOR logic"
+        },
+        {
+          "option": "C",
+          "text": "C.OR-logic",
+          "latex": "OR-logic"
+        },
+        {
+          "option": "D",
+          "text": "D.NOR logic",
+          "latex": "NOR logic"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following is not an application of a gray code?",
+      "question_latex": "Which of the following is not an application of a gray code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.It is used in transmission of digital signal.",
+          "latex": "It is used in transmission of digital signal."
+        },
+        {
+          "option": "B",
+          "text": "B.It is generally used in angle measurement devices.",
+          "latex": "It is generally used in angle measurement devices."
+        },
+        {
+          "option": "C",
+          "text": "C.It is generally used for arithmetic operation.",
+          "latex": "It is generally used for arithmetic operation."
+        },
+        {
+          "option": "D",
+          "text": "D.It is generally used as a position indicator.",
+          "latex": "It is generally used as a position indicator."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Gray Code is a binary code where two successive values differ in only one bit. It is used intransmission of digital signal as it reduces occurrence of error.• The cyclic property of gray code makes it useful for angle measurement.• It is generally used as a position indicator as two successive values differ in only one bit.• Gray code does not use positional weighting, making it unsuitable for arithmetic operations.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Gray Code is a binary code where two successive values differ in only one bit. It is used in\n\\newline\n\ntransmission of digital signal as it reduces occurrence of error.\n\\newline\n\n$\\bullet$ The cyclic property of gray code makes it useful for angle measurement.\n\\newline\n\n$\\bullet$ It is generally used as a position indicator as two successive values differ in only one bit.\n\\newline\n\n$\\bullet$ Gray code does not use positional weighting, making it unsuitable for arithmetic operations."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The below figure shows the output of a transistor level circuit connected to the select line of a 2-input multiplexer.The minterms present in the output logic functionFare",
+      "question_latex": "The below figure shows the output of a transistor level circuit connected to the select line of a 2-input multiplexer.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\nThe minterms present in the output logic function \\textit{F} are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Σm(1, 2, 4, 7)",
+          "latex": "$\\Sigma$\\textit{m}(1, 2, 4, 7)"
+        },
+        {
+          "option": "B",
+          "text": "B.Σm(1, 4, 5, 7)",
+          "latex": "$\\Sigma$\\textit{m}(1, 4, 5, 7)"
+        },
+        {
+          "option": "C",
+          "text": "C.Σm(3, 5, 6, 7)",
+          "latex": "$\\Sigma$\\textit{m}(3, 5, 6, 7)"
+        },
+        {
+          "option": "D",
+          "text": "D.Σm(0, 3, 6, 7)",
+          "latex": "$\\Sigma$\\textit{m}(0, 3, 6, 7)"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A n-bit ADC has following specifications: 16-bit counter, clock rate = 4 MHz, input voltage = 12 V and capacitor = 0.47 μF.If the maximum integrator output voltage is –7 V when the counter have cycled through 2ncounts, then the value of resistor in the integrator is _______ × 103Ω. (upto two decimal places)",
+      "question_latex": "A n-bit ADC has following specifications: 16-bit counter, clock rate = 4 MHz, input voltage = 12 V and capacitor = 0.47 $\\mu$F.\n\\newline\n\nIf the maximum integrator output voltage is --7 V when the counter have cycled through 2\\textsuperscript{n} counts, then the value of resistor in the integrator is \\_\\_\\_\\_\\_\\_\\_ $\\times$ 10\\textsuperscript{3} $\\Omega$. (upto two decimal places)",
+      "options": [],
+      "answer": "59.74",
+      "solution_text": "59.74 (57.00 - 61.00)",
+      "solution_latex": "59.74 (57.00 - 61.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The number of self-dual functions possible with ‘n’ Boolean variables is",
+      "question_latex": "The number of self-dual functions possible with `\\textit{n}' Boolean variables is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2n",
+          "latex": "2\\textit{\\textsuperscript{n}}"
+        },
+        {
+          "option": "B",
+          "text": "B.2n–1",
+          "latex": "2\\textsuperscript{\\textit{n} --1}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the sequential circuit shown below:where, u(k) : input, x(k) : present state, z(k) : output.The state diagram of the above sequential circuit is",
+      "question_latex": "Consider the sequential circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nwhere, u(k) : input, x(k) : present state, z(k) : output.\n\\newline\n\nThe state diagram of the above sequential circuit is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The logic function implemented by the below transmission logic circuit is(AssumeMis an ideal MOSFET)",
+      "question_latex": "The logic function implemented by the below transmission logic circuit is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\n\n\n(Assume \\textit{M} is an ideal MOSFET)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "For a MOD-12 ripple counter, each FF has a propagation delay of 60 ns and the NAND gate has a propagation delay of 25 ns. The maximum frequency of clock that can be applied to the counter is",
+      "question_latex": "For a MOD-12 ripple counter, each FF has a propagation delay of 60 ns and the NAND gate has a propagation delay of 25 ns. The maximum frequency of clock that can be applied to the counter is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.774 MHz",
+          "latex": "3.774 MHz"
+        },
+        {
+          "option": "B",
+          "text": "B.7.342 MHz",
+          "latex": "7.342 MHz"
+        },
+        {
+          "option": "C",
+          "text": "C.4.377 MHz",
+          "latex": "4.377 MHz"
+        },
+        {
+          "option": "D",
+          "text": "D.8.245 MHz",
+          "latex": "8.245 MHz"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the combinational circuit shown below:The outputYis equal to",
+      "question_latex": "Consider the combinational circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\nThe output \\textit{Y} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The minimum decimal equivalent of the number (15A)xis equal to _________.",
+      "question_latex": "The minimum decimal equivalent of the number (15\\textit{A})\\textsubscript{x} is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "186",
+      "solution_text": "186 (186 - 186)",
+      "solution_latex": "186 (186 - 186)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A two input gate having inputs ‘A’ and ‘B’ is implemented using 4 : 1 MUX as shown in the figure below.Then the minimum number of NAND gates required to implement the same gate is equal to ______.",
+      "question_latex": "A two input gate having inputs `\\textit{A}' and `\\textit{B}' is implemented using 4 : 1 MUX as shown in the figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\nThen the minimum number of NAND gates required to implement the same gate is equal to \\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3 (3 - 3)",
+      "solution_latex": "3 (3 - 3)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If the valuethen the value ofX⊕Yis equal to",
+      "question_latex": "If the value \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n then the value of \\textit{X} $\\oplus$ \\textit{Y} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.X",
+          "latex": "\\textit{X}"
+        },
+        {
+          "option": "B",
+          "text": "B.0",
+          "latex": "0"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.X+Y",
+          "latex": "\\textit{X} + \\textit{Y}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 4-bit synchronous counter uses flip-flops with a propagation delay of 15 nsec each. The AND-OR combinational logic feeding MSB has 30 nsec delay. The maximum operating frequency is _________ MHz. (upto one decimal place)",
+      "question_latex": "A 4-bit synchronous counter uses flip-flops with a propagation delay of 15 nsec each. The AND-OR combinational logic feeding MSB has 30 nsec delay. The maximum operating frequency is \\_\\_\\_\\_\\_\\_\\_\\_\\_ MHz. (upto one decimal place)",
+      "options": [],
+      "answer": "22.2",
+      "solution_text": "22.2 (21.0 - 23.0)",
+      "solution_latex": "22.2 (21.0 - 23.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the MUX circuit shown in the figure below.The counter is a 2 bit up counter which is initially set to ‘00’ at ‘t0’ time.The clock is applied to the counter which in turn is used to drive a 4 × 1 MUX and a 1 × 4 DEMUXcircuit, then the time at which the outputwill occur for the first time and its value is respectively given by(Assume the circuits have zero delay andtnrepresents thenthclock pulse)",
+      "question_latex": "Consider the MUX circuit shown in the figure below.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\n\n\nThe counter is a 2 bit up counter which is initially set to `00' at `\\textit{t}\\textsubscript{0}' time.\n\\newline\n\nThe clock is applied to the counter which in turn is used to drive a 4 $\\times$ 1 MUX and a 1 $\\times$ 4 DEMUX\n\\newline\n\ncircuit, then the time at which the output \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n will occur for the first time and its value is respectively given by\n\\newline\n\n(Assume the circuits have zero delay and \\textit{t\\textsubscript{n}} represents the \\textit{n}\\textsuperscript{th} clock pulse)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown below:then, which of the following statements are true?",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\n\n\nthen, which of the following statements are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.WhenA= 1 andB= 1, outputX= 0,Y= 0",
+          "latex": "When \\textit{A} = 1 and \\textit{B} = 1, output \\textit{X} = 0, \\textit{Y} = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.WhenA= 1 andB= 0, outputX= 1,Y= 1",
+          "latex": "When \\textit{A} = 1 and \\textit{B} = 0, output \\textit{X} = 1, \\textit{Y} = 1"
+        },
+        {
+          "option": "C",
+          "text": "C.WhenA= 0 andB= 1, outputX= 0,Y= 1",
+          "latex": "When \\textit{A} = 0 and \\textit{B} = 1, output \\textit{X} = 0, \\textit{Y} = 1"
+        },
+        {
+          "option": "D",
+          "text": "D.WhenA= 0 andB= 0, outputX= 1,Y= 0",
+          "latex": "When \\textit{A} = 0 and \\textit{B} = 0, output \\textit{X} = 1, \\textit{Y} = 0"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The input clock frequency to an 8-bit successive approximationADCis 10 MHz. The time required to convert 20 V analog input into equivalent digital output is ________ μsec.",
+      "question_latex": "The input clock frequency to an 8-bit successive approximation \\textit{ADC} is 10 MHz. The time required to convert 20 V analog input into equivalent digital output is \\_\\_\\_\\_\\_\\_\\_\\_ $\\mu$sec.",
+      "options": [],
+      "answer": "0.8",
+      "solution_text": "0.8 (0.7 - 0.9)",
+      "solution_latex": "0.8 (0.7 - 0.9)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the state table of a digital circuit given below:The total number of redundant states present is equal to __________.",
+      "question_latex": "Consider the state table of a digital circuit given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}\n\n\n\n\nThe total number of redundant states present is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3 (3 - 3)",
+      "solution_latex": "3 (3 - 3)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Identify the logic gatesX1andX2:",
+      "question_latex": "Identify the logic gates \\textit{X}\\textsubscript{1} and \\textit{X}\\textsubscript{2}:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.NOR, OR",
+          "latex": "NOR, OR"
+        },
+        {
+          "option": "B",
+          "text": "B.AND, NAND",
+          "latex": "AND, NAND"
+        },
+        {
+          "option": "C",
+          "text": "C.OR, NAND",
+          "latex": "OR, NAND"
+        },
+        {
+          "option": "D",
+          "text": "D.NOR, AND",
+          "latex": "NOR, AND"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A particular 6-bit DAC has a full scale output rated at 1.26 V. Its accuracy is specified as ±0.2% of full scale voltage and it has an offset error of ±1 mV. The maximum possible error is",
+      "question_latex": "A particular 6-bit DAC has a full scale output rated at 1.26 V. Its accuracy is specified as $\\pm$0.2\\% of full scale voltage and it has an offset error of $\\pm$1 mV. The maximum possible error is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.±1.52 mV",
+          "latex": "$\\pm$1.52 mV"
+        },
+        {
+          "option": "B",
+          "text": "B.±0.52 mV",
+          "latex": "$\\pm$0.52 mV"
+        },
+        {
+          "option": "C",
+          "text": "C.±3.52 mV",
+          "latex": "$\\pm$3.52 mV"
+        },
+        {
+          "option": "D",
+          "text": "D.±3.68 mV",
+          "latex": "$\\pm$3.68 mV"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The number of clock pulses needed to change the contents of an 8-bit up-counter from (10101011)2to (00111010)2is _________.",
+      "question_latex": "The number of clock pulses needed to change the contents of an 8-bit up-counter from (10101011)\\textsubscript{2 }to (00111010)\\textsubscript{2} is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "143",
+      "solution_text": "143 (143 - 143)",
+      "solution_latex": "143 (143 - 143)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown in the figure below:If input clock frequency is 10 kHz, then the output frequency is equal to ________ kHz.",
+      "question_latex": "Consider the circuit shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}\n\n\n\n\nIf input clock frequency is 10 kHz, then the output frequency is equal to \\_\\_\\_\\_\\_\\_\\_\\_ kHz.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5 (5 - 5)",
+      "solution_latex": "5 (5 - 5)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Which of the following is a proper state equation for the circuit given below?",
+      "question_latex": "Which of the following is a proper state equation for the circuit given below?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0069.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A logical function is given asF(A,B,C,D) = Σm(0, 4, 5, 10, 11, 13, 15).The number of essential prime implicants in the given boolean function will be _________.",
+      "question_latex": "A logical function is given as \\textit{F}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}) = $\\Sigma$\\textit{m} (0, 4, 5, 10, 11, 13, 15).\n\\newline\n\nThe number of essential prime implicants in the given boolean function will be \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The percentage duty cycle of the output Y, when the clock frequency 1 MHz with 50% duty cycle is __________(in %).(Assume the output of both the flip-flops is ‘0’ initially)",
+      "question_latex": "The percentage duty cycle of the output Y, when the clock frequency 1 MHz with 50\\% duty cycle is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_(in \\%).\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}\n\n\n\n\n(Assume the output of both the flip-flops is `0' initially)",
+      "options": [],
+      "answer": "50",
+      "solution_text": "50 (50 - 50)",
+      "solution_latex": "50 (50 - 50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "In the circuit shown below, the NOT gates are arranged such that the propagation delay of alternate NOT gates is 2 nsec and the propagation delay of remaining NOT gates is zero, then the possible time period(s) of the generated square wave at output could be",
+      "question_latex": "In the circuit shown below, the NOT gates are arranged such that the propagation delay of alternate NOT gates is 2 nsec and the propagation delay of remaining NOT gates is zero, then the possible time period(s) of the generated square wave at output could be\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.8 nsec",
+          "latex": "8 nsec"
+        },
+        {
+          "option": "B",
+          "text": "B.10 nsec",
+          "latex": "10 nsec"
+        },
+        {
+          "option": "C",
+          "text": "C.12 nsec",
+          "latex": "12 nsec"
+        },
+        {
+          "option": "D",
+          "text": "D.20 nsec",
+          "latex": "20 nsec"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider the ADC circuit shown below:The weight of input (B) is _________ V.",
+      "question_latex": "Consider the ADC circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}\n\n\n\n\nThe weight of input (\\textit{B}) is \\_\\_\\_\\_\\_\\_\\_\\_\\_ V.",
+      "options": [],
+      "answer": "-1.25",
+      "solution_text": "-1.25 (-1.40 - -1.10)",
+      "solution_latex": "-1.25 (-1.40 - -1.10)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the pass-transistor logic circuits shown below:The expressions of Y and Z in terms of A and B is respectively given by",
+      "question_latex": "Consider the pass-transistor logic circuits shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}\n\n\n\n\n\n\nThe expressions of Y and Z in terms of A and B is respectively given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0081.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0082.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the circuit shown below:If the resolution of D/A converter (1) is equal to 0.25 V and the resolution of the D/A converter (2) is equal to 0.5 V, then the output voltageVoutfor a input signal of 2.3 V is equal to ________ V.",
+      "question_latex": "Consider the circuit shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}\n\n\n\n\nIf the resolution of D/A converter (1) is equal to 0.25 V and the resolution of the D/A converter (2) is equal to 0.5 V, then the output voltage \\textit{V}\\textsubscript{out} for a input signal of 2.3 V is equal to \\_\\_\\_\\_\\_\\_\\_\\_ V.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5 (5 - 5)",
+      "solution_latex": "5 (5 - 5)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The number of select lines m, required to select one output of a 32 input line MUX is _________.",
+      "question_latex": "The number of select lines m, required to select one output of a 32 input line MUX is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5 (5 - 5)",
+      "solution_latex": "5 (5 - 5)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+    }
+  ]
+}

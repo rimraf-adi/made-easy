@@ -1,0 +1,858 @@
+{
+  "num": 21,
+  "title": "Subjectwise Test-9 Part Syllabus GATE 2025 EC Digital Communication Systems",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/049_Subjectwise Test-9 Part Syllabus GATE 2025 EC Digital Communication Systems.html",
+  "question_count": 33,
+  "image_count": 113,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "32 telephone channels bandlimited to 3.6 kHz are to be time division multiplexed by using PCM. If 256 quantization levels are used, the bandwidth of the PCM system withfs= 12 kHz is (assume 1 bit is used to separate every channel and 1 bit is used for synchronization for one period)",
+      "question_latex": "32 telephone channels bandlimited to 3.6 kHz are to be time division multiplexed by using PCM. If 256 quantization levels are used, the bandwidth of the PCM system with \\textit{f\\textsubscript{s}} = 12 kHz is (assume 1 bit is used to separate every channel and 1 bit is used for synchronization for one period)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3.468 MHz",
+          "latex": "3.468 MHz"
+        },
+        {
+          "option": "B",
+          "text": "B.7.72 MHz",
+          "latex": "7.72 MHz"
+        },
+        {
+          "option": "C",
+          "text": "C.1.734 MHz",
+          "latex": "1.734 MHz"
+        },
+        {
+          "option": "D",
+          "text": "D.1.544 MHz",
+          "latex": "1.544 MHz"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The periodic signal shown below is sampled at a rate of 15 kHz and the samples are applied to a delta modulator system.The minimum step-size of the delta modulator required to eliminate the slope-overload distortion is",
+      "question_latex": "The periodic signal shown below is sampled at a rate of 15 kHz and the samples are applied to a delta modulator system.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\nThe minimum step-size of the delta modulator required to eliminate the slope-overload distortion is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.2 mV",
+          "latex": "1.2 mV"
+        },
+        {
+          "option": "B",
+          "text": "B.1.6 mV",
+          "latex": "1.6 mV"
+        },
+        {
+          "option": "C",
+          "text": "C.2 mV",
+          "latex": "2 mV"
+        },
+        {
+          "option": "D",
+          "text": "D.3.6 mV",
+          "latex": "3.6 mV"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A memoryless source has the alphabet A = {–5, –3, –1, 0 1, 3, 5} with corresponding probabilities {0.05, 0.1, 0.1, 0.15, 0.05, 0.25, 0.3}. Assuming that the source is quantized according to the quantization rule,The entropy of the quantized source is _______ bits/symbol. (Rounded upto 3 decimal places)",
+      "question_latex": "A memoryless source has the alphabet A = \\{--5, --3, --1, 0 1, 3, 5\\} with corresponding probabilities \\{0.05, 0.1, 0.1, 0.15, 0.05, 0.25, 0.3\\}. Assuming that the source is quantized according to the quantization rule,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\nThe entropy of the quantized source is \\_\\_\\_\\_\\_\\_\\_ bits/symbol. (Rounded upto 3 decimal places)",
+      "options": [],
+      "answer": "1.123 to 1.846",
+      "solution_text": "1.406 (1.123 - 1.846)",
+      "solution_latex": "1.406 (1.123 - 1.846)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the signal s(t) shown in the figure below:If this signal is applied to its matched filter, then the value of filter output signal att= 3 sec will be _________ V. (Rounded upto nearest integer value)",
+      "question_latex": "Consider the signal s(t) shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nIf this signal is applied to its matched filter, then the value of filter output signal at \\textit{t} = 3 sec will be \\_\\_\\_\\_\\_\\_\\_\\_\\_ V. (Rounded upto nearest integer value)",
+      "options": [],
+      "answer": "-3 to 4",
+      "solution_text": "-1 (-3 - 4)",
+      "solution_latex": "-1 (-3 - 4)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "An analog signal is sampled, quantized and encoded into a binary PCM wave. The number of representation levels used is 128. A synchronization pulse is added at the end of each code word representing a sample of analog signal. The resulting PCM wave is transmitted over a channel of bandwidth 16 kHz using a quaternary PAM system with raised cosine spectrum and the roll of factor = 1.The maximum possible value of highest frequency component of the analog signal is ________ kHz.",
+      "question_latex": "An analog signal is sampled, quantized and encoded into a binary PCM wave. The number of representation levels used is 128. A synchronization pulse is added at the end of each code word representing a sample of analog signal. The resulting PCM wave is transmitted over a channel of bandwidth 16 kHz using a quaternary PAM system with raised cosine spectrum and the roll of factor = 1.\n\\newline\n\n\tThe maximum possible value of highest frequency component of the analog signal is \\_\\_\\_\\_\\_\\_\\_\\_ kHz.",
+      "options": [],
+      "answer": "0 to 5",
+      "solution_text": "2 (0 - 5)",
+      "solution_latex": "2 (0 - 5)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Consider an analog baseband communication system with additive white noise. The transmission channel is assumed to be distortion less, and the power spectral density of white noiseis (6 × 10–8) W/Hz. The signal to be transmitted is an audio signal of 3.6 kHz bandwidth. A low pass RC filter with 3 dB bandwidth of 7.2 kHz is placed at receiver end to limit noise power at output. The noise power at the filter output is _________. (Rounded upto two decimal places)",
+      "question_latex": "Consider an analog baseband communication system with additive white noise. The transmission channel is assumed to be distortion less, and the power spectral density of white noise \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n is (6 $\\times$ 10\\textsuperscript{--8}) W/Hz. The signal to be transmitted is an audio signal of 3.6 kHz bandwidth. A low pass RC filter with 3 dB bandwidth of 7.2 kHz is placed at receiver end to limit noise power at output. The noise power at the filter output is \\_\\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto two decimal places)",
+      "options": [],
+      "answer": "1.12 to 1.68",
+      "solution_text": "1.36 (1.12 - 1.68)",
+      "solution_latex": "1.36 (1.12 - 1.68)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "For the channel shown in figure below:The given channel is",
+      "question_latex": "For the channel shown in figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\nThe given channel is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Deterministic",
+          "latex": "Deterministic"
+        },
+        {
+          "option": "B",
+          "text": "B.Lossless",
+          "latex": "Lossless"
+        },
+        {
+          "option": "C",
+          "text": "C.Useless",
+          "latex": "Useless"
+        },
+        {
+          "option": "D",
+          "text": "D.Noiseless",
+          "latex": "Noiseless"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "LetX(t) be a stationary random process with mean value ofE[X(t)] = 9. A random variableYis defined as,The mean value ofY, i.e.,E[Y] will be ________.",
+      "question_latex": "Let \\textit{X}(\\textit{t}) be a stationary random process with mean value of \\textit{E}[\\textit{X}(\\textit{t})] = 9. A random variable \\textit{Y} is defined as,\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\nThe mean value of \\textit{Y}, i.e., \\textit{E}[\\textit{Y}] will be \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "70 to 74",
+      "solution_text": "72 (70 - 74)",
+      "solution_latex": "72 (70 - 74)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "In a binary communication system, the input to the detector is Y = X + N +, whereXis the desired signal which takes either +1 or –1 with equal probability, N is a zero-mean Gaussian random variable with a variance of 4 andrepresents the ISI due to channel distortion. The ISI term is a random variable which takes the valueswith probabilitiesrespectively. If the threshold value used in the detector is zero, then the average probability of error will be",
+      "question_latex": "In a binary communication system, the input to the detector is Y = X + N + \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}}, where \\textit{X} is the desired signal which takes either +1 or --1 with equal probability, N is a zero-mean Gaussian random variable with a variance of 4 and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}} represents the ISI due to channel distortion. The ISI term is a random variable which takes the values \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n with probabilities \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n respectively. If the threshold value used in the detector is zero, then the average probability of error will be\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the binary erasure channel shown in the figure below:If an optimum decision device is designed using maximum a posterior (MAP) criteria, to decode the symbols at the output of the given channel, then the average probability of error in the decision making will be ________. (Rounded upto two decimal places)",
+      "question_latex": "Consider the binary erasure channel shown in the figure below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\n\n\nIf an optimum decision device is designed using maximum a posterior (MAP) criteria, to decode the symbols at the output of the given channel, then the average probability of error in the decision making will be \\_\\_\\_\\_\\_\\_\\_\\_. (Rounded upto two decimal places)",
+      "options": [],
+      "answer": "0.06 to 0.13",
+      "solution_text": "0.09 (0.06 - 0.13)",
+      "solution_latex": "0.09 (0.06 - 0.13)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Two independent random variablesXandYare identical and uniformly distributed in the range [0, 5]. The probability that max [X,Y] is less than 2 is equal to _______.",
+      "question_latex": "Two independent random variables \\textit{X} and \\textit{Y} are identical and uniformly distributed in the range [0, 5]. The probability that max [\\textit{X}, \\textit{Y}] is less than 2 is equal to \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0.12 to 0.18",
+      "solution_text": "0.16 (0.12 - 0.18)",
+      "solution_latex": "0.16 (0.12 - 0.18)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For the system shown in the figure below, the inputX(t) is a stationary random process with an auto-correlation functionIf the low-pass filter has a cut-off frequency of 5 Hz and a pass band gain of unity, then the time average power of the output processY(t) will be __________ W.(upto two decimal places)",
+      "question_latex": "For the system shown in the figure below, the input \\textit{X}(\\textit{t}) is a stationary random process with an auto-correlation function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\nIf the low-pass filter has a cut-off frequency of 5 Hz and a pass band gain of unity, then the time average power of the output process \\textit{Y}(\\textit{t}) will be \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ W.\n\n\n\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "3.5 to 5.5",
+      "solution_text": "4.37 (3.50 - 5.50)",
+      "solution_latex": "4.37 (3.50 - 5.50)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "The bandwidth expansion ratio due to channel coding with a (7, 3) linear block code is _________.(Rounded upto two decimal places)",
+      "question_latex": "The bandwidth expansion ratio due to channel coding with a (7, 3) linear block code is \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n\t(Rounded upto two decimal places)",
+      "options": [],
+      "answer": "2.15 to 2.83",
+      "solution_text": "2.34 (2.15 - 2.83)",
+      "solution_latex": "2.34 (2.15 - 2.83)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The samples of a message signalX(t) are applied to a 32-level uniform mid-rise quantizer. The peak and rms values of the message signal arerespectively. The dynamic range of the quantizer is fromThe quantization error is uniformly distributed overwhere Δ is the uniform step-size. If the signal to quantization noise ratio at the output of the quantizer is 42 dB, then the value of the crest or peak factor of the message signal is __________.(Rounded upto 2 decimal places)",
+      "question_latex": "The samples of a message signal \\textit{X}(\\textit{t}) are applied to a 32-level uniform mid-rise quantizer. The peak and rms values of the message signal are \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}} respectively. The dynamic range of the quantizer is from \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}} The quantization error is uniformly distributed over \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n where $\\Delta$ is the uniform step-size. If the signal to quantization noise ratio at the output of the quantizer is 42 dB, then the value of the crest or peak factor of the message signal is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n\t(Rounded upto 2 decimal places)",
+      "options": [],
+      "answer": "0.32 to 0.83",
+      "solution_text": "0.44 (0.32 - 0.83)",
+      "solution_latex": "0.44 (0.32 - 0.83)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Let X be a geometrically distributed random variable, i.e.,P(X=K) =P(1 –P)K–1,K= 1, 2, 3, ....The entropy ofXis",
+      "question_latex": "Let X be a geometrically distributed random variable, i.e., \\textit{P}(\\textit{X} = \\textit{K}) = \\textit{P}(1 -- \\textit{P})\\textsuperscript{\\textit{K}--1}, \\textit{K} = 1, 2, 3, ....\n\\newline\n\n\tThe entropy of \\textit{X} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.PH(P)",
+          "latex": "\\textit{PH}(\\textit{P})"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider minimum shift keying (MSK) also known as fast FSK with frequency spacing 3 fd between the state frequencies.rbis the data rate. Which one of the following correctly relatesrbandfd?",
+      "question_latex": "Consider minimum shift keying (MSK) also known as fast FSK with frequency spacing 3 fd between the state frequencies. \\textit{r\\textsubscript{b}} is the data rate. Which one of the following correctly relates \\textit{r\\textsubscript{b}} and \\textit{f\\textsubscript{d}}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A pulsep(t) whose spectrumP(f) is shown in figure satisfies the Nyquist criterion. If,f1= 0.72 MHz andf2= 1.56 MHz, then the value of roll-off factor is",
+      "question_latex": "A pulse \\textit{p}(\\textit{t}) whose spectrum \\textit{P}(\\textit{f} ) is shown in figure satisfies the Nyquist criterion. If, \\textit{f}\\textsubscript{1} = 0.72 MHz and \\textit{f}\\textsubscript{2} = 1.56 MHz, then the value of roll-off factor is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.25",
+          "latex": "0.25"
+        },
+        {
+          "option": "B",
+          "text": "B.0.37",
+          "latex": "0.37"
+        },
+        {
+          "option": "C",
+          "text": "C.0.83",
+          "latex": "0.83"
+        },
+        {
+          "option": "D",
+          "text": "D.0.95",
+          "latex": "0.95"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A single bit, equally likely to be 0 and 1, is to be sent across an additive White Gaussian noise (AWGN) channel with power spectral densityN0/2. Binary signalling, bit 0 →m(t) and 1 →n(t), is used for the transmission, along with an optimal receiver that minimizes the bit error probability. Let Φ1(t), Φ2(t) form an orthonormal signal set. If we choosem(t) = Φ1(t) andn(t) = – Φ1(t) we would obtain a certain bit-erro probabilityPb. If we keepfor what value of E would be obtain the same biterror proabilityPb?",
+      "question_latex": "A single bit, equally likely to be 0 and 1, is to be sent across an additive White Gaussian noise (AWGN) channel with power spectral density \\textit{N}\\textsubscript{0}/2. Binary signalling, bit 0 $\\to$ \\textit{m}(\\textit{t}) and 1 $\\to$ \\textit{n}(\\textit{t}), is used for the transmission, along with an optimal receiver that minimizes the bit error probability. Let $\\Phi$\\textsubscript{1}(\\textit{t}), $\\Phi$\\textsubscript{2}(\\textit{t}) form an orthonormal signal set. If we choose \\textit{m}(\\textit{t}) = $\\Phi$\\textsubscript{1}(\\textit{t}) and \\textit{n}(\\textit{t}) = -- $\\Phi$\\textsubscript{1}(\\textit{t}) we would obtain a certain bit-erro probability \\textit{P\\textsubscript{b}}. If we keep \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n for what value of E would be obtain the same biterror proability \\textit{P\\textsubscript{b}}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.3",
+          "latex": "3"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.2",
+          "latex": "2"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Let W be a uniform random variable over (–2, 2). An other random variable Z is defined as, Z =Wn. The covariance of W and Z will be",
+      "question_latex": "Let W be a uniform random variable over (--2, 2). An other random variable Z is defined as, Z =\n\\newline\n\n\\textit{W\\textsuperscript{n}}. The covariance of W and Z will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The quantization regions of a 3-level quantizer, with input variableX, are defined as follows:For each region, the quantization level is chosen at the centre of the region. The samples of a message signal, whose amplitude is uniformly distributed in the range[–2, 3], are applied to the above said quantizer. The quantization noise power due to rounding-off of the message samples lying in the regionR2alone will be",
+      "question_latex": "The quantization regions of a 3-level quantizer, with input variable \\textit{X}, are defined as follows:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}\n\n\n\n\nFor each region, the quantization level is chosen at the centre of the region. The samples of a message signal, whose amplitude is uniformly distributed in the range\n\n\n\n\n[--2, 3], are applied to the above said quantizer. The quantization noise power due to rounding-off of the message samples lying in the region \\textit{R}\\textsubscript{2} alone will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A data is transmitted using BPSK and BFSK modulation schemes separately with same carrier amplitude. Both the signals are received with their respective correlator receivers with exact phase synchronization. If the probability of error in BPSK system isand the probability of error in BFSK system is Q(y), then the value ofwill be ________. [indicates Q-function].[Rounded upto 2 decimal places]",
+      "question_latex": "A data is transmitted using BPSK and BFSK modulation schemes separately with same carrier amplitude. Both the signals are received with their respective correlator receivers with exact phase synchronization. If the probability of error in BPSK system is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0068.png}} and the probability of error in BFSK system is Q(y), then the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}\n will be \\_\\_\\_\\_\\_\\_\\_\\_. [\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0070.png}} indicates Q-function].\n\\newline\n\n\t[Rounded upto 2 decimal places]",
+      "options": [],
+      "answer": "1.21 to 1.83",
+      "solution_text": "1.42 (1.21 - 1.83)",
+      "solution_latex": "1.42 (1.21 - 1.83)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a source having five symbols,The efficiency of the Huffman code for the source is",
+      "question_latex": "Consider a source having five symbols, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}\nThe efficiency of the Huffman code for the source is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.95.62%",
+          "latex": "95.62\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.96.32%",
+          "latex": "96.32\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.97.68%",
+          "latex": "97.68\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.98.83%",
+          "latex": "98.83\\%"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The impulse response of an LTI system isA zero mean White Gaussian processX(t) is applied as input to this system and the resulting output process isY(t).Now which of the following statements is/are correct?",
+      "question_latex": "The impulse response of an LTI system is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}\n\n\n\n\nA zero mean White Gaussian process \\textit{X}(\\textit{t}) is applied as input to this system and the resulting output process is \\textit{Y}(\\textit{t}).\n\n\n\n\nNow which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.X(t) is a band-limited process.",
+          "latex": "\\textit{X}(\\textit{t}) is a band-limited process."
+        },
+        {
+          "option": "B",
+          "text": "B.The autocorrelation function ofX(t) contains an impulse.",
+          "latex": "The autocorrelation function of \\textit{X}(\\textit{t}) contains an impulse."
+        },
+        {
+          "option": "C",
+          "text": "C.The autocorrelation function ofY(t) is triangular pulse.",
+          "latex": "The autocorrelation function of \\textit{Y}(\\textit{t}) is triangular pulse."
+        },
+        {
+          "option": "D",
+          "text": "D.Y(t) is a band-limited process.",
+          "latex": "\\textit{Y}(\\textit{t}) is a band-limited process."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A non-uniform quantizer has decision boundaries at “–1, 0, 1, 4, 5”. The message signal amplitude has the probability density function as shown below:If the samples of a band-limited message signal are applied to the quantizer, then the entropy at the output of the quantizer will be _________.",
+      "question_latex": "A non-uniform quantizer has decision boundaries at ``--1, 0, 1, 4, 5''. The message signal amplitude has the probability density function as shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}\n\n\n\n\nIf the samples of a band-limited message signal are applied to the quantizer, then the entropy at the output of the quantizer will be \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.752 bits/symbol",
+          "latex": "1.752 bits/symbol"
+        },
+        {
+          "option": "B",
+          "text": "B.1.325 bits/symbol",
+          "latex": "1.325 bits/symbol"
+        },
+        {
+          "option": "C",
+          "text": "C.1.685 bits/symbol",
+          "latex": "1.685 bits/symbol"
+        },
+        {
+          "option": "D",
+          "text": "D.1.578 bits/symbol",
+          "latex": "1.578 bits/symbol"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following functions can be a valid power spectral density of a real WSS process?",
+      "question_latex": "Which of the following functions can be a valid power spectral density of a real WSS process?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0081.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0082.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)",
+      "solution_latex": "(b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For a discrete memoryless channel, input and output random variables are represented asXandYrespectively. Which of the following expression(s) represents the mutual informationbetween the two random variablesXand",
+      "question_latex": "For a discrete memoryless channel, input and output random variables are represented as \\textit{X} and \\textit{Y} respectively. Which of the following expression(s) represents the mutual information \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0086.png}} between the two random variables \\textit{X} and",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0087.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0089.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0090.png}}"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A digital signal at 5 Mbps is transmitted using BPSK modulation. The modulator employs a raised cosine filter with 40% roll-off. The bit error probability measured on received data is 10–5andIf the measured noise power in the signal band is 6.3 mW, then the received carrier power is _________m Watt.(Rounded upto two decimal places)",
+      "question_latex": "A digital signal at 5 Mbps is transmitted using BPSK modulation. The modulator employs a raised cosine filter with 40\\% roll-off. The bit error probability measured on received data is 10\\textsuperscript{--5} and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}\n If the measured noise power in the signal band is 6.3 mW, then the received carrier power is \\_\\_\\_\\_\\_\\_\\_\\_\\_m Watt.\n\n\n\n\n(Rounded upto two decimal places)",
+      "options": [],
+      "answer": "79.23 to 85.65",
+      "solution_text": "81.89 (79.23 - 85.65)",
+      "solution_latex": "81.89 (79.23 - 85.65)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0094.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "A generator matrix for generating linear codes is given below:Which of the following options is/are correct?",
+      "question_latex": "A generator matrix for generating linear codes is given below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}\n\n\n\n\nWhich of the following options is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The number of data bits are 4.",
+          "latex": "The number of data bits are 4."
+        },
+        {
+          "option": "B",
+          "text": "B.The number of parity bits are 3.",
+          "latex": "The number of parity bits are 3."
+        },
+        {
+          "option": "C",
+          "text": "C.The transmitted codeword isC1= [0 1 1 0 0 0 1] for message 0111.",
+          "latex": "The transmitted codeword is \\textit{C}\\textsubscript{1} = [0 1 1 0 0 0 1] for message 0111."
+        },
+        {
+          "option": "D",
+          "text": "D.The syndrome for error in 5thposition of transmitted codeword is given by [100].",
+          "latex": "The syndrome for error in 5\\textsuperscript{th} position of transmitted codeword is given by [100]."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0096.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "LetXis a random process with PSDSX(f). This process passes through a LTI system as shown below:Which frequency components will not be present in the output?",
+      "question_latex": "Let \\textit{X} is a random process with PSD \\textit{S\\textsubscript{X}}(\\textit{f}). This process passes through a LTI system as shown below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}\n\n\n\n\nWhich frequency components will not be present in the output?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0099.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0102.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0103.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Data at a rate of 13 kbps is to be transmitted over a leased line of bandwidth 9 kHz using Nyquist pulse. The maximum value of roll-off factor that can be used is",
+      "question_latex": "Data at a rate of 13 kbps is to be transmitted over a leased line of bandwidth 9 kHz using Nyquist pulse. The maximum value of roll-off factor that can be used is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.2432",
+          "latex": "0.2432"
+        },
+        {
+          "option": "B",
+          "text": "B.0.1428",
+          "latex": "0.1428"
+        },
+        {
+          "option": "C",
+          "text": "C.0.2856",
+          "latex": "0.2856"
+        },
+        {
+          "option": "D",
+          "text": "D.0.3846",
+          "latex": "0.3846"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0104.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider a digitized signal shown below. The signal is received by a baseband signal receiver using matched filter. If one sided PSD of noise is 10–11W/Hz, then the probability of error at the output of receiver will be (On-Off coding is used)",
+      "question_latex": "Consider a digitized signal shown below. The signal is received by a baseband signal receiver using matched filter. If one sided PSD of noise is 10\\textsuperscript{--11} W/Hz, then the probability of error at the output of receiver will be (On-Off coding is used)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0105.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0106.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0107.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0108.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0109.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0110.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A data word 1101 011 011 is transmitted using the CRC polynomialThe transmitted code word is",
+      "question_latex": "A data word 1101 011 011 is transmitted using the CRC polynomial \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0111.png}} The transmitted code word is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1101011011100",
+          "latex": "1101011011100"
+        },
+        {
+          "option": "B",
+          "text": "B.1101011011110",
+          "latex": "1101011011110"
+        },
+        {
+          "option": "C",
+          "text": "C.1101010011100",
+          "latex": "1101010011100"
+        },
+        {
+          "option": "D",
+          "text": "D.1101011010100",
+          "latex": "1101011010100"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0112.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For a non uniform quantizer, the output is –1.5 V when the input voltage is less than 0 and +2.5 V when the input voltage is greater than (or) equal to 0. If a message signal whose PDF is uniformly distributed in the range [–3.5 to 2.5] Volts is applied to this quantizer, then the quantization noise power will be _________ Watt. (Rounded upto 1 decimal place)",
+      "question_latex": "For a non uniform quantizer, the output is --1.5 V when the input voltage is less than 0 and +2.5 V when the input voltage is greater than (or) equal to 0. If a message signal whose PDF is uniformly distributed in the range [--3.5 to 2.5] Volts is applied to this quantizer, then the quantization noise power will be \\_\\_\\_\\_\\_\\_\\_\\_\\_ Watt. (Rounded upto 1 decimal place)",
+      "options": [],
+      "answer": "0.9 to 1.8",
+      "solution_text": "1.5 (0.9 - 1.8)",
+      "solution_latex": "1.5 (0.9 - 1.8)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0113.png}\\end{center}"
+    }
+  ]
+}

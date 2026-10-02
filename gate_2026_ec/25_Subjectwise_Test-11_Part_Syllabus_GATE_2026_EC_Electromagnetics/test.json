@@ -1,0 +1,795 @@
+{
+  "num": 25,
+  "title": "Subjectwise Test-11 Part Syllabus GATE 2026 EC Electromagnetics",
+  "path": "ELECTRONICS ENGINEERING/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Electronics_Engineering/032_Subjectwise Test-11 Part Syllabus GATE 2026 EC Electromagnetics.html",
+  "question_count": 33,
+  "image_count": 89,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Which of the following Boundary conditions at the surface of a perfect conductor are correct?",
+      "question_latex": "Which of the following Boundary conditions at the surface of a perfect conductor are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "The electric field intensity at a distance of 10 km from an antenna having a directive gain of 5 dB and radiating a total power of 20 kW is given by",
+      "question_latex": "The electric field intensity at a distance of 10 km from an antenna having a directive gain of 5 dB and radiating a total power of 20 kW is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.1732 V/m",
+          "latex": "0.1732 V/m"
+        },
+        {
+          "option": "B",
+          "text": "B.0.346 V/m",
+          "latex": "0.346 V/m"
+        },
+        {
+          "option": "C",
+          "text": "C.0.195 V/m",
+          "latex": "0.195 V/m"
+        },
+        {
+          "option": "D",
+          "text": "D.0.398 V/m",
+          "latex": "0.398 V/m"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Region y < 0 consists of a perfect conductor while regiony> 0 is a dielectric medium (∈1r= 2) as shown below:If there is a surface charge of 2 nC/m2on the conductor, the value of E-field at pointAandBrespectively is",
+      "question_latex": "Region y < 0 consists of a perfect conductor while region \\textit{y} > 0 is a dielectric medium ($\\in$\\textsubscript{1r} = 2) as shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nIf there is a surface charge of 2 nC/m\\textsuperscript{2} on the conductor, the value of E-field at point \\textit{A} and \\textit{B} respectively is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A medium is characterised by μ = μ0, ε = 9ε0andThen the value of β (in rad/m) is",
+      "question_latex": "A medium is characterised by $\\mu$ = $\\mu$\\textsubscript{0}, $\\epsilon$ = 9$\\epsilon$\\textsubscript{0} and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n Then the value of $\\beta$ (in rad/m) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider a transmission line with characteristic impedanceis terminated with 200 Ω load impedance. The reflection coefficient at the load is",
+      "question_latex": "Consider a transmission line with characteristic impedance \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n is terminated with 200 $\\Omega$ load impedance. The reflection coefficient at the load is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Giventhen the total current crossing the plane z = 0.2 in the azdirection, for ρ varying as 0 < ρ ≤ 16 is given by",
+      "question_latex": "Given \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n then the total current crossing the plane z = 0.2 in the a\\textsubscript{z} direction, for $\\rho$ varying as 0 < $\\rho$ $\\le$ 16 is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.500.34 A",
+          "latex": "500.34 A"
+        },
+        {
+          "option": "B",
+          "text": "B.515.26 A",
+          "latex": "515.26 A"
+        },
+        {
+          "option": "C",
+          "text": "C.520.67 A",
+          "latex": "520.67 A"
+        },
+        {
+          "option": "D",
+          "text": "D.524.57 A",
+          "latex": "524.57 A"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A time varying magnetic flux linking a coil is given byIf at timet= 4 sec, the emf induced is equal to 10 V. Then the value of k is ________. (upto two decimal places)",
+      "question_latex": "A time varying magnetic flux linking a coil is given by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n If at time \\textit{t} = 4 sec, the emf induced is equal to 10 V. Then the value of k is \\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)",
+      "options": [],
+      "answer": "-6.67",
+      "solution_text": "-6.67 (-7.00 - -6.00)",
+      "solution_latex": "-6.67 (-7.00 - -6.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "S-matrix for a two port transmission line is given byThe reflection coefficient and the transmitted power through port 1 for the input power of 5 mW are respectively",
+      "question_latex": "S-matrix for a two port transmission line is given by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n The reflection coefficient and the transmitted power through port 1 for the input power of 5 mW are respectively",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1, 0 mW",
+          "latex": "1, 0 mW"
+        },
+        {
+          "option": "B",
+          "text": "B.0, 5 mW",
+          "latex": "0, 5 mW"
+        },
+        {
+          "option": "C",
+          "text": "C.1, 3 mW",
+          "latex": "1, 3 mW"
+        },
+        {
+          "option": "D",
+          "text": "D.0, 3 mW",
+          "latex": "0, 3 mW"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The 50 Ω transmission line is terminated with a load impedance of 25 +j50 Ω. Then the centre of the R-circle on the Smith Chart for the given load impedance is located at",
+      "question_latex": "The 50 $\\Omega$ transmission line is terminated with a load impedance of 25 + \\textit{j}50 $\\Omega$. Then the centre of the R-circle on the Smith Chart for the given load impedance is located at",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(0, 0.5)",
+          "latex": "(0, 0.5)"
+        },
+        {
+          "option": "B",
+          "text": "B.(0.04, 0)",
+          "latex": "(0.04, 0)"
+        },
+        {
+          "option": "C",
+          "text": "C.(0.33, 0)",
+          "latex": "(0.33, 0)"
+        },
+        {
+          "option": "D",
+          "text": "D.(0.5, 0)",
+          "latex": "(0.5, 0)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "If the voltage reflection coefficient at the load isand the current reflection coefficient is given by",
+      "question_latex": "If the voltage reflection coefficient at the load is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}} and the current reflection coefficient is given by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.-1",
+          "latex": "-1"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0034.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider the four equal point charges withQ= 10 nC each are located at 2, 4, 6, 8 m onX-axis.Then the potential at origin is ________ volts. (upto two decimal places)",
+      "question_latex": "Consider the four equal point charges with \\textit{Q} = 10 nC each are located at 2, 4, 6, 8 m on \\textit{X}-axis.\n\\newline\n\nThen the potential at origin is \\_\\_\\_\\_\\_\\_\\_\\_ volts. (upto two decimal places)",
+      "options": [],
+      "answer": "93.75",
+      "solution_text": "93.75 (93.00 - 95.50)",
+      "solution_latex": "93.75 (93.00 - 95.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A 50 Ω lossless transmission line is terminated by load impedance,ZL= 50 –j75 Ω. If the incident power is 100 mW, then the power dissipated by the load is ________ mW.",
+      "question_latex": "A 50 $\\Omega$ lossless transmission line is terminated by load impedance, \\textit{Z\\textsubscript{L}} = 50 -- \\textit{j} 75 $\\Omega$. If the incident power is 100 mW, then the power dissipated by the load is \\_\\_\\_\\_\\_\\_\\_\\_ mW.",
+      "options": [],
+      "answer": "64",
+      "solution_text": "64 (63 - 65)",
+      "solution_latex": "64 (63 - 65)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "A transmission line has parameters,Then the characteristic impedance of dc transmission line is",
+      "question_latex": "A transmission line has parameters, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\\newline\n\nThen the characteristic impedance of dc transmission line is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4.47 Ω",
+          "latex": "4.47 $\\Omega$"
+        },
+        {
+          "option": "B",
+          "text": "B.521.62 Ω",
+          "latex": "521.62 $\\Omega$"
+        },
+        {
+          "option": "C",
+          "text": "C.289.5 Ω",
+          "latex": "289.5 $\\Omega$"
+        },
+        {
+          "option": "D",
+          "text": "D.377 Ω",
+          "latex": "377 $\\Omega$"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A civilian radar has a maximum range of 30 kms. The maximum range if the equivalent echoing area becomes 50 times is _________ km.(upto two decimal places)",
+      "question_latex": "A civilian radar has a maximum range of 30 kms. The maximum range if the equivalent echoing area becomes 50 times is \\_\\_\\_\\_\\_\\_\\_\\_\\_ km.\n\n\n\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "79.77",
+      "solution_text": "79.77 (79.00 - 81.00)",
+      "solution_latex": "79.77 (79.00 - 81.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "For a certain transmission line, the return loss is 13 dB. Then the VSWR on the line is _________.(upto three decimal places)",
+      "question_latex": "For a certain transmission line, the return loss is 13 dB. Then the VSWR on the line is \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(upto three decimal places)",
+      "options": [],
+      "answer": "1.574",
+      "solution_text": "1.574 (0.900 - 2.000)",
+      "solution_latex": "1.574 (0.900 - 2.000)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the transmission line with characteristic impedance of 50 Ω terminated by a load ofj50 Ω as shown below. The line is exicited by a 30 MHz source.The distance of the first voltage maxima from the load towards source is __________.",
+      "question_latex": "Consider the transmission line with characteristic impedance of 50 $\\Omega$ terminated by a load of \\textit{j} 50 $\\Omega$ as shown below. The line is exicited by a 30 MHz source.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\nThe distance of the first voltage maxima from the load towards source is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.75 cm",
+          "latex": "75 cm"
+        },
+        {
+          "option": "B",
+          "text": "B.100 cm",
+          "latex": "100 cm"
+        },
+        {
+          "option": "C",
+          "text": "C.125 cm",
+          "latex": "125 cm"
+        },
+        {
+          "option": "D",
+          "text": "D.150 cm",
+          "latex": "150 cm"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "For a certain transmission line,R= 1.5 Ω/m,G= 0.2 mS/m,L= 2.5 nH/m,C= 0.1 pF/m.Assume low loss transmission line, then the value of attenuation constant is equal to ________ Np/m.(upto two decimal places)",
+      "question_latex": "For a certain transmission line, \\textit{R} = 1.5 $\\Omega$/m, \\textit{G} = 0.2 mS/m, \\textit{L} = 2.5 nH/m, \\textit{C} = 0.1 pF/m.\n\\newline\n\nAssume low loss transmission line, then the value of attenuation constant is equal to \\_\\_\\_\\_\\_\\_\\_\\_ Np/m.\n\\newline\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "0.02",
+      "solution_text": "0.02 (0.01 - 0.03)",
+      "solution_latex": "0.02 (0.01 - 0.03)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider an air-filled rectangular waveguide witha= 6 cm andb= 9 cm. The y component of theTEmn mmode isThe intrinsic impedance is _________ Ω.",
+      "question_latex": "Consider an air-filled rectangular waveguide with \\textit{a} = 6 cm and \\textit{b} = 9 cm. The y component of the\n\\newline\n\nTEmn mmode is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}\n The intrinsic impedance is \\_\\_\\_\\_\\_\\_\\_\\_\\_ $\\Omega$.",
+      "options": [],
+      "answer": "380.82",
+      "solution_text": "380.82 (379 - 382)",
+      "solution_latex": "380.82 (379 - 382)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An air filled rectangular waveguide having TE10mode as dominant mode is having a cutoff frequency of 18 GHz for TE30mode. The inner broad wall dimension of the waveguide is ________ cm. (upto 1 decimal place)",
+      "question_latex": "An air filled rectangular waveguide having TE\\textsubscript{10} mode as dominant mode is having a cutoff frequency of 18 GHz for TE\\textsubscript{30} mode. The inner broad wall dimension of the waveguide is \\_\\_\\_\\_\\_\\_\\_\\_ cm. (upto 1 decimal place)",
+      "options": [],
+      "answer": "2.5",
+      "solution_text": "2.5 (1.5 - 3.0)",
+      "solution_latex": "2.5 (1.5 - 3.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Two identical antennas, each of input impedance 100 Ω are fed with 3 identical quarter wave lines as shown. The input impedance at the source end is ______ Ω. (Assume Z0= 50 Ω for all lines)",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n\n\n\n\nTwo identical antennas, each of input impedance 100 $\\Omega$ are fed with 3 identical quarter wave lines as shown. The input impedance at the source end is \\_\\_\\_\\_\\_\\_ $\\Omega$. (Assume Z\\textsubscript{0} = 50 $\\Omega$ for all lines)",
+      "options": [],
+      "answer": "200",
+      "solution_text": "200 (199 - 201)",
+      "solution_latex": "200 (199 - 201)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The magnetic field component of a time harmonic plane EM wave travelling in a lossless medium (∈r= 4, μr= 1) has an amplitude of 1 A/m. The time average power density is equal to _________W/m2. (upto two decimal places)",
+      "question_latex": "The magnetic field component of a time harmonic plane EM wave travelling in a lossless medium ($\\in$\\textit{\\textsubscript{r}} = 4, $\\mu$\\textit{\\textsubscript{r}} = 1) has an amplitude of 1 A/m. The time average power density is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_\n\\newline\n\nW/m\\textsuperscript{2}. (upto two decimal places)",
+      "options": [],
+      "answer": "94.25",
+      "solution_text": "94.25 (93.00 - 95.50)",
+      "solution_latex": "94.25 (93.00 - 95.50)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the rectangular waveguide shown in the above figure. Ifb>a, the dominant mode of the waveguide is",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n\n\n\n\nConsider the rectangular waveguide shown in the above figure. If \\textit{b} > \\textit{a}, the dominant mode of the waveguide is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.TE10",
+          "latex": "TE\\textsubscript{10}"
+        },
+        {
+          "option": "B",
+          "text": "B.TE01",
+          "latex": "TE\\textsubscript{01}"
+        },
+        {
+          "option": "C",
+          "text": "C.TM01",
+          "latex": "TM\\textsubscript{01}"
+        },
+        {
+          "option": "D",
+          "text": "D.Both (b) and (c)",
+          "latex": "Both (b) and (c)"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The radius of a circular loop Antenna is 0.02λ. The number of turns of Antenna required to give a radiation resistance of 35 Ω is",
+      "question_latex": "The radius of a circular loop Antenna is 0.02$\\lambda$. The number of turns of Antenna required to give a radiation resistance of 35 $\\Omega$ is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.13",
+          "latex": "13"
+        },
+        {
+          "option": "B",
+          "text": "B.21",
+          "latex": "21"
+        },
+        {
+          "option": "C",
+          "text": "C.27",
+          "latex": "27"
+        },
+        {
+          "option": "D",
+          "text": "D.35",
+          "latex": "35"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An end-fire array consisting of several half wavelength long isotropic radiators is to have a directive gain of 30. Beam width between first nulls (BWFN) is given by _________ degrees (upto one decimal place)",
+      "question_latex": "An end-fire array consisting of several half wavelength long isotropic radiators is to have a directive gain of 30. Beam width between first nulls (BWFN) is given by \\_\\_\\_\\_\\_\\_\\_\\_\\_ degrees (upto one decimal place)",
+      "options": [],
+      "answer": "59.8",
+      "solution_text": "59.8 (58.0 - 61.0)",
+      "solution_latex": "59.8 (58.0 - 61.0)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "A non magnetic medium has an intrinsic impedance ofThe loss tangent is _________.",
+      "question_latex": "A non magnetic medium has an intrinsic impedance of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0058.png}} The loss tangent is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1.732",
+      "solution_text": "1.732 (1.70 - 1.80)",
+      "solution_latex": "1.732 (1.70 - 1.80)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider a rectangular waveguide of 8 cm × 4 cm dimension. Given critical wavelengths of TE10as 16 cm, TM11as 7.16 cm and TM21as 5.6 cm.Which of the following options are correct?",
+      "question_latex": "Consider a rectangular waveguide of 8 cm $\\times$ 4 cm dimension. Given critical wavelengths of TE\\textsubscript{10 }as 16 cm, TM\\textsubscript{11} as 7.16 cm and TM\\textsubscript{21} as 5.6 cm.\n\\newline\n\nWhich of the following options are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.At 3 GHz frequency operation, only dominant mode propagates.",
+          "latex": "At 3 GHz frequency operation, only dominant mode propagates."
+        },
+        {
+          "option": "B",
+          "text": "B.At 6 GHz frequency of operation, TM11and TM21modes only propagate.",
+          "latex": "At 6 GHz frequency of operation, TM\\textsubscript{11} and TM\\textsubscript{21} modes only propagate."
+        },
+        {
+          "option": "C",
+          "text": "C.At 3 GHz frequency of operation, TE10and TM21modes only propagate.",
+          "latex": "At 3 GHz frequency of operation, TE\\textsubscript{10} and TM\\textsubscript{21} modes only propagate."
+        },
+        {
+          "option": "D",
+          "text": "D.At 6 GHz frequency of operation, TE10, TM11and TM21modes propagate.",
+          "latex": "At 6 GHz frequency of operation, TE\\textsubscript{10}, TM\\textsubscript{11} and TM\\textsubscript{21} modes propagate."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "A uniform plane wave in air is normally incident on a dielectric material (σ = 0, μr= 1, ∈r= 3). The transmitted wave is given byThe incident wave expression is ______",
+      "question_latex": "A uniform plane wave in air is normally incident on a dielectric material ($\\sigma$ = 0, $\\mu$\\textit{\\textsubscript{r}} = 1, $\\in$\\textit{\\textsubscript{r}} = 3). The transmitted wave is given by \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}\n The incident wave expression is \\_\\_\\_\\_\\_\\_",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "An air filled rectangular waveguide has dimensions of 6 cm × 4 cm. It propagates a signal of frequency 3 GHz. The phase constant for TE10mode is ________ rad/m. (upto two decimal places)",
+      "question_latex": "An air filled rectangular waveguide has dimensions of 6 cm $\\times$ 4 cm. It propagates a signal of frequency 3 GHz. The phase constant for TE\\textsubscript{10} mode is \\_\\_\\_\\_\\_\\_\\_\\_ rad/m. (upto two decimal places)",
+      "options": [],
+      "answer": "34.74",
+      "solution_text": "34.74 (32.00 - 36.00)",
+      "solution_latex": "34.74 (32.00 - 36.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "An antenna consists of 4 identical Hertzian dipoles uniformly located along the z-axis and polarized in ‘z’ direction. The spacing between the dipoles isThe group pattern function is (Assume initial phase difference between the dipoles is zero degrees)",
+      "question_latex": "An antenna consists of 4 identical Hertzian dipoles uniformly located along the z-axis and polarized in `z' direction. The spacing between the dipoles is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}\n The group pattern function is (Assume initial phase difference between the dipoles is zero degrees)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0.66",
+      "question_text": "The electric field in medium -1 for z < 0 (characterized by ∈r1= 4, μr1= 1) is given byThe electric field in medium-2(characterizedby ∈r1= 3, μr1= 1) is given by",
+      "question_latex": "The electric field in medium -1 for z < 0 (characterized by $\\in$\\textsubscript{r1} = 4, $\\mu$\\textsubscript{r1} = 1) is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}\n The electric field in medium-2 \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0076.png}} (characterized\n\\newline\n\nby $\\in$\\textsubscript{r1} = 3, $\\mu$\\textsubscript{r1} = 1) is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "Consider ‘n’ 50 Ω andlength lossless lines as shown in figure. The lines are connected and terminated byZL1= 25 Ω,ZL2= 50 Ω,ZL3= 75 Ω,ZL4= 100 Ω,ZL5= 125 Ω andZLn= (25 n) ΩIfYeq= 1.2 , then the value of n is _________.",
+      "question_latex": "Consider `\\textit{n}' 50 $\\Omega$ and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}\n length lossless lines as shown in figure. The lines are connected and terminated by \\textit{Z}\\textsubscript{\\textit{L}1} = 25 $\\Omega$, \\textit{Z}\\textsubscript{\\textit{L}2} = 50 $\\Omega$, \\textit{Z}\\textsubscript{\\textit{L}3} = 75 $\\Omega$, \\textit{Z}\\textsubscript{\\textit{L}4} = 100 $\\Omega$, \\textit{Z}\\textsubscript{\\textit{L}5} = 125 $\\Omega$ and \\textit{Z\\textsubscript{Ln}} = (25 n) $\\Omega$\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}\n\n\n\n\n\n\nIf \\textit{Y}\\textsubscript{eq} = 1.2 , then the value of n is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "15",
+      "solution_text": "15 (15 - 15)",
+      "solution_latex": "15 (15 - 15)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +2 / -0",
+      "question_text": "The radiation intensity of a certain antenna isThe directivity of the antenna is _________ . (upto two decimal places)",
+      "question_latex": "The radiation intensity of a certain antenna is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}\n\n\n\n\n\n\nThe directivity of the antenna is \\_\\_\\_\\_\\_\\_\\_\\_\\_ . (upto two decimal places)",
+      "options": [],
+      "answer": "2.54",
+      "solution_text": "2.54 (2.20 - 3.00)",
+      "solution_latex": "2.54 (2.20 - 3.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • ELECTRONICS ENGINEERING • +1 / -0",
+      "question_text": "Two extensive homogeneous isotropic dielectrics meet on plane z = 0. For z > 0, ∈r1= 4 and for z < 0,  ∈r2 = 3. A uniform electric fieldThe energy density in the medium for z < 0 is ________μJ/m3.(upto two decimal places)",
+      "question_latex": "Two extensive homogeneous isotropic dielectrics meet on plane z = 0. For z > 0, $\\in$\\textsubscript{r1} = 4 and for z < 0,  $\\in$\\textit{r}2 = 3. A uniform electric field\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}\n The energy density in the medium for z < 0 is \\_\\_\\_\\_\\_\\_\\_\\_$\\mu$J/m\\textsuperscript{3}.\n\n\n\n\n(upto two decimal places)",
+      "options": [],
+      "answer": "597.64",
+      "solution_text": "597.64 (595.00 - 600.00)",
+      "solution_latex": "597.64 (595.00 - 600.00)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}"
+    }
+  ]
+}

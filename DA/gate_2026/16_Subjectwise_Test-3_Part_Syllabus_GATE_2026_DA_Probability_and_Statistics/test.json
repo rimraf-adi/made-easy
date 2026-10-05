@@ -1,0 +1,858 @@
+{
+  "num": 16,
+  "title": "Subjectwise Test-3 Part Syllabus GATE 2026 DA Probability and Statistics",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/031_Subjectwise Test-3 Part Syllabus GATE 2026 DA Probability and Statistics.html",
+  "question_count": 33,
+  "image_count": 101,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A car manufacturing unit produces an average of 27 car per hour. What is the probability that no car is manufactured in a particular 3 hr period?",
+      "question_latex": "A car manufacturing unit produces an average of 27 car per hour. What is the probability that no car is manufactured in a particular 3 hr period?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A random sample of 100 fluorescent light bulb has an average lifetime of 1570 hours, with a sample standard deviation of 120 hours. In two tailed hypothesis test at the 5% level of significance.The calculated test statistics is found to bet= –2.5.Find the value of population mean (μ) that was assumed in the NULL hypothesis.(Givent0.025= 1.96",
+      "question_latex": "A random sample of 100 fluorescent light bulb has an average lifetime of 1570 hours, with a sample standard deviation of 120 hours. In two tailed hypothesis test at the 5\\% level of significance.\n\\newline\n\nThe calculated test statistics is found to be \\textit{t} = --2.5.\n\\newline\n\nFind the value of population mean ($\\mu$) that was assumed in the NULL hypothesis.\n\\newline\n\n(Given \\textit{t}\\textsubscript{0.025} = 1.96",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1800",
+          "latex": "1800"
+        },
+        {
+          "option": "B",
+          "text": "B.1600",
+          "latex": "1600"
+        },
+        {
+          "option": "C",
+          "text": "C.1575",
+          "latex": "1575"
+        },
+        {
+          "option": "D",
+          "text": "D.1875",
+          "latex": "1875"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "The heights of female students attending a GATE coaching have mean of 168.0 cm and a standard deviation of 4.5 cm. The heights can be modelled by a normal distribution. Find the probability that height of a randomly selected female student attending this coaching is less than 172.5 cm ________. (Upto 3 decimal places)",
+      "question_latex": "The heights of female students attending a GATE coaching have mean of 168.0 cm and a standard deviation of 4.5 cm. The heights can be modelled by a normal distribution. Find the probability that height of a randomly selected female student attending this coaching is less than 172.5 cm \\_\\_\\_\\_\\_\\_\\_\\_. (Upto 3 decimal places)",
+      "options": [],
+      "answer": "0.841",
+      "solution_text": "0.841 [0.840 - 0.845]",
+      "solution_latex": "0.841 [0.840 - 0.845]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "A certain random variable has the CDF:The value ofP(5 <X≤ 7) is _______. (Rounded off to two decimal places)",
+      "question_latex": "A certain random variable has the CDF:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nThe value of \\textit{P}(5 < \\textit{X} $\\le$ 7) is \\_\\_\\_\\_\\_\\_\\_. (Rounded off to two decimal places)",
+      "options": [],
+      "answer": "0.24",
+      "solution_text": "0.24 [0.20 - 0.28]",
+      "solution_latex": "0.24 [0.20 - 0.28]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following properties about cumulative distribution functionFX(x) of a random variableXis/are correct?",
+      "question_latex": "Which of the following properties about cumulative distribution function \\textit{F\\textsubscript{X}}(\\textit{x}) of a random variable \\textit{X} is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}}"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following distributions is symmetric about its mean?",
+      "question_latex": "Which of the following distributions is symmetric about its mean?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Z-distribution",
+          "latex": "Z-distribution"
+        },
+        {
+          "option": "B",
+          "text": "B.t-distribution",
+          "latex": "\\textit{t}-distribution"
+        },
+        {
+          "option": "C",
+          "text": "C.Both (a) and (b)",
+          "latex": "Both (a) and (b)"
+        },
+        {
+          "option": "D",
+          "text": "D.Chi-squared distribution",
+          "latex": "Chi-squared distribution"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "If the letters of the word ‘ASSASIN’ are rearranged, the probability that three S’s come simultaneously in the rearranged word is",
+      "question_latex": "If the letters of the word `ASSASIN' are rearranged, the probability that three S's come simultaneously in the rearranged word is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "A government official finds that on an average, 16% of tender applications received are rejected because they are either incomplete or incorrect. The probability that a file containing 8 tender applications will face at least one rejection is _________.",
+      "question_latex": "A government official finds that on an average, 16\\% of tender applications received are rejected because they are either incomplete or incorrect. The probability that a file containing 8 tender applications will face at least one rejection is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0.7521",
+      "solution_text": "0.7521 [0.73 - 0.77]",
+      "solution_latex": "0.7521 [0.73 - 0.77]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "LetXandYbe two discrete random variables such that:Let Z = X + Y defined as a new random variable.Which of the following is/are correct?",
+      "question_latex": "Let \\textit{X} and \\textit{Y} be two discrete random variables such that:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\n\n\nLet Z = X + Y defined as a new random variable.\n\\newline\n\nWhich of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.Var(Z) = 0.85, if X and Y are independent random variables",
+          "latex": "Var(Z) = 0.85, if X and Y are independent random variables"
+        },
+        {
+          "option": "D",
+          "text": "D.XandYcannot be mutually exclusive to make Var(Z) valid",
+          "latex": "\\textit{X} and \\textit{Y} cannot be mutually exclusive to make Var(Z) valid"
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "The natural numbers are the possible values of a random variable X i.e.,xn=n,n= 1, 2, 3, .....These numbers occur with probabilityThe expected value ofXis",
+      "question_latex": "The natural numbers are the possible values of a random variable X i.e., \\textit{x\\textsubscript{n}} = \\textit{n}, \\textit{n} = 1, 2, 3, .....\n\\newline\n\nThese numbers occur with probability \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n The expected value of \\textit{X} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.2",
+          "latex": "2"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A fair dice is rolled six times. What is the probability that the largest number rolled is 5?",
+      "question_latex": "A fair dice is rolled six times. What is the probability that the largest number rolled is 5?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A fair coin is tossed multiple times. LetXdenote the minimum number of trails required toobtain either HT or TH on coin.What is the expected value of X?",
+      "question_latex": "A fair coin is tossed multiple times. Let \\textit{X} denote the minimum number of trails required to\n\\newline\n\nobtain either HT or TH on coin.\n\\newline\n\nWhat is the expected value of X?",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A random variableXhas probability density functionGiven the expected valueE(X) =the Pr[X< 0.5] is ________. (Upto 2 decimal places)",
+      "question_latex": "A random variable \\textit{X} has probability density function\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\n\n\nGiven the expected value \\textit{E}(\\textit{X}) = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n the Pr[\\textit{X} < 0.5] is \\_\\_\\_\\_\\_\\_\\_\\_. (Upto 2 decimal places)",
+      "options": [],
+      "answer": "0.25",
+      "solution_text": "0.25",
+      "solution_latex": "0.25\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "LetP(E) denote the probability of eventE. Given thatP(A) =then which of the following is/are true? (AandBare independent)",
+      "question_latex": "Let \\textit{P}(\\textit{E}) denote the probability of event \\textit{E}. Given that \\textit{P}(\\textit{A}) = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n then which of the following is/are true? (\\textit{A} and \\textit{B} are independent)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "If the average length of the phone call at a public telephone booth is of 8 minutes and someone arrives immediately ahead of you, and starts calling then probability (you will have to wait between 8 to 24 min) = ?",
+      "question_latex": "If the average length of the phone call at a public telephone booth is of 8 minutes and someone arrives immediately ahead of you, and starts calling then probability (you will have to wait between 8 to 24 min) = ?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.318",
+          "latex": "0.318"
+        },
+        {
+          "option": "B",
+          "text": "B.0.232",
+          "latex": "0.232"
+        },
+        {
+          "option": "C",
+          "text": "C.0.417",
+          "latex": "0.417"
+        },
+        {
+          "option": "D",
+          "text": "D.0.268",
+          "latex": "0.268"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Given that the population has a Standard deviation of (σ) = 4 and a sample of size (n) = 64, the calculated Z-test (Z) is 2. Under the null hypothesisH0: μ = 80.Find the sample mean",
+      "question_latex": "Given that the population has a Standard deviation of ($\\sigma$) = 4 and a sample of size (n) = 64, the calculated Z-test (Z) is 2. Under the null hypothesis \\textit{H}\\textsubscript{0} : $\\mu$ = 80.\n\\newline\n\nFind the sample mean \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.79",
+          "latex": "79"
+        },
+        {
+          "option": "B",
+          "text": "B.81",
+          "latex": "81"
+        },
+        {
+          "option": "C",
+          "text": "C.82",
+          "latex": "82"
+        },
+        {
+          "option": "D",
+          "text": "D.80",
+          "latex": "80"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A random variableXis defined by following PDF :Which of the following is/are correct?",
+      "question_latex": "A random variable \\textit{X} is defined by following PDF :\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\nWhich of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "The probability of a man hitting a target in one fire isThe number of times at least he must fire at the target in order that his chance of hitting the target at least once will exceedwill be",
+      "question_latex": "The probability of a man hitting a target in one fire is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}\n The number of times at least he must fire at the target in order that his chance of hitting the target at least once will exceed \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n will be",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A waiter breaks on an average 6 plates/day in a hotel. Then find the probability that waiter will break fewer than 3 plates on a particular day.",
+      "question_latex": "A waiter breaks on an average 6 plates/day in a hotel. Then find the probability that waiter will break fewer than 3 plates on a particular day.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A researcher claims that more than 65% of college students prefer online learning over in-person classes.A previous study found that the proportion was 0.65.In a recent survey ofn= 2500 students,x= 1700 said they prefer online learning.Which of the following hypothesis pairs should be used to test the claim?",
+      "question_latex": "A researcher claims that more than 65\\% of college students prefer online learning over in-person classes.\n\\newline\n\nA previous study found that the proportion was 0.65.\n\\newline\n\nIn a recent survey of \\textit{n} = 2500 students, \\textit{x} = 1700 said they prefer online learning.\n\\newline\n\nWhich of the following hypothesis pairs should be used to test the claim?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider 4 similar boxes A, B, C and D. A is empty, B contains one green and one blue ball,C contains one red and one blue ball, and D contains one red and one green ball. We randomlyselect a box.E1,E2andE3be the events that selected box contains red, green and blue ball respectively.Which of the following statements is/are incorrect?",
+      "question_latex": "Consider 4 similar boxes A, B, C and D. A is empty, B contains one green and one blue ball,\n\\newline\n\nC contains one red and one blue ball, and D contains one red and one green ball. We randomly\n\\newline\n\nselect a box. \\textit{E}\\textsubscript{1}, \\textit{E}\\textsubscript{2} and \\textit{E}\\textsubscript{3} be the events that selected box contains red, green and blue ball respectively.\n\\newline\n\nWhich of the following statements is/are incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.E1andE2are independent events.",
+          "latex": "\\textit{E}\\textsubscript{1} and \\textit{E}\\textsubscript{2} are independent events."
+        },
+        {
+          "option": "B",
+          "text": "B.E1andE3are independent events.",
+          "latex": "\\textit{E}\\textsubscript{1} and \\textit{E}\\textsubscript{3} are independent events."
+        },
+        {
+          "option": "C",
+          "text": "C.E2andE3are independent events.",
+          "latex": "\\textit{E}\\textsubscript{2} and \\textit{E}\\textsubscript{3} are independent events."
+        },
+        {
+          "option": "D",
+          "text": "D.E1,E2andE3are independent events.",
+          "latex": "\\textit{E}\\textsubscript{1}, \\textit{E}\\textsubscript{2} and \\textit{E}\\textsubscript{3} are independent events."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "A sample of size n = 16 has sample mean overline= 12.5The population mean is μ = 11.0 and the computed t-statistic is t = 2.0.Find the sample Standard deviation s.",
+      "question_latex": "A sample of size n = 16 has sample mean overline \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0065.png}} = 12.5\n\\newline\n\nThe population mean is $\\mu$ = 11.0 and the computed t-statistic is t = 2.0.\n\\newline\n\nFind the sample Standard deviation s.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3.0",
+      "solution_latex": "3.0\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "LetXnbe a sequence of discrete random variable whereWhich of the following statements are correct?",
+      "question_latex": "Let \\textit{X\\textsubscript{n}} be a sequence of discrete random variable where\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}\n\n\n\n\nWhich of the following statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "LetXandYare two Gaussian random variables withE(X) =E(Y) = 0 andandcorrelation coefficient between X and Y is 0.25. Let the random variable W be defined as :where α is a positive real constant. The value of α which makesXandWindependent is",
+      "question_latex": "Let \\textit{X} and \\textit{Y} are two Gaussian random variables with \\textit{E}(\\textit{X}) = \\textit{E}(\\textit{Y}) = 0 and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}\n and\n\\newline\n\ncorrelation coefficient between X and Y is 0.25. Let the random variable W be defined as :\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0075.png}}\n\n\n\n\nwhere $\\alpha$ is a positive real constant. The value of $\\alpha$ which makes \\textit{X} and \\textit{W} independent is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "In a two-category experiment, the observed frequencies are 45 and 55. The expected frequency of category B is 50, and the chi-square statistic χ2is 2. Find the expected frequency for category A.",
+      "question_latex": "In a two-category experiment, the observed frequencies are 45 and 55. The expected frequency of category B is 50, and the chi-square statistic $\\chi$\\textsuperscript{2} is 2. Find the expected frequency for category A.",
+      "options": [],
+      "answer": "54",
+      "solution_text": "54",
+      "solution_latex": "54\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Suppose a factory has machine I, II and III that produce XYZ phones. The factory’s record shows that Machine I, II and III produce, respectively 2%, 1% and 3% defective XYZ phones. Out of total production, Machine I, II, and III produce, respectively 35%, 25% and 40% of all XYZ phones a XYZ phone is selected at random from the factor if given that phone is defective what is the conditional probability that it was produced by Machine III? [Upto 2 decimal places]",
+      "question_latex": "Suppose a factory has machine I, II and III that produce XYZ phones. The factory's record shows that Machine I, II and III produce, respectively 2\\%, 1\\% and 3\\% defective XYZ phones. Out of total production, Machine I, II, and III produce, respectively 35\\%, 25\\% and 40\\% of all XYZ phones a XYZ phone is selected at random from the factor if given that phone is defective what is the conditional probability that it was produced by Machine III? [Upto 2 decimal places]",
+      "options": [],
+      "answer": "0.56",
+      "solution_text": "0.56 [0.55 - 0.56]",
+      "solution_latex": "0.56 [0.55 - 0.56]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A fair coin is tossedntimes independently. Let the random variableXdenote the number of times two consecutive head (HH) appear in the sequence of tosses.What is the expected value ofX,E(X)?",
+      "question_latex": "A fair coin is tossed \\textit{n} times independently. Let the random variable \\textit{X} denote the number of times two consecutive head (HH) appear in the sequence of tosses.\n\\newline\n\nWhat is the expected value of \\textit{X}, \\textit{E}(\\textit{X})?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "The joint pdf ofXandYis given bywhere a = 3 and b = 4. The value of constant k is _______.",
+      "question_latex": "The joint pdf of \\textit{X} and \\textit{Y} is given by\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0085.png}}\n\n\n\n\nwhere a = 3 and b = 4. The value of constant k is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "12",
+      "solution_text": "12",
+      "solution_latex": "12\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Two independent random variablesXandYare identical and uniformly distributed in the range [0, 2]. The probability that min[X,Y] is less than 1 is equal to _________.",
+      "question_latex": "Two independent random variables \\textit{X} and \\textit{Y} are identical and uniformly distributed in the range [0, 2]. The probability that min[\\textit{X}, \\textit{Y}] is less than 1 is equal to \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0.75",
+      "solution_text": "0.75 [0.74 - 0.76]",
+      "solution_latex": "0.75 [0.74 - 0.76]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Suppose that a book of 1200 pages contains 80 printing mistakes. Assume that these errors are randomly distributed throughout the book and x, the number of errors per page has a Poisson distribution. The probability that 15 pages selected at random will be free of error is _________.(correct upto two decimal places)",
+      "question_latex": "Suppose that a book of 1200 pages contains 80 printing mistakes. Assume that these errors are randomly distributed throughout the book and x, the number of errors per page has a Poisson distribution. The probability that 15 pages selected at random will be free of error is \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n(correct upto two decimal places)",
+      "options": [],
+      "answer": "0.37",
+      "solution_text": "0.37 [0.35 - 0.38]",
+      "solution_latex": "0.37 [0.35 - 0.38]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A fair six-sided die is rolled twice. Let the outcomes of the first and second rolls be denoted byXandY.Which of the following is incorrect?",
+      "question_latex": "A fair six-sided die is rolled twice. Let the outcomes of the first and second rolls be denoted by \\textit{X} and \\textit{Y}.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}\n\n\n\n\nWhich of the following is incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0094.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider four students in a class, and their marks in exam was 40, 50, 60 and 70. The Standard deviation of this data set is ________. (Upto two decimal places)",
+      "question_latex": "Consider four students in a class, and their marks in exam was 40, 50, 60 and 70. The Standard deviation of this data set is \\_\\_\\_\\_\\_\\_\\_\\_. (Upto two decimal places)",
+      "options": [],
+      "answer": "11.18",
+      "solution_text": "11.18 [11.00 - 12.00]",
+      "solution_latex": "11.18 [11.00 - 12.00]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "The joint probability density function of two random variablesXandYis given by,The value ofkwill be",
+      "question_latex": "The joint probability density function of two random variables \\textit{X} and \\textit{Y} is given by,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0096.png}\\end{center}\n\n\n\n\n\n\nThe value of \\textit{k} will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0099.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}"
+    }
+  ]
+}

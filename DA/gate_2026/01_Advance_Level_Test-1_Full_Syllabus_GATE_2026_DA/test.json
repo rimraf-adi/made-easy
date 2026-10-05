@@ -1,0 +1,1883 @@
+{
+  "num": 1,
+  "title": "Advance Level Test-1 Full Syllabus GATE 2026 DA",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/002_Advance Level Test-1 Full Syllabus GATE 2026 DA.html",
+  "question_count": 65,
+  "image_count": 124,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +1 / -0.33",
+      "question_text": "In a certain code language, if the word DISTANCE is coded as EDCINSAT then ACQUIRE is coded as",
+      "question_latex": "In a certain code language, if the word DISTANCE is coded as EDCINSAT then ACQUIRE is coded as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.EACIQUR",
+          "latex": "EACIQUR"
+        },
+        {
+          "option": "B",
+          "text": "B.EACRIUQ",
+          "latex": "EACRIUQ"
+        },
+        {
+          "option": "C",
+          "text": "C.ERCIAQV",
+          "latex": "ERCIAQV"
+        },
+        {
+          "option": "D",
+          "text": "D.EARCIQU",
+          "latex": "EARCIQU"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +2 / -0.66",
+      "question_text": "ABCDEFis a regular hexagon of side 6 cm. What is the area of triangleBDF?",
+      "question_latex": "\\textit{ABCDEF} is a regular hexagon of side 6 cm. What is the area of triangle \\textit{BDF}?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.24 cm2",
+          "latex": "24 cm\\textsuperscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +2 / -0.66",
+      "question_text": "If log32, log3(2x– 5) and log3(2x– 7/2) are inAP, thenxis equal to",
+      "question_latex": "If log\\textsubscript{3} 2, log\\textsubscript{3}(2 \\textsuperscript{x} -- 5) and log\\textsubscript{3} (2 \\textsuperscript{x} -- 7/2) are in \\textit{AP}, then \\textit{x} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.3",
+          "latex": "3"
+        },
+        {
+          "option": "C",
+          "text": "C.4",
+          "latex": "4"
+        },
+        {
+          "option": "D",
+          "text": "D.either of (a) or (b)",
+          "latex": "either of (a) or (b)"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +2 / -0",
+      "question_text": "In a group of 132 people; 50, 60, 70 people like different sweets – Barfi, Jalebi, Rasgulla respectively. The number of people who like all the three sweets is half the number of people who like exactly 2 sweets. The number of people who like Barfi and Jalebi only, Jalebi and Rasgulla only and Barfi and Rasgulla only is same. The number of people who like all the three sweets are ________.",
+      "question_latex": "In a group of 132 people; 50, 60, 70 people like different sweets -- Barfi, Jalebi, Rasgulla respectively. The number of people who like all the three sweets is half the number of people who like exactly 2 sweets. The number of people who like Barfi and Jalebi only, Jalebi and Rasgulla only and Barfi and Rasgulla only is same. The number of people who like all the three sweets are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "12",
+      "solution_text": "12 (12 - 12)",
+      "solution_latex": "12 (12 - 12)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +1 / -0",
+      "question_text": "x, 17, 3x– y – 2 and 3x+ y – 30 are 4 consecutive terms of an arithmetic progression. The value ofx+ y is ________ .",
+      "question_latex": "\\textit{x}, 17, 3\\textit{x} -- y -- 2 and 3\\textit{x} + y -- 30 are 4 consecutive terms of an arithmetic progression. The value of \\textit{x} + y is \\_\\_\\_\\_\\_\\_\\_\\_ .",
+      "options": [],
+      "answer": "29",
+      "solution_text": "29 (29 - 29)",
+      "solution_latex": "29 (29 - 29)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +2 / -0.66",
+      "question_text": "If a ,a2,a3...........anare inAP, where ai> 0 for alli, then the value ofis",
+      "question_latex": "If a , \\textit{a\\textsubscript{2}} , \\textit{a \\textsubscript{3}} ........... \\textit{a\\textsubscript{n}} are in \\textit{AP}, where a \\textsubscript{i} > 0 for all \\textit{i}, then the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Karan and Arjun run a 100 m race, where Karan beats Arjun by 10 m. To do a favour to Arjun, Karan starts 10 m behind the starting line in a second 100 m race. They both run at earlier speeds.Which of the following is true in connection with the second race?",
+      "question_latex": "Karan and Arjun run a 100 m race, where Karan beats Arjun by 10 m. To do a favour to Arjun, Karan starts 10 m behind the starting line in a second 100 m race. They both run at earlier speeds.\n\\newline\n\nWhich of the following is true in connection with the second race?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Karan and Arjun reach the finishing line simultaneously.",
+          "latex": "Karan and Arjun reach the finishing line simultaneously."
+        },
+        {
+          "option": "B",
+          "text": "B.Arjun beats Karan by 1 m",
+          "latex": "Arjun beats Karan by 1 m"
+        },
+        {
+          "option": "C",
+          "text": "C.Arjun beats Karan by 1.1 m",
+          "latex": "Arjun beats Karan by 1.1 m"
+        },
+        {
+          "option": "D",
+          "text": "D.Karan beats Arjun by 1 m",
+          "latex": "Karan beats Arjun by 1 m"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Select the correct mirror image of the given figure when the mirror is placed to the right side of the figure.",
+      "question_latex": "Select the correct mirror image of the given figure when the mirror is placed to the right side of the figure.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Choose the pair of words which have a relationship between themselves which is similar to the relationship between the given pair:SQUANDER : MONEY ::",
+      "question_latex": "Choose the pair of words which have a relationship between themselves which is similar to the relationship between the given pair:\n\\newline\n\nSQUANDER : MONEY ::",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.trespass : property",
+          "latex": "trespass : property"
+        },
+        {
+          "option": "B",
+          "text": "B.dally : time",
+          "latex": "dally : time"
+        },
+        {
+          "option": "C",
+          "text": "C.procrastinate : task",
+          "latex": "procrastinate : task"
+        },
+        {
+          "option": "D",
+          "text": "D.accomplish : success",
+          "latex": "accomplish : success"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)(CAUSE AND EFFECT) When one squanders, one wastes money, when one dallies, one wastes time.",
+      "solution_latex": "(b)\n\\newline\n\n(CAUSE AND EFFECT) When one squanders, one wastes money, when one dallies, one wastes time."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • ELECTRICAL ENGINEERING • +2 / -0.66",
+      "question_text": "In film and videotape, it is possible to induce viewers to project their feelings onto characters on the screen. In one study, when a camera shot of a woman’s face was preceded by a shot of a baby in a crib, the audience thought the woman’s face was registering happiness. When the same shot of the woman’s face was preceded by a shot of a lion running toward the camera, the audience thought the woman’s face was registering fear. Television news teams must be careful to avoid such manipulation of their viewers.Which of the following can be inferred from the passage?",
+      "question_latex": "In film and videotape, it is possible to induce viewers to project their feelings onto characters on the screen. In one study, when a camera shot of a woman's face was preceded by a shot of a baby in a crib, the audience thought the woman's face was registering happiness. When the same shot of the woman's face was preceded by a shot of a lion running toward the camera, the audience thought the woman's face was registering fear. Television news teams must be careful to avoid such manipulation of their viewers.\n\\newline\n\nWhich of the following can be inferred from the passage?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Television news teams have abused their position of trust in the past",
+          "latex": "Television news teams have abused their position of trust in the past"
+        },
+        {
+          "option": "B",
+          "text": "B.The expression on the woman’s face was, in actuality, blank.",
+          "latex": "The expression on the woman's face was, in actuality, blank."
+        },
+        {
+          "option": "C",
+          "text": "C.A camera shot of a baby in a crib provoked feelings of happiness in the audience.",
+          "latex": "A camera shot of a baby in a crib provoked feelings of happiness in the audience."
+        },
+        {
+          "option": "D",
+          "text": "D.Audiences should strive to be less gullible.",
+          "latex": "Audiences should strive to be less gullible."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)This is an inference question. The test writers are probably not interested in the conclusion of the passage. Considering the given options, we’ll look for a statement that seems so obvious that it almost doesn’t need saying.• Television news teams have abused their position of trust in the past. If you chose this answer,you inferred too much. The passage doesn’t say that news teams have ever abused their positionof trust. Eliminate it.• The expression on the woman’s face was, in actuality, blank. The audience had no idea whatthe expression on the woman’s face was, and neither do we.• A camera shot of a baby in a crib provoked feelings of happiness in the audience. This is thebest answer. The passage says that the audience projects its own feelings onto characters onthe screen. If the audience believes the woman’s face reflects happiness, then that must havebeen its own reaction.• Audiences should strive to be less gullible. Rather it suggests Television news teams to becareful to avoid manipulation of their viewers. This statement goes way beyond the intent of the passage.Hence, option (c) is correct.",
+      "solution_latex": "(c)\n\\newline\n\nThis is an inference question. The test writers are probably not interested in the conclusion of the passage. Considering the given options, we'll look for a statement that seems so obvious that it almost doesn't need saying.\n\\newline\n\n$\\bullet$ Television news teams have abused their position of trust in the past. If you chose this answer,\n\\newline\n\nyou inferred too much. The passage doesn't say that news teams have ever abused their position\n\\newline\n\nof trust. Eliminate it.\n\\newline\n\n$\\bullet$ The expression on the woman's face was, in actuality, blank. The audience had no idea what\n\\newline\n\nthe expression on the woman's face was, and neither do we.\n\\newline\n\n$\\bullet$ A camera shot of a baby in a crib provoked feelings of happiness in the audience. This is the\n\\newline\n\nbest answer. The passage says that the audience projects its own feelings onto characters on\n\\newline\n\nthe screen. If the audience believes the woman's face reflects happiness, then that must have\n\\newline\n\nbeen its own reaction.\n\\newline\n\n$\\bullet$ Audiences should strive to be less gullible. Rather it suggests Television news teams to be\n\\newline\n\ncareful to avoid manipulation of their viewers. This statement goes way beyond the intent of the passage.\n\\newline\n\nHence, option (c) is correct."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Ifthen what is E[X]?",
+      "question_latex": "If \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n then what is E[X]?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.4",
+          "latex": "4"
+        },
+        {
+          "option": "C",
+          "text": "C.5",
+          "latex": "5"
+        },
+        {
+          "option": "D",
+          "text": "D.6",
+          "latex": "6"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "What will the output of the below code:d = {'a' : 5, 'b' : 3, 'c' : 8}d['b'] = d['b'] +2d['d'] = d.get('d', 0) + 1print(sum(d.values( )))",
+      "question_latex": "What will the output of the below code:\n\\newline\n\nd = \\{'a' : 5, 'b' : 3, 'c' : 8\\}\n\\newline\n\nd['b'] = d['b'] +2\n\\newline\n\nd['d'] = d.get('d', 0) + 1\n\\newline\n\nprint(sum(d.values( )))",
+      "options": [],
+      "answer": "19",
+      "solution_text": "19",
+      "solution_latex": "19"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Ifis continuous, then the value ofq–pis _______.",
+      "question_latex": "If  \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n is continuous, then the value of \\textit{q }-- \\textit{p} is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1 [1 - 1]",
+      "solution_latex": "1 [1 - 1]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Given a probability density function of a random variableX.Find the value ofa.",
+      "question_latex": "Given a probability density function of a random variable \\textit{X}.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\n\n\nFind the value of \\textit{a}.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Find the value of following limit",
+      "question_latex": "Find the value of following limit \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}",
+      "options": [],
+      "answer": "-9",
+      "solution_text": "-9",
+      "solution_latex": "-9\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following Python code:What will be the output of the above code?",
+      "question_latex": "Consider the following Python code:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\nWhat will be the output of the above code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.AC",
+          "latex": "AC"
+        },
+        {
+          "option": "B",
+          "text": "B.BC",
+          "latex": "BC"
+        },
+        {
+          "option": "C",
+          "text": "C.B",
+          "latex": "B"
+        },
+        {
+          "option": "D",
+          "text": "D.AB",
+          "latex": "AB"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a simple two-layer feedforward network with a single inputxand a single output y.The network structure and weights are shown in the figure below:WhereR(z) is the ReLU functionR(z) = max(0, z)Given the following parameter and inputsx= –2, weightsw1= –3 andw2= 5Biasesb1= 4, b2= 1, find the",
+      "question_latex": "Consider a simple two-layer feedforward network with a single input \\textit{x} and a single output y.\n\\newline\n\nThe network structure and weights are shown in the figure below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\n\n\nWhere \\textit{R}(\\textit{z}) is the ReLU function \\textit{R}(\\textit{z}) = max(0, z)\n\\newline\n\nGiven the following parameter and inputs \\textit{x} = --2, weights \\textit{w}\\textsubscript{1} = --3 and \\textit{w}\\textsubscript{2 }= 5\n\\newline\n\nBiases \\textit{b}\\textsubscript{1} = 4, b\\textsubscript{2} = 1, find the \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}",
+      "options": [],
+      "answer": "10",
+      "solution_text": "- 10",
+      "solution_latex": "- 10\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is the correct translation of “All boys in the class are taller than all the girls” into logical notation.Note:Taller (x, y) is true ifxis taller than y.",
+      "question_latex": "Which of the following is the correct translation of ``All boys in the class are taller than all the girls'' into logical notation.\n\\newline\n\n\\textbf{Note:} Taller (\\textit{x}, y) is true if \\textit{x} is taller than y.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Find the limit",
+      "question_latex": "Find the limit \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.0",
+          "latex": "0"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A stack is implemented with an array ofA[0 .....N– 1] and a variable ‘pos’. The push and pop operations are defined by the following code:Which of the following will initialize an empty stack with capacity N for the above implementation?",
+      "question_latex": "A stack is implemented with an array of \\textit{A}[0 ..... \\textit{N} -- 1] and a variable `pos'. The push and pop operations are defined by the following code:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\nWhich of the following will initialize an empty stack with capacity N for the above implementation?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.pos ← –1",
+          "latex": "pos $\\leftarrow$ --1"
+        },
+        {
+          "option": "B",
+          "text": "B.pos ← 0",
+          "latex": "pos $\\leftarrow$ 0"
+        },
+        {
+          "option": "C",
+          "text": "C.pos ← 1",
+          "latex": "pos $\\leftarrow$ 1"
+        },
+        {
+          "option": "D",
+          "text": "D.pos ← (N – 1)",
+          "latex": "pos $\\leftarrow$ (N -- 1)"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)The stack is growing downwards, hence to initialize empty stack, pos must be set to (N– 1).",
+      "solution_latex": "(d)\n\\newline\n\nThe stack is growing downwards, hence to initialize empty stack, pos must be set to (\\textit{N} -- 1)."
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Two fair dice are rolled.Find the probability of the eventA∩B________.",
+      "question_latex": "Two fair dice are rolled.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n\n\n\n\n\n\n\n\nFind the probability of the event \\textit{A} $\\cap$ \\textit{B} \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0.083",
+      "solution_text": "0.083",
+      "solution_latex": "0.083\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a circular queue implemented using an arrayA[0 ........n– 1] of sizen. Which of the following is incorrect for this circular queue?",
+      "question_latex": "Consider a circular queue implemented using an array \\textit{A}[0 ........ \\textit{n} -- 1] of size \\textit{n}. Which of the following is incorrect for this circular queue?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Enqueue operation insert an element at rear end of queue.",
+          "latex": "Enqueue operation insert an element at rear end of queue."
+        },
+        {
+          "option": "B",
+          "text": "B.Dequeue operation takes Ο(m) time, wheremis number of elements in queue.",
+          "latex": "Dequeue operation takes Ο(\\textit{m}) time, where \\textit{m} is number of elements in queue."
+        },
+        {
+          "option": "C",
+          "text": "C.Overflow condition of queue is (Rear + 1) % n == front.",
+          "latex": "Overflow condition of queue is (Rear + 1) \\% n == front."
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "B,A",
+      "solution_text": "(b)Dequeue operation takes place at front end, and it takes Ο(1) time.",
+      "solution_latex": "(b)\n\\newline\n\nDequeue operation takes place at front end, and it takes Ο(1) time."
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A discrete random variableXtakes value from 1 to 5 probabilities as shown in the table. A student calculated the meanXas 3.5 and her teacher calculates the variance of X as 1.5Which of the following statements is correct?",
+      "question_latex": "A discrete random variable \\textit{X} takes value from 1 to 5 probabilities as shown in the table. A student calculated the mean \\textit{X} as 3.5 and her teacher calculates the variance of X as 1.5\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}\n\n\n\n\n\n\nWhich of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The student is wrong but the teacher is right.",
+          "latex": "The student is wrong but the teacher is right."
+        },
+        {
+          "option": "B",
+          "text": "B.The student is right but the teacher is wrong.",
+          "latex": "The student is right but the teacher is wrong."
+        },
+        {
+          "option": "C",
+          "text": "C.Both student and teacher are right.",
+          "latex": "Both student and teacher are right."
+        },
+        {
+          "option": "D",
+          "text": "D.Both the student and teacher are wrong.",
+          "latex": "Both the student and teacher are wrong."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Match the items inColumn 1with the items inColumn 2in the following table:",
+      "question_latex": "Match the items in \\textbf{Column 1} with the items in \\textbf{Column 2} in the following table:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Gradient Descent is an → Optimization Algorithm• K-Nearest Neighbors (KNN) is a → Non-parametric Algorithm• Lasso Regression is a → Regularization Technique",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ Gradient Descent is an $\\to$ Optimization Algorithm\n\\newline\n\n$\\bullet$ K-Nearest Neighbors (KNN) is a $\\to$ Non-parametric Algorithm\n\\newline\n\n$\\bullet$ Lasso Regression is a $\\to$ Regularization Technique"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following Python class and function:For a given linked list p, the function f returns TRUE if and only if:",
+      "question_latex": "Consider the following Python class and function:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n\n\n\n\nFor a given linked list p, the function f returns TRUE if and only if:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.the list is empty or has exactly one element.",
+          "latex": "the list is empty or has exactly one element."
+        },
+        {
+          "option": "B",
+          "text": "B.the elements in the list are sorted in non-decreasing order of data value.",
+          "latex": "the elements in the list are sorted in non-decreasing order of data value."
+        },
+        {
+          "option": "C",
+          "text": "C.the elements in the list are sorted in non-increasing order of data value.",
+          "latex": "the elements in the list are sorted in non-increasing order of data value."
+        },
+        {
+          "option": "D",
+          "text": "D.not all elements in the list have the same data value.",
+          "latex": "not all elements in the list have the same data value."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(b)For a given linked list p, the function returns TRUE if and only if the elements in the list are sortedin non-decreasing order of the data value.The function returns TRUE when p is None or p.next is NoneBut the term ”if and only if” makes option (a) false because the function also returns TRUE forlinked lists having more than one node, as long as the data values are in non-decreasing order.Hence, the function returns true exactly when the list is sorted in non-decreasing order.So, option (b) is the correct answer.",
+      "solution_latex": "(b)\n\\newline\n\nFor a given linked list p, the function returns TRUE if and only if the elements in the list are sorted\n\\newline\n\nin non-decreasing order of the data value.\n\\newline\n\nThe function returns TRUE when p is None or p.next is None\n\\newline\n\nBut the term ''if and only if'' makes option (a) false because the function also returns TRUE for\n\\newline\n\nlinked lists having more than one node, as long as the data values are in non-decreasing order.\n\\newline\n\nHence, the function returns true exactly when the list is sorted in non-decreasing order.\n\\newline\n\nSo, option (b) is the correct answer."
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Following is the postorder traversal of a binary search tree T:135, 137, 131, 125, 157, 169, 174, 163, 160, 180, 145Number of nodes in the right subtree of root ofTare ________.",
+      "question_latex": "Following is the postorder traversal of a binary search tree T:\n\\newline\n\n135, 137, 131, 125, 157, 169, 174, 163, 160, 180, 145\n\\newline\n\nNumber of nodes in the right subtree of root of \\textit{T} are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6",
+          "latex": "6"
+        },
+        {
+          "option": "B",
+          "text": "B.5",
+          "latex": "5"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements about discretization:S1: Equal-frequency binning ensures that each bin contains approximately the same number of data points, even if the interval widths differ.S2: In unsupervised discretization, bin boundaries are determined without using class labels.Which of the above statements is/are correct?",
+      "question_latex": "Consider the following statements about discretization:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Equal-frequency binning ensures that each bin contains approximately the same number of data points, even if the interval widths differ.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In unsupervised discretization, bin boundaries are determined without using class labels.\n\\newline\n\nWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S\\textsubscript{2}}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Equal-frequency binning divides the dataset such that each bin has roughly the same numberof points. Interval widths may differ depending on the data distribution. So, S1 is correct.• Unsupervised discretization does not use class labels. Bin boundaries are determined solelybased on the data values (e.g., equal-width or equal-frequency methods). So, S2 is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Equal-frequency binning divides the dataset such that each bin has roughly the same number\n\\newline\n\nof points. Interval widths may differ depending on the data distribution. So, S1 is correct.\n\\newline\n\n$\\bullet$ Unsupervised discretization does not use class labels. Bin boundaries are determined solely\n\\newline\n\nbased on the data values (e.g., equal-width or equal-frequency methods). So, S2 is correct."
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following sorting algorithms has the lowest time complexity for sorting a random linked list?",
+      "question_latex": "Which of the following sorting algorithms has the lowest time complexity for sorting a random linked list?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Insertion sort",
+          "latex": "Insertion sort"
+        },
+        {
+          "option": "B",
+          "text": "B.Quick sort",
+          "latex": "Quick sort"
+        },
+        {
+          "option": "C",
+          "text": "C.Heap sort",
+          "latex": "Heap sort"
+        },
+        {
+          "option": "D",
+          "text": "D.Merge sort",
+          "latex": "Merge sort"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Linked lists can employ both merge sort and insertion sort. The algorithms, such quicksort, performpoorly because of a linked list’s terrible random-access performance, while heapsort is impossiblebecause of linked list. Merge sort is preferable over Insertion sort because its worst-case timecomplexity is Ο(n log n) and insertion sorts worst case time complexity is Ο(n2).",
+      "solution_latex": "(d)\n\\newline\n\nLinked lists can employ both merge sort and insertion sort. The algorithms, such quicksort, perform\n\\newline\n\npoorly because of a linked list's terrible random-access performance, while heapsort is impossible\n\\newline\n\nbecause of linked list. Merge sort is preferable over Insertion sort because its worst-case time\n\\newline\n\ncomplexity is Ο(n log n) and insertion sorts worst case time complexity is Ο(\\textit{n}\\textsuperscript{2})."
+    },
+    {
+      "qnum": "29",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "LetG= (V,E) be an undirected connected simple (i.e., no parallel edges or self-loops) graph with the weight functionw:E→Ron its edge set. Letw(e1) <w(e2) < ..... <w(em), whereE= {e1,e2, .....,em} andm≥ 2. SupposeTis a minimum spanning tree of G. Which of the following statements is/are TRUE?",
+      "question_latex": "Let \\textit{G} = (\\textit{V}, \\textit{E}) be an undirected connected simple (i.e., no parallel edges or self-loops) graph with the weight function \\textit{w} : \\textit{E} $\\to$ \\textit{R} on its edge set. Let \\textit{w}(\\textit{e}\\textsubscript{1}) < \\textit{w}(\\textit{e}\\textsubscript{2}) < ..... < \\textit{w}(\\textit{e\\textsubscript{m}}), where \\textit{E} = \\{\\textit{e}\\textsubscript{1}, \\textit{e}\\textsubscript{2}, ....., \\textit{e\\textsubscript{m}}\\} and \\textit{m} $\\ge$ 2. Suppose \\textit{T} is a minimum spanning tree of G. Which of the following statements is/are TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The treeThas to contain the edgee1.",
+          "latex": "The tree \\textit{T} has to contain the edge \\textit{e}\\textsubscript{1}."
+        },
+        {
+          "option": "B",
+          "text": "B.The treeThas to contain the edgee2.",
+          "latex": "The tree \\textit{T} has to contain the edge \\textit{e}\\textsubscript{2}."
+        },
+        {
+          "option": "C",
+          "text": "C.The minimum weight edge incident on each vertex has to be present inT.",
+          "latex": "The minimum weight edge incident on each vertex has to be present in \\textit{T}."
+        },
+        {
+          "option": "D",
+          "text": "D.Tis the unique minimum spanning tree inG.",
+          "latex": "\\textit{T} is the unique minimum spanning tree in \\textit{G}."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a, b, c, d)(Here every edge weight is distinct, therefore MST is unique).Option (a) is True. If we apply Kruskal’s algorithm, it will choose e1.Option (b) is True. If we apply Kruskal’s algorithm then it will also choosee2, and 2 edges can notform a cycle. (e3is not guaranteed in MST, as it may form a cycle)Option (c) is also true. If we apply Prim’s algorithm also on any vertex (say u), it chooses minimumweight edge incident on vertexu.Option (d) is true. Because every edge weight is distinct.",
+      "solution_latex": "(a, b, c, d)\n\\newline\n\n(Here every edge weight is distinct, therefore MST is unique).\n\\newline\n\nOption (a) is True. If we apply Kruskal's algorithm, it will choose e1.\n\\newline\n\nOption (b) is True. If we apply Kruskal's algorithm then it will also choose \\textit{e}\\textsubscript{2}, and 2 edges can not\n\\newline\n\nform a cycle. (\\textit{e}\\textsubscript{3} is not guaranteed in MST, as it may form a cycle)\n\\newline\n\nOption (c) is also true. If we apply Prim's algorithm also on any vertex (say u), it chooses minimum\n\\newline\n\nweight edge incident on vertex \\textit{u}.\n\\newline\n\nOption (d) is true. Because every edge weight is distinct."
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider a relation schemeR= (A, B, C, D, E, H) on which the functional dependencies A → B, BC → D, E → C, and D → A hold. Then the number of candidate keys?",
+      "question_latex": "Consider a relation scheme \\textit{R} = (A, B, C, D, E, H) on which the functional dependencies A $\\to$ B, BC $\\to$ D, E $\\to$ C, and D $\\to$ A hold. Then the number of candidate keys?",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following cost functions is minimized in the K-Means clustering algorithm?",
+      "question_latex": "Which of the following cost functions is minimized in the K-Means clustering algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A subsetXofRnis convex if for allx, y ∈ X and all λ ∈ (0, 1) we have λx+ (1 – λ)y ∈ X. IfXisa convex set, which of the following statements is necessarily TRUE?",
+      "question_latex": "A subset \\textit{X} of \\textit{R\\textsuperscript{n}} is convex if for all \\textit{x}, y $\\in$ X and all $\\lambda$ $\\in$ (0, 1) we have $\\lambda$\\textit{x} + (1 -- $\\lambda$)y $\\in$ X. If \\textit{X} is\n\\newline\n\na convex set, which of the following statements is necessarily TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "In A* search with positive edge costs:Consider the following statements:S1: A consistent heuristic guarantees optimal solution in both tree and graph search.S2: An admissible but inconsistent heuristic may require re-expansion of nodes in graph search.Which of the above statements is correct?",
+      "question_latex": "In A* search with positive edge costs:\n\\newline\n\nConsider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : A consistent heuristic guarantees optimal solution in both tree and graph search.\n\\newline\n\n\\textit{S}\\textsubscript{2} : An admissible but inconsistent heuristic may require re-expansion of nodes in graph search.\n\\newline\n\nWhich of the above statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+    },
+    {
+      "qnum": "34",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which statement regarding the B/B+tree is FALSE?",
+      "question_latex": "Which statement regarding the B/B\\textsuperscript{+} tree is FALSE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Binary search trees grow downhill while B/B+trees grow upward.",
+          "latex": "Binary search trees grow downhill while B/B\\textsuperscript{+} trees grow upward."
+        },
+        {
+          "option": "B",
+          "text": "B.In general, the time complexity of search operations in B/B+trees is superior to AVL trees.",
+          "latex": "In general, the time complexity of search operations in B/B\\textsuperscript{+} trees is superior to AVL trees."
+        },
+        {
+          "option": "C",
+          "text": "C.A B/B+tree internal node’s number of child pointers is always equal to the node’s total number of keys plus one.",
+          "latex": "A B/B\\textsuperscript{+} tree internal node's number of child pointers is always equal to the node's total number of keys plus one."
+        },
+        {
+          "option": "D",
+          "text": "D.A minimum degree identifies a B/B+tree. And to a minimal extent, key and address sizes, as well as hard disc block sizes.",
+          "latex": "A minimum degree identifies a B/B\\textsuperscript{+} tree. And to a minimal extent, key and address sizes, as well as hard disc block sizes."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Both have asymptotic time complexity of order Ο(log n).",
+      "solution_latex": "(b)\n\\newline\n\nBoth have asymptotic time complexity of order Ο(log n)."
+    },
+    {
+      "qnum": "35",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "In a ridge regression model, the regularization parameter λ is gradually increased from 0 to a very large value.Which of the following effects are most likely to occur?(i) The model coefficients approach zero.(ii) The model bias decreases or remains constant.(iii) The model variance decreases.(iv) The model overfitting tendency increases.",
+      "question_latex": "In a ridge regression model, the regularization parameter $\\lambda$ is gradually increased from 0 to a very large value.\n\\newline\n\nWhich of the following effects are most likely to occur?\n\\newline\n\n(i) The model coefficients approach zero.\n\\newline\n\n(ii) The model bias decreases or remains constant.\n\\newline\n\n(iii) The model variance decreases.\n\\newline\n\n(iv) The model overfitting tendency increases.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(i) and (ii)",
+          "latex": "(i) and (ii)"
+        },
+        {
+          "option": "B",
+          "text": "B.(i) and (iii)",
+          "latex": "(i) and (iii)"
+        },
+        {
+          "option": "C",
+          "text": "C.(ii) and (iv)",
+          "latex": "(ii) and (iv)"
+        },
+        {
+          "option": "D",
+          "text": "D.(i) and (iv)",
+          "latex": "(i) and (iv)"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• As λ increases, the penalty on large weights becomes stronger.Hence, the coefficients are forced to shrink toward zero to minimize the cost function. So, (i) is correct.• A larger λ makes the model simpler and less flexible.This causes bias to increase, not decrease, since the model underfits the data. So, (ii) is incorrect.• Increasing λ stabilizes the model by reducing sensitivity to training data.Hence, the variance decreases because the model's predictions become more consistent. So, (iii) is correct.• Regularization suppresses overly complex models and prevents overfitting.Therefore, overfitting decreases, not increases, when λ grows. So, (iv) is incorrect.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ As $\\lambda$ increases, the penalty on large weights becomes stronger.\n\\newline\n\nHence, the coefficients are forced to shrink toward zero to minimize the cost function. So, (i) is correct.\n\\newline\n\n$\\bullet$ A larger $\\lambda$ makes the model simpler and less flexible.\n\\newline\n\nThis causes bias to increase, not decrease, since the model underfits the data. So, (ii) is incorrect.\n\\newline\n\n$\\bullet$ Increasing $\\lambda$ stabilizes the model by reducing sensitivity to training data.\n\\newline\n\nHence, the variance decreases because the model's predictions become more consistent. So, (iii) is correct.\n\\newline\n\n$\\bullet$ Regularization suppresses overly complex models and prevents overfitting.\n\\newline\n\nTherefore, overfitting decreases, not increases, when $\\lambda$ grows. So, (iv) is incorrect."
+    },
+    {
+      "qnum": "36",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Three relations make up a relational database:Customers = C(CName)Shops = S (SName)Buys = B(CName, SName)Which of the following relational algebraic formulas yields the names of stores with zero clients?[Here π is the projection operator]",
+      "question_latex": "Three relations make up a relational database:\n\\newline\n\nCustomers = C(CName)\n\\newline\n\nShops = S (SName)\n\\newline\n\nBuys = B(CName, SName)\n\\newline\n\nWhich of the following relational algebraic formulas yields the names of stores with zero clients?\n\\newline\n\n[Here $\\pi$ is the projection operator]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0067.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0068.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Takes the names of stores that sell things away. So as a result we are getting shops which have nocustomer.",
+      "solution_latex": "(c)\n\\newline\n\nTakes the names of stores that sell things away. So as a result we are getting shops which have no\n\\newline\n\ncustomer."
+    },
+    {
+      "qnum": "37",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Letnbe a large integer. Which of the following statements is TRUE?",
+      "question_latex": "Let \\textit{n} be a large integer. Which of the following statements is TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+    },
+    {
+      "qnum": "38",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following techniques do not perform feature selection?",
+      "question_latex": "Which of the following techniques do not perform feature selection?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.PCA",
+          "latex": "PCA"
+        },
+        {
+          "option": "B",
+          "text": "B.Naive Bayes Classifier",
+          "latex": "Naive Bayes Classifier"
+        },
+        {
+          "option": "C",
+          "text": "C.Decision tree",
+          "latex": "Decision tree"
+        },
+        {
+          "option": "D",
+          "text": "D.K-Nearest Neighbors (KNN)",
+          "latex": "K-Nearest Neighbors (KNN)"
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)(a) PCA (Principal Component Analysis): PCA reduces dimensionality by transforming correlatedvariables into a smaller set of uncorrelated components. It performs feature extraction andimplicit selection of principal components based on explained variance.(b) Naive Bayes Classifier: It assumes independence among features and uses all of them tocompute class probabilities. It does not perform feature selection - no feature is removed orweighted differently.(c) Decision Tree: A Decision Tree selects features based on the highest information gain orlowest Gini impurity. Only the most informative features are used for splits, hence it performsfeature selection inherently.(d) K-Nearest Neighbors (KNN): KNN is a non-parametric, instance-based learning algorithm.It uses all features to compute distances between points, so it does not perform feature selection.",
+      "solution_latex": "(b, d)\n\\newline\n\n(a) PCA (Principal Component Analysis): PCA reduces dimensionality by transforming correlated\n\\newline\n\nvariables into a smaller set of uncorrelated components. It performs feature extraction and\n\\newline\n\nimplicit selection of principal components based on explained variance.\n\\newline\n\n(b) Naive Bayes Classifier: It assumes independence among features and uses all of them to\n\\newline\n\ncompute class probabilities. It does not perform feature selection - no feature is removed or\n\\newline\n\nweighted differently.\n\\newline\n\n(c) Decision Tree: A Decision Tree selects features based on the highest information gain or\n\\newline\n\nlowest Gini impurity. Only the most informative features are used for splits, hence it performs\n\\newline\n\nfeature selection inherently.\n\\newline\n\n(d) K-Nearest Neighbors (KNN): KNN is a non-parametric, instance-based learning algorithm.\n\\newline\n\nIt uses all features to compute distances between points, so it does not perform feature selection."
+    },
+    {
+      "qnum": "39",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Taking into account the frequently employed left-rotate and right-rotate functions in self-adjusting BSTs. Which of the following is time complexity of left and right-rotation?",
+      "question_latex": "Taking into account the frequently employed left-rotate and right-rotate functions in self-adjusting BSTs. Which of the following is time complexity of left and right-rotation?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.θ(1)",
+          "latex": "$\\theta$(1)"
+        },
+        {
+          "option": "B",
+          "text": "B.θ(logn)",
+          "latex": "$\\theta$(log \\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.θ(nlogn)",
+          "latex": "$\\theta$(\\textit{n} log \\textit{n})"
+        },
+        {
+          "option": "D",
+          "text": "D.θ(n)",
+          "latex": "$\\theta$(\\textit{n})"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Only a few points are updated during the rotation operations (left and right rotate), hence thetime required is constant.",
+      "solution_latex": "(a)\n\\newline\n\nOnly a few points are updated during the rotation operations (left and right rotate), hence the\n\\newline\n\ntime required is constant."
+    },
+    {
+      "qnum": "40",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S2: Selection Sort always performs the minimum possible number of swaps compared to Bubble Sort.S2: Bubble Sort is a stable sorting algorithm.Which of the above statements is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{2} : Selection Sort always performs the minimum possible number of swaps compared to Bubble Sort.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Bubble Sort is a stable sorting algorithm.\n\\newline\n\nWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1only",
+          "latex": "S\\textsubscript{1} only"
+        },
+        {
+          "option": "B",
+          "text": "B.S2only",
+          "latex": "\\textit{S}\\textsubscript{2} only"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Selection Sort finds the minimum element and swaps it into place.It performs at most (n – 1) swaps, which is the minimum required to place all elements in correct positions.Bubble Sort, on the other hand: Uses repeated adjacent swaps.Can perform up to Ο(n2) swaps in the worst case. Therefore,S1is correct.• Bubble Sort is stable because it only swaps adjacent elements when they are in the wrongorder. If two equal elements appear, Bubble Sort does NOT change their relative order.Therefore,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Selection Sort finds the minimum element and swaps it into place.\n\\newline\n\nIt performs at most (n -- 1) swaps, which is the minimum required to place all elements in correct positions.\n\\newline\n\nBubble Sort, on the other hand: Uses repeated adjacent swaps.\n\\newline\n\nCan perform up to Ο(n\\textsuperscript{2}) swaps in the worst case. Therefore, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Bubble Sort is stable because it only swaps adjacent elements when they are in the wrong\n\\newline\n\norder. If two equal elements appear, Bubble Sort does NOT change their relative order.\n\\newline\n\nTherefore, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "41",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "There is an integer array nums sorted in ascending order (with distinct values). Prior to being passed to your function, nums is possibly rotated at an unknown pivot index k (1 ≤k< nums.length) such that the resulting array is [nums[k], nums[k+ 1], ..., nums[n– 1], nums[0], nums[1], ...,nums[k – 1]] (0-indexed). For example, [0, 1, 2, 4, 5, 6, 7] might be rotated at pivot index 3 and become [4, 5, 6, 7, 0, 1, 2]. Given the array nums after the possible rotation and an integer target, return the index of target if it is in nums, or –1 if it is not in nums. Let the time complexity of the efficient algorithm to solve this problem be Ο(nalogbn). Then the value ofa+bis?",
+      "question_latex": "There is an integer array nums sorted in ascending order (with distinct values). Prior to being passed to your function, nums is possibly rotated at an unknown pivot index k (1 $\\le$ \\textit{k} < nums.length) such that the resulting array is [nums[\\textit{k}], nums[\\textit{k} + 1], ..., nums[\\textit{n} -- 1], nums[0], nums[1], ...,\n\\newline\n\nnums[k -- 1]] (0-indexed). For example, [0, 1, 2, 4, 5, 6, 7] might be rotated at pivot index 3 and become [4, 5, 6, 7, 0, 1, 2]. Given the array nums after the possible rotation and an integer target, return the index of target if it is in nums, or --1 if it is not in nums. Let the time complexity of the efficient algorithm to solve this problem be Ο(\\textit{n\\textsuperscript{a}} log\\textit{\\textsuperscript{b}} \\textit{n}). Then the value of \\textit{a} + \\textit{b} is?",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1We can apply binary search, when the array is rotated:Case I: The MID is in the LEFT subarrayThe target is between the (MID, LEFT] → Only look at LEFT of MID → R = mid – 1Else only look at RIGHT of mid → L = mid + 1Case II: The MID is in the RIGHT subarrayThe target is between the (MID, RIGHT] → Only look at RIGHT of mid → L = mid + 1Else only look at LEFT of mid → R = mid-1",
+      "solution_latex": "1\n\\newline\n\nWe can apply binary search, when the array is rotated:\n\\newline\n\nCase I: The MID is in the LEFT subarray\n\\newline\n\nThe target is between the (MID, LEFT] $\\to$ Only look at LEFT of MID $\\to$ R = mid -- 1\n\\newline\n\nElse only look at RIGHT of mid $\\to$ L = mid + 1\n\\newline\n\nCase II: The MID is in the RIGHT subarray\n\\newline\n\nThe target is between the (MID, RIGHT] $\\to$ Only look at RIGHT of mid $\\to$ L = mid + 1\n\\newline\n\nElse only look at LEFT of mid $\\to$ R = mid-1"
+    },
+    {
+      "qnum": "42",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "LetS= {x1, .....xn} be a set of n numbers. Consider the problem of storing the elements ofSin anarray A[1 ..... n] such that the following min-heap property is maintained for all(Note thatis the largest integer that is at most x). This problem can be solved in Ο(nalogbn), then the value ofa+bis ________.",
+      "question_latex": "Let \\textit{S} = \\{\\textit{x}\\textsubscript{1}, ..... \\textit{x\\textsubscript{n}}\\} be a set of n numbers. Consider the problem of storing the elements of \\textit{S} in anarray A[1 ..... n] such that the following min-heap property is maintained for all \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}\n\n\n\n\n(Note that \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0078.png}} is the largest integer that is at most x). This problem can be solved in Ο(\\textit{n\\textsuperscript{a}} log\\textit{\\textsuperscript{b} n}), then the value of \\textit{a} + \\textit{b} is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1Store the elements in an array and then call build heap(A). The buildheap takes Ο(n) time.",
+      "solution_latex": "1\n\\newline\n\nStore the elements in an array and then call build heap(A). The buildheap takes Ο(n) time."
+    },
+    {
+      "qnum": "43",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider A* search on a graph with positive edge costs. Let a nodenhave:•g(n) = cost from start ton•h(n) = heuristic estimate from n to goal•f(n) =g(n) +h(n)Statements:S1: Ifh(n) = 0 for all nodes, A* behaves exactly like Uniform Cost Search (UCS).S2: Ifh(n) is consistent, A* never re-expands any node.S3: Ifh(n) = 0.1 × true cost to goal for all nodes, A* will expand almost the same nodes as UCS, approximately.S4: A perfect heuristich(n) (i.e.,h(n) = true cost to goal) expands only the nodes along the optimal path.",
+      "question_latex": "Consider A* search on a graph with positive edge costs. Let a node \\textit{n} have:\n\\newline\n\n$\\bullet$ \\textit{g}(\\textit{n}) = cost from start to \\textit{n}\n\\newline\n\n$\\bullet$ \\textit{h}(\\textit{n}) = heuristic estimate from n to goal\n\\newline\n\n$\\bullet$ \\textit{f}(\\textit{n}) = \\textit{g}(\\textit{n}) + \\textit{h}(\\textit{n})\n\\newline\n\n\\textbf{Statements:}\n\\newline\n\nS\\textsubscript{1} : If \\textit{h}(\\textit{n}) = 0 for all nodes, A* behaves exactly like Uniform Cost Search (UCS).\n\\newline\n\nS\\textsubscript{2} : If \\textit{h}(\\textit{n}) is consistent, A* never re-expands any node.\n\\newline\n\nS\\textsubscript{3} : If \\textit{h}(\\textit{n}) = 0.1 $\\times$ true cost to goal for all nodes, A* will expand almost the same nodes as UCS, approximately.\n\\newline\n\nS\\textsubscript{4} : A perfect heuristic \\textit{h}(\\textit{n}) (i.e., \\textit{h}(\\textit{n}) = true cost to goal) expands only the nodes along the optimal path.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1andS2only",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} only"
+        },
+        {
+          "option": "B",
+          "text": "B.S1,S2 andS4only",
+          "latex": "\\textit{S}\\textsubscript{1}, \\textit{S}2 and \\textit{S}\\textsubscript{4} only"
+        },
+        {
+          "option": "C",
+          "text": "C.S2,S3, andS4only",
+          "latex": "\\textit{S}\\textsubscript{2}, \\textit{S}\\textsubscript{3}, and \\textit{S}\\textsubscript{4} only"
+        },
+        {
+          "option": "D",
+          "text": "D.AllS1,S2,S3andS4",
+          "latex": "All \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2}, \\textit{S}\\textsubscript{3} and \\textit{S}\\textsubscript{4}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "44",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A functionf(x) is defined asf(x) = 3x4– 2x3– 6x2+ 6x+ 1, 0 ≤x≤ 2. The minimum value off(x) is",
+      "question_latex": "A function \\textit{f} (\\textit{x}) is defined as \\textit{f} (\\textit{x}) = 3\\textit{x}\\textsuperscript{4} -- 2\\textit{x}\\textsuperscript{3} -- 6\\textit{x}\\textsuperscript{2} + 6\\textit{x} + 1, 0 $\\le$ \\textit{x} $\\le$ 2. The minimum value of \\textit{f} (\\textit{x}) is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.2",
+          "latex": "2"
+        },
+        {
+          "option": "D",
+          "text": "D.21",
+          "latex": "21"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+    },
+    {
+      "qnum": "45",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following random function ofx F(x) = 1 +Ux+V x2mod 5, whereUandVare independent random variables uniformly distributed over {0, 1, 2, 3, 4}. Which of the following is/are TRUE?",
+      "question_latex": "Consider the following random function of \\textit{x F}(\\textit{x}) = 1 + \\textit{Ux} + \\textit{V x}\\textsuperscript{2} mod 5, where \\textit{U} and \\textit{V} are independent random variables uniformly distributed over \\{0, 1, 2, 3, 4\\}. Which of the following is/are TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.F(1) is uniformly distributed over {0, 1, 2, 3, 4}.",
+          "latex": "F(1) is uniformly distributed over \\{0, 1, 2, 3, 4\\}."
+        },
+        {
+          "option": "B",
+          "text": "B.F(1), F(2) are independent random variables and both are uniformly distributed over {0, 1, 2, 3, 4}.",
+          "latex": "F(1), F(2) are independent random variables and both are uniformly distributed over \\{0, 1, 2, 3, 4\\}."
+        },
+        {
+          "option": "C",
+          "text": "C.F(1), F(2), F(3) are independent and identically distributed random variables.",
+          "latex": "F(1), F(2), F(3) are independent and identically distributed random variables."
+        },
+        {
+          "option": "D",
+          "text": "D.F(1), F(2), F(3) are independent but not identically distributed random variables.",
+          "latex": "F(1), F(2), F(3) are independent but not identically distributed random variables."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+    },
+    {
+      "qnum": "46",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "In a relational database there are three relations:Customers = C (CName)Shops = S (SName)Buys = B (CName, SName)Then the Relational Algebra expression (π is the projection operator) C – πCName((C × S) – B) returns the names of",
+      "question_latex": "In a relational database there are three relations:\n\\newline\n\nCustomers = C (CName)\n\\newline\n\nShops = S (SName)\n\\newline\n\nBuys = B (CName, SName)\n\\newline\n\nThen the Relational Algebra expression ($\\pi$ is the projection operator) C -- $\\pi$\\textsubscript{CName} ((C $\\times$ S) -- B) returns the names of",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Customers who buy from at least one shop.",
+          "latex": "Customers who buy from at least one shop."
+        },
+        {
+          "option": "B",
+          "text": "B.Customers who buy from at least two shops.",
+          "latex": "Customers who buy from at least two shops."
+        },
+        {
+          "option": "C",
+          "text": "C.Customers who buy from all shops.",
+          "latex": "Customers who buy from all shops."
+        },
+        {
+          "option": "D",
+          "text": "D.Customers who do not buy anything at all.",
+          "latex": "Customers who do not buy anything at all."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}"
+    },
+    {
+      "qnum": "47",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Given setS= {0, 1, 2, 3, _________, 10}. If a random ordered pair (x, y) from elements ofSis chosen, then the probability that |x – y| > 5 is",
+      "question_latex": "Given set \\textit{S }= \\{0, 1, 2, 3, \\_\\_\\_\\_\\_\\_\\_\\_\\_, 10\\}. If a random ordered pair (\\textit{x}, y) from elements of \\textit{S} is chosen, then the probability that |x -- y| > 5 is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}"
+    },
+    {
+      "qnum": "48",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Suppose you are solving a regression problem. You have 1000 labeled examplesand decide to use ridge regression:To choose λ, you perform cross-validation over some range of values; let’s say a value λ1is selected. After some time, you get another 1000 labeled examplesYou decide to re-learn your model using all the data; you again select λ using cross-validation. Let’s call this second value λ2. What is the relationship you would expect between λ1and λ2?",
+      "question_latex": "Suppose you are solving a regression problem. You have 1000 labeled examples \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}\n and decide to use ridge regression:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}\n\n\n\n\n\n\nTo choose $\\lambda$, you perform cross-validation over some range of values; let's say a value $\\lambda$\\textsubscript{1} is selected. After some time, you get another 1000 labeled examples \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}\n You decide to re-learn your model using all the data; you again select $\\lambda$ using cross-validation. Let's call this second value $\\lambda$\\textsubscript{2}. What is the relationship you would expect between $\\lambda$\\textsubscript{1} and $\\lambda$\\textsubscript{2}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.λ1is expected to be smaller than λ2.",
+          "latex": "$\\lambda$\\textsubscript{1} is expected to be smaller than $\\lambda$\\textsubscript{2}."
+        },
+        {
+          "option": "B",
+          "text": "B.λ1is expected to be smaller than λ1.",
+          "latex": "$\\lambda$\\textsubscript{1} is expected to be smaller than $\\lambda$\\textsubscript{1}."
+        },
+        {
+          "option": "C",
+          "text": "C.λ1and λ2will be approximately the same size.",
+          "latex": "$\\lambda$\\textsubscript{1} and $\\lambda$\\textsubscript{2} will be approximately the same size."
+        },
+        {
+          "option": "D",
+          "text": "D.There is not enough information to tell.",
+          "latex": "There is not enough information to tell."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)With the additional data, the model has more information to generalize well. Therefore, it isgenerally expected that a smaller λ will be sufficient to prevent overfitting because the model canlearn the underlying patterns more effectively.",
+      "solution_latex": "(b)\n\\newline\n\nWith the additional data, the model has more information to generalize well. Therefore, it is\n\\newline\n\ngenerally expected that a smaller $\\lambda$ will be sufficient to prevent overfitting because the model can\n\\newline\n\nlearn the underlying patterns more effectively."
+    },
+    {
+      "qnum": "49",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "The number of linearly independent eigen vectors of the matrixis _____.",
+      "question_latex": "The number of linearly independent eigen vectors of the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0090.png}\\end{center}\n is \\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3 [3 - 3]",
+      "solution_latex": "3 [3 - 3]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}"
+    },
+    {
+      "qnum": "50",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "For start pointing to the first node of the following linked list:10 → 20 → 30 → 40 → 50 → 60What will be the sum of all numbers printed by the following function?",
+      "question_latex": "For start pointing to the first node of the following linked list:\n\\newline\n\n10 $\\to$ 20 $\\to$ 30 $\\to$ 40 $\\to$ 50 $\\to$ 60\n\\newline\n\nWhat will be the sum of all numbers printed by the following function?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}",
+      "options": [],
+      "answer": "180",
+      "solution_text": "180The function first prints the data of the current node, then recursively calls itself by skipping one node (start.next.next).Because of the semicolon-like behavior, the recursive call executes every time, even when start.next is not None.After the recursive call returns, it prints the current node's data again.Hence, only alternate nodes (10, 30, 50) are printed twice — once before and once after recursion.So the output is 10 30 50 50 30 10, and the sum of printed values is 180.",
+      "solution_latex": "180\n\n\n\n\n\\newline\n\nThe function first prints the data of the current node, then recursively calls itself by skipping one node (start.next.next).\n\\newline\n\nBecause of the semicolon-like behavior, the recursive call executes every time, even when start.next is not None.\n\\newline\n\nAfter the recursive call returns, it prints the current node's data again.\n\\newline\n\nHence, only alternate nodes (10, 30, 50) are printed twice --- once before and once after recursion.\n\\newline\n\nSo the output is 10 30 50 50 30 10, and the sum of printed values is 180."
+    },
+    {
+      "qnum": "51",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following recurrence relation:Which of the following statements is/are TRUE?",
+      "question_latex": "Consider the following recurrence relation:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}\n\n\n\n\nWhich of the following statements is/are TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.T(n) is Ο(nlogn) whenk= 3",
+          "latex": "\\textit{T}(\\textit{n}) is Ο(\\textit{n} log \\textit{n}) when \\textit{k} = 3"
+        },
+        {
+          "option": "B",
+          "text": "B.T(n) is Ο(nlogn) whenk= 4",
+          "latex": "\\textit{T}(\\textit{n}) is Ο(\\textit{n} log \\textit{n}) when \\textit{k} = 4"
+        },
+        {
+          "option": "C",
+          "text": "C.T(n) is Ο(nlogn) whenk= 5",
+          "latex": "\\textit{T}(\\textit{n}) is Ο(\\textit{n} log \\textit{n}) when \\textit{k} = 5"
+        },
+        {
+          "option": "D",
+          "text": "D.T(n) is Ο(n) whenk= 5",
+          "latex": "\\textit{T}(\\textit{n}) is Ο(\\textit{n}) when \\textit{k} = 5"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)This question can easily be solved using recursive tree method to solve the recurrence relation.",
+      "solution_latex": "(b, c, d)\n\\newline\n\nThis question can easily be solved using recursive tree method to solve the recurrence relation."
+    },
+    {
+      "qnum": "52",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "For each of the following statements, say whether it is always true or not.Statement 1:SupposeAis anm×nmatrix such thatcan be solved for any choice ofThen the columns of A form a basis forStatement 2:The set of polynomials of degree ≤ 5 forms a vector space.",
+      "question_latex": "For each of the following statements, say whether it is always true or not.\n\\newline\n\n\\textbf{Statement 1:} Suppose \\textit{A} is an \\textit{m} $\\times$ \\textit{n} matrix such that \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0094.png}} can be solved for any choice of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}\n\n\n\n\nThen the columns of A form a basis for \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0096.png}}\n\\newline\n\n\\textbf{Statement 2:} The set of polynomials of degree $\\le$ 5 forms a vector space.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Statement 1 and Statement 2 are always true.",
+          "latex": "Statement 1 and Statement 2 are always true."
+        },
+        {
+          "option": "B",
+          "text": "B.Statement 1 is always true and Statement 2 is not always true.",
+          "latex": "Statement 1 is always true and Statement 2 is not always true."
+        },
+        {
+          "option": "C",
+          "text": "C.Statement 1 is not always true and Statement 2 is always true.",
+          "latex": "Statement 1 is not always true and Statement 2 is always true."
+        },
+        {
+          "option": "D",
+          "text": "D.Statement 1 and Statement 2 are not always true.",
+          "latex": "Statement 1 and Statement 2 are not always true."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Statement 1 simply tells us Solution exist, but for A matrix columns to form a basis one morecondition is required. All columns must be Linearly independent. This is not mentioned. So not always true.• Statement 2 is true: You should check that the set of polynomials of degree ≤ 5 satisfies all therules for being a vector space. Since this is a subset of the collection of all polynomials (whichwe know is a vector space) all you really need to check is that this collection is closed underaddition and scalar multiplication.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Statement 1 simply tells us Solution exist, but for A matrix columns to form a basis one more\n\\newline\n\ncondition is required. All columns must be Linearly independent. This is not mentioned. So not always true.\n\\newline\n\n$\\bullet$ Statement 2 is true: You should check that the set of polynomials of degree $\\le$ 5 satisfies all the\n\\newline\n\nrules for being a vector space. Since this is a subset of the collection of all polynomials (which\n\\newline\n\nwe know is a vector space) all you really need to check is that this collection is closed under\n\\newline\n\naddition and scalar multiplication."
+    },
+    {
+      "qnum": "53",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A Soft-Margin Support Vector Machine (SVM) classifier is trained using the following dataset:Which one of the following sets represents all support vectors of the classifier?",
+      "question_latex": "A Soft-Margin Support Vector Machine (SVM) classifier is trained using the following dataset:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}\n\n\nWhich one of the following sets represents all support vectors of the classifier?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0098.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0099.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0102.png}\\end{center}"
+    },
+    {
+      "qnum": "54",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "The derivative of sin2xwith respect to cos2xis _________.",
+      "question_latex": "The derivative of sin\\textsuperscript{2}\\textit{x} with respect to cos\\textsuperscript{2}\\textit{x} is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "-1",
+      "solution_text": "-1 [-1 - -1]",
+      "solution_latex": "-1 [-1 - -1]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0103.png}\\end{center}"
+    },
+    {
+      "qnum": "55",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "LetA(x) andB(x) be arbitrary predicates. Which of the following statements is always true?",
+      "question_latex": "Let \\textit{A}(\\textit{x}) and \\textit{B}(\\textit{x}) be arbitrary predicates. Which of the following statements is always true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0104.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0105.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0106.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0107.png}\\end{center}"
+    },
+    {
+      "qnum": "56",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Given thatWhat is the best English translation of",
+      "question_latex": "Given that\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0108.png}\\end{center}\n\n\n\n\n\n\nWhat is the best English translation of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0109.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.All flies eat bats",
+          "latex": "All flies eat bats"
+        },
+        {
+          "option": "B",
+          "text": "B.Every fly is eaten by some bat",
+          "latex": "Every fly is eaten by some bat"
+        },
+        {
+          "option": "C",
+          "text": "C.Every bat eats flies",
+          "latex": "Every bat eats flies"
+        },
+        {
+          "option": "D",
+          "text": "D.Only bats eat flies",
+          "latex": "Only bats eat flies"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Ifxis a fly, then for all y which eatsx, y is a bat. This means only bats eat flies.",
+      "solution_latex": "(d)\n\\newline\n\nIf \\textit{x} is a fly, then for all y which eats \\textit{x}, y is a bat. This means only bats eat flies."
+    },
+    {
+      "qnum": "57",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements about the Snowflake schema is/are correct?",
+      "question_latex": "Which of the following statements about the Snowflake schema is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Dimension tables are normalized, reducing data redundancy.",
+          "latex": "Dimension tables are normalized, reducing data redundancy."
+        },
+        {
+          "option": "B",
+          "text": "B.Fact tables are normalized, reducing the number of joins.",
+          "latex": "Fact tables are normalized, reducing the number of joins."
+        },
+        {
+          "option": "C",
+          "text": "C.In some cases, query performance can improve if normalized tables reduce data size and improve indexing.",
+          "latex": "In some cases, query performance can improve if normalized tables reduce data size and improve indexing."
+        },
+        {
+          "option": "D",
+          "text": "D.It does not require any foreign key relationships.",
+          "latex": "It does not require any foreign key relationships."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• Snowflake schema normalizes dimension tables, which reduces redundancy. So, option (a) is correct.• Fact tables are typically not normalized; normalization is applied to dimensions. So, option (b) is incorrect.• While Snowflake schemas often require more joins, in some scenarios, normalization reducesdata size and improves indexing, which can improve query performance. So, option (c) is correct.• Foreign key relationships are required to link fact and dimension tables. So, option (d) is incorrect.",
+      "solution_latex": "(a, c)\n\\newline\n\n$\\bullet$ Snowflake schema normalizes dimension tables, which reduces redundancy. So, option (a) is correct.\n\\newline\n\n$\\bullet$ Fact tables are typically not normalized; normalization is applied to dimensions. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ While Snowflake schemas often require more joins, in some scenarios, normalization reduces\n\\newline\n\ndata size and improves indexing, which can improve query performance. So, option (c) is correct.\n\\newline\n\n$\\bullet$ Foreign key relationships are required to link fact and dimension tables. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "58",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the aforementioned claims concerning normal forms is/are TRUE?",
+      "question_latex": "Which of the aforementioned claims concerning normal forms is/are TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.More stringent than 3NF is BCNF.",
+          "latex": "More stringent than 3NF is BCNF."
+        },
+        {
+          "option": "B",
+          "text": "B.Lossless, dependency-preserving decomposition into 3NF is always possible.",
+          "latex": "Lossless, dependency-preserving decomposition into 3NF is always possible."
+        },
+        {
+          "option": "C",
+          "text": "C.Lossless, dependency-preserving decomposition into BCNF is also always possible.",
+          "latex": "Lossless, dependency-preserving decomposition into BCNF is also always possible."
+        },
+        {
+          "option": "D",
+          "text": "D.Any relation involving two attributes is in BCNF.",
+          "latex": "Any relation involving two attributes is in BCNF."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)In some cases, it is not possible to decompose a table in BCNF while maintaining dependencies.For instance, the functional dependencies “AB → C, C → B” cannot be broken down in the BCNFmodel.",
+      "solution_latex": "(a, b, d)\n\\newline\n\nIn some cases, it is not possible to decompose a table in BCNF while maintaining dependencies.\n\\newline\n\nFor instance, the functional dependencies ``AB $\\to$ C, C $\\to$ B'' cannot be broken down in the BCNF\n\\newline\n\nmodel."
+    },
+    {
+      "qnum": "59",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "The eigen values of the matrixare in ratio 1 : 1 : 4. If ‘a’ is a positive real number, then the value of ‘a’ will be ________.",
+      "question_latex": "The eigen values of the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0110.png}\\end{center}\n are in ratio 1 : 1 : 4. If `\\textit{a}' is a positive real number, then the value of `\\textit{a}' will be \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "6",
+      "solution_text": "6 [6 - 6]",
+      "solution_latex": "6 [6 - 6]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0111.png}\\end{center}"
+    },
+    {
+      "qnum": "60",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Two personsAandBtoss an unbiased coin alternatively and whoever gets the first head, wins the game. IfAstarts the game, then the ratio of probabilities ofA’swinning toB’swinning is _______.",
+      "question_latex": "Two persons \\textit{A} and \\textit{B} toss an unbiased coin alternatively and whoever gets the first head, wins the game. If \\textit{A} starts the game, then the ratio of probabilities of \\textit{A}'\\textit{s} winning to \\textit{B}'\\textit{s} winning is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 [2 - 2]",
+      "solution_latex": "2 [2 - 2]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0112.png}\\end{center}"
+    },
+    {
+      "qnum": "61",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "The grocer sells six types of apples. You want to buy a bag of five, with no more than two from each type. How many options do you have?",
+      "question_latex": "The grocer sells six types of apples. You want to buy a bag of five, with no more than two from each type. How many options do you have?",
+      "options": [],
+      "answer": "126",
+      "solution_text": "126",
+      "solution_latex": "126\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0113.png}\\end{center}"
+    },
+    {
+      "qnum": "62",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A manufacturer produces light bulbs that are packed into boxes of 100. If quality control studies indicate that 0.5% of the light bulbs produced are defective, what percentage of the boxes will contain 2 or more defective?",
+      "question_latex": "A manufacturer produces light bulbs that are packed into boxes of 100. If quality control studies indicate that 0.5\\% of the light bulbs produced are defective, what percentage of the boxes will contain 2 or more defective?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.61%",
+          "latex": "61\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.30%",
+          "latex": "30\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.9%",
+          "latex": "9\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.11%",
+          "latex": "11\\%"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0114.png}\\end{center}"
+    },
+    {
+      "qnum": "63",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the graph given below:Suppose you are running Dijkstra’s algorithm starting from source vertex ‘s’. What will be the order of vertices. Which will be relaxed using Dijkstra’s algorithm?",
+      "question_latex": "Consider the graph given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0115.png}\\end{center}\n\n\n\n\nSuppose you are running Dijkstra's algorithm starting from source vertex `s'. What will be the order of vertices. Which will be relaxed using Dijkstra's algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0116.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0117.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0118.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0119.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0120.png}\\end{center}"
+    },
+    {
+      "qnum": "64",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Forward elimination changesAx=bto a row reduced echelon formRx=d. The complete solutionThen which of the following(s) is/are correct?",
+      "question_latex": "Forward elimination changes \\textit{Ax} = \\textit{b} to a row reduced echelon form \\textit{Rx} = \\textit{d}. The complete solution\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0121.png}\\end{center}\n\n\n\n\n\n\nThen which of the following(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0122.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0123.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.Rank of the matrixAis 1",
+          "latex": "Rank of the matrix \\textit{A} is 1"
+        },
+        {
+          "option": "D",
+          "text": "D.Null space ofAi.e.N(A) is a two dimensional plane inR3",
+          "latex": "Null space of \\textit{A} i.e. \\textit{N}(\\textit{A}) is a two dimensional plane in \\textit{R}\\textsuperscript{3}"
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0124.png}\\end{center}"
+    },
+    {
+      "qnum": "65",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is a type of exact inference method?",
+      "question_latex": "Which of the following is a type of exact inference method?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Gibbs sampling",
+          "latex": "Gibbs sampling"
+        },
+        {
+          "option": "B",
+          "text": "B.Junction tree algorithm",
+          "latex": "Junction tree algorithm"
+        },
+        {
+          "option": "C",
+          "text": "C.Both (a) and (b)",
+          "latex": "Both (a) and (b)"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    }
+  ]
+}

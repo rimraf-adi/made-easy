@@ -1,0 +1,482 @@
+{
+  "num": 25,
+  "title": "Topicwise Test-5 Part Syllabus GATE 2025 DA Probability and Statistics-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/068_Topicwise Test-5 Part Syllabus GATE 2025 DA Probability and Statistics-1.html",
+  "question_count": 17,
+  "image_count": 35,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following represents the correct definition of a sample space in probability theory?",
+      "question_latex": "Which of the following represents the correct definition of a sample space in probability theory?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The collection of all possible outcomes of an experiment.",
+          "latex": "The collection of all possible outcomes of an experiment."
+        },
+        {
+          "option": "B",
+          "text": "B.The likelihood of an event occurring.",
+          "latex": "The likelihood of an event occurring."
+        },
+        {
+          "option": "C",
+          "text": "C.The set of outcomes that have equal probability of occurring.",
+          "latex": "The set of outcomes that have equal probability of occurring."
+        },
+        {
+          "option": "D",
+          "text": "D.The event that consists of no outcomes.",
+          "latex": "The event that consists of no outcomes."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)The sample space is defined as the set of all possible outcomes of an experiment or random process.",
+      "solution_latex": "(a)\n\\newline\n\n\tThe sample space is defined as the set of all possible outcomes of an experiment or random process."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Let A and B be any two arbitrary events, then which one of the following is true?",
+      "question_latex": "Let A and B be any two arbitrary events, then which one of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "If eventsAandBare independent, what is the probability of both events occurring?",
+      "question_latex": "If events \\textit{A} and \\textit{B} are independent, what is the probability of both events occurring?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a)If eventsAandBare independent, the probability of both events occurring is the product of their individual probabilities,P(A) ×P(B).",
+      "solution_latex": "(a)\n\\newline\n\n\tIf events \\textit{A} and \\textit{B} are independent, the probability of both events occurring is the product of their individual probabilities, \\textit{P}(\\textit{A}) $\\times$ \\textit{P}(\\textit{B})."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements best describes the property of independent events?",
+      "question_latex": "Which of the following statements best describes the property of independent events?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The occurrence of one event affects the occurrence of the other event.",
+          "latex": "The occurrence of one event affects the occurrence of the other event."
+        },
+        {
+          "option": "B",
+          "text": "B.The occurrence of one event guarantees the occurrence of the other event.",
+          "latex": "The occurrence of one event guarantees the occurrence of the other event."
+        },
+        {
+          "option": "C",
+          "text": "C.The occurrence of one event does not affect the occurrence of the other event.",
+          "latex": "The occurrence of one event does not affect the occurrence of the other event."
+        },
+        {
+          "option": "D",
+          "text": "D.The occurrence of one event makes the occurrence of the other event impossible.",
+          "latex": "The occurrence of one event makes the occurrence of the other event impossible."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Independent events are events where the occurrence of one event does not affect the occurrence of the other event.",
+      "solution_latex": "(c)\n\\newline\n\n\tIndependent events are events where the occurrence of one event does not affect the occurrence of the other event."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "If eventsAandBare mutually exclusive, what is not the probability of either eventAor eventBoccurring?",
+      "question_latex": "If events \\textit{A} and \\textit{B} are mutually exclusive, what is not the probability of either event \\textit{A} or event \\textit{B }occurring?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)If eventsAandBare mutually exclusive, the probability of either eventAor eventBoccurring is the sum of their individual probabilities,P(A) +P(B).",
+      "solution_latex": "(a, c, d)\n\\newline\n\n\tIf events \\textit{A} and \\textit{B} are mutually exclusive, the probability of either event \\textit{A} or event \\textit{B} occurring is the sum of their individual probabilities, \\textit{P}(\\textit{A}) + \\textit{P}(\\textit{B})."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "What is the probability of rolling an even number on a fair six-sided die?",
+      "question_latex": "What is the probability of rolling an even number on a fair six-sided die?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "In a class of 30 students, 15 are boys and 15 are girls. If a student is selected at random, what is the probability of choosing a boy or a girl?",
+      "question_latex": "In a class of 30 students, 15 are boys and 15 are girls. If a student is selected at random, what is the probability of choosing a boy or a girl?",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1",
+      "solution_latex": "1\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "In a bag, there are 4 red balls, 3 blue balls, and 5 green balls. If two balls are drawn without replacement, what is the probability of getting one red ball and one blue ball?",
+      "question_latex": "In a bag, there are 4 red balls, 3 blue balls, and 5 green balls. If two balls are drawn without replacement, what is the probability of getting one red ball and one blue ball?",
+      "options": [],
+      "answer": "0.181",
+      "solution_text": "0.181",
+      "solution_latex": "0.181\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "A bag contains 7 green balls, 4 blue balls, and 5 yellow balls. If two balls are drawn at random with replacement, what is the probability of getting a green ball followed by a blue ball?",
+      "question_latex": "A bag contains 7 green balls, 4 blue balls, and 5 yellow balls. If two balls are drawn at random with replacement, what is the probability of getting a green ball followed by a blue ball?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "In a survey of 200 people, 120 own a car, 80 own a bike, and 40 own both a car and a bike. What is the probability that a randomly selected person owns a car or a bike?",
+      "question_latex": "In a survey of 200 people, 120 own a car, 80 own a bike, and 40 own both a car and a bike. What is the probability that a randomly selected person owns a car or a bike?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.2",
+          "latex": "0.2"
+        },
+        {
+          "option": "B",
+          "text": "B.0.6",
+          "latex": "0.6"
+        },
+        {
+          "option": "C",
+          "text": "C.0.8",
+          "latex": "0.8"
+        },
+        {
+          "option": "D",
+          "text": "D.1.0",
+          "latex": "1.0"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "A card is drawn from a standard deck of 52 playing cards. If it is known that the drawn card is a face card (jack, queen, or king), what is the probability that it is a queen?",
+      "question_latex": "A card is drawn from a standard deck of 52 playing cards. If it is known that the drawn card is a face card (jack, queen, or king), what is the probability that it is a queen?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Three persons A, B and C have applied for a job in a private company. The chance of their selections is in the ratio 1 : 2 : 4. The probabilities that A, B and C can introduce changes to improve the profits of the company are 0.8, 0.5 and 0.3, respectively. If the change does not take place, find the probability that it is due to the appointment of C.",
+      "question_latex": "Three persons A, B and C have applied for a job in a private company. The chance of their selections is in the ratio 1 : 2 : 4. The probabilities that A, B and C can introduce changes to improve the profits of the company are 0.8, 0.5 and 0.3, respectively. If the change does not take place, find the probability that it is due to the appointment of C.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.5",
+          "latex": "0.5"
+        },
+        {
+          "option": "B",
+          "text": "B.0.6",
+          "latex": "0.6"
+        },
+        {
+          "option": "C",
+          "text": "C.0.7",
+          "latex": "0.7"
+        },
+        {
+          "option": "D",
+          "text": "D.0.8",
+          "latex": "0.8"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "What is the probability that positive integer selected at random from the set of positive integer not exceeding 100 is divisible by either 2 or 5?",
+      "question_latex": "What is the probability that positive integer selected at random from the set of positive integer not exceeding 100 is divisible by either 2 or 5?",
+      "options": [],
+      "answer": "0.6",
+      "solution_text": "0.6",
+      "solution_latex": "0.6\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "In a group of students, 60% are studying mathematics and 40% are studying physics. If 30% of the students are studying mathematics and physics, what percentage of the physics students are studying mathematics?",
+      "question_latex": "In a group of students, 60\\% are studying mathematics and 40\\% are studying physics. If 30\\% of the students are studying mathematics and physics, what percentage of the physics students are studying mathematics?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.15%",
+          "latex": "15\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.30%",
+          "latex": "30\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.40%",
+          "latex": "40\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.75%",
+          "latex": "75\\%"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following best describes conditional probability?",
+      "question_latex": "Which of the following best describes conditional probability?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The probability of two independent events occurring simultaneously.",
+          "latex": "The probability of two independent events occurring simultaneously."
+        },
+        {
+          "option": "B",
+          "text": "B.The probability of an event occurring given that another event has already occurred.",
+          "latex": "The probability of an event occurring given that another event has already occurred."
+        },
+        {
+          "option": "C",
+          "text": "C.The probability of two events occurring simultaneously without any dependency.",
+          "latex": "The probability of two events occurring simultaneously without any dependency."
+        },
+        {
+          "option": "D",
+          "text": "D.The probability of an event occurring without considering any other events.",
+          "latex": "The probability of an event occurring without considering any other events."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b)Conditional probability is the probability of an event A occurring given that another event B has already occurred. It represents the likelihood of event A happening under the condition that event B is known to have occurred. Therefore, option B is the correct definition of conditional probability.",
+      "solution_latex": "(b)\n\\newline\n\n\tConditional probability is the probability of an event A occurring given that another event B has already occurred. It represents the likelihood of event A happening under the condition that event B is known to have occurred. Therefore, option B is the correct definition of conditional probability."
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "How many statements are correct with respect to mutually exclusive events?(A) Events that have no outcomes in common and can occur simultaneously.(B) Events that have no outcomes in common and cannot occur simultaneously.(C) Events that have some outcomes in common and can occur simultaneously.(D) Events that have some outcomes in common and cannot occur simultaneously.",
+      "question_latex": "How many statements are correct with respect to mutually exclusive events?\n\\newline\n\n\t(A) Events that have no outcomes in common and can occur simultaneously.\n\\newline\n\n\t(B) Events that have no outcomes in common and cannot occur simultaneously.\n\\newline\n\n\t(C) Events that have some outcomes in common and can occur simultaneously.\n\\newline\n\n\t(D) Events that have some outcomes in common and cannot occur simultaneously.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1(B) Events that have no outcomes in common and cannot occur simultaneously (correct). Mutually exclusive events refer to events where the occurrence of one event excludes the occurrence of the other event. In other words, if one event happens, the other event cannot happen at the same time. This means that mutually exclusive events have no outcomes in common and cannot occur simultaneously.",
+      "solution_latex": "1\n\\newline\n\n\t(B) Events that have no outcomes in common and cannot occur simultaneously (correct). Mutually exclusive events refer to events where the occurrence of one event excludes the occurrence of the other event. In other words, if one event happens, the other event cannot happen at the same time. This means that mutually exclusive events have no outcomes in common and cannot occur simultaneously."
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "A box contains 6 red balls and 4 blue balls. If two balls are drawn without replacement and the first ball drawn is blue, what is the probability that the second ball drawn is also blue?",
+      "question_latex": "A box contains 6 red balls and 4 blue balls. If two balls are drawn without replacement and the first ball drawn is blue, what is the probability that the second ball drawn is also blue?",
+      "options": [],
+      "answer": "0.33",
+      "solution_text": "0.33",
+      "solution_latex": "0.33\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    }
+  ]
+}

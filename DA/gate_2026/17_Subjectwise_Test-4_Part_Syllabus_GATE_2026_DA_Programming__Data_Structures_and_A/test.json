@@ -1,0 +1,963 @@
+{
+  "num": 17,
+  "title": "Subjectwise Test-4 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/033_Subjectwise Test-4 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms.html",
+  "question_count": 33,
+  "image_count": 70,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following Python code:What will the output of the above code?",
+      "question_latex": "Consider the following Python code:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\n\n\nWhat will the output of the above code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.9",
+          "latex": "9"
+        },
+        {
+          "option": "B",
+          "text": "B.8",
+          "latex": "8"
+        },
+        {
+          "option": "C",
+          "text": "C.10",
+          "latex": "10"
+        },
+        {
+          "option": "D",
+          "text": "D.11",
+          "latex": "11"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "What will be the output of the below code?",
+      "question_latex": "What will be the output of the below code?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.MADECSEIT",
+          "latex": "MADECSEIT"
+        },
+        {
+          "option": "B",
+          "text": "B.MADEEASYIT",
+          "latex": "MADEEASYIT"
+        },
+        {
+          "option": "C",
+          "text": "C.MADESYDA",
+          "latex": "MADESYDA"
+        },
+        {
+          "option": "D",
+          "text": "D.MADEEASYDA",
+          "latex": "MADEEASYDA"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A queue is implemented using two stack such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one of the following statements is CORRECT (n refers to the number of items in the queue)?",
+      "question_latex": "A queue is implemented using two stack such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one of the following statements is CORRECT (n refers to the number of items in the queue)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Both operations can be performed in Ο(1) time.",
+          "latex": "Both operations can be performed in Ο(1) time."
+        },
+        {
+          "option": "B",
+          "text": "B.At most one operation can be performed in Ο(1) time but the worst case time for the other operation will be Ο(n).",
+          "latex": "At most one operation can be performed in Ο(1) time but the worst case time for the other operation will be Ο(n)."
+        },
+        {
+          "option": "C",
+          "text": "C.The worst case time complexity for both operations will be Ω(n).",
+          "latex": "The worst case time complexity for both operations will be $\\Omega$(\\textit{n})."
+        },
+        {
+          "option": "D",
+          "text": "D.Worst case time complexity for both operations will be Ω(logn).",
+          "latex": "Worst case time complexity for both operations will be $\\Omega$(log \\textit{n})."
+        }
+      ],
+      "answer": "B,A",
+      "solution_text": "(b)ENQUEUE operation will take Ο(1) time.DEQUEUE operation will take Ο(n) time for first element after that each element will take Ο(1)time.",
+      "solution_latex": "(b)\n\\newline\n\nENQUEUE operation will take Ο(1) time.\n\\newline\n\nDEQUEUE operation will take Ο(n) time for first element after that each element will take Ο(1)\n\\newline\n\ntime."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A doubly linked list is declared asWhere Fwd and Bwd represent forward and backward links to adjacent elements of the list.Which of the following segments of code deletes the element pointed to by X from the doublylinked list, if it is assumed that X points to neither the first nor the last element of the lists?",
+      "question_latex": "A doubly linked list is declared as\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\n\n\nWhere Fwd and Bwd represent forward and backward links to adjacent elements of the list.\n\\newline\n\nWhich of the following segments of code deletes the element pointed to by X from the doubly\n\\newline\n\nlinked list, if it is assumed that X points to neither the first nor the last element of the lists?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Let ‘T’ be a rooted Binary tree above vertices are labelled with symbols 1, 2, 3, 4, 5, 6, 7, 8.Suppose the inorder and postorder traversal of T produces the following sequences.In-order: 1, 2, 3, 4, 5, 6, 7, 8Post-order: 1, 3, 2, 5, 6, 8, 7, 4Which of the following is correct with respect toT?",
+      "question_latex": "Let `T' be a rooted Binary tree above vertices are labelled with symbols 1, 2, 3, 4, 5, 6, 7, 8.\n\\newline\n\nSuppose the inorder and postorder traversal of T produces the following sequences.\n\\newline\n\nIn-order: 1, 2, 3, 4, 5, 6, 7, 8\n\\newline\n\nPost-order: 1, 3, 2, 5, 6, 8, 7, 4\n\\newline\n\nWhich of the following is correct with respect to \\textit{T}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.‘T’ has 5 leaf nodes",
+          "latex": "`\\textit{T}' has 5 leaf nodes"
+        },
+        {
+          "option": "B",
+          "text": "B.Right subtree of the root node satisfies AVL property",
+          "latex": "Right subtree of the root node satisfies AVL property"
+        },
+        {
+          "option": "C",
+          "text": "C.‘T’ satisfies basic heap properties",
+          "latex": "`\\textit{T}' satisfies basic heap properties"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statement/statements is/are true?",
+      "question_latex": "Which of the following statement/statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ternary search is more efficient than binary search for searching an element in the array.",
+          "latex": "Ternary search is more efficient than binary search for searching an element in the array."
+        },
+        {
+          "option": "B",
+          "text": "B.Strassen’s matrix multiplication method is a dynamic programming technique.",
+          "latex": "Strassen's matrix multiplication method is a dynamic programming technique."
+        },
+        {
+          "option": "C",
+          "text": "C.Randomized quick sort is not an improvement over quick sort (traditional) for an already sorted array.",
+          "latex": "Randomized quick sort is not an improvement over quick sort (traditional) for an already sorted array."
+        },
+        {
+          "option": "D",
+          "text": "D.Inorder traversal of a binary search tree is always in ascending order.",
+          "latex": "Inorder traversal of a binary search tree is always in ascending order."
+        }
+      ],
+      "answer": "D,A,B,C",
+      "solution_text": "(d)(a) False: Ternary search takes more time when compared to binary search.(b) False: Strassen’s matrix multiplication is a divide and conquer technique.(c) False: Randomized quick sort handles a sorted array better than traditional quick sort.",
+      "solution_latex": "(d)\n\\newline\n\n(a) False: Ternary search takes more time when compared to binary search.\n\\newline\n\n(b) False: Strassen's matrix multiplication is a divide and conquer technique.\n\\newline\n\n(c) False: Randomized quick sort handles a sorted array better than traditional quick sort."
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Assume stack A has the entriesp,qandr[with p on top and r bottom]. Initially stack B is empty.An entry popped out of stack A can be printed immediately or pushed to stack B. An entrypopped out of stack B can only be printed.What is the least number of stack permutations of input sequence that start with a particular letter?",
+      "question_latex": "Assume stack A has the entries \\textit{p}, \\textit{q} and \\textit{r} [with p on top and r bottom]. Initially stack B is empty.\n\\newline\n\nAn entry popped out of stack A can be printed immediately or pushed to stack B. An entry\n\\newline\n\npopped out of stack B can only be printed.\n\\newline\n\nWhat is the least number of stack permutations of input sequence that start with a particular letter?",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1",
+      "solution_latex": "1\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Given the postfix expression:6 4 ∗ 18 3 / + 5 –Determine the final value of the expression after evaluation, as well as the maximum size of the stack during the process.",
+      "question_latex": "Given the postfix expression:\n\\newline\n\n6 4 ∗ 18 3 / + 5 --\n\\newline\n\nDetermine the final value of the expression after evaluation, as well as the maximum size of the stack during the process.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.28, 4",
+          "latex": "28, 4"
+        },
+        {
+          "option": "B",
+          "text": "B.25, 4",
+          "latex": "25, 4"
+        },
+        {
+          "option": "C",
+          "text": "C.25, 3",
+          "latex": "25, 3"
+        },
+        {
+          "option": "D",
+          "text": "D.28, 3",
+          "latex": "28, 3"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following statements about Python data structures:S1: The list data structure preserves insertion order.S2: A dictionary is mutable, and its insertion order is preserved.S3: A dictionary is immutable, and its insertion order is not preserved.How many of the above statements are true?",
+      "question_latex": "Consider the following statements about Python data structures:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The list data structure preserves insertion order.\n\\newline\n\n\\textit{S}\\textsubscript{2} : A dictionary is mutable, and its insertion order is preserved.\n\\newline\n\n\\textit{S}\\textsubscript{3} : A dictionary is immutable, and its insertion order is not preserved.\n\\newline\n\nHow many of the above statements are true?",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "In Binary search tree deletion of any internal node having left and right child both, we need inorder successor of a node (deleted node). Which of the following is true about inorder successor needed in deletion operation?",
+      "question_latex": "In Binary search tree deletion of any internal node having left and right child both, we need inorder successor of a node (deleted node). Which of the following is true about inorder successor needed in deletion operation?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Inorder successor is always either leaf node or a node with empty right child.",
+          "latex": "Inorder successor is always either leaf node or a node with empty right child."
+        },
+        {
+          "option": "B",
+          "text": "B.Inorder successor maybe a an ancestor of the node.",
+          "latex": "Inorder successor maybe a an ancestor of the node."
+        },
+        {
+          "option": "C",
+          "text": "C.Inorder successor is always a leaf node.",
+          "latex": "Inorder successor is always a leaf node."
+        },
+        {
+          "option": "D",
+          "text": "D.Inorder successor is always either a leaf node or a node with empty left child.",
+          "latex": "Inorder successor is always either a leaf node or a node with empty left child."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "How many 9 node binary trees with items 1 to 9 have identical post order and inorder traversal?",
+      "question_latex": "How many 9 node binary trees with items 1 to 9 have identical post order and inorder traversal?",
+      "options": [],
+      "answer": "362880",
+      "solution_text": "362880",
+      "solution_latex": "362880\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following represents the number of labeled binary trees with ‘n’ node, which have same preorder?",
+      "question_latex": "Which of the following represents the number of labeled binary trees with `\\textit{n}' node, which have same preorder?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.Can not find out",
+          "latex": "Can not find out"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a hash table of size 11. Let h(k) = k mode 11 be the has function used. A sequence of records with keys {33, 68, 62, 47, 48, 60, 104, 23, 19, 120, 87} is inserted into an initially empty hash table, the bins of which are indexed from zero to ten.Which of the following is true ?",
+      "question_latex": "Consider a hash table of size 11. Let h(k) = k mode 11 be the has function used. A sequence of records with keys \\{33, 68, 62, 47, 48, 60, 104, 23, 19, 120, 87\\} is inserted into an initially empty hash table, the bins of which are indexed from zero to ten.\n\\newline\n\nWhich of the following is true ?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.If, collisions are resolved by linear probing then maximum number of comparisons in worst case can be 2.",
+          "latex": "If, collisions are resolved by linear probing then maximum number of comparisons in worst case can be 2."
+        },
+        {
+          "option": "B",
+          "text": "B.If chaining is used to resolve collision, the average chain length will be 1.09.",
+          "latex": "If chaining is used to resolve collision, the average chain length will be 1.09."
+        },
+        {
+          "option": "C",
+          "text": "C.Both of these",
+          "latex": "Both of these"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the two linked list L1 and L2 given below each of lengthmandnWhat will be the worst case time complexity to find address of node ‘X’, where both linked list will intersect with each other?",
+      "question_latex": "Consider the two linked list L1 and L2 given below each of length \\textit{m} and \\textit{n}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\n\n\nWhat will be the worst case time complexity to find address of node `\\textit{X}', where both linked list will intersect with each other?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(mlogn)",
+          "latex": "Ο(\\textit{m} log \\textit{n})"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(m+n)",
+          "latex": "Ο(\\textit{m} + \\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(nlogm)",
+          "latex": "Ο(\\textit{n} log \\textit{m})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(n2logm)",
+          "latex": "Ο(\\textit{n}\\textsuperscript{2} log \\textit{m})"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Given input sequence isrespectively, Which of the following permutations can beobtained in the output (in same order) using stack?",
+      "question_latex": "Given input sequence is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}} respectively, Which of the following permutations can be\n\\newline\n\nobtained in the output (in same order) using stack?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}}"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "The worst case time complexity for the following C program is:",
+      "question_latex": "The worst case time complexity for the following C program is:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(2n)",
+          "latex": "Ο(2\\textit{\\textsuperscript{n}})"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(3n)",
+          "latex": "Ο(3\\textit{\\textsuperscript{n}})"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(n3)",
+          "latex": "Ο(\\textit{n}\\textsuperscript{3})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(n2)",
+          "latex": "Ο(\\textit{n}\\textsuperscript{2})"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Letf(n) = Ω(n),g(n) = Ο(n) andh(n) = θ(n). Then what is the [f(n) +g(n)] ⋅h(n)?",
+      "question_latex": "Let \\textit{f} (\\textit{n}) = $\\Omega$(\\textit{n}), \\textit{g}(\\textit{n}) = Ο(\\textit{n}) and \\textit{h}(\\textit{n}) = $\\theta$(\\textit{n}). Then what is the [ \\textit{f}(\\textit{n}) +\\textit{g}(\\textit{n})] $\\cdot$ \\textit{h}(\\textit{n})?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ω(n2)",
+          "latex": "$\\Omega$(\\textit{n}\\textsuperscript{2})"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(n)",
+          "latex": "Ο(\\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.θ(n)",
+          "latex": "$\\theta$(\\textit{n})"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Count the total number of swaps done if insertion sort is applied on the following array elements:20, 15, 10, 30, 25, 11, 6, 2, 100",
+      "question_latex": "Count the total number of swaps done if insertion sort is applied on the following array elements:\n\\newline\n\n20, 15, 10, 30, 25, 11, 6, 2, 100",
+      "options": [],
+      "answer": "21",
+      "solution_text": "21",
+      "solution_latex": "21\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider two vertices ‘a’ and ‘b’ that are simultaneously on the FIFO queue at same point during the execution of breadth first search from ‘s’ in an undirected graph. Consider the following statements:S1: The number of edges on the shortest path between ‘s’ and ‘a’ is atmost one more than the number of edges on the shortest path between ‘s’ and ‘b’.S2: The number of edges on the shortest path between ‘s’ and ‘a’ is atleast one less than the number of edges on the shortest path between ‘s’ and ‘b’.S3: There is a path between ‘a’ and ‘b’.Which of the following is true?",
+      "question_latex": "Consider two vertices `\\textit{a}' and `\\textit{b}' that are simultaneously on the FIFO queue at same point during the execution of breadth first search from `s' in an undirected graph. Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1}: The number of edges on the shortest path between `\\textit{s}' and `\\textit{a}' is atmost one more than the number of edges on the shortest path between `\\textit{s}' and `\\textit{b}'.\n\\newline\n\n\\textit{S}\\textsubscript{2}: The number of edges on the shortest path between `\\textit{s}' and `\\textit{a}' is atleast one less than the number of edges on the shortest path between `\\textit{s}' and `\\textit{b}'.\n\\newline\n\n\\textit{S}\\textsubscript{3}: There is a path between `\\textit{a}' and `\\textit{b}'.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1only",
+          "latex": "\\textit{S}\\textsubscript{1} only"
+        },
+        {
+          "option": "B",
+          "text": "B.S1andS2only",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} only"
+        },
+        {
+          "option": "C",
+          "text": "C.S1andS3only",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3} only"
+        },
+        {
+          "option": "D",
+          "text": "D.S1,S2andS3",
+          "latex": "\\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following implementation of SELECTION SORT to sort the array A in a nondecreasing order. The algorithm first finds the smallest element and places in the first location.Then repeatedly selects the smallest element from the remaining elements and places in the first remaining location.The process is repeated (n – 1) times.Identify the missing expressions at P and Q respectively.",
+      "question_latex": "Consider the following implementation of SELECTION SORT to sort the array A in a nondecreasing order. The algorithm first finds the smallest element and places in the first location.\n\\newline\n\nThen repeatedly selects the smallest element from the remaining elements and places in the first remaining location.\n\n\n\n\nThe process is repeated (n -- 1) times.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\nIdentify the missing expressions at P and Q respectively.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "When you solve the above recurrence relation using recursive tree method, what is the maximum height of the tree obtained?",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}\n\n\n\n\nWhen you solve the above recurrence relation using recursive tree method, what is the maximum height of the tree obtained?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.θ(log logn)",
+          "latex": "$\\theta$(log log \\textit{n})"
+        },
+        {
+          "option": "B",
+          "text": "B.θ(logn)",
+          "latex": "$\\theta$(log \\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.θ(n)",
+          "latex": "$\\theta$(\\textit{n})"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following Python code:What will be the output of the above code?",
+      "question_latex": "Consider the following Python code:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}\n\n\n\n\nWhat will be the output of the above code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.27, 2",
+          "latex": "27, 2"
+        },
+        {
+          "option": "B",
+          "text": "B.10, 3",
+          "latex": "10, 3"
+        },
+        {
+          "option": "C",
+          "text": "C.31, 3",
+          "latex": "31, 3"
+        },
+        {
+          "option": "D",
+          "text": "D.28, 2",
+          "latex": "28, 2"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following options are correct with respect to the following statement.S1: A depth-first search of a directed graph always produces the same number of tree edges (i.e. independent of the order in which the vertices are provided and independent of the order of the adjacency lists).S2: If a topological sort exists for the vertices in a directed graph, then a DFS on the graph will produce no back edges.",
+      "question_latex": "Which of the following options are correct with respect to the following statement.\n\\newline\n\n\\textit{S}\\textsubscript{1} : A depth-first search of a directed graph always produces the same number of tree edges (i.e. independent of the order in which the vertices are provided and independent of the order of the adjacency lists).\n\\newline\n\n\\textit{S}\\textsubscript{2} : If a topological sort exists for the vertices in a directed graph, then a DFS on the graph will produce no back edges.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1is true only",
+          "latex": "\\textit{S}\\textsubscript{1} is true only"
+        },
+        {
+          "option": "B",
+          "text": "B.S2is true only",
+          "latex": "\\textit{S}\\textsubscript{2} is true only"
+        },
+        {
+          "option": "C",
+          "text": "C.Both are true",
+          "latex": "Both are true"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)S1is False. The DFS forest may contain different numbers of trees (and tree edges) depending on the starting vertex and upon the order in which vertices are searched.Consider the example below. If the DFS starts at a, then it will visitbnext, and (a,b) will become a tree edge. But if the DFS visitsbfirst, then a and b become separate trees in the DFS forest, and (a,b) becomes a cross edge.S2is True. Both parts of the statement hold if and only if the graph is acyclic.",
+      "solution_latex": "(b)\n\\newline\n\n\\textit{S}\\textsubscript{1} is False. The DFS forest may contain different numbers of trees (and tree edges) depending on the starting vertex and upon the order in which vertices are searched.\n\\newline\n\nConsider the example below. If the DFS starts at a, then it will visit \\textit{b} next, and (\\textit{a}, \\textit{b}) will become a tree edge. But if the DFS visits \\textit{b} first, then a and b become separate trees in the DFS forest, and (\\textit{a}, \\textit{b}) becomes a cross edge.\n\\newline\n\n\\textit{S}\\textsubscript{2} is True. Both parts of the statement hold if and only if the graph is acyclic."
+    },
+    {
+      "qnum": "24",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A priority queue is implemented with a heap in such a way that the parent element always havehigher priority than its children. Following keys are to be inserted,[(50, 4) (40, 3) (35, 2) (45, 3) (75, 4) (25, 1)]Note: Key [k,i] depicts ‘i’ is the priority of ‘k’ key. Assume 1 to be the highest priority.The number of swaps required are _______.",
+      "question_latex": "A priority queue is implemented with a heap in such a way that the parent element always have\n\\newline\n\nhigher priority than its children. Following keys are to be inserted,\n\\newline\n\n[(50, 4) (40, 3) (35, 2) (45, 3) (75, 4) (25, 1)]\n\\newline\n\nNote: Key [\\textit{k}, \\textit{i}] depicts `\\textit{i}' is the priority of `\\textit{k}' key. Assume 1 to be the highest priority.\n\\newline\n\nThe number of swaps required are \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5",
+      "solution_latex": "5\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is correct statement?",
+      "question_latex": "Which of the following is correct statement?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Intermediate result of Kruskal Algorithm is always forest.",
+          "latex": "Intermediate result of Kruskal Algorithm is always forest."
+        },
+        {
+          "option": "B",
+          "text": "B.Intermediate result of Prim’s Algorithm is always forest.",
+          "latex": "Intermediate result of Prim's Algorithm is always forest."
+        },
+        {
+          "option": "C",
+          "text": "C.Intermediate result of Kruskal Algorithm is may be forest.",
+          "latex": "Intermediate result of Kruskal Algorithm is may be forest."
+        },
+        {
+          "option": "D",
+          "text": "D.Intermediate result of Prim’s Algorithm is may be forest.",
+          "latex": "Intermediate result of Prim's Algorithm is may be forest."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Intermediate result of Prim’s algorithm is always connected but Kruskal’s algorithm may produceforest.",
+      "solution_latex": "(c)\n\\newline\n\nIntermediate result of Prim's algorithm is always connected but Kruskal's algorithm may produce\n\\newline\n\nforest."
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Suppose we have a heap tree of heighthcontaining n nodes. What will be the minimum and maximum values of n possible for this heap tree? [Assume that root node has height 0].",
+      "question_latex": "Suppose we have a heap tree of height \\textit{h} containing n nodes. What will be the minimum and maximum values of n possible for this heap tree? [Assume that root node has height 0].",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0048.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0049.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0050.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0051.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following directed graph:Suppose we run Dijkstra’s single source shortest path algorithm on the above graph with vertexSas the source. The sum of all the weights of edges that would not be included in spanning tree obtained by running Dijkstra’s algorithm is _______.",
+      "question_latex": "Consider the following directed graph:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}\n\n\n\n\nSuppose we run Dijkstra's single source shortest path algorithm on the above graph with vertex \\textit{S} as the source. The sum of all the weights of edges that would not be included in spanning tree obtained by running Dijkstra's algorithm is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "8",
+      "solution_text": "8",
+      "solution_latex": "8\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "In an weighted, directed connected graph, the shortest path between every pair of nodes in graph is computed most efficiently in terms of running time complexity, is given by which of the following algorithm?",
+      "question_latex": "In an weighted, directed connected graph, the shortest path between every pair of nodes in graph is computed most efficiently in terms of running time complexity, is given by which of the following algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Applying DFS algorithm",
+          "latex": "Applying DFS algorithm"
+        },
+        {
+          "option": "B",
+          "text": "B.Applying Dijkstra’s algorithm",
+          "latex": "Applying Dijkstra's algorithm"
+        },
+        {
+          "option": "C",
+          "text": "C.Applying Bellman-Ford algorithm",
+          "latex": "Applying Bellman-Ford algorithm"
+        },
+        {
+          "option": "D",
+          "text": "D.Applying Floyd-Warshall algorithm",
+          "latex": "Applying Floyd-Warshall algorithm"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "LetG= (V,E) be a tree, letand consider the graph obtained fromGby adding the edgeConsider the following statements:S1:G′ has exactly one simple cycle.S2: If we remove any the edges on the unique cycle fromG′, we obtain a tree.The number of correct statements from above is/are ________.",
+      "question_latex": "Let \\textit{G} = (\\textit{V}, \\textit{E}) be a tree, let \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}\nand consider the graph obtained from \\textit{G} by adding the edge \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}\n\n\\newline\n\nConsider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : \\textit{G}′ has exactly one simple cycle.\n\\newline\n\n\\textit{S}\\textsubscript{2} : If we remove any the edges on the unique cycle from \\textit{G}′, we obtain a tree.\n\\newline\n\nThe number of correct statements from above is/are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Let the following be defined for all largen:Which of the following statements is/are correct?",
+      "question_latex": "Let the following be defined for all large \\textit{n}:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}\n\n\n\n\n\n\nWhich of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following graph:Apply single-source shortest path algorithm and find the value of shortest distance from node A to node I.",
+      "question_latex": "Consider the following graph:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}\n\n\n\n\n\n\nApply single-source shortest path algorithm and find the value of shortest distance from node A to node I.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Select all the correct options:",
+      "question_latex": "Select all the correct options:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Dijkstra’s shortest path algorithm always gives the correct output for a directed weighted graph.",
+          "latex": "Dijkstra's shortest path algorithm always gives the correct output for a directed weighted graph."
+        },
+        {
+          "option": "B",
+          "text": "B.Shortest path between two vertices may change if every edge is increased by the same quantity.",
+          "latex": "Shortest path between two vertices may change if every edge is increased by the same quantity."
+        },
+        {
+          "option": "C",
+          "text": "C.Bellman Ford algorithm is a dynamic programming based technique.",
+          "latex": "Bellman Ford algorithm is a dynamic programming based technique."
+        },
+        {
+          "option": "D",
+          "text": "D.Kruskal’s algorithm may create disconnected intermediate spanning tree when it is used on an undirected graph.",
+          "latex": "Kruskal's algorithm may create disconnected intermediate spanning tree when it is used on an undirected graph."
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following will hold the following relation for different values off(n),g(n)wherec,kare constants andc,k≥ 1.",
+      "question_latex": "Which of the following will hold the following relation for different values of \\textit{f}(\\textit{n}), \\textit{g}(\\textit{n})\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0068.png}}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}\n\n\n\n\n\n\nwhere \\textit{c}, \\textit{k} are constants and \\textit{c}, \\textit{k} $\\ge$ 1.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)",
+      "solution_latex": "(b, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+    }
+  ]
+}

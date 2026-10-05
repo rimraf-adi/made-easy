@@ -1,0 +1,942 @@
+{
+  "num": 20,
+  "title": "Subjectwise Test-8 Part Syllabus GATE 2025 DA General Aptitude",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/040_Subjectwise Test-8 Part Syllabus GATE 2025 DA General Aptitude.html",
+  "question_count": 33,
+  "image_count": 56,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "In the given diagram, square shows men, rectangle shows Indians, triangle shows players and circle shows dancers. On the basis of the above informationHow many Indians are there who are either players or dancers or both?",
+      "question_latex": "In the given diagram, square shows men, rectangle shows Indians, triangle shows players and circle shows dancers. On the basis of the above information\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nHow many Indians are there who are either players or dancers or both?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.30",
+          "latex": "30"
+        },
+        {
+          "option": "B",
+          "text": "B.38",
+          "latex": "38"
+        },
+        {
+          "option": "C",
+          "text": "C.28",
+          "latex": "28"
+        },
+        {
+          "option": "D",
+          "text": "D.32",
+          "latex": "32"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "Statements followed by two conclusions have been given. Assuming the statement to be true, then which of the following conclusions logically follows from the given statement.Statement :Patna is 1200 km from Delhi and Shimla is 400 km from Delhi.Conclusions:I. Patna is 800 km away from Shimla.II. Patna is 1600 km away from Shimla.",
+      "question_latex": "Statements followed by two conclusions have been given. Assuming the statement to be true, then which of the following conclusions logically follows from the given statement.\n\\newline\n\n\\textbf{Statement :} Patna is 1200 km from Delhi and Shimla is 400 km from Delhi.\n\\newline\n\n\\textbf{Conclusions:}\n\\newline\n\n\tI. Patna is 800 km away from Shimla.\n\\newline\n\n\tII. Patna is 1600 km away from Shimla.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Only conclusion I follows",
+          "latex": "Only conclusion I follows"
+        },
+        {
+          "option": "B",
+          "text": "B.Only conclusion II follows",
+          "latex": "Only conclusion II follows"
+        },
+        {
+          "option": "C",
+          "text": "C.Either I or II follows",
+          "latex": "Either I or II follows"
+        },
+        {
+          "option": "D",
+          "text": "D.Neither I nor II follows",
+          "latex": "Neither I nor II follows"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)The relative positions of the Patna and Shimla from Delhi is not given. Hence, the distance between them cannot be determined.",
+      "solution_latex": "(d)\n\\newline\n\n\tThe relative positions of the Patna and Shimla from Delhi is not given. Hence, the distance between them cannot be determined."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "Identify the pair which is similar in relationship to the given pair:DRIZZLE : RAIN",
+      "question_latex": "Identify the pair which is similar in relationship to the given pair:\n\\newline\n\n\\textbf{DRIZZLE : RAIN}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.WALK : STUTTER",
+          "latex": "WALK : STUTTER"
+        },
+        {
+          "option": "B",
+          "text": "B.COLD : HOT",
+          "latex": "COLD : HOT"
+        },
+        {
+          "option": "C",
+          "text": "C.KIND : HONEST",
+          "latex": "KIND : HONEST"
+        },
+        {
+          "option": "D",
+          "text": "D.SIP : GULP",
+          "latex": "SIP : GULP"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Being opposite in degree of measure SIP is small quantities and gulp is take in the large quantity. Similarly for drizzle and rain.",
+      "solution_latex": "(d)\n\\newline\n\n\tBeing opposite in degree of measure SIP is small quantities and gulp is take in the large quantity. Similarly for drizzle and rain."
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0",
+      "question_text": "It is given thatthen the value ofis",
+      "question_latex": "It is given that \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n then the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n is",
+      "options": [],
+      "answer": "3330",
+      "solution_text": "3330 (3330 - 3330)",
+      "solution_latex": "3330 (3330 - 3330)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0",
+      "question_text": "The missing number of following the series is : 8, 9, 20, _______ 256, 1285.",
+      "question_latex": "The missing number of following the series is : 8, 9, 20, \\_\\_\\_\\_\\_\\_\\_ 256, 1285.",
+      "options": [],
+      "answer": "63",
+      "solution_text": "63 (63 - 63)8, 8 × 1 + 1 = 9, 9 × 2 + 2 = 20, 20 × 3 + 3 = 6363 × 4 × 4 = 256, 256 × 5 + 5 = 1285",
+      "solution_latex": "63 (63 - 63)\n\n\n\n\n8, 8 $\\times$ 1 + 1 = 9, 9 $\\times$ 2 + 2 = 20, 20 $\\times$ 3 + 3 = 63\n\\newline\n\n\t63 $\\times$ 4 $\\times$ 4 = 256, 256 $\\times$ 5 + 5 = 1285"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "90% of the students in a school passed in English, 85% passed in Mathematics and 150 students passed in both the subjects. If no student failed in both the subjects, then the number of students are",
+      "question_latex": "90\\% of the students in a school passed in English, 85\\% passed in Mathematics and 150 students passed in both the subjects. If no student failed in both the subjects, then the number of students are",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.100",
+          "latex": "100"
+        },
+        {
+          "option": "B",
+          "text": "B.150",
+          "latex": "150"
+        },
+        {
+          "option": "C",
+          "text": "C.200",
+          "latex": "200"
+        },
+        {
+          "option": "D",
+          "text": "D.330",
+          "latex": "330"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0",
+      "question_text": "The area bounded by the linesis _____ square unit.",
+      "question_latex": "The area bounded by the lines \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n is \\_\\_\\_\\_\\_ square unit.",
+      "options": [],
+      "answer": "2.4 to 2.6",
+      "solution_text": "2.5 (2.4 - 2.6)",
+      "solution_latex": "2.5 (2.4 - 2.6)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "Identify the pair out of given four options which does NOT have the same relationship asDEXTROUS:ADROIT?",
+      "question_latex": "Identify the pair out of given four options which does NOT have the same relationship as\n\\newline\n\n\tDEXTROUS:ADROIT?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Genial : Benign",
+          "latex": "Genial : Benign"
+        },
+        {
+          "option": "B",
+          "text": "B.Crabby : Cross",
+          "latex": "Crabby : Cross"
+        },
+        {
+          "option": "C",
+          "text": "C.Daft : Skilful",
+          "latex": "Daft : Skilful"
+        },
+        {
+          "option": "D",
+          "text": "D.Ductile : Yielding",
+          "latex": "Ductile : Yielding"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)The words in the given pair are synonyms. Out of the options given, option (c) has words that mean the opposite of each other. ‘Daft’ means senseless or stupid whereas ‘skilful’ means having skills.",
+      "solution_latex": "(c)\n\\newline\n\n\tThe words in the given pair are synonyms. Out of the options given, option (c) has words that mean the opposite of each other. `Daft' means senseless or stupid whereas `skilful' means having skills."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "In order to cope up with the clutter due to holiday season, a high speed train departed from its station of origin one hour earlier than the scheduled time of departure. However, in order to reach the next station which is 300 km away, the driver reduced the speed by 50 km/hour. If the train reached the second station as per original schedule, what was the original speed (in km/ hour) of the train?",
+      "question_latex": "In order to cope up with the clutter due to holiday season, a high speed train departed from its station of origin one hour earlier than the scheduled time of departure. However, in order to reach the next station which is 300 km away, the driver reduced the speed by 50 km/hour. If the train reached the second station as per original schedule, what was the original speed (in km/ hour) of the train?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.120",
+          "latex": "120"
+        },
+        {
+          "option": "B",
+          "text": "B.150",
+          "latex": "150"
+        },
+        {
+          "option": "C",
+          "text": "C.170",
+          "latex": "170"
+        },
+        {
+          "option": "D",
+          "text": "D.210",
+          "latex": "210"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "A bag has a collection of 80 balls of 5 different colours: 24 Red, 23 Blue, 12 Green,10 yellow and 11 black. What is the minimum number of balls to be drawn so that we definitely have 14 balls of the same colour?",
+      "question_latex": "A bag has a collection of 80 balls of 5 different colours: 24 Red, 23 Blue, 12 Green,10 yellow and 11 black. What is the minimum number of balls to be drawn so that we definitely have 14 balls of the same colour?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.28",
+          "latex": "28"
+        },
+        {
+          "option": "B",
+          "text": "B.56",
+          "latex": "56"
+        },
+        {
+          "option": "C",
+          "text": "C.59",
+          "latex": "59"
+        },
+        {
+          "option": "D",
+          "text": "D.60",
+          "latex": "60"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Since the number of green, yellow and black balls is less than 14 each, we cannot have minimum 14 balls of any of these colours. In the worst-case scenario i.e. the number of balls that are drawn are 13-Red + 13-Blue + 12-Green + 10-Yellow + 11-Black = 59, we will not have at least 14 balls of the same colour. The next ball can be either Red or Blue which will lead to the required condition. Hence, a minimum of 60 balls have to be drawn to definitely have 14 balls of the same colour.",
+      "solution_latex": "(d)\n\\newline\n\n\tSince the number of green, yellow and black balls is less than 14 each, we cannot have minimum 14 balls of any of these colours. In the worst-case scenario i.e. the number of balls that are drawn are 13-Red + 13-Blue + 12-Green + 10-Yellow + 11-Black = 59, we will not have at least 14 balls of the same colour. The next ball can be either Red or Blue which will lead to the required condition. Hence, a minimum of 60 balls have to be drawn to definitely have 14 balls of the same colour."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "Choose the option which can replace the idiom/phrase underlined in the sentence given below:Communicative English is the Achilles’ heel for job aspirants more so for engineering students.",
+      "question_latex": "Choose the option which can replace the idiom/phrase underlined in the sentence given below:\n\\newline\n\n\tCommunicative English is the Achilles' heel for job aspirants more so for engineering students.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.source of strength",
+          "latex": "source of strength"
+        },
+        {
+          "option": "B",
+          "text": "B.weak spot",
+          "latex": "weak spot"
+        },
+        {
+          "option": "C",
+          "text": "C.what they like the most",
+          "latex": "what they like the most"
+        },
+        {
+          "option": "D",
+          "text": "D.top priority",
+          "latex": "top priority"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Achilles’ heel refers to a weak spot that can result in failure; hence option (b).",
+      "solution_latex": "(b)\n\\newline\n\n\tAchilles' heel refers to a weak spot that can result in failure; hence option (b)."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "Identify the option which best fills in the blanks to make a meaningful sentence:The task is made difficult by the fact that a/an ________ investigation of the improvement in energy, ________ and ______ effect has to face three conceptual problems yet to be fully explored.",
+      "question_latex": "Identify the option which best fills in the blanks to make a meaningful sentence:\n\\newline\n\n\tThe task is made difficult by the fact that a/an \\_\\_\\_\\_\\_\\_\\_\\_ investigation of the improvement in energy, \\_\\_\\_\\_\\_\\_\\_\\_ and \\_\\_\\_\\_\\_\\_ effect has to face three conceptual problems yet to be fully explored.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.efficiency, empirical, conceptual",
+          "latex": "efficiency, empirical, conceptual"
+        },
+        {
+          "option": "B",
+          "text": "B.conceptual, efficiency, rebound",
+          "latex": "conceptual, efficiency, rebound"
+        },
+        {
+          "option": "C",
+          "text": "C.empirical, rebound , efficiency",
+          "latex": "empirical, rebound , efficiency"
+        },
+        {
+          "option": "D",
+          "text": "D.empirical, efficiency, rebound",
+          "latex": "empirical, efficiency, rebound"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Empirical investigation is based on conclusions that are exclusively derived from concrete and verifiable evidence. The rebound effect is the reduction in expected gains from new technologies that increase the efficiency of resource use. Hence, option (d) is most appropriate.",
+      "solution_latex": "(d)\n\\newline\n\n\tEmpirical investigation is based on conclusions that are exclusively derived from concrete and verifiable evidence. The rebound effect is the reduction in expected gains from new technologies that increase the efficiency of resource use. Hence, option (d) is most appropriate."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "Which of the following value is equivalent to the following expression?",
+      "question_latex": "Which of the following value is equivalent to the following expression?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.100",
+          "latex": "100"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0",
+      "question_text": "A square and a regular octagon have identical perimeter. The ratio of the areas of the octagon and the square is ________. (upto two decimal places)",
+      "question_latex": "A square and a regular octagon have identical perimeter. The ratio of the areas of the octagon and the square is \\_\\_\\_\\_\\_\\_\\_\\_. (upto two decimal places)",
+      "options": [],
+      "answer": "1.15 to 1.25",
+      "solution_text": "1.207 (1.15 - 1.25)",
+      "solution_latex": "1.207 (1.15 - 1.25)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "Out of the four alternatives, choose the option which is closest in meaning to VOCIFEROUS.",
+      "question_latex": "Out of the four alternatives, choose the option which is closest in meaning to VOCIFEROUS.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.violet",
+          "latex": "violet"
+        },
+        {
+          "option": "B",
+          "text": "B.loud",
+          "latex": "loud"
+        },
+        {
+          "option": "C",
+          "text": "C.true",
+          "latex": "true"
+        },
+        {
+          "option": "D",
+          "text": "D.secret",
+          "latex": "secret"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Vociferous describes something that is loud and emphatic.",
+      "solution_latex": "(b)\n\\newline\n\n\tVociferous describes something that is loud and emphatic."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "Jagan’s car gives an average of 3 km more per liter of petrol when driven on the highway in comparison to city drive. On a recent trip, Jagan drove 42 km on the highway and 77 km in the city consuming a total of 10 liters of petrol in the process. How many km/liter does Jagan’s car run in the city?",
+      "question_latex": "Jagan's car gives an average of 3 km more per liter of petrol when driven on the highway in comparison to city drive. On a recent trip, Jagan drove 42 km on the highway and 77 km in the city consuming a total of 10 liters of petrol in the process. How many km/liter does Jagan's car run in the city?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.11 km/liter",
+          "latex": "11 km/liter"
+        },
+        {
+          "option": "B",
+          "text": "B.12 km/liter",
+          "latex": "12 km/liter"
+        },
+        {
+          "option": "C",
+          "text": "C.14 km/liter",
+          "latex": "14 km/liter"
+        },
+        {
+          "option": "D",
+          "text": "D.9 km/liter",
+          "latex": "9 km/liter"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0",
+      "question_text": "Venkat earns Rs 18,00,000 per annum which is spent under various heads as under:If he cuts down his expenditure on food by 4.33% and his clothing expense is down by 4% and the entire saving thus achieved is used to pay off his loan, then the increase in the monthly installment of loan that he can afford is",
+      "question_latex": "Venkat earns Rs 18,00,000 per annum which is spent under various heads as under:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\nIf he cuts down his expenditure on food by 4.33\\% and his clothing expense is down by 4\\% and the entire saving thus achieved is used to pay off his loan, then the increase in the monthly installment of loan that he can afford is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}}",
+      "options": [],
+      "answer": "2090 to 2110",
+      "solution_text": "2100 (2090 - 2110)",
+      "solution_latex": "2100 (2090 - 2110)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "Ifhow many ordered pairs of solutions forare natural numbers?",
+      "question_latex": "If \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}} how many ordered pairs of solutions for \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}} are natural numbers?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a unique pair",
+          "latex": "a unique pair"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.4",
+          "latex": "4"
+        },
+        {
+          "option": "D",
+          "text": "D.no valid solution",
+          "latex": "no valid solution"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "A water tank of capacity 6000 liters is connected to 2 taps ‘A’ and ‘B’. Water flows from these 2 taps at 90 liters per minute and 60 liters per minute respectively. To fill this empty tank, first tap ‘A’ is opened for some time and once it is closed, tap ‘B’ is opened till the tank is full taking a total of 90 minutes. What is the difference in the time (in minutes) for which the taps are opened to fill the tank?",
+      "question_latex": "A water tank of capacity 6000 liters is connected to 2 taps `\\textit{A}' and `\\textit{B}'. Water flows from these 2 taps at 90 liters per minute and 60 liters per minute respectively. To fill this empty tank, first tap `\\textit{A}' is opened for some time and once it is closed, tap `\\textit{B}' is opened till the tank is full taking a total of 90 minutes. What is the difference in the time (in minutes) for which the taps are opened to fill the tank?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.20",
+          "latex": "20"
+        },
+        {
+          "option": "B",
+          "text": "B.30",
+          "latex": "30"
+        },
+        {
+          "option": "C",
+          "text": "C.70",
+          "latex": "70"
+        },
+        {
+          "option": "D",
+          "text": "D.50",
+          "latex": "50"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0",
+      "question_text": "The number of 3 digit natural numbers which are neither multiples of 11 nor 13 are ___________.",
+      "question_latex": "The number of 3 digit natural numbers which are neither multiples of 11 nor 13 are \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "756",
+      "solution_text": "756 (756 - 756)Smallest 3 digit multiple of 11 is 110 (=11 × 10)Largest 3 digit multiple of 11 is 990 (= 11 × 90)Giving us 90 – 10 + 1 = 81 three digit numbers which are multiples of 11.Similarly, smallest 3 digit multiple of 13 is 104 (=13 × 8)Largest 3 digit multiple of 11 is 988 (= 13 × 76)Giving us 76 – 8 + 1 = 69 three digit numbers which are multiples of 13.However, these 2 sets contain numbers which are multiples of 11 as well as 13 i.e. multiples of 11 × 13 = 143 (11 and 13 are co prime to each other). Number of 3 digit multiples of 143 are 143 × 1 = 143 to 143 × 6 = 858 i.e. 6 numbers which are multiples of 11 as well as 13.Hence, the number of 3 digit numbers, which are multiples of 11 or 13 or both, are 81 + 69 – 6 = 144 which will give us the number of 3 digit numbers which are NOT multiples of 11 or 13 as 900 – 144 = 756.",
+      "solution_latex": "756 (756 - 756)\n\n\n\n\nSmallest 3 digit multiple of 11 is 110 (=11 $\\times$ 10)\n\\newline\n\n\tLargest 3 digit multiple of 11 is 990 (= 11 $\\times$ 90)\n\\newline\n\n\tGiving us 90 -- 10 + 1 = 81 three digit numbers which are multiples of 11.\n\\newline\n\n\tSimilarly, smallest 3 digit multiple of 13 is 104 (=13 $\\times$ 8)\n\\newline\n\n\tLargest 3 digit multiple of 11 is 988 (= 13 $\\times$ 76)\n\\newline\n\n\tGiving us 76 -- 8 + 1 = 69 three digit numbers which are multiples of 13.\n\\newline\n\n\tHowever, these 2 sets contain numbers which are multiples of 11 as well as 13 i.e. multiples of 11 $\\times$ 13 = 143 (11 and 13 are co prime to each other). Number of 3 digit multiples of 143 are 143 $\\times$ 1 = 143 to 143 $\\times$ 6 = 858 i.e. 6 numbers which are multiples of 11 as well as 13.\n\\newline\n\n\tHence, the number of 3 digit numbers, which are multiples of 11 or 13 or both, are 81 + 69 -- 6 = 144 which will give us the number of 3 digit numbers which are NOT multiples of 11 or 13 as 900 -- 144 = 756."
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "Letbe the number of permutations of the word ‘PERMUTATIONS’ and y be the number of permutations of the word ‘COMBINATIONS’, then which one of the following is correct?",
+      "question_latex": "Let \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}} be the number of permutations of the word `PERMUTATIONS' and y be the number of permutations of the word `COMBINATIONS', then which one of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "Consider an equilateral triangle1 of side of unit length. A new equilateral triangle 2 is formed by joining the midpoints on the sides of triangle1. Then a third equilateral triangle is formed inside 2nd triangle similarly and process is repeated endlessly. The perimeter of all the triangle, thus formed is approximately",
+      "question_latex": "Consider an equilateral triangle1 of side of unit length. A new equilateral triangle 2 is formed by joining the midpoints on the sides of triangle1. Then a third equilateral triangle is formed inside 2nd triangle similarly and process is repeated endlessly. The perimeter of all the triangle, thus formed is approximately",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 units",
+          "latex": "2 units"
+        },
+        {
+          "option": "B",
+          "text": "B.3 units",
+          "latex": "3 units"
+        },
+        {
+          "option": "C",
+          "text": "C.6 units",
+          "latex": "6 units"
+        },
+        {
+          "option": "D",
+          "text": "D.Infinity",
+          "latex": "Infinity"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "Seven TV channels C1 to C7 telecast 7 different programs named P1 to P7 on 7 different days from Monday to Sunday not necessarily in same order. Some more information is available related to the channels/program/day of their telecast :(i) Channel C1 telecasts P5 on Sunday.(ii) Channel C2 telecasts P3 on Tuesday.(iii) Channel C3 telecasts P2 but not on Monday; it telecasts on the day next to that of C7 but on a day just prior to that of C4.(iv) Channel C4 does not telecast P1 or P6 but telecasts on a day just prior to that of channel C6.(v) Channel C7 telecasts P7 but not on Monday.(vi) Program P1 is scheduled prior to program P6.The program P4 is scheduled on _______ by channel ________.",
+      "question_latex": "Seven TV channels C1 to C7 telecast 7 different programs named P1 to P7 on 7 different days from Monday to Sunday not necessarily in same order. Some more information is available related to the channels/program/day of their telecast :\n\\newline\n\n\t(i) Channel C1 telecasts P5 on Sunday.\n\\newline\n\n\t(ii) Channel C2 telecasts P3 on Tuesday.\n\\newline\n\n\t(iii) Channel C3 telecasts P2 but not on Monday; it telecasts on the day next to that of C7 but on a day just prior to that of C4.\n\\newline\n\n\t(iv) Channel C4 does not telecast P1 or P6 but telecasts on a day just prior to that of channel C6.\n\\newline\n\n\t(v) Channel C7 telecasts P7 but not on Monday.\n\\newline\n\n\t(vi) Program P1 is scheduled prior to program P6.\n\\newline\n\n\tThe program P4 is scheduled on \\_\\_\\_\\_\\_\\_\\_ by channel \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Saturday and C4",
+          "latex": "Saturday and C4"
+        },
+        {
+          "option": "B",
+          "text": "B.Friday and C4",
+          "latex": "Friday and C4"
+        },
+        {
+          "option": "C",
+          "text": "C.Saturday and C6",
+          "latex": "Saturday and C6"
+        },
+        {
+          "option": "D",
+          "text": "D.Friday and C6",
+          "latex": "Friday and C6"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "The sum of all five digits numbers (without repetition of digits) formed using the digits 1, 2, 3, 4, 5 is",
+      "question_latex": "The sum of all five digits numbers (without repetition of digits) formed using the digits 1, 2, 3, 4, 5 is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3999960",
+          "latex": "3999960"
+        },
+        {
+          "option": "B",
+          "text": "B.399960",
+          "latex": "399960"
+        },
+        {
+          "option": "C",
+          "text": "C.29960",
+          "latex": "29960"
+        },
+        {
+          "option": "D",
+          "text": "D.49999960",
+          "latex": "49999960"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0",
+      "question_text": "A man has 7 relatives, 4 of them are ladies and 3 of them are gentlemen. His wife has also 7 relatives, 4 of them are gentlemen and 3 of them are ladies. In how many ways can they arrange a dinner party for 3 ladies and 3 gentleman so that there are 3 of the man’s relatives and 3 of the wife’s relatives?",
+      "question_latex": "A man has 7 relatives, 4 of them are ladies and 3 of them are gentlemen. His wife has also 7 relatives, 4 of them are gentlemen and 3 of them are ladies. In how many ways can they arrange a dinner party for 3 ladies and 3 gentleman so that there are 3 of the man's relatives and 3 of the wife's relatives?",
+      "options": [],
+      "answer": "485",
+      "solution_text": "485 (485 - 485)",
+      "solution_latex": "485 (485 - 485)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "An edible oil is sold at the rates 150, 200, 250, 300 rupees per litre in four consecutive years. Assuming that an equal amount of money is spent on oil by a family in every year duing these years, what is the average price of oil in rupees (approximately) for the family per litre?",
+      "question_latex": "An edible oil is sold at the rates 150, 200, 250, 300 rupees per litre in four consecutive years. Assuming that an equal amount of money is spent on oil by a family in every year duing these years, what is the average price of oil in rupees (approximately) for the family per litre?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.210",
+          "latex": "210"
+        },
+        {
+          "option": "B",
+          "text": "B.220",
+          "latex": "220"
+        },
+        {
+          "option": "C",
+          "text": "C.240",
+          "latex": "240"
+        },
+        {
+          "option": "D",
+          "text": "D.230",
+          "latex": "230"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "(i) In this Section a number of sentences are given. The sentences are in three separate parts and each one is labeled (a), (b) and (c). Read each sentence to find out whether there is an error in any part.No sentence has more than one error. When you find an error in any one of the parts (a), (b) or (c), indicate your response as (a) (b) or (c) option. You may feel that there is no error in a sentence. In that case, option (d) will signify a ‘No error’ response.(ii) Errors may be in grammar, word usage or idioms. There may be a word missing or there may be a word which should be removed.",
+      "question_latex": "(i) In this Section a number of sentences are given. The sentences are in three separate parts and each one is labeled (a), (b) and (c). Read each sentence to find out whether there is an error in any part.\n\\newline\n\n\tNo sentence has more than one error. When you find an error in any one of the parts (a), (b) or (c), indicate your response as (a) (b) or (c) option. You may feel that there is no error in a sentence. In that case, option (d) will signify a `No error' response.\n\\newline\n\n\t(ii) Errors may be in grammar, word usage or idioms. There may be a word missing or there may be a word which should be removed.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)‘Either of which’, in general implies two choices, hence it would be better to say “any one of which”.",
+      "solution_latex": "(b)\n\\newline\n\n\t`Either of which', in general implies two choices, hence it would be better to say ``any one of which''."
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +1 / -0.33",
+      "question_text": "(i) In this Section a number of sentences are given. The sentences are in three separate parts and each one is labeled (a), (b) and (c). Read each sentence to find out whether there is an error in any part.No sentence has more than one error. When you find an error in any one of the parts (a), (b) or (c), indicate your response as (a) (b) or (c) option. You may feel that there is no error in a sentence. In that case, option (d) will signify a ‘No error’ response.(ii) Errors may be in grammar, word usage or idioms. There may be a word missing or there may be a word which should be removed.",
+      "question_latex": "(i) In this Section a number of sentences are given. The sentences are in three separate parts and each one is labeled (a), (b) and (c). Read each sentence to find out whether there is an error in any part.\n\\newline\n\n\tNo sentence has more than one error. When you find an error in any one of the parts (a), (b) or (c), indicate your response as (a) (b) or (c) option. You may feel that there is no error in a sentence. In that case, option (d) will signify a `No error' response.\n\\newline\n\n\t(ii) Errors may be in grammar, word usage or idioms. There may be a word missing or there may be a word which should be removed.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Anil Ambani is a man possessing great wealth.",
+      "solution_latex": "(b)\n\\newline\n\n\tAnil Ambani is a man possessing great wealth."
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "If from a circular sheet of paper of radius 15 cm, a sector of 144° is removed and the remaining is used to make a conical surface, then the angle at the vertex of cone will be",
+      "question_latex": "If from a circular sheet of paper of radius 15 cm, a sector of 144$^\\circ$ is removed and the remaining is used to make a conical surface, then the angle at the vertex of cone will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0",
+      "question_text": "Everyday a mango seller sells half his stock and 10% of the remaining stock overnight gets spoiled.If 1983 mangoes rotted over 3 nights then the number of mangoes with which he started on the first day is _______",
+      "question_latex": "Everyday a mango seller sells half his stock and 10\\% of the remaining stock overnight gets spoiled.\n\\newline\n\n\tIf 1983 mangoes rotted over 3 nights then the number of mangoes with which he started on the first day is \\_\\_\\_\\_\\_\\_\\_",
+      "options": [],
+      "answer": "23990 to 24010",
+      "solution_text": "24000 (23990 - 24010)",
+      "solution_latex": "24000 (23990 - 24010)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0",
+      "question_text": "The monthly salary of Shahid and Meera together isThe salary of Shahid and Meera is increased by 25% and 12.5% respectively. If the new salary of Meera is 120% of the new salary of Shahid, then the new salary of shahid is",
+      "question_latex": "The monthly salary of Shahid and Meera together is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}} The salary of Shahid and Meera is increased by 25\\% and 12.5\\% respectively. If the new salary of Meera is 120\\% of the new salary of Shahid, then the new salary of shahid is \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}}",
+      "options": [],
+      "answer": "15000",
+      "solution_text": "15000 (15000 - 15000)",
+      "solution_latex": "15000 (15000 - 15000)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "ABCDEFis a regular hexagon of side 6 cm. What is the area of triangleBDF?",
+      "question_latex": "\\textit{ABCDEF} is a regular hexagon of side 6 cm. What is the area of triangle \\textit{BDF}?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0049.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0050.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.24 cm2",
+          "latex": "24 cm\\textsuperscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • Beginner • +2 / -0.66",
+      "question_text": "Sum ofnterms of the below series is given by",
+      "question_latex": "Sum of \\textit{n} terms of the below series is given by\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    }
+  ]
+}

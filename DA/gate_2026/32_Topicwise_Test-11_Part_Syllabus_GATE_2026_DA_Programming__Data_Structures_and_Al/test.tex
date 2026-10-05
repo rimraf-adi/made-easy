@@ -1,0 +1,653 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in,top=0.9in,bottom=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage[export]{adjustbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{GATE Online Test Series}}
+\fancyhead[R]{\small Topicwise Test-11 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms-2}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries GATE Data Science and Artificial Intelligence (DA)}\\[0.3em]
+  {\large\bfseries Topicwise Test-11 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms-2}\\[0.4em]
+  {\normalsize\bfseries QUESTION PAPER}\\[0.6em]
+  \rule{\linewidth}{1pt}
+\end{center}
+
+\vspace{0.2em}
+\noindent\textbf{Instructions:}
+\begin{itemize}[leftmargin=1.5em,itemsep=0.1em,topsep=0.2em]
+  \item Total Questions: 17
+  \item Questions 1 through 17 are arranged in exam sequence.
+  \item Complete Answer Key is attached at the end of this document.
+\end{itemize}
+
+\vspace{0.4em}
+\noindent\rule{\linewidth}{0.6pt}
+\vspace{1em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.1} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following recurrence relation:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0001.png}\end{center}
+
+
+
+
+Which of the following is false?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0002.png}}
+\item \textit{T}(\textit{n}) = Ο(\textit{n})\textsuperscript{c}, \textit{c} $\ge$ 0.5
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0003.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0004.png}\end{center}
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.2} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the array:
+\newline
+
+A = [38, 27, 43, 3, 9, 82, 10, 50, 76, 19]
+\newline
+
+What is the stack depth of the recursion and the total number of comparisons performed while sorting the array using merge sort?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item 4, 20
+\item 5, 21
+\item 4, 21
+\item 5, 20
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.3} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+A search algorithm is defined as follows:
+\newline
+
+$\bullet$ First, it performs a Linear Search on the first k elements of a sorted array of size n.
+\newline
+
+$\bullet$ If the key is not found in the first k elements, it performs a Binary Search on the remaining (\textit{n} -- \textit{k}) elements.
+\newline
+
+Assume that the key is present uniformly at random in the array.
+\newline
+
+If all operations (comparison, jump, etc.) take unit time, what is the expected number of comparisons
+\newline
+
+required to search for the key using this algorithm?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0007.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0008.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0009.png}\end{center}
+\item log\textsubscript{2}(\textit{n})
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.4} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following statements about Dijkstra's algorithm and Bellman-Ford algorithm for finding single-source shortest paths in a graph with V vertices and E edges.
+\newline
+
+1. Dijkstra's algorithm (using a binary heap and adjacency list) has a better time complexity than Bellman-Ford for sparse graphs.
+\newline
+
+2. Bellman-Ford algorithm always requires Ο(V $\times$ E) time, whereas Dijkstra (with min-heap) runs in Ο((V + E) log V) time.
+\newline
+
+3. Both Dijkstra and Bellman-Ford require Ο(V) space to store distances and Ο(E) space for the graph representation.
+\newline
+
+4. Bellman-Ford is faster than Dijkstra for graphs with dense positive weights.
+\newline
+
+Which of the above statements are correct?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item 1 and 2 only
+\item 1, 3 and 4 only
+\item 1, 2 and 3 only
+\item All of the above
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.5} \hfill \textbf{[MSQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Given an array of \textit{n} integers, where each element is at most \textit{d} positions away from its correct
+\newline
+
+position. When applying Merge Sort, which of the following is correct?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item The time complexity is Ο(\textit{n} log \textit{n}), with lower constant factors due to the near-sorted array.
+\item The time complexity is Ο(\textit{n}\textsuperscript{2}) due to inefficiencies in merging nearly sorted elements.
+\item The time complexity improves to Ο(\textit{n} log \textit{d}) because elements are close to their correct positions.
+\item The time complexity remains Ο(\textit{n} log \textit{n}), but the merging step takes longer due to the nearly sorted elements.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.6} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following directed graph have 6 nodes and 7 edges.
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0011.png}\end{center}
+
+
+
+
+Let \textit{T\textsubscript{D}} is the DFS traversal of the given tree. Then which is/are true for \textit{T\textsubscript{D}}.
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item ∀\textit{T\textsubscript{D}}, edges [B, C] and [C, D] always in \textit{T\textsubscript{D}}.
+\item ∃\textit{T\textsubscript{D}}, where it forms a forest, with no cross edge.
+\item ∀\textit{T\textsubscript{D}}, have two back edges and no forward edge.
+\item ∃\textit{T\textsubscript{D}}, having one cross edge, with two back edges.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.7} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Which of the following statements are TRUE regarding Linear Search and Binary Search?
+\newline
+
+\textit{S}\textsubscript{1} : Linear Search works on both sorted and unsorted arrays, whereas Binary Search only works on sorted arrays.
+\newline
+
+\textit{S}\textsubscript{2} : The worst-case time complexity of Linear Search is Ο(n), while Binary Search has Ο(log n).
+\newline
+
+\textit{S}\textsubscript{3} : Binary Search is always faster than Linear Search in all scenarios.
+\newline
+
+\textit{S}\textsubscript{4} : Insertion and deletion operations are generally easier in arrays where Linear Search is used
+\newline
+
+compared to arrays optimized for Binary Search.
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item Only \textit{S}\textsubscript{1} and \textit{S}\textsubscript{2}
+\item Only \textit{S}\textsubscript{1}, \textit{S}\textsubscript{2} and \textit{S}\textsubscript{4}
+\item All statements \textit{S}\textsubscript{1}, \textit{S}\textsubscript{2}, \textit{S}\textsubscript{3} and \textit{S}\textsubscript{4}
+\item Only \textit{S}\textsubscript{2} and \textit{S}\textsubscript{3}
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.8} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following statements about Insertion Sort and Selection Sort for sorting an array of \textit{n} distinct numbers:
+\newline
+
+\textbf{P} : Insertion Sort is faster than Selection Sort for nearly sorted arrays.
+\newline
+
+\textbf{Q} : Selection Sort always performs $\Theta$(\textit{n}\textsuperscript{2}) comparisons and swapPings regardless of input.
+\newline
+
+\textbf{R} : Insertion Sort can perform fewer than $\Theta$(\textit{n}\textsuperscript{2}) comparisons on some inputs.
+\newline
+
+\textbf{S} : Selection Sort performs fewer swaps than Insertion Sort in the worst case.
+\newline
+
+Which of the following options is correct?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item Only P and R are true
+\item Only Q, R, and S are true
+\item All P, Q, R, and S are true
+\item Only P, R, and S are true
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.9} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the array:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0014.png}\end{center}
+
+
+
+
+Which of the following is/are true?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item arr[ ] = \{8, 13, 14, 17, 56, 42, 15, 23\} after 2 recursive passes
+\item arr[ ] = \{8, 13, 14, 17, 23, 42, 56, 15\} after 3 recursive passes
+\item arr[ ] = \{8, 13, 14, 15, 17, 42, 56, 23\} after 4 recursive passes
+\item arr[ ] = \{17, 8, 14, 13, 15, 23, 56, 42\} after 1 recursive passes
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.10} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following directed, unweighted graph:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0016.png}\end{center}
+
+
+
+
+Which of the following is the correct Breadth First Search (BFS) traversal for above graph (LHS node searches first than moves to RHS nodes in each option).
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item EABGFCD
+\item ABECDFG
+\item CABEDGF
+\item GFBECAD
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.11} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following undirected weighted graph G(V, E), where V is the set of vertices and E is the set of edges and all edge weights are positive and non-zero.
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0017.png}\end{center}
+
+
+
+
+Consider the following conditions:
+\newline
+
+1. Edge (EF), never part of minimum spanning tree.
+\newline
+
+2. Edge (DF), may/may not be the part of MST.
+\newline
+
+3. Edge (EB), always be the part of MST.
+\newline
+
+Which of the following is/are true, such that all conditions always satisfies.
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item \textit{x} > 3, y $\le$ 3, are necessary and sufficient, but z can be anything.
+\item Kruskal's selection order of edges could be \{EB, AE, AG, GF, AC, CD\} for \textit{x} = 4, y = 2 and z = 5.
+\item Prim's selection order of edges could be \{CA, AE, AG, EB, DF, GF\}, for \textit{x} = 5, y = 1 and z = 5 (source node C)
+\item G have exact two MST.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.12} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Directed graph G(V, E) with 8 vertices numbered 0 to 7. The graph is represented using an adjacency list as follows, where each entry \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0018.png}} indicates an edge from the current vertex to vertex \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0019.png}} with weight \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0020.png}}
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0021.png}\end{center}
+
+
+
+
+Assume that Dijkstra's algorithm is executed from source vertex 0. Consider the following statements:
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item Dijkstra's algorithm will compute incorrect shortest path distances for at most three vertex due to the negative weight on edge (2 $\to$ 1).
+\item The shortest path from 0 to 5 is: 0 $\to$ 2 $\to$ 1 $\to$ 3 $\to$ 5 with total cost = 4, but not computed by Dijkstra's algorithm.
+\item Dijkstra will skip updating the cost of node 5 via node 6 even though it offers a better path.
+\item Time complexity of Dijkstra using min-heap and adjacency list is Ο((V + E) log V), and it remains valid even if some edges have negative weights.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.13} \hfill \textbf{[NAT $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+A server can handle only one request at a time. Consider the given a list of data processing requests, where each request has a start time, end time (exclusive), and a reward. The server must choose a subset of non-overlapping requests to maximize the total reward.
+\newline
+
+The requests are as follows:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0022.png}\end{center}
+
+
+
+
+If a greedy algorithm is applied that selects the request with the earliest finishing time at each step (among remaining non-overlapping ones), what is the maximum total reward obtained?
+
+\vspace{0.4em}
+\noindent\textbf{[ NAT: Numerical Answer ]}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.14} \hfill \textbf{[MCQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Let G = (V, E) be a directed graph with possibly negative edge weights, but no negative-weight cycles reachable from a source vertex s $\in$ V. Suppose a function h : \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0024.png}} is defined such that:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0025.png}\end{center}
+
+
+
+
+That is, for any vertex \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0026.png}} gives the minimum of the maximum edge weight over all paths (P) from s to v.
+\newline
+
+Now define a new edge weight function 
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0027.png}\end{center}
+
+\newline
+
+Which of the followings must be TRUE?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0028.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0029.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0030.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0031.png}\end{center}
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.15} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+A directed graph G(V, E) with |V| = 6 and |E| = 9 contains a few negative-weight edges but no negative-weight cycles.
+\newline
+
+The graph is represented using an adjacency list \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0034.png}} A variant of the Bellman-Ford algorithm is run from a source vertex S = 0.
+\newline
+
+After 5 full iterations of edge relaxations, the distance array dist[ ] contains final shortest path distances from S to all other nodes.
+\newline
+
+Suppose the edge list is as follows:
+\newline
+
+(0 $\to$ 1, 4), (0 $\to$ 2, 5),
+\newline
+
+(1 $\to$ 2, --3), (2 $\to$ 3, 2),
+\newline
+
+(3 $\to$ 1, 1), (1 $\to$ 4, 6),
+\newline
+
+(2 $\to$ 5, 4), (5 $\to$ 3, --2),
+\newline
+
+(4 $\to$ 5, --1)
+\newline
+
+Based on this, which of the following statements are necessarily TRUE?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item Bellman-Ford will update the distance to at least one vertex in every iteration, including the 5\textsuperscript{th}.
+\item The presence of the cycle (1 $\to$ 2 $\to$ 3 $\to$ 1) with total weight 0 implies that Bellman-Ford may keep updating distances indefinitely.
+\item The final distances will be accurate after at most 5 iterations.
+\item If we add an edge (3 $\to$ 0, --10), Bellman-Ford will detect a negative-weight cycle in the 6\textsuperscript{th }iteration.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.16} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider an array of n distinct integers (where \textit{n} is a power of 2 and \textit{n} $\ge$ 8). A divide-and-conquer algorithm computes the maximum and the third maximum elements as follows:
+\newline
+
+$\bullet$ Divide the array recursively into halves until subarrays of size $\le$ 4.
+\newline
+
+$\bullet$ At the base level, compute the top 3 elements using direct comparisons.
+\newline
+
+$\bullet$ At each merge step, compute the top 3 of a merged subarray using only the top 3 elements from each half.
+\newline
+
+What is the worst-case time complexity of this algorithm?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item $\Theta$(\textit{n} log \textit{n})
+\item $\Theta$(\textit{n})
+\item $\Theta$(\textit{n} log\textsubscript{3} log \textit{n})
+\item $\Theta$(n log\textsuperscript{2} \textit{n})
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.17} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider a directed graph G = (V, E) G = (V, E) with negative weight edges but no negative
+\newline
+
+weight cycles. The Floyd-Warshall algorithm is applied to compute all-pairs shortest paths.
+\newline
+
+Which of the following are TRUE about the Floyd-Warshall algorithm?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item Its time complexity is Ο(V\textsuperscript{3}).
+\item It works faster than Dijkstra for sparse graphs.
+\item It can detect negative weight cycles.
+\item It is more efficient than Dijkstra for all-pairs shortest paths in dense graphs.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\newpage
+\begin{center}
+  {\Large\bfseries Answer Key}\\[0.2em]
+  {\normalsize Topicwise Test-11 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms-2}\\[0.4em]
+  \rule{\linewidth}{0.8pt}
+\end{center}
+\vspace{1em}
+
+
+\begin{center}
+\small
+\begin{tabular}{l c l @{\hskip 14pt} c @{\hskip 14pt} l c l @{\hskip 14pt} c @{\hskip 14pt} l c l @{\hskip 14pt} c @{\hskip 14pt} l c l}
+\hline
+\textbf{Q} & \textbf{Type} & \textbf{Ans} & & \textbf{Q} & \textbf{Type} & \textbf{Ans} & & \textbf{Q} & \textbf{Type} & \textbf{Ans} & & \textbf{Q} & \textbf{Type} & \textbf{Ans} \\
+\hline
+\textbf{Q1} & MCQ & \textbf{B} & \quad & \textbf{Q6} & MSQ & \textbf{A,C,D} & \quad & \textbf{Q11} & MSQ & \textbf{B,D} & \quad & \textbf{Q16} & MCQ & \textbf{B} \\
+\textbf{Q2} & MCQ & \textbf{C} & \quad & \textbf{Q7} & MCQ & \textbf{B} & \quad & \textbf{Q12} & MSQ & \textbf{B,C} & \quad & \textbf{Q17} & MSQ & \textbf{A,C,D} \\
+\textbf{Q3} & MCQ & \textbf{B} & \quad & \textbf{Q8} & MCQ & \textbf{D} & \quad & \textbf{Q13} & NAT & \textbf{85} & \quad &  & &  \\
+\textbf{Q4} & MCQ & \textbf{C} & \quad & \textbf{Q9} & MSQ & \textbf{B,C} & \quad & \textbf{Q14} & MCQ & \textbf{D} & \quad &  & &  \\
+\textbf{Q5} & MSQ & \textbf{A,B,C,D} & \quad & \textbf{Q10} & MSQ & \textbf{A,C} & \quad & \textbf{Q15} & MSQ & \textbf{C,D} & \quad &  & &  \\
+\hline
+\end{tabular}
+\end{center}
+
+
+\end{document}

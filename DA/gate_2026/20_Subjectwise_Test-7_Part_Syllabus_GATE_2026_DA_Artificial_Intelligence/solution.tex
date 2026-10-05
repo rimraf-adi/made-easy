@@ -1,0 +1,956 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in,top=0.9in,bottom=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage[export]{adjustbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{GATE Solutions}}
+\fancyhead[R]{\small Subjectwise Test-7 Part Syllabus GATE 2026 DA Artificial Intelligence}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries GATE Data Science and Artificial Intelligence (DA)}\\[0.3em]
+  {\large\bfseries Subjectwise Test-7 Part Syllabus GATE 2026 DA Artificial Intelligence}\\[0.4em]
+  {\normalsize\bfseries DETAILED SOLUTIONS}\\[0.6em]
+  \rule{\linewidth}{1pt}
+\end{center}
+
+\vspace{0.4em}
+\noindent\rule{\linewidth}{0.6pt}
+\vspace{1em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.1} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0001.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.2} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.3} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.4} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+$\bullet$ BFS expands nodes in order of increasing depth. If all edge costs are equal and positive, path cost increases with depth. Hence, BFS returns the solution with the lowest path cost and is optimal. So, \textit{S}\textsubscript{1} is correct.
+\newline
+
+$\bullet$ BFS is complete in any finite search space because it systematically explores all nodes at each depth level. Its time and space complexity are finite in such spaces, though both can be exponential in the worst case (Ο(\textit{b\textsuperscript{d}})). Thus, it guarantees finding a solution if one exists. So, \textit{S}\textsubscript{2}
+\newline
+
+is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.5} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0003.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.6} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+\newline
+
+$\bullet$ Markov blanket of a node includes all the nodes that directly affect it or are affected by it --- that means its parents, children, and co-parents (other parents of its children). Once you know these, the node has no influence from the rest of the network. So, S\textsubscript{1} is correct.
+\newline
+
+$\bullet$ ``All nodes within two edges'' is too broad --- some of those nodes may have no role in influencing the node. The Markov blanket depends on relationships, not just distance. So, S\textsubscript{2 }is incorrect.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.7} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+Technically, the \textit{A}* algorithm should be called simply \textit{A} if the heuristic is an underestimate of the
+\newline
+
+actual cost. However it will continued to be called \textit{A}* because the implementation is the same and
+\newline
+
+the game programming community does not distinguish \textit{A} from \textit{A}*.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.8} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a, c)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0009.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.9} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+$\bullet$ Beam Search limits the number of nodes explored at each level. If the optimal path is outside the top-k nodes, it may be pruned, and no solution will be found-even if one exists. So, \textit{S}\textsubscript{1} is correct. $\bullet$ When the beam width is set to 1, beam search behaves like Greedy Best-First Search. It always
+\newline
+
+expands the single best-looking node based on the heuristic, ignoring all others. So, \textit{S}\textsubscript{2} is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.10} \hfill \textbf{[MSQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,B,C,D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+\newline
+
+(a) Every woman nurse admire some doctor.
+\newline
+
+∴ Option (a) is correct.
+\newline
+
+(b) Every woman who is a nurse admires every doctor.
+\newline
+
+(c) If a person is not women or is a nurse he/she admires some doctor.
+\newline
+
+(d) The is some doctor who is admired by every woman nurse.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.11} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+\newline
+
+$\bullet$ Belief Propagation gives exact results only on tree-structured graphs, it requires the graph to be a single connected acyclic structure (a tree), If the graph has loops, it becomes approximate (Loopy BP). So, \textit{S}\textsubscript{1} is correct.
+\newline
+
+$\bullet$ Gibbs Sampling is a stochastic sampling-based method (MCMC), it does not provide exact results in finite time, Exactness is only achieved asymptotically with infinite samples under certain conditions. So, \textit{S}\textsubscript{2} is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.12} \hfill \textbf{[NAT $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{0.5816}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+0.5816 [0.58 - 0.59]
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0015.png}\end{center}
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0016.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.13} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b, c)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0018.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.14} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+\newline
+
+$\bullet$ Greedy Best-First Search selects the node with the lowest heuristic value h(n), which estimates
+\newline
+
+the cost to reach the goal. It ignores the path cost from the start node (g(n)). So, option (a) is
+\newline
+
+correct and option (b) is incorrect.
+\newline
+
+$\bullet$ Uniform Cost Search selects the node with the lowest path cost from the start node (g(n)), not
+\newline
+
+based on the heuristic estimate to the goal. Hence, it does not use h(n). So, option (c) is
+\newline
+
+incorrect.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.15} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+Both are correct translations of the sentence S.
+\newline
+
+Hence (c) is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.16} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+\newline
+
+$\bullet$ Breadth-First Search (BFS) stores all nodes at the current level, which can result in exponential space complexity in the worst case.
+\newline
+
+Beam Search stores only the top k best nodes per level (where k is the beam width), thereby reducing space usage significantly. So, \textit{S}\textsubscript{1} is incorrect.
+\newline
+
+$\bullet$ Best-First Search: Uses a priority queue and can store many generated nodes --- space usage can be large.
+\newline
+
+Beam Search: Stores only a fixed number (beam width) of best candidates, making it more memory-efficient. So, \textit{S}\textsubscript{2} is incorrect.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.17} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a, c)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0020.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.18} \hfill \textbf{[NAT $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{0.36}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+0.36
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0021.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.19} \hfill \textbf{[MSQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C,A,B,D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+$\bullet$ BFS selects nodes based on depth, not left/right position. If a deeper goal is on the left, BFS may still choose a shallower goal elsewhere. So, option (a) is incorrect.
+\newline
+
+$\bullet$ BFS explores all nodes at the current depth before going deeper, so it cannot miss the shallowest goal. So, option (b) is incorrect.
+\newline
+
+$\bullet$ BFS expands nodes level by level, it is guaranteed to find the first goal at the lowest depth. So, option (c) is correct.
+\newline
+
+$\bullet$ If the goal is at finite depth, BFS will reach it even in an infinite tree. Only DFS can get stuck in infinite branches, not BFS. So, option (d) is incorrect.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.20} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0023.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.21} \hfill \textbf{[NAT $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{0.7}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+0.70 [0.68 - 0.72]
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0024.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.22} \hfill \textbf{[MSQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B,A,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+\newline
+
+$\bullet$ Although polytrees (singly connected DAGs) allow for tractable inference using belief propagation, tractability is not unconditional.
+\newline
+
+Algorithmic complexity still scales linearly with network size; thus, the term ``always tractable'' is an over generalization. So, option (a) is incorrect.
+\newline
+
+$\bullet$ In multiply connected Bayesian networks (with undirected cycles), inference requires computational resources that grow exponentially in the worst case.
+\newline
+
+This problem is proven to be NP-hard, due to the combinatorial explosion of joint dependencies.
+\newline
+
+So, option (b) is correct.
+\newline
+
+$\bullet$ While belief propagation enables exact inference in polytrees, the run time is linear in the
+\newline
+
+number of nodes and edges.
+\newline
+
+Claiming it works in constant time is incorrect, as complexity still depends on the network's topological structure. So, option (c) is incorrect.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.23} \hfill \textbf{[NAT $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{0.56}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+0.56 [0.55 - 0.56]
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0025.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.24} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a, c)
+\newline
+
+$\bullet$ Iterative Deepening DFS (IDDFS) combines the benefits of DFS and BFS. It performs depthlimited searches repeatedly, increasing the limit one level at a time. At each iteration, it uses a fixed predefined depth. So, option (a) is correct.
+\newline
+
+$\bullet$ BFS explores all nodes at a particular depth level before moving to the next. It continues until the goal is found and does not stop at any predefined depth, unlike Depth-Limited Search.
+\newline
+
+So, option (b) is incorrect.
+\newline
+
+$\bullet$ DLS restricts the search to a fixed depth. If the goal node lies beyond this limit, it will not be
+\newline
+
+explored --- causing the search to fail even if the goal is reachable. So, option (c) is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.25} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+\newline
+
+$\bullet$ Stochastic simulation indeed uses random sampling to model or approximate systems where exact analytic computation is difficult or intractable. So, \textit{S}\textsubscript{1} is correct.
+\newline
+
+$\bullet$ Monte Carlo methods are classic stochastic techniques for estimating numerical values (like expected values or integrals) using repeated random sampling. So, \textit{S}\textsubscript{2} is correct.
+\newline
+
+$\bullet$ In high-dimensional spaces, naive random sampling becomes inefficient. Methods like Importance Sampling and Markov Chain Monte Carlo (MCMC) are used to concentrate sampling in more relevant, high-probability regions-thereby increasing efficiency and accuracy.
+\newline
+
+So, \textit{S}\textsubscript{3} is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.26} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,B,D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a, b, d)
+\newline
+
+$\bullet$ Beam Search is a heuristic search that selects only the top-k scoring nodes at each level. This reduces memory usage while guiding the search using a heuristic function. So, option (a) is correct.
+\newline
+
+$\bullet$ Beam Search becomes complete and optimal only if the beam width is large enough to cover all nodes. In that case, it behaves like Breadth-First Search and does not miss any paths. So, option (b) is correct.
+\newline
+
+$\bullet$ Beam Search does not expand all nodes at each level. It evaluates all, but then keeps only the
+\newline
+
+best k nodes, limiting memory. So, option (c) is incorrect.
+\newline
+
+$\bullet$ Beam Search may discard the optimal path if it is not in the top-k at any level. Once a path is
+\newline
+
+pruned, it is never reconsidered --- even if it could lead to the goal So, option (d) is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.27} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0027.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.28} \hfill \textbf{[MSQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C,A,B,D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+$\bullet$ Admissibility and consistency are required for A* to guarantee optimality.
+\newline
+
+Greedy Best-First Search can work even with inadmissible heuristics, though it may give nonoptimal
+\newline
+
+solutions. So, option (a) is incorrect.
+\newline
+
+$\bullet$ This describes the g(n) (path cost so far), which Greedy Best-First Search ignores completely.
+\newline
+
+So, option (b) is incorrect.
+\newline
+
+$\bullet$ This matches the behavior of Greedy Best-First Search: it expands nodes only based on h(n)
+\newline
+
+the estimated cost to the goal. So, option (c) is correct.
+\newline
+
+$\bullet$ This describes f(n) = g(n) + h(n), used in A* Search not in Greedy Best-First Search. So, option
+\newline
+
+(d) is incorrect.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.29} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C,D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b, d)
+\newline
+
+$\bullet$ Variable ordering has a major impact on inference complexity in algorithms like variable
+\newline
+
+elimination and junction tree.
+\newline
+
+A poor ordering can result in large intermediate factors, increasing time and space requirements.
+\newline
+
+So, option (a) is incorrect.
+\newline
+
+$\bullet$ The size of intermediate factors created during variable elimination depends on the variable
+\newline
+
+elimination order.
+\newline
+
+An optimal ordering minimizes these sizes, improving computational efficiency.
+\newline
+
+This is key to keeping inference tractable in large graphs. So, option (b) is correct.
+\newline
+
+$\bullet$ Junction Tree construction involves moralization and triangulation, which are affected by the
+\newline
+
+elimination order.
+\newline
+
+Different orderings can result in different tree widths, impacting the efficiency of message
+\newline
+
+passing.
+\newline
+
+So, variable ordering does influence junction tree construction. So, option (c) is incorrect.
+\newline
+
+$\bullet$ If a variable is irrelevant (i.e., conditionally independent of the query given evidence), it
+\newline
+
+doesn't affect the result.
+\newline
+
+Removing such variables reduces the number of nodes in the graph.
+\newline
+
+This simplifies the model and saves computational effort during inference. So, option (d) is
+\newline
+
+correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.30} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0029.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.31} \hfill \textbf{[NAT $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{0.4}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+0.4
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0031.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.32} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+\newline
+
+Alpha-Beta pruning skips branches in the Min-Max tree that cannot affect the final decision.
+\newline
+
+It reduces the number of nodes evaluated without changing the result.
+\newline
+
+This makes the search more efficient while preserving optimality.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.33} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0034.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\end{document}

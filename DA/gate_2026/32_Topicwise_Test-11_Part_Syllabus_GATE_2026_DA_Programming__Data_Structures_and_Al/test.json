@@ -1,0 +1,566 @@
+{
+  "num": 32,
+  "title": "Topicwise Test-11 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/047_Topicwise Test-11 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms-2.html",
+  "question_count": 17,
+  "image_count": 36,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following recurrence relation:Which of the following is false?",
+      "question_latex": "Consider the following recurrence relation:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nWhich of the following is false?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.T(n) = Ο(n)c,c≥ 0.5",
+          "latex": "\\textit{T}(\\textit{n}) = Ο(\\textit{n})\\textsuperscript{c}, \\textit{c} $\\ge$ 0.5"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the array:A = [38, 27, 43, 3, 9, 82, 10, 50, 76, 19]What is the stack depth of the recursion and the total number of comparisons performed while sorting the array using merge sort?",
+      "question_latex": "Consider the array:\n\\newline\n\nA = [38, 27, 43, 3, 9, 82, 10, 50, 76, 19]\n\\newline\n\nWhat is the stack depth of the recursion and the total number of comparisons performed while sorting the array using merge sort?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4, 20",
+          "latex": "4, 20"
+        },
+        {
+          "option": "B",
+          "text": "B.5, 21",
+          "latex": "5, 21"
+        },
+        {
+          "option": "C",
+          "text": "C.4, 21",
+          "latex": "4, 21"
+        },
+        {
+          "option": "D",
+          "text": "D.5, 20",
+          "latex": "5, 20"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A search algorithm is defined as follows:• First, it performs a Linear Search on the first k elements of a sorted array of size n.• If the key is not found in the first k elements, it performs a Binary Search on the remaining (n–k) elements.Assume that the key is present uniformly at random in the array.If all operations (comparison, jump, etc.) take unit time, what is the expected number of comparisonsrequired to search for the key using this algorithm?",
+      "question_latex": "A search algorithm is defined as follows:\n\\newline\n\n$\\bullet$ First, it performs a Linear Search on the first k elements of a sorted array of size n.\n\\newline\n\n$\\bullet$ If the key is not found in the first k elements, it performs a Binary Search on the remaining (\\textit{n} -- \\textit{k}) elements.\n\\newline\n\nAssume that the key is present uniformly at random in the array.\n\\newline\n\nIf all operations (comparison, jump, etc.) take unit time, what is the expected number of comparisons\n\\newline\n\nrequired to search for the key using this algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.log2(n)",
+          "latex": "log\\textsubscript{2}(\\textit{n})"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements about Dijkstra’s algorithm and Bellman-Ford algorithm for finding single-source shortest paths in a graph with V vertices and E edges.1. Dijkstra’s algorithm (using a binary heap and adjacency list) has a better time complexity than Bellman-Ford for sparse graphs.2. Bellman-Ford algorithm always requires Ο(V × E) time, whereas Dijkstra (with min-heap) runs in Ο((V + E) log V) time.3. Both Dijkstra and Bellman-Ford require Ο(V) space to store distances and Ο(E) space for the graph representation.4. Bellman-Ford is faster than Dijkstra for graphs with dense positive weights.Which of the above statements are correct?",
+      "question_latex": "Consider the following statements about Dijkstra's algorithm and Bellman-Ford algorithm for finding single-source shortest paths in a graph with V vertices and E edges.\n\\newline\n\n1. Dijkstra's algorithm (using a binary heap and adjacency list) has a better time complexity than Bellman-Ford for sparse graphs.\n\\newline\n\n2. Bellman-Ford algorithm always requires Ο(V $\\times$ E) time, whereas Dijkstra (with min-heap) runs in Ο((V + E) log V) time.\n\\newline\n\n3. Both Dijkstra and Bellman-Ford require Ο(V) space to store distances and Ο(E) space for the graph representation.\n\\newline\n\n4. Bellman-Ford is faster than Dijkstra for graphs with dense positive weights.\n\\newline\n\nWhich of the above statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1 and 2 only",
+          "latex": "1 and 2 only"
+        },
+        {
+          "option": "B",
+          "text": "B.1, 3 and 4 only",
+          "latex": "1, 3 and 4 only"
+        },
+        {
+          "option": "C",
+          "text": "C.1, 2 and 3 only",
+          "latex": "1, 2 and 3 only"
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Given an array ofnintegers, where each element is at mostdpositions away from its correctposition. When applying Merge Sort, which of the following is correct?",
+      "question_latex": "Given an array of \\textit{n} integers, where each element is at most \\textit{d} positions away from its correct\n\\newline\n\nposition. When applying Merge Sort, which of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The time complexity is Ο(nlogn), with lower constant factors due to the near-sorted array.",
+          "latex": "The time complexity is Ο(\\textit{n} log \\textit{n}), with lower constant factors due to the near-sorted array."
+        },
+        {
+          "option": "B",
+          "text": "B.The time complexity is Ο(n2) due to inefficiencies in merging nearly sorted elements.",
+          "latex": "The time complexity is Ο(\\textit{n}\\textsuperscript{2}) due to inefficiencies in merging nearly sorted elements."
+        },
+        {
+          "option": "C",
+          "text": "C.The time complexity improves to Ο(nlogd) because elements are close to their correct positions.",
+          "latex": "The time complexity improves to Ο(\\textit{n} log \\textit{d}) because elements are close to their correct positions."
+        },
+        {
+          "option": "D",
+          "text": "D.The time complexity remains Ο(nlogn), but the merging step takes longer due to the nearly sorted elements.",
+          "latex": "The time complexity remains Ο(\\textit{n} log \\textit{n}), but the merging step takes longer due to the nearly sorted elements."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)• Merge Sort has a fixed time complexity of Ο(n log n), regardless of whether the array isnearly sorted. The array being nearly sorted does not affect the overall time complexity butmay improve constant factors (fewer swaps/moves). So, option (a) is correct.• Merge Sort will still perform efficiently and will not degrade to Ο(n2). So, option (b) is incorrect.• The time complexity does not change with the value of d. So, option (c) is incorrect.• Merging will be faster due to fewer moves or swaps in nearly sorted arrays, not slower. So,option (d) is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Merge Sort has a fixed time complexity of Ο(n log n), regardless of whether the array is\n\\newline\n\nnearly sorted. The array being nearly sorted does not affect the overall time complexity but\n\\newline\n\nmay improve constant factors (fewer swaps/moves). So, option (a) is correct.\n\\newline\n\n$\\bullet$ Merge Sort will still perform efficiently and will not degrade to Ο(\\textit{n}\\textsuperscript{2}). So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ The time complexity does not change with the value of d. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ Merging will be faster due to fewer moves or swaps in nearly sorted arrays, not slower. So,\n\\newline\n\noption (d) is incorrect."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following directed graph have 6 nodes and 7 edges.LetTDis the DFS traversal of the given tree. Then which is/are true forTD.",
+      "question_latex": "Consider the following directed graph have 6 nodes and 7 edges.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nLet \\textit{T\\textsubscript{D}} is the DFS traversal of the given tree. Then which is/are true for \\textit{T\\textsubscript{D}}.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.∀TD, edges [B, C] and [C, D] always inTD.",
+          "latex": "∀\\textit{T\\textsubscript{D}}, edges [B, C] and [C, D] always in \\textit{T\\textsubscript{D}}."
+        },
+        {
+          "option": "B",
+          "text": "B.∃TD, where it forms a forest, with no cross edge.",
+          "latex": "∃\\textit{T\\textsubscript{D}}, where it forms a forest, with no cross edge."
+        },
+        {
+          "option": "C",
+          "text": "C.∀TD, have two back edges and no forward edge.",
+          "latex": "∀\\textit{T\\textsubscript{D}}, have two back edges and no forward edge."
+        },
+        {
+          "option": "D",
+          "text": "D.∃TD, having one cross edge, with two back edges.",
+          "latex": "∃\\textit{T\\textsubscript{D}}, having one cross edge, with two back edges."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements are TRUE regarding Linear Search and Binary Search?S1: Linear Search works on both sorted and unsorted arrays, whereas Binary Search only works on sorted arrays.S2: The worst-case time complexity of Linear Search is Ο(n), while Binary Search has Ο(log n).S3: Binary Search is always faster than Linear Search in all scenarios.S4: Insertion and deletion operations are generally easier in arrays where Linear Search is usedcompared to arrays optimized for Binary Search.",
+      "question_latex": "Which of the following statements are TRUE regarding Linear Search and Binary Search?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Linear Search works on both sorted and unsorted arrays, whereas Binary Search only works on sorted arrays.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The worst-case time complexity of Linear Search is Ο(n), while Binary Search has Ο(log n).\n\\newline\n\n\\textit{S}\\textsubscript{3} : Binary Search is always faster than Linear Search in all scenarios.\n\\newline\n\n\\textit{S}\\textsubscript{4} : Insertion and deletion operations are generally easier in arrays where Linear Search is used\n\\newline\n\ncompared to arrays optimized for Binary Search.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1,S2andS4",
+          "latex": "Only \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "C",
+          "text": "C.All statementsS1,S2,S3andS4",
+          "latex": "All statements \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2}, \\textit{S}\\textsubscript{3} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "D",
+          "text": "D.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• Linear search doesn't need the array to be sorted; Binary Search does. So,S1is true.• Time complexities are correct. So,S2is true.• Binary Search is not faster in all cases (e.g., small or unsorted arrays). So,S3is false.• Binary Search requires sorted arrays, making insert/delete more complex due to. So,S4istrue.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ Linear search doesn't need the array to be sorted; Binary Search does. So, \\textit{S}\\textsubscript{1} is true.\n\\newline\n\n$\\bullet$ Time complexities are correct. So, \\textit{S}\\textsubscript{2} is true.\n\\newline\n\n$\\bullet$ Binary Search is not faster in all cases (e.g., small or unsorted arrays). So, \\textit{S}\\textsubscript{3} is false.\n\\newline\n\n$\\bullet$ Binary Search requires sorted arrays, making insert/delete more complex due to. So, \\textit{S}\\textsubscript{4} is\n\\newline\n\ntrue."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements about Insertion Sort and Selection Sort for sorting an array ofndistinct numbers:P: Insertion Sort is faster than Selection Sort for nearly sorted arrays.Q: Selection Sort always performs Θ(n2) comparisons and swapPings regardless of input.R: Insertion Sort can perform fewer than Θ(n2) comparisons on some inputs.S: Selection Sort performs fewer swaps than Insertion Sort in the worst case.Which of the following options is correct?",
+      "question_latex": "Consider the following statements about Insertion Sort and Selection Sort for sorting an array of \\textit{n} distinct numbers:\n\\newline\n\n\\textbf{P} : Insertion Sort is faster than Selection Sort for nearly sorted arrays.\n\\newline\n\n\\textbf{Q} : Selection Sort always performs $\\Theta$(\\textit{n}\\textsuperscript{2}) comparisons and swapPings regardless of input.\n\\newline\n\n\\textbf{R} : Insertion Sort can perform fewer than $\\Theta$(\\textit{n}\\textsuperscript{2}) comparisons on some inputs.\n\\newline\n\n\\textbf{S} : Selection Sort performs fewer swaps than Insertion Sort in the worst case.\n\\newline\n\nWhich of the following options is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Only P and R are true",
+          "latex": "Only P and R are true"
+        },
+        {
+          "option": "B",
+          "text": "B.Only Q, R, and S are true",
+          "latex": "Only Q, R, and S are true"
+        },
+        {
+          "option": "C",
+          "text": "C.All P, Q, R, and S are true",
+          "latex": "All P, Q, R, and S are true"
+        },
+        {
+          "option": "D",
+          "text": "D.Only P, R, and S are true",
+          "latex": "Only P, R, and S are true"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the array:Which of the following is/are true?",
+      "question_latex": "Consider the array:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n\n\n\n\nWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.arr[ ] = {8, 13, 14, 17, 56, 42, 15, 23} after 2 recursive passes",
+          "latex": "arr[ ] = \\{8, 13, 14, 17, 56, 42, 15, 23\\} after 2 recursive passes"
+        },
+        {
+          "option": "B",
+          "text": "B.arr[ ] = {8, 13, 14, 17, 23, 42, 56, 15} after 3 recursive passes",
+          "latex": "arr[ ] = \\{8, 13, 14, 17, 23, 42, 56, 15\\} after 3 recursive passes"
+        },
+        {
+          "option": "C",
+          "text": "C.arr[ ] = {8, 13, 14, 15, 17, 42, 56, 23} after 4 recursive passes",
+          "latex": "arr[ ] = \\{8, 13, 14, 15, 17, 42, 56, 23\\} after 4 recursive passes"
+        },
+        {
+          "option": "D",
+          "text": "D.arr[ ] = {17, 8, 14, 13, 15, 23, 56, 42} after 1 recursive passes",
+          "latex": "arr[ ] = \\{17, 8, 14, 13, 15, 23, 56, 42\\} after 1 recursive passes"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following directed, unweighted graph:Which of the following is the correct Breadth First Search (BFS) traversal for above graph (LHS node searches first than moves to RHS nodes in each option).",
+      "question_latex": "Consider the following directed, unweighted graph:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\nWhich of the following is the correct Breadth First Search (BFS) traversal for above graph (LHS node searches first than moves to RHS nodes in each option).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.EABGFCD",
+          "latex": "EABGFCD"
+        },
+        {
+          "option": "B",
+          "text": "B.ABECDFG",
+          "latex": "ABECDFG"
+        },
+        {
+          "option": "C",
+          "text": "C.CABEDGF",
+          "latex": "CABEDGF"
+        },
+        {
+          "option": "D",
+          "text": "D.GFBECAD",
+          "latex": "GFBECAD"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following undirected weighted graph G(V, E), where V is the set of vertices and E is the set of edges and all edge weights are positive and non-zero.Consider the following conditions:1. Edge (EF), never part of minimum spanning tree.2. Edge (DF), may/may not be the part of MST.3. Edge (EB), always be the part of MST.Which of the following is/are true, such that all conditions always satisfies.",
+      "question_latex": "Consider the following undirected weighted graph G(V, E), where V is the set of vertices and E is the set of edges and all edge weights are positive and non-zero.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\nConsider the following conditions:\n\\newline\n\n1. Edge (EF), never part of minimum spanning tree.\n\\newline\n\n2. Edge (DF), may/may not be the part of MST.\n\\newline\n\n3. Edge (EB), always be the part of MST.\n\\newline\n\nWhich of the following is/are true, such that all conditions always satisfies.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.x> 3, y ≤ 3, are necessary and sufficient, but z can be anything.",
+          "latex": "\\textit{x} > 3, y $\\le$ 3, are necessary and sufficient, but z can be anything."
+        },
+        {
+          "option": "B",
+          "text": "B.Kruskal’s selection order of edges could be {EB, AE, AG, GF, AC, CD} forx= 4, y = 2 and z = 5.",
+          "latex": "Kruskal's selection order of edges could be \\{EB, AE, AG, GF, AC, CD\\} for \\textit{x} = 4, y = 2 and z = 5."
+        },
+        {
+          "option": "C",
+          "text": "C.Prim’s selection order of edges could be {CA, AE, AG, EB, DF, GF}, forx= 5, y = 1 and z = 5 (source node C)",
+          "latex": "Prim's selection order of edges could be \\{CA, AE, AG, EB, DF, GF\\}, for \\textit{x} = 5, y = 1 and z = 5 (source node C)"
+        },
+        {
+          "option": "D",
+          "text": "D.G have exact two MST.",
+          "latex": "G have exact two MST."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)x > 3, y ≤ 3, z = 5 are necessary and sufficient conditions.[z = 5] is mandatory condition, otherwise (DF) either always part of MST if z < 5 or (DF) alwaysexcludes from MST if z > 5.",
+      "solution_latex": "(b, d)\n\\newline\n\nx > 3, y $\\le$ 3, z = 5 are necessary and sufficient conditions.\n\\newline\n\n[z = 5] is mandatory condition, otherwise (DF) either always part of MST if z < 5 or (DF) always\n\\newline\n\nexcludes from MST if z > 5."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Directed graph G(V, E) with 8 vertices numbered 0 to 7. The graph is represented using an adjacency list as follows, where each entryindicates an edge from the current vertex to vertexwith weightAssume that Dijkstra’s algorithm is executed from source vertex 0. Consider the following statements:",
+      "question_latex": "Directed graph G(V, E) with 8 vertices numbered 0 to 7. The graph is represented using an adjacency list as follows, where each entry \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}} indicates an edge from the current vertex to vertex \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} with weight \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\nAssume that Dijkstra's algorithm is executed from source vertex 0. Consider the following statements:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Dijkstra’s algorithm will compute incorrect shortest path distances for at most three vertex due to the negative weight on edge (2 → 1).",
+          "latex": "Dijkstra's algorithm will compute incorrect shortest path distances for at most three vertex due to the negative weight on edge (2 $\\to$ 1)."
+        },
+        {
+          "option": "B",
+          "text": "B.The shortest path from 0 to 5 is: 0 → 2 → 1 → 3 → 5 with total cost = 4, but not computed by Dijkstra’s algorithm.",
+          "latex": "The shortest path from 0 to 5 is: 0 $\\to$ 2 $\\to$ 1 $\\to$ 3 $\\to$ 5 with total cost = 4, but not computed by Dijkstra's algorithm."
+        },
+        {
+          "option": "C",
+          "text": "C.Dijkstra will skip updating the cost of node 5 via node 6 even though it offers a better path.",
+          "latex": "Dijkstra will skip updating the cost of node 5 via node 6 even though it offers a better path."
+        },
+        {
+          "option": "D",
+          "text": "D.Time complexity of Dijkstra using min-heap and adjacency list is Ο((V + E) log V), and it remains valid even if some edges have negative weights.",
+          "latex": "Time complexity of Dijkstra using min-heap and adjacency list is Ο((V + E) log V), and it remains valid even if some edges have negative weights."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)• Dijkstra cannot handle negative weights correctly. Edge (2 → 1) has weight –5, so once node 1is finalized with a higher cost (via 0 → 1), Dijkstra won’t re-update it using the better path 0 → 2 → 1.• The claimed path 0 → 2 → 1 → 3 → 5 is the shortest since, 0 → 2 (–2), 2 → 1 (–3), 1 → 3 (0), 3 → 5 (4) = 4.• As per Dijkstra’s design, once a node is “visited” or “finalized”, it is not revisited. Since node 6is reached via node with cost 8, Dijkstra won’t consider 0 → 2 → 1 = 2 + (–5) = –3, which isbetter. So, option (c) is true.• The time complexity Ο((V + E) log V) holds only when all edge weights are non-negative.The presence of negative weights invalidates Dijkstra’s correctness and assumptions. So, option (d) is false.",
+      "solution_latex": "(b, c)\n\\newline\n\n$\\bullet$ Dijkstra cannot handle negative weights correctly. Edge (2 $\\to$ 1) has weight --5, so once node 1\n\\newline\n\nis finalized with a higher cost (via 0 $\\to$ 1), Dijkstra won't re-update it using the better path 0 $\\to$ 2 $\\to$ 1.\n\\newline\n\n$\\bullet$ The claimed path 0 $\\to$ 2 $\\to$ 1 $\\to$ 3 $\\to$ 5 is the shortest since, 0 $\\to$ 2 (--2), 2 $\\to$ 1 (--3), 1 $\\to$ 3 (0), 3 $\\to$ 5 (4) = 4.\n\\newline\n\n$\\bullet$ As per Dijkstra's design, once a node is ``visited'' or ``finalized'', it is not revisited. Since node 6\n\\newline\n\nis reached via node with cost 8, Dijkstra won't consider 0 $\\to$ 2 $\\to$ 1 = 2 + (--5) = --3, which is\n\\newline\n\nbetter. So, option (c) is true.\n\\newline\n\n$\\bullet$ The time complexity Ο((V + E) log V) holds only when all edge weights are non-negative.\n\\newline\n\nThe presence of negative weights invalidates Dijkstra's correctness and assumptions. So, option (d) is false."
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "A server can handle only one request at a time. Consider the given a list of data processing requests, where each request has a start time, end time (exclusive), and a reward. The server must choose a subset of non-overlapping requests to maximize the total reward.The requests are as follows:If a greedy algorithm is applied that selects the request with the earliest finishing time at each step (among remaining non-overlapping ones), what is the maximum total reward obtained?",
+      "question_latex": "A server can handle only one request at a time. Consider the given a list of data processing requests, where each request has a start time, end time (exclusive), and a reward. The server must choose a subset of non-overlapping requests to maximize the total reward.\n\\newline\n\nThe requests are as follows:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\nIf a greedy algorithm is applied that selects the request with the earliest finishing time at each step (among remaining non-overlapping ones), what is the maximum total reward obtained?",
+      "options": [],
+      "answer": "85",
+      "solution_text": "85",
+      "solution_latex": "85\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Let G = (V, E) be a directed graph with possibly negative edge weights, but no negative-weight cycles reachable from a source vertex s ∈ V. Suppose a function h :is defined such that:That is, for any vertexgives the minimum of the maximum edge weight over all paths (P) from s to v.Now define a new edge weight functionWhich of the followings must be TRUE?",
+      "question_latex": "Let G = (V, E) be a directed graph with possibly negative edge weights, but no negative-weight cycles reachable from a source vertex s $\\in$ V. Suppose a function h : \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}} is defined such that:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nThat is, for any vertex \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}} gives the minimum of the maximum edge weight over all paths (P) from s to v.\n\\newline\n\nNow define a new edge weight function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n\n\\newline\n\nWhich of the followings must be TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A directed graph G(V, E) with |V| = 6 and |E| = 9 contains a few negative-weight edges but no negative-weight cycles.The graph is represented using an adjacency listA variant of the Bellman-Ford algorithm is run from a source vertex S = 0.After 5 full iterations of edge relaxations, the distance array dist[ ] contains final shortest path distances from S to all other nodes.Suppose the edge list is as follows:(0 → 1, 4), (0 → 2, 5),(1 → 2, –3), (2 → 3, 2),(3 → 1, 1), (1 → 4, 6),(2 → 5, 4), (5 → 3, –2),(4 → 5, –1)Based on this, which of the following statements are necessarily TRUE?",
+      "question_latex": "A directed graph G(V, E) with |V| = 6 and |E| = 9 contains a few negative-weight edges but no negative-weight cycles.\n\\newline\n\nThe graph is represented using an adjacency list \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0034.png}} A variant of the Bellman-Ford algorithm is run from a source vertex S = 0.\n\\newline\n\nAfter 5 full iterations of edge relaxations, the distance array dist[ ] contains final shortest path distances from S to all other nodes.\n\\newline\n\nSuppose the edge list is as follows:\n\\newline\n\n(0 $\\to$ 1, 4), (0 $\\to$ 2, 5),\n\\newline\n\n(1 $\\to$ 2, --3), (2 $\\to$ 3, 2),\n\\newline\n\n(3 $\\to$ 1, 1), (1 $\\to$ 4, 6),\n\\newline\n\n(2 $\\to$ 5, 4), (5 $\\to$ 3, --2),\n\\newline\n\n(4 $\\to$ 5, --1)\n\\newline\n\nBased on this, which of the following statements are necessarily TRUE?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Bellman-Ford will update the distance to at least one vertex in every iteration, including the 5th.",
+          "latex": "Bellman-Ford will update the distance to at least one vertex in every iteration, including the 5\\textsuperscript{th}."
+        },
+        {
+          "option": "B",
+          "text": "B.The presence of the cycle (1 → 2 → 3 → 1) with total weight 0 implies that Bellman-Ford may keep updating distances indefinitely.",
+          "latex": "The presence of the cycle (1 $\\to$ 2 $\\to$ 3 $\\to$ 1) with total weight 0 implies that Bellman-Ford may keep updating distances indefinitely."
+        },
+        {
+          "option": "C",
+          "text": "C.The final distances will be accurate after at most 5 iterations.",
+          "latex": "The final distances will be accurate after at most 5 iterations."
+        },
+        {
+          "option": "D",
+          "text": "D.If we add an edge (3 → 0, –10), Bellman-Ford will detect a negative-weight cycle in the 6thiteration.",
+          "latex": "If we add an edge (3 $\\to$ 0, --10), Bellman-Ford will detect a negative-weight cycle in the 6\\textsuperscript{th }iteration."
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider an array of n distinct integers (wherenis a power of 2 andn≥ 8). A divide-and-conquer algorithm computes the maximum and the third maximum elements as follows:• Divide the array recursively into halves until subarrays of size ≤ 4.• At the base level, compute the top 3 elements using direct comparisons.• At each merge step, compute the top 3 of a merged subarray using only the top 3 elements from each half.What is the worst-case time complexity of this algorithm?",
+      "question_latex": "Consider an array of n distinct integers (where \\textit{n} is a power of 2 and \\textit{n} $\\ge$ 8). A divide-and-conquer algorithm computes the maximum and the third maximum elements as follows:\n\\newline\n\n$\\bullet$ Divide the array recursively into halves until subarrays of size $\\le$ 4.\n\\newline\n\n$\\bullet$ At the base level, compute the top 3 elements using direct comparisons.\n\\newline\n\n$\\bullet$ At each merge step, compute the top 3 of a merged subarray using only the top 3 elements from each half.\n\\newline\n\nWhat is the worst-case time complexity of this algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Θ(nlogn)",
+          "latex": "$\\Theta$(\\textit{n} log \\textit{n})"
+        },
+        {
+          "option": "B",
+          "text": "B.Θ(n)",
+          "latex": "$\\Theta$(\\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.Θ(nlog3logn)",
+          "latex": "$\\Theta$(\\textit{n} log\\textsubscript{3} log \\textit{n})"
+        },
+        {
+          "option": "D",
+          "text": "D.Θ(n log2n)",
+          "latex": "$\\Theta$(n log\\textsuperscript{2} \\textit{n})"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider a directed graph G = (V, E) G = (V, E) with negative weight edges but no negativeweight cycles. The Floyd-Warshall algorithm is applied to compute all-pairs shortest paths.Which of the following are TRUE about the Floyd-Warshall algorithm?",
+      "question_latex": "Consider a directed graph G = (V, E) G = (V, E) with negative weight edges but no negative\n\\newline\n\nweight cycles. The Floyd-Warshall algorithm is applied to compute all-pairs shortest paths.\n\\newline\n\nWhich of the following are TRUE about the Floyd-Warshall algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Its time complexity is Ο(V3).",
+          "latex": "Its time complexity is Ο(V\\textsuperscript{3})."
+        },
+        {
+          "option": "B",
+          "text": "B.It works faster than Dijkstra for sparse graphs.",
+          "latex": "It works faster than Dijkstra for sparse graphs."
+        },
+        {
+          "option": "C",
+          "text": "C.It can detect negative weight cycles.",
+          "latex": "It can detect negative weight cycles."
+        },
+        {
+          "option": "D",
+          "text": "D.It is more efficient than Dijkstra for all-pairs shortest paths in dense graphs.",
+          "latex": "It is more efficient than Dijkstra for all-pairs shortest paths in dense graphs."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)• Floyd-Warshall has a time complexity of Ο(V3). So, option (a) is true.• Dijkstra is generally faster for sparse graphs. So, option (a) is false.• The algorithm detects negative weight cycles when D[i][i] < 0. So, option (c) is true.• Floyd-Warshall is often more efficient than Dijkstra in dense graphs for all-pairs shortestpaths. So, option (d) is true.",
+      "solution_latex": "(a, c, d)\n\\newline\n\n$\\bullet$ Floyd-Warshall has a time complexity of Ο(V\\textsuperscript{3}). So, option (a) is true.\n\\newline\n\n$\\bullet$ Dijkstra is generally faster for sparse graphs. So, option (a) is false.\n\\newline\n\n$\\bullet$ The algorithm detects negative weight cycles when D[\\textit{i}][\\textit{i}] < 0. So, option (c) is true.\n\\newline\n\n$\\bullet$ Floyd-Warshall is often more efficient than Dijkstra in dense graphs for all-pairs shortest\n\\newline\n\npaths. So, option (d) is true."
+    }
+  ]
+}

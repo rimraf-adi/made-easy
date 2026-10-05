@@ -1,0 +1,566 @@
+{
+  "num": 36,
+  "title": "Topicwise Test-15 Part Syllabus GATE 2026 DA Machine Learning (Part-2)",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/055_Topicwise Test-15 Part Syllabus GATE 2026 DA Machine Learning (Part-2).html",
+  "question_count": 17,
+  "image_count": 13,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: SVM can handle both linear and non-linear classification.S2: Kernel functions map data to higher dimensions for linear separation.Which following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : SVM can handle both linear and non-linear classification.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Kernel functions map data to higher dimensions for linear separation.\n\\newline\n\nWhich following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• SVM is a strong classifier that handles linear data by finding a separating hyperplane. For non-linear data, it uses Kernel functions to work with data that cannot be separated in the original space. Thus, SVM manages both linear and nonlinear problems. So,S1is correct.• Kernel functions map data implicitly into a higher-dimensional space, making non-linearly separable data separable by a hyperplane. This Kernel trick enables SVM to classify nonlinear data effectively. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ SVM is a strong classifier that handles linear data by finding a separating hyperplane. For non-linear data, it uses Kernel functions to work with data that cannot be separated in the original space. Thus, SVM manages both linear and nonlinear problems. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Kernel functions map data implicitly into a higher-dimensional space, making non-linearly separable data separable by a hyperplane. This Kernel trick enables SVM to classify nonlinear data effectively. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "In soft-margin SVM, slack variablesare used to:",
+      "question_latex": "In soft-margin SVM, slack variables \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} are used to:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Allow some data points to be within the margin or misclassified.",
+          "latex": "Allow some data points to be within the margin or misclassified."
+        },
+        {
+          "option": "B",
+          "text": "B.Guarantee zero training error.",
+          "latex": "Guarantee zero training error."
+        },
+        {
+          "option": "C",
+          "text": "C.Map data to a higher-dimensional space.",
+          "latex": "Map data to a higher-dimensional space."
+        },
+        {
+          "option": "D",
+          "text": "D.Normalize the input features.",
+          "latex": "Normalize the input features."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: The bias-variance tradeoff refers to the balance between underfitting and overfitting in predictive models.S2: High variance models tend to fit the training data very well but perform poorly on unseen data.Which following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The bias-variance tradeoff refers to the balance between underfitting and overfitting in predictive models.\n\\newline\n\n\\textit{S}\\textsubscript{2} : High variance models tend to fit the training data very well but perform poorly on unseen data.\n\\newline\n\nWhich following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• The bias-variance tradeoff refers to balancing underfitting and overfitting in a model. High bias causes underfitting where the model is too simple to capture the data pattern. High variance causes overfitting where the model fits training data too closely but fails on new data. So,S1is correct.• High variance models fit the training data very well, resulting in low training error. However, they perform poorly on unseen data because they do not generalize well, leading to overfitting. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ The bias-variance tradeoff refers to balancing underfitting and overfitting in a model. High bias causes underfitting where the model is too simple to capture the data pattern. High variance causes overfitting where the model fits training data too closely but fails on new data. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ High variance models fit the training data very well, resulting in low training error. However, they perform poorly on unseen data because they do not generalize well, leading to overfitting. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a soft margin SVM with a linear Kernel. The objective function includes a term for the slack variablewith regularization parameterc= 2. If the penalty is",
+      "question_latex": "Consider a soft margin SVM with a linear Kernel. The objective function includes a term for the slack variable \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}} with regularization parameter \\textit{c} = 2. If the penalty is\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4.2",
+          "latex": "4.2"
+        },
+        {
+          "option": "B",
+          "text": "B.3.24",
+          "latex": "3.24"
+        },
+        {
+          "option": "C",
+          "text": "C.2.2",
+          "latex": "2.2"
+        },
+        {
+          "option": "D",
+          "text": "D.1.6",
+          "latex": "1.6"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "For the SVM parameters:Compute the value of the decision functionf(x) for the pointx= [1, 3].",
+      "question_latex": "For the SVM parameters:\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}}\n\n\n\n\nCompute the value of the decision function \\textit{f}(\\textit{x}) for the point \\textit{x} = [1, 3].",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.-11",
+          "latex": "-11"
+        },
+        {
+          "option": "B",
+          "text": "B.-12",
+          "latex": "-12"
+        },
+        {
+          "option": "C",
+          "text": "C.10",
+          "latex": "10"
+        },
+        {
+          "option": "D",
+          "text": "D.-10",
+          "latex": "-10"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements about Decision Trees:S1: A fully grown decision tree has low bias and high variance.S2: Pruning a decision tree is a technique to reduce variance at the cost of increasing bias.Which of the above statements is/are correct?",
+      "question_latex": "Consider the following statements about Decision Trees:\n\\newline\n\n\\textit{S}\\textsubscript{1} : A fully grown decision tree has low bias and high variance.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Pruning a decision tree is a technique to reduce variance at the cost of increasing bias.\n\\newline\n\nWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• A fully grown tree perfectly fits training data (overfitting), so low bias, but it’s sensitive to small changes → high variance. So,S1is correct.• Pruning simplifies the tree → less overfitting (reduces variance), but may not capture all patterns (increases bias). So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ A fully grown tree perfectly fits training data (overfitting), so low bias, but it's sensitive to small changes $\\to$ high variance. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Pruning simplifies the tree $\\to$ less overfitting (reduces variance), but may not capture all patterns (increases bias). So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A dataset contains 10 samples, out of which 7 belong to class positive and 3 belong to class negative.What is the entropy of the class label distribution?",
+      "question_latex": "A dataset contains 10 samples, out of which 7 belong to class positive and 3 belong to class negative.\n\\newline\n\nWhat is the entropy of the class label distribution?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.456",
+          "latex": "0.456"
+        },
+        {
+          "option": "B",
+          "text": "B.0.520",
+          "latex": "0.520"
+        },
+        {
+          "option": "C",
+          "text": "C.0.879",
+          "latex": "0.879"
+        },
+        {
+          "option": "D",
+          "text": "D.0.750",
+          "latex": "0.750"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: A model with high variance is likely to overfit the training data.S2: A model with high bias is likely to underfit the data.Which following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : A model with high variance is likely to overfit the training data.\n\\newline\n\n\\textit{S}\\textsubscript{2} : A model with high bias is likely to underfit the data.\n\\newline\n\nWhich following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• High variance means the model learns the noise in training data, resulting in overfitting and poor generalization. So,S1is correct.• High bias means the model is too simple to learn patterns, leading to underfitting. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ High variance means the model learns the noise in training data, resulting in overfitting and poor generalization. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ High bias means the model is too simple to learn patterns, leading to underfitting. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are correct?",
+      "question_latex": "Which of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Cross-validation helps select the best parameters in LDA to avoid overfitting.",
+          "latex": "Cross-validation helps select the best parameters in LDA to avoid overfitting."
+        },
+        {
+          "option": "B",
+          "text": "B.LDA does not require cross-validation because it always generalizes well.",
+          "latex": "LDA does not require cross-validation because it always generalizes well."
+        },
+        {
+          "option": "C",
+          "text": "C.Cross-validation splits data into training and testing sets to evaluate LDA’s performance.",
+          "latex": "Cross-validation splits data into training and testing sets to evaluate LDA's performance."
+        },
+        {
+          "option": "D",
+          "text": "D.Cross-validation is only useful for unsupervised learning methods.",
+          "latex": "Cross-validation is only useful for unsupervised learning methods."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• Cross-validation is commonly used with LDA to tune parameters (like regularization) and prevent overfitting. So, option (a) is correct.• LDA can overfit, especially with high-dimensional data, so cross-validation is useful. So, option (b) is incorrect.• Cross-validation involves splitting data into training and testing sets to evaluate model performance reliably. So, option (c) is correct.• Cross-validation is widely used for both supervised (like LDA) and unsupervised methods. So, option (d) is incorrect.",
+      "solution_latex": "(a, c)\n\\newline\n\n$\\bullet$ Cross-validation is commonly used with LDA to tune parameters (like regularization) and prevent overfitting. So, option (a) is correct.\n\\newline\n\n$\\bullet$ LDA can overfit, especially with high-dimensional data, so cross-validation is useful. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ Cross-validation involves splitting data into training and testing sets to evaluate model performance reliably. So, option (c) is correct.\n\\newline\n\n$\\bullet$ Cross-validation is widely used for both supervised (like LDA) and unsupervised methods. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Given an SVM with parameters:Find the geometric margin of the pointx= [3, 2].",
+      "question_latex": "Given an SVM with parameters:\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}}\n\n\n\n\n\n\nFind the geometric margin of the point \\textit{x} = [3, 2].",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.20",
+          "latex": "0.20"
+        },
+        {
+          "option": "B",
+          "text": "B.0.40",
+          "latex": "0.40"
+        },
+        {
+          "option": "C",
+          "text": "C.0.60",
+          "latex": "0.60"
+        },
+        {
+          "option": "D",
+          "text": "D.0.80",
+          "latex": "0.80"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is true regarding the effect of k in k-fold cross-validation?",
+      "question_latex": "Which of the following is true regarding the effect of k in k-fold cross-validation?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Increasingkincreases the bias of the error estimate.",
+          "latex": "Increasing \\textit{k} increases the bias of the error estimate."
+        },
+        {
+          "option": "B",
+          "text": "B.Increasingkincreases the variance of the error estimate.",
+          "latex": "Increasing \\textit{k} increases the variance of the error estimate."
+        },
+        {
+          "option": "C",
+          "text": "C.Increasingkdecreases the computational cost.",
+          "latex": "Increasing \\textit{k} decreases the computational cost."
+        },
+        {
+          "option": "D",
+          "text": "D.Increasingkdecreases the size of the training set in each fold.",
+          "latex": "Increasing \\textit{k} decreases the size of the training set in each fold."
+        }
+      ],
+      "answer": "B,A,C,D",
+      "solution_text": "(b)• Bias decreases with higherk, because the model gets trained on more data. So, option (a) is incorrect.• Variance increases, since small changes in training data (especially in LOOCV) lead to large changes in validation error. So, option (b) is correct.• Computational cost increases with more folds (more training runs). So, option (c) is incorrect.• Training set size actually increases with higher k, not decreases. So, option (d) is incorrect.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ Bias decreases with higher \\textit{k}, because the model gets trained on more data. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ Variance increases, since small changes in training data (especially in LOOCV) lead to large changes in validation error. So, option (b) is correct.\n\\newline\n\n$\\bullet$ Computational cost increases with more folds (more training runs). So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ Training set size actually increases with higher k, not decreases. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Soft Margin SVM is preferred when data contains noise or outliers.",
+          "latex": "Soft Margin SVM is preferred when data contains noise or outliers."
+        },
+        {
+          "option": "B",
+          "text": "B.Hard Margin SVM is preferred when data is noisy.",
+          "latex": "Hard Margin SVM is preferred when data is noisy."
+        },
+        {
+          "option": "C",
+          "text": "C.Soft Margin SVM is unsuitable for overlapping classes.",
+          "latex": "Soft Margin SVM is unsuitable for overlapping classes."
+        },
+        {
+          "option": "D",
+          "text": "D.Hard Margin SVM works well with non-linearly separable data.",
+          "latex": "Hard Margin SVM works well with non-linearly separable data."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)• Soft Margin SVM uses slack variables to allow some misclassification or margin violations,making it suitable for noisy data or data with outliers. So, option (a) is correct.• Hard Margin SVM requires perfect linear separability and does not tolerate noise ormisclassification, so it is not preferred for noisy data. So, option (b) is incorrect.• Soft Margin SVM is designed to handle overlapping classes by allowing margin violations viaslack variables. So, option (c) is incorrect.• Hard Margin SVM cannot handle non-linearly separable data because it requires a strict linearseparation without any errors. So, option (d) is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Soft Margin SVM uses slack variables to allow some misclassification or margin violations,\n\\newline\n\nmaking it suitable for noisy data or data with outliers. So, option (a) is correct.\n\\newline\n\n$\\bullet$ Hard Margin SVM requires perfect linear separability and does not tolerate noise or\n\\newline\n\nmisclassification, so it is not preferred for noisy data. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ Soft Margin SVM is designed to handle overlapping classes by allowing margin violations via\n\\newline\n\nslack variables. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ Hard Margin SVM cannot handle non-linearly separable data because it requires a strict linear\n\\newline\n\nseparation without any errors. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.LDA can reduce dimensionality while preserving class separability.",
+          "latex": "LDA can reduce dimensionality while preserving class separability."
+        },
+        {
+          "option": "B",
+          "text": "B.LDA works best when class distributions are Gaussian.",
+          "latex": "LDA works best when class distributions are Gaussian."
+        },
+        {
+          "option": "C",
+          "text": "C.LDA ignores class labels during computation.",
+          "latex": "LDA ignores class labels during computation."
+        },
+        {
+          "option": "D",
+          "text": "D.LDA requires more data points than features to work properly.",
+          "latex": "LDA requires more data points than features to work properly."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)• LDA reduces dimensionality by projecting data onto directions that maximize class separability.So, option (a) is correct.• LDA assumes classes have Gaussian distributions with equal covariance matrices. So, option (b) is correct.• LDA is supervised and uses class labels to find the best projection. So, option (c) is incorrect.• Although having more data points than features is generally good for statistical methods, it isnot a strict requirement of LDA itself. So, option (d) is incorrect.",
+      "solution_latex": "(a, b)\n\\newline\n\n$\\bullet$ LDA reduces dimensionality by projecting data onto directions that maximize class separability.\n\\newline\n\nSo, option (a) is correct.\n\\newline\n\n$\\bullet$ LDA assumes classes have Gaussian distributions with equal covariance matrices. So, option (b) is correct.\n\\newline\n\n$\\bullet$ LDA is supervised and uses class labels to find the best projection. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ Although having more data points than features is generally good for statistical methods, it is\n\\newline\n\nnot a strict requirement of LDA itself. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Decision Trees are prone to overfitting, especially when they are allowed to grow deep without pruning.S2: Cross-Validation provides an unbiased estimate of model performance by using multiple training and validation splits.Which of the above is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Decision Trees are prone to overfitting, especially when they are allowed to grow deep without pruning.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Cross-Validation provides an unbiased estimate of model performance by using multiple training and validation splits.\n\\newline\n\nWhich of the above is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Decision Trees can overfit the training data if they grow too deep without pruning. So, S1is true.• Cross-Validation provides an unbiased performance estimate by using splits of the data for training and validation. So,S2is true.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Decision Trees can overfit the training data if they grow too deep without pruning. So, S\\textsubscript{1} is true.\n\\newline\n\n$\\bullet$ Cross-Validation provides an unbiased performance estimate by using splits of the data for training and validation. So, \\textit{S}\\textsubscript{2} is true."
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a simple linear regression fit to a dataset withn= 3 observations. The hat matrix has diagonal entriesh11= 0.3,h22= 0.4,h33= 0.5 and the full-model predictions are:Compute the LOOCV mean squared error. (Upto three decimal places)",
+      "question_latex": "Consider a simple linear regression fit to a dataset with \\textit{n} = 3 observations. The hat matrix has diagonal entries \\textit{h}\\textsubscript{11} = 0.3, \\textit{h}\\textsubscript{22} = 0.4, \\textit{h}\\textsubscript{33} = 0.5 and the full-model predictions are:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nCompute the LOOCV mean squared error. (Upto three decimal places)",
+      "options": [],
+      "answer": "0.323",
+      "solution_text": "0.323 [0.300 - 0.330]",
+      "solution_latex": "0.323 [0.300 - 0.330]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct regarding decision tree handling of data?",
+      "question_latex": "Which of the following statements is/are correct regarding decision tree handling of data?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Decision trees can directly work with both categorical features and continuous numeric features without preprocessing.",
+          "latex": "Decision trees can directly work with both categorical features and continuous numeric features without preprocessing."
+        },
+        {
+          "option": "B",
+          "text": "B.Decision trees require all features to be scaled before training.",
+          "latex": "Decision trees require all features to be scaled before training."
+        },
+        {
+          "option": "C",
+          "text": "C.Handling missing attribute values is not possible in decision trees.",
+          "latex": "Handling missing attribute values is not possible in decision trees."
+        },
+        {
+          "option": "D",
+          "text": "D.Decision trees can naturally handle non-linear relationships between features and output.",
+          "latex": "Decision trees can naturally handle non-linear relationships between features and output."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)• Decision trees can handle categorical data by splitting based on categories directly, and numeric data by choosing threshold values to split. No mandatory feature scaling or transformation is needed. So, option (a) is correct.• Decision trees do not require feature scaling because splits are based on thresholds or categories, not distance measures. So, option (b) is incorrect.• Decision trees can handle missing values using various strategies such as surrogate splits,treating missing as a separate category, or imputing values during training. So, option (c) is incorrect.• Decision trees can model non-linear decision boundaries by hierarchical splits, making themflexible for non-linear relationships. So, option (d) is correct.",
+      "solution_latex": "(a, d)\n\\newline\n\n$\\bullet$ Decision trees can handle categorical data by splitting based on categories directly, and numeric data by choosing threshold values to split. No mandatory feature scaling or transformation is needed. So, option (a) is correct.\n\\newline\n\n$\\bullet$ Decision trees do not require feature scaling because splits are based on thresholds or categories, not distance measures. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ Decision trees can handle missing values using various strategies such as surrogate splits,\n\\newline\n\ntreating missing as a separate category, or imputing values during training. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ Decision trees can model non-linear decision boundaries by hierarchical splits, making them\n\\newline\n\nflexible for non-linear relationships. So, option (d) is correct."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A dataset contains 14 instances, out of which 9 belong to Class A and 5 belong to Class B. An attribute divides the data into two subsets:• Subset 1 has 6 instances: 4 from Class A, 2 from Class B.• Subset 2 has 8 instances: 5 from Class A, 3 from Class B.What is the Information Gain (IG) obtained by splitting on this attribute?",
+      "question_latex": "A dataset contains 14 instances, out of which 9 belong to Class A and 5 belong to Class B. An attribute divides the data into two subsets:\n\\newline\n\n$\\bullet$ Subset 1 has 6 instances: 4 from Class A, 2 from Class B.\n\\newline\n\n$\\bullet$ Subset 2 has 8 instances: 5 from Class A, 3 from Class B.\n\\newline\n\nWhat is the Information Gain (IG) obtained by splitting on this attribute?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.003",
+          "latex": "0.003"
+        },
+        {
+          "option": "B",
+          "text": "B.0.024",
+          "latex": "0.024"
+        },
+        {
+          "option": "C",
+          "text": "C.0.028",
+          "latex": "0.028"
+        },
+        {
+          "option": "D",
+          "text": "D.0.02",
+          "latex": "0.02"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    }
+  ]
+}

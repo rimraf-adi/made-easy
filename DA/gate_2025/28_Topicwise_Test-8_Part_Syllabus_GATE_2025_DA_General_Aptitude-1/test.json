@@ -1,0 +1,566 @@
+{
+  "num": 28,
+  "title": "Topicwise Test-8 Part Syllabus GATE 2025 DA General Aptitude-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/074_Topicwise Test-8 Part Syllabus GATE 2025 DA General Aptitude-1.html",
+  "question_count": 17,
+  "image_count": 41,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Two positions of a dice are shown. When 1 is at the bottom, what number will be on the top?",
+      "question_latex": "Two positions of a dice are shown. When 1 is at the bottom, what number will be on the top?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4",
+          "latex": "4"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.5",
+          "latex": "5"
+        },
+        {
+          "option": "D",
+          "text": "D.6",
+          "latex": "6"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)From figures, we conclude that 2, 3, 5 and 6 are adjacent to 1. Therefore, 4 lies opposite to 1. Hence, when 1 is at the bottom, then 4 must be on the top.",
+      "solution_latex": "(a)\n\\newline\n\nFrom figures, we conclude that 2, 3, 5 and 6 are adjacent to 1. Therefore, 4 lies opposite to 1. Hence, when 1 is at the bottom, then 4 must be on the top."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "By what natural number shouldbe multiplied so that resultant is a natural number",
+      "question_latex": "By what natural number should\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\nbe multiplied so that resultant is a natural number",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.299",
+          "latex": "299"
+        },
+        {
+          "option": "B",
+          "text": "B.399",
+          "latex": "399"
+        },
+        {
+          "option": "C",
+          "text": "C.198",
+          "latex": "198"
+        },
+        {
+          "option": "D",
+          "text": "D.498",
+          "latex": "498"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "For any choices of values ofthe 6-digit number of the formis divisible by:",
+      "question_latex": "For any choices of values of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}} the 6-digit number of the form \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}} is divisible by:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.7 and 11 only",
+          "latex": "7 and 11 only"
+        },
+        {
+          "option": "B",
+          "text": "B.11 and 13 only",
+          "latex": "11 and 13 only"
+        },
+        {
+          "option": "C",
+          "text": "C.7 and 13 only",
+          "latex": "7 and 13 only"
+        },
+        {
+          "option": "D",
+          "text": "D.7, 11 and 13",
+          "latex": "7, 11 and 13"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "A,B,Cworking independently can do a piece of work in 8, 16 and 12 days respectively. A alone works on Monday. B alone works on Tuesday. C alone works on Wednesday. A alone again works on Thursday and so on. Consider the following statements:1. The work will be finished on Thursday.2. The work will be finished in 10 days.Which of the above statements is/are correct?",
+      "question_latex": "\\textit{A}, \\textit{B}, \\textit{C} working independently can do a piece of work in 8, 16 and 12 days respectively. A alone works on Monday. B alone works on Tuesday. C alone works on Wednesday. A alone again works on Thursday and so on. Consider the following statements:\n\\newline\n\n1. The work will be finished on Thursday.\n\\newline\n\n2. The work will be finished in 10 days.\n\\newline\n\nWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Statement 1 only",
+          "latex": "Statement 1 only"
+        },
+        {
+          "option": "B",
+          "text": "B.Statement 2 only",
+          "latex": "Statement 2 only"
+        },
+        {
+          "option": "C",
+          "text": "C.Both 1 and 2",
+          "latex": "Both 1 and 2"
+        },
+        {
+          "option": "D",
+          "text": "D.Neither 1 nor 2",
+          "latex": "Neither 1 nor 2"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "A cube is painted black on all faces and is then cut into 125 cubes of equal size. How many cubes are painted on one face only?",
+      "question_latex": "A cube is painted black on all faces and is then cut into 125 cubes of equal size. How many cubes are painted on one face only?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.16",
+          "latex": "16"
+        },
+        {
+          "option": "B",
+          "text": "B.32",
+          "latex": "32"
+        },
+        {
+          "option": "C",
+          "text": "C.48",
+          "latex": "48"
+        },
+        {
+          "option": "D",
+          "text": "D.54",
+          "latex": "54"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "In two concentric circles, a chord of length 120 cm of larger circle becomes a tangent to the smaller circle whose radius is 11 cm. The radius of the larger circle will be",
+      "question_latex": "In two concentric circles, a chord of length 120 cm of larger circle becomes a tangent to the smaller circle whose radius is 11 cm. The radius of the larger circle will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.51 cm",
+          "latex": "51 cm"
+        },
+        {
+          "option": "B",
+          "text": "B.61 cm",
+          "latex": "61 cm"
+        },
+        {
+          "option": "C",
+          "text": "C.66 cm",
+          "latex": "66 cm"
+        },
+        {
+          "option": "D",
+          "text": "D.71 cm",
+          "latex": "71 cm"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0",
+      "question_text": "The figure below has been obtained by folding a rectangle. The total area of the figure (as visible) is 576 m2. Had the rectangle not been folded, the current overlapping part would have been a square. The total area of the original unfolded rectangle is ________ sq m.",
+      "question_latex": "The figure below has been obtained by folding a rectangle. The total area of the figure (as visible) is 576 m\\textsuperscript{2}. Had the rectangle not been folded, the current overlapping part would have been a square. The total area of the original unfolded rectangle is \\_\\_\\_\\_\\_\\_\\_\\_ sq m.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}",
+      "options": [],
+      "answer": "648",
+      "solution_text": "648 (647 - 649)",
+      "solution_latex": "648 (647 - 649)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "A person earnsper month over and above his salary as additional charge allowance. However, 30% of this additional income will be deducted as additional income tax at source. If the person would depositper month on a long term saving fetching 10% interest, his tax liability on the additional allowance would reduce by 10%. What is the effective rate of interest for this person for money invested in the long term savings scheme?",
+      "question_latex": "A person earns \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}} per month over and above his salary as additional charge allowance. However, 30\\% of this additional income will be deducted as additional income tax at source. If the person would deposit \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}} per month on a long term saving fetching 10\\% interest, his tax liability on the additional allowance would reduce by 10\\%. What is the effective rate of interest for this person for money invested in the long term savings scheme?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.12%",
+          "latex": "12\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.16%",
+          "latex": "16\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.18%",
+          "latex": "18\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.20%",
+          "latex": "20\\%"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Five menA,B,C,Dand E read a newspaper. The one who reads first gives it toC. The one who reads last had taken fromA.Ewas not the first or last to read. There were two readers betweenBandA. Who read the newspaper last?",
+      "question_latex": "Five men \\textit{A}, \\textit{B}, \\textit{C}, \\textit{D} and E read a newspaper. The one who reads first gives it to \\textit{C}. The one who reads last had taken from \\textit{A}. \\textit{E} was not the first or last to read. There were two readers between \\textit{B} and \\textit{A}. Who read the newspaper last?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.B",
+          "latex": "B"
+        },
+        {
+          "option": "B",
+          "text": "B.A",
+          "latex": "A"
+        },
+        {
+          "option": "C",
+          "text": "C.D",
+          "latex": "D"
+        },
+        {
+          "option": "D",
+          "text": "D.C",
+          "latex": "C"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "In the figure shown below, what is the maximum number of different ways in which 8 identical balls can be placed in the small triangles 1, 2, 3 and 4 such that each triangle contains at least one ball?",
+      "question_latex": "In the figure shown below, what is the maximum number of different ways in which 8 identical balls can be placed in the small triangles 1, 2, 3 and 4 such that each triangle contains at least one ball?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.32",
+          "latex": "32"
+        },
+        {
+          "option": "B",
+          "text": "B.35",
+          "latex": "35"
+        },
+        {
+          "option": "C",
+          "text": "C.44",
+          "latex": "44"
+        },
+        {
+          "option": "D",
+          "text": "D.56",
+          "latex": "56"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "The number of positive integers upto to 100 which are not divisible by any 2, 3 and 5 is",
+      "question_latex": "The number of positive integers upto to 100 which are not divisible by any 2, 3 and 5 is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.24",
+          "latex": "24"
+        },
+        {
+          "option": "B",
+          "text": "B.25",
+          "latex": "25"
+        },
+        {
+          "option": "C",
+          "text": "C.26",
+          "latex": "26"
+        },
+        {
+          "option": "D",
+          "text": "D.27",
+          "latex": "27"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "125 identical cubes are arranged in the form of a cubical block. How many cubes are surrounded by other cubes from each side?",
+      "question_latex": "125 identical cubes are arranged in the form of a cubical block. How many cubes are surrounded by other cubes from each side?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.27",
+          "latex": "27"
+        },
+        {
+          "option": "B",
+          "text": "B.25",
+          "latex": "25"
+        },
+        {
+          "option": "C",
+          "text": "C.21",
+          "latex": "21"
+        },
+        {
+          "option": "D",
+          "text": "D.18",
+          "latex": "18"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)The total number of cubes is 125, which means the cubical block is 5 cubes long, 5 cubes wide, and5 cubes high. Hence, we get5 × 5 × 5 = 125The internal cubes are those that are not on any of the faces of the large cube. Since each face of the large cube is 5 cubes by 5 cubes, the internal cubes form a smaller cube that is 3 cubes by 3 cubes, since we subtract the top and bottom layer from the height, and one layer from each side of the width and length.So, the number of internal cubes is 3 × 3 × 3 = 27, , which are surrounded by other cubes from each side.",
+      "solution_latex": "(a)\n\\newline\n\nThe total number of cubes is 125, which means the cubical block is 5 cubes long, 5 cubes wide, and\n\\newline\n\n5 cubes high. Hence, we get\n\\newline\n\n5 $\\times$ 5 $\\times$ 5 = 125\n\\newline\n\nThe internal cubes are those that are not on any of the faces of the large cube. Since each face of the large cube is 5 cubes by 5 cubes, the internal cubes form a smaller cube that is 3 cubes by 3 cubes, since we subtract the top and bottom layer from the height, and one layer from each side of the width and length.\n\\newline\n\nSo, the number of internal cubes is 3 $\\times$ 3 $\\times$ 3 = 27, , which are surrounded by other cubes from each side."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "The function f(q) is defined for positive integers and is defined as:What is the remainder when f(1) + f(2) + f(3) + _____ + f(1001) is divided by 2?",
+      "question_latex": "The function f(q) is defined for positive integers and is defined as:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\nWhat is the remainder when f(1) + f(2) + f(3) + \\_\\_\\_\\_\\_ + f(1001) is divided by 2?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.0",
+          "latex": "0"
+        },
+        {
+          "option": "C",
+          "text": "C.-1",
+          "latex": "-1"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "Reliance company wants to sell its two productsand y. If the productis sold at 20% loss and the product y at 30% gain, the company will not lose anything. If the productis sold at 15% profit and the product y at 15% loss, the company will gainmillion in the deal. What is the cost of product y?",
+      "question_latex": "Reliance company wants to sell its two products \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}} and y. If the product \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}} is sold at 20\\% loss and the product y at 30\\% gain, the company will not lose anything. If the product \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}} is sold at 15\\% profit and the product y at 15\\% loss, the company will gain \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}} million in the deal. What is the cost of product y?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "Two semicircles are drawn on adjacent sides of a square with side length 4 units as shown below. What is the area of the shaded region in unit2? (Assume sides of square are the diameter of the two semicircles)",
+      "question_latex": "Two semicircles are drawn on adjacent sides of a square with side length 4 units as shown below. What is the area of the shaded region in unit2? (Assume sides of square are the diameter of the two semicircles)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "In how many ways can a batsman score exactly 25 runs by scoring single runs, fours and sixes only, irrespective of the sequence of shots?",
+      "question_latex": "In how many ways can a batsman score exactly 25 runs by scoring single runs, fours and sixes only, irrespective of the sequence of shots?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.18",
+          "latex": "18"
+        },
+        {
+          "option": "B",
+          "text": "B.19",
+          "latex": "19"
+        },
+        {
+          "option": "C",
+          "text": "C.20",
+          "latex": "20"
+        },
+        {
+          "option": "D",
+          "text": "D.21",
+          "latex": "21"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "ΔABCand ΔXYZare equilateral triangles of 54 cm sides. All smaller triangles like ΔANM, ΔOCP, ΔQPXetc. are also equilateral triangles. What is the area of the shape MNOPQRM?",
+      "question_latex": "$\\Delta$\\textit{ABC} and $\\Delta$\\textit{XYZ} are equilateral triangles of 54 cm sides. All smaller triangles like $\\Delta$\\textit{ANM}, $\\Delta$\\textit{OCP}, $\\Delta$\\textit{QPX} etc. are also equilateral triangles. What is the area of the shape MNOPQRM?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    }
+  ]
+}

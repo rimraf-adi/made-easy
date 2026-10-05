@@ -1,0 +1,461 @@
+{
+  "num": 38,
+  "title": "Topicwise Test-18 Part Syllabus GATE 2025 DA Database Management and Warehouse-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/060_Topicwise Test-18 Part Syllabus GATE 2025 DA Database Management and Warehouse-2.html",
+  "question_count": 17,
+  "image_count": 14,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "A file is organized so that the ordering of data record is same as or close to the ordering of data block in some index. Then that index is called",
+      "question_latex": "A file is organized so that the ordering of data record is same as or close to the ordering of data block in some index. Then that index is called",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Dense",
+          "latex": "Dense"
+        },
+        {
+          "option": "B",
+          "text": "B.Sparse",
+          "latex": "Sparse"
+        },
+        {
+          "option": "C",
+          "text": "C.Clustered",
+          "latex": "Clustered"
+        },
+        {
+          "option": "D",
+          "text": "D.Unclustered",
+          "latex": "Unclustered"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)In sparse index number of entries depends on number of data block in previous level.",
+      "solution_latex": "(b)\n\\newline\n\n\tIn sparse index number of entries depends on number of data block in previous level."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Find the highest normal form of the relationR(A,B,C,D) that holds following FDs.",
+      "question_latex": "Find the highest normal form of the relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}) that holds following FDs.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1NF",
+          "latex": "1NF"
+        },
+        {
+          "option": "B",
+          "text": "B.2NF",
+          "latex": "2NF"
+        },
+        {
+          "option": "C",
+          "text": "C.3NF",
+          "latex": "3NF"
+        },
+        {
+          "option": "D",
+          "text": "D.All of these",
+          "latex": "All of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following about OLAP:S1: Roll-up operation aggregates data to a higher level of details.S2: Roll up operation performed by dimension reduction, dimension are not removed from cube.Which of the above is/are correct?",
+      "question_latex": "Consider the following about OLAP:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Roll-up operation aggregates data to a higher level of details.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Roll up operation performed by dimension reduction, dimension are not removed from cube.\n\\newline\n\n\tWhich of the above is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• In OLAP the roll-up operation does aggregate or summarized data to a higher level of details. So,S1is correct.• When roll-up is performed by dimension reduction. One or more dimensions are removed from the give cube. So,S2is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ In OLAP the roll-up operation does aggregate or summarized data to a higher level of details. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ When roll-up is performed by dimension reduction. One or more dimensions are removed from the give cube. So, \\textit{S}\\textsubscript{2} is incorrect."
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider a dataset with income value as an attribute in dollar format:$ 100000, $ 120000, $ 140000, $ 160000, $ 180000, $ 200000, $ 220000 and $ 240000What is the Z-score normalized value of $ 180000, if the mean of data is $ 170000 and the standard deviation is $ 40000 (upto 2 decimal places)",
+      "question_latex": "Consider a dataset with income value as an attribute in dollar format:\n\\newline\n\n\t\\$ 100000, \\$ 120000, \\$ 140000, \\$ 160000, \\$ 180000, \\$ 200000, \\$ 220000 and \\$ 240000\n\\newline\n\n\tWhat is the Z-score normalized value of \\$ 180000, if the mean of data is \\$ 170000 and the standard deviation is \\$ 40000 (upto 2 decimal places)",
+      "options": [],
+      "answer": "0.24 to 0.25",
+      "solution_text": "0.25 [0.24 - 0.26]",
+      "solution_latex": "0.25 [0.24 - 0.26]\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider a block of size such that it can hold:• either 5 records of a relationR, or• be used as a B+tree internal node with degree 11, or• B+tree leaf node with degree 10.If R has 1000 records, then the smallest number of blocks that could be used to storeRand a sparse B+tree index on key of R is ________.",
+      "question_latex": "Consider a block of size such that it can hold:\n\\newline\n\n\t$\\bullet$ either 5 records of a relation \\textit{R}, or\n\\newline\n\n\t$\\bullet$ be used as a B\\textsuperscript{+} tree internal node with degree 11, or\n\\newline\n\n\t$\\bullet$ B\\textsuperscript{+} tree leaf node with degree 10.\n\\newline\n\n\tIf R has 1000 records, then the smallest number of blocks that could be used to store \\textit{R} and a sparse B\\textsuperscript{+} tree index on key of R is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "223",
+      "solution_text": "223",
+      "solution_latex": "223\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?S1: Some OLAP multi-dimensional database modeling tools are optimized for snowflake schema.S2: In snowflake schema data is not redundant as dimensions are normalized.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Some OLAP multi-dimensional database modeling tools are optimized for snowflake schema.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In snowflake schema data is not redundant as dimensions are normalized.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)S1: OLAP tools frequently enhance performance for snowflake schema due to their ability to handle normalized dimension tables efficiently. So,S1is correct.S2: Snowflake schema reduce data redundancy by organized attribute into normalized dimension table and minimize the duplication. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n\\textit{S}\\textsubscript{1} : OLAP tools frequently enhance performance for snowflake schema due to their ability to handle normalized dimension tables efficiently. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Snowflake schema reduce data redundancy by organized attribute into normalized dimension table and minimize the duplication. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "A block can hold either 5 records or 6 keys pointers. A database contain n records, then how many blocks are needed to hold the data file and dense index?",
+      "question_latex": "A block can hold either 5 records or 6 keys pointers. A database contain n records, then how many blocks are needed to hold the data file and dense index?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements regarding OLAP (Online Analytical Processing) and OLTP(Online Transaction Processing) in data warehousing:S1: OLAP is used for decision support and data analysis based on historical data.S2: OLTP ensures data integrity and consistency across operational systems.S3: OLAP databases are optimized for fast transaction processing and real-time updates.S4: OLTP databases are typically denormalized to improve query performance.Which of the following is/are true?",
+      "question_latex": "Consider the following statements regarding OLAP (Online Analytical Processing) and OLTP\n\\newline\n\n\t(Online Transaction Processing) in data warehousing:\n\\newline\n\n\\textit{S}\\textsubscript{1} : OLAP is used for decision support and data analysis based on historical data.\n\\newline\n\n\\textit{S}\\textsubscript{2} : OLTP ensures data integrity and consistency across operational systems.\n\\newline\n\n\\textit{S}\\textsubscript{3} : OLAP databases are optimized for fast transaction processing and real-time updates.\n\\newline\n\n\\textit{S}\\textsubscript{4} : OLTP databases are typically denormalized to improve query performance.\n\\newline\n\n\tWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1andS2",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.S1andS4",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "C",
+          "text": "C.S2andS3",
+          "latex": "\\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.S1, S2, and S3",
+          "latex": "S1, S2, and S3"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• OLAP is indeed used for decision support and analysis based on historical data. So,S1is true• OLTP ensures data integrity and consistency across operational systems. So,S2is true• OLAP databases are not optimized for fast transaction processing and real-time updates; that is the role of OLTP. So,S3is false• OLTP databases are typically normalized, not denormalized, to maintain data integrity and reduce redundancy.S4is false",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ OLAP is indeed used for decision support and analysis based on historical data. So, \\textit{S}\\textsubscript{1} is true\n\\newline\n\n\t$\\bullet$ OLTP ensures data integrity and consistency across operational systems. So, \\textit{S}\\textsubscript{2} is true\n\\newline\n\n\t$\\bullet$ OLAP databases are not optimized for fast transaction processing and real-time updates; that is the role of OLTP. So, \\textit{S}\\textsubscript{3} is false\n\\newline\n\n\t$\\bullet$ OLTP databases are typically normalized, not denormalized, to maintain data integrity and reduce redundancy. \\textit{S}\\textsubscript{4} is false"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is a characteristic of OLAP (Online Analytical Processing) systems in data warehousing?",
+      "question_latex": "Which of the following is a characteristic of OLAP (Online Analytical Processing) systems in data warehousing?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OLAP is designed for high throughput and low-latency transaction processing.",
+          "latex": "OLAP is designed for high throughput and low-latency transaction processing."
+        },
+        {
+          "option": "B",
+          "text": "B.OLAP databases use denormalized data models to improve query performance.",
+          "latex": "OLAP databases use denormalized data models to improve query performance."
+        },
+        {
+          "option": "C",
+          "text": "C.OLAP is used primarily for maintaining current operational data.",
+          "latex": "OLAP is used primarily for maintaining current operational data."
+        },
+        {
+          "option": "D",
+          "text": "D.OLAP supports complex querying and multidimensional analysis for business intelligence.",
+          "latex": "OLAP supports complex querying and multidimensional analysis for business intelligence."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(d)• OLAP is not designed for transaction processing; OLTP systems handle transactional data with high throughput and low latency.• OLAP databases may use denormalized data models for performance reasons, but this is not a defining characteristic.• OLAP does not focus on maintaining current operational data; OLTP, systems are designed for operational data management.• OLAP systems provide capabilities for complex querying and multidimensional analysis, which are essential for business intelligence and decision support.",
+      "solution_latex": "(d)\n\\newline\n\n\t$\\bullet$ OLAP is not designed for transaction processing; OLTP systems handle transactional data with high throughput and low latency.\n\\newline\n\n\t$\\bullet$ OLAP databases may use denormalized data models for performance reasons, but this is not a defining characteristic.\n\\newline\n\n\t$\\bullet$ OLAP does not focus on maintaining current operational data; OLTP, systems are designed for operational data management.\n\\newline\n\n\t$\\bullet$ OLAP systems provide capabilities for complex querying and multidimensional analysis, which are essential for business intelligence and decision support."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider relation R(A, B, C, D, E, F, G) with the following functional dependencies AB → CD,D → B, AF → D, DE → F, C → G, F → E and G → A. What is the highest normal form?",
+      "question_latex": "Consider relation R(A, B, C, D, E, F, G) with the following functional dependencies AB $\\to$ CD,D $\\to$ B, AF $\\to$ D, DE $\\to$ F, C $\\to$ G, F $\\to$ E and G $\\to$ A. What is the highest normal form?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1NF",
+          "latex": "1NF"
+        },
+        {
+          "option": "B",
+          "text": "B.2NF",
+          "latex": "2NF"
+        },
+        {
+          "option": "C",
+          "text": "C.3NF",
+          "latex": "3NF"
+        },
+        {
+          "option": "D",
+          "text": "D.4NF",
+          "latex": "4NF"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Candidate keys: ABE, BEG, BCE, AF, FG, ADE etc. since all attribute are prime attribute. So, neither (prime → non-prime) nor (non-prime → non-prime) possible, so relation is always in 2NF as well as in 3NF. But since (candidate → anything), not present, so not in BCNF and highest normal form is 3NF.",
+      "solution_latex": "(c)\n\\newline\n\n\tCandidate keys: ABE, BEG, BCE, AF, FG, ADE etc. since all attribute are prime attribute. So, neither (prime $\\to$ non-prime) nor (non-prime $\\to$ non-prime) possible, so relation is always in 2NF as well as in 3NF. But since (candidate $\\to$ anything), not present, so not in BCNF and highest normal form is 3NF."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Binning without dependence on class labels or predefined threshold is classified as unsupervised discretization.",
+          "latex": "Binning without dependence on class labels or predefined threshold is classified as unsupervised discretization."
+        },
+        {
+          "option": "B",
+          "text": "B.Discretization by Binning consist of partitioning a continuous attribute into bins of equal width or frequency.",
+          "latex": "Discretization by Binning consist of partitioning a continuous attribute into bins of equal width or frequency."
+        },
+        {
+          "option": "C",
+          "text": "C.Discretization by histogram analysis uses histogram bins to discretize continuous data based on frequency distribution.",
+          "latex": "Discretization by histogram analysis uses histogram bins to discretize continuous data based on frequency distribution."
+        },
+        {
+          "option": "D",
+          "text": "D.Discretization by histogram analysis always result in bins of equal width.",
+          "latex": "Discretization by histogram analysis always result in bins of equal width."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)(a) Binning without dependence on class labels or predefined thresholds is indeed classified as unsupervised discretization. This technique focuses on dividing data based on statistical measures rather than predefined categories. So, option (a) is correct.(b) Discretization by Binning involves partitioning a continuous attribute into bins, which can be of equal width or frequency. This allows continuous data to be transformed into categorical or ordinal data. So, option (b) is correct.(c) Discretization by Histogram analysis does use histogram bins to discretize continuous data based on its frequency distribution. Histogram bins are intervals that group data points based on their occurrence within specific value ranges. So, option (c) is correct.(d) Discretization by Histogram analysis does not always result in bins of equal width. The width of histogram bins varies based on the data distribution and how the bins are defined to accurately represent the data's frequency distribution. So, option (d) is incorrect.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n\t(a) Binning without dependence on class labels or predefined thresholds is indeed classified as unsupervised discretization. This technique focuses on dividing data based on statistical measures rather than predefined categories. So, option (a) is correct.\n\\newline\n\n\t(b) Discretization by Binning involves partitioning a continuous attribute into bins, which can be of equal width or frequency. This allows continuous data to be transformed into categorical or ordinal data. So, option (b) is correct.\n\\newline\n\n\t(c) Discretization by Histogram analysis does use histogram bins to discretize continuous data based on its frequency distribution. Histogram bins are intervals that group data points based on their occurrence within specific value ranges. So, option (c) is correct.\n\\newline\n\n\t(d) Discretization by Histogram analysis does not always result in bins of equal width. The width of histogram bins varies based on the data distribution and how the bins are defined to accurately represent the data's frequency distribution. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider a database where the block size is 1024 Bytes, search key field is 9 bytes and record pointer is 14 Bytes long, block pointer is 7 Bytes, database uses B+ tree for indexing, then order of non-leaf node in B+ tree ________.",
+      "question_latex": "Consider a database where the block size is 1024 Bytes, search key field is 9 bytes and record pointer is 14 Bytes long, block pointer is 7 Bytes, database uses B+ tree for indexing, then order of non-leaf node in B+ tree \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "64",
+      "solution_text": "64",
+      "solution_latex": "64\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statement is/are correct?",
+      "question_latex": "Which of the following statement is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.If a relationRis in 3NF and every candidate key is simple thenRwill be in BCNF.",
+          "latex": "If a relation \\textit{R} is in 3NF and every candidate key is simple then \\textit{R} will be in BCNF."
+        },
+        {
+          "option": "B",
+          "text": "B.If every attribute is prime attribute in a relationR, then relationRwill always be in BCNF.",
+          "latex": "If every attribute is prime attribute in a relation \\textit{R}, then relation \\textit{R} will always be in BCNF."
+        },
+        {
+          "option": "C",
+          "text": "C.Relation with every candidate key is simple, always in 2NF.",
+          "latex": "Relation with every candidate key is simple, always in 2NF."
+        },
+        {
+          "option": "D",
+          "text": "D.RelationRwhich satisfies 3NF and atmost one compound candidate key is also in BCNF.",
+          "latex": "Relation \\textit{R} which satisfies 3NF and atmost one compound candidate key is also in BCNF."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\\newline"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "The following key values are inserted into B+ tree in which the order of internal nodes is 4 and that of the leaf node is 5 in the sequence given below. The order of internal node is maximum number of keys in each node and the order of leaf node is the maximum number of pointers that can be stored in it. The B+ tree initially empty.2, 7, 3, 11, 17, 5, 19, 31, 29, 23The sum of key values which responsible of leaf node split up as a result of these insertion is ________. (Assume right biasing)",
+      "question_latex": "The following key values are inserted into B+ tree in which the order of internal nodes is 4 and that of the leaf node is 5 in the sequence given below. The order of internal node is maximum number of keys in each node and the order of leaf node is the maximum number of pointers that can be stored in it. The B+ tree initially empty.\n\\newline\n\n\t2, 7, 3, 11, 17, 5, 19, 31, 29, 23\n\\newline\n\n\tThe sum of key values which responsible of leaf node split up as a result of these insertion is \\_\\_\\_\\_\\_\\_\\_\\_. (Assume right biasing)",
+      "options": [],
+      "answer": "71",
+      "solution_text": "71",
+      "solution_latex": "71\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider a disk block of size 1024 bytes. A block pointer is 6 bytes long. A file has 30000 Employee record of fixed length and each record of size 100 bytes. Assume an unspanned organization is used to store records and SSN takes 9 bytes. Suppose that file is ordered by the key field SSN and sparse primary index is used. The number of block accesses needed to search and retrieve a record from the Employee file, given its SSN value using primary index are ________.",
+      "question_latex": "Consider a disk block of size 1024 bytes. A block pointer is 6 bytes long. A file has 30000 Employee record of fixed length and each record of size 100 bytes. Assume an unspanned organization is used to store records and SSN takes 9 bytes. Suppose that file is ordered by the key field SSN and sparse primary index is used. The number of block accesses needed to search and retrieve a record from the Employee file, given its SSN value using primary index are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "7",
+      "solution_text": "7",
+      "solution_latex": "7\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following statement about hierarchies in data warehouse:Which of the above is correct?",
+      "question_latex": "Consider the following statement about hierarchies in data warehouse:\n\n\n\n\nWhich of the above is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A roll-up operation moves from a higher level of to a lower level.",
+          "latex": "A roll-up operation moves from a higher level of to a lower level."
+        },
+        {
+          "option": "B",
+          "text": "B.Hierarchies facilitate efficient data navigation and analysis at different aggregation levels.",
+          "latex": "Hierarchies facilitate efficient data navigation and analysis at different aggregation levels."
+        },
+        {
+          "option": "C",
+          "text": "C.Star schema do not support hierarchical data structure.",
+          "latex": "Star schema do not support hierarchical data structure."
+        },
+        {
+          "option": "D",
+          "text": "D.Hierarchical structures can improve query performance in data warehouse.",
+          "latex": "Hierarchical structures can improve query performance in data warehouse."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)(a) A roll-up operation moves from a lower level of granularity to a higher level, aggregating the data. So, option (a) is incorrect.(b) Hierarchies facilitate efficient data navigation and analysis by organized data into level or tiers allow user to drill down or drill up to different levels of details as needed. So, option (b) is correct.(c) Star schema do support hierarchical data structure although they are less normalized compared to snowflake schema. So, option (c) is incorrect.(d) Hierarchical structures can improve query performance in data warehouse by organized data efficient for analysis. So, option (d) is correct.",
+      "solution_latex": "(b, d)\n\\newline\n\n\t(a) A roll-up operation moves from a lower level of granularity to a higher level, aggregating the data. So, option (a) is incorrect.\n\\newline\n\n\t(b) Hierarchies facilitate efficient data navigation and analysis by organized data into level or tiers allow user to drill down or drill up to different levels of details as needed. So, option (b) is correct.\n\\newline\n\n\t(c) Star schema do support hierarchical data structure although they are less normalized compared to snowflake schema. So, option (c) is incorrect.\n\\newline\n\n\t(d) Hierarchical structures can improve query performance in data warehouse by organized data efficient for analysis. So, option (d) is correct."
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider a data set with “income” values as an attribute $ 50000, $ 60000, $ 70000, $ 80000, $ 90000, and $ 98000. To find the min-max normalized value of the “income” attribute set to $ 98000. If the new range is [0, 4,Calculate the normalized value using the min-max?",
+      "question_latex": "Consider a data set with ``income'' values as an attribute \\$ 50000, \\$ 60000, \\$ 70000, \\$ 80000, \\$ 90000, and \\$ 98000. To find the min-max normalized value of the ``income'' attribute set to \\$ 98000. If the new range is [0, 4,\n\\newline\n\n\tCalculate the normalized value using the min-max?",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    }
+  ]
+}

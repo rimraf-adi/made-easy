@@ -1,0 +1,1005 @@
+{
+  "num": 16,
+  "title": "Subjectwise Test-4 Part Syllabus GATE 2025 DA Programming, Data Structures and Algorithms",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/032_Subjectwise Test-4 Part Syllabus GATE 2025 DA Programming, Data Structures and Algorithms.html",
+  "question_count": 33,
+  "image_count": 64,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the codes given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the codes given below the lists:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• Merge sort used divide and conquer.• Prim’s and Dijkstra’s algorithm both are used greedy algorithm.• All pair shortest path uses dynamic programming.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ Merge sort used divide and conquer.\n\\newline\n\n\t$\\bullet$ Prim's and Dijkstra's algorithm both are used greedy algorithm.\n\\newline\n\n\t$\\bullet$ All pair shortest path uses dynamic programming."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following has best case lower bound time complexity?",
+      "question_latex": "Which of the following has best case lower bound time complexity?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Selection sort",
+          "latex": "Selection sort"
+        },
+        {
+          "option": "B",
+          "text": "B.Merge sort",
+          "latex": "Merge sort"
+        },
+        {
+          "option": "C",
+          "text": "C.Insertion sort",
+          "latex": "Insertion sort"
+        },
+        {
+          "option": "D",
+          "text": "D.Quick sort",
+          "latex": "Quick sort"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the time complexity of the following recurrence relation?",
+      "question_latex": "What is the time complexity of the following recurrence relation?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(n2)",
+          "latex": "Ο(\\textit{n}\\textsuperscript{2})"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(n log n)",
+          "latex": "Ο(n log n)"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(n)",
+          "latex": "Ο(n)"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(n (logn)2)",
+          "latex": "Ο(n (log \\textit{n})\\textsuperscript{2})"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following algorithm has minimum number of swap in worst case?",
+      "question_latex": "Which of the following algorithm has minimum number of swap in worst case?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Merge sort",
+          "latex": "Merge sort"
+        },
+        {
+          "option": "B",
+          "text": "B.Bubble sort",
+          "latex": "Bubble sort"
+        },
+        {
+          "option": "C",
+          "text": "C.Quick sort",
+          "latex": "Quick sort"
+        },
+        {
+          "option": "D",
+          "text": "D.Selection sort",
+          "latex": "Selection sort"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Selection sort takes minimum number of swap Ο(n) in worst case.",
+      "solution_latex": "(d)\n\\newline\n\n\tSelection sort takes minimum number of swap Ο(n) in worst case."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Supposef(n) = Ο(n2),g(n) = Ω(n2) andh(n) = Ω(n).Then [f(n) + (g(n) ⋅h(n))] will be",
+      "question_latex": "Suppose \\textit{f} (\\textit{n}) = Ο(n\\textsuperscript{2}), \\textit{g}(\\textit{n}) = $\\Omega$(\\textit{n}\\textsuperscript{2}) and \\textit{h}(\\textit{n}) = $\\Omega$(\\textit{n}).\n\\newline\n\n\tThen [ \\textit{f}(\\textit{n}) + (\\textit{g}(\\textit{n}) $\\cdot$ \\textit{h}(\\textit{n}))] will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ω(n)",
+          "latex": "$\\Omega$(n)"
+        },
+        {
+          "option": "B",
+          "text": "B.Ω(n2)",
+          "latex": "$\\Omega$(\\textit{n}\\textsuperscript{2})"
+        },
+        {
+          "option": "C",
+          "text": "C.O(n3)",
+          "latex": "O(\\textit{n}\\textsuperscript{3})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ω(n3)",
+          "latex": "$\\Omega$(\\textit{n\\textsuperscript{3}})"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements is/are correct?S1: Counting sort is a stable, in-place sorting algorithm.S2: In merge sort execution time, roughly the same amount of work is done at each level of tree.",
+      "question_latex": "Consider the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Counting sort is a stable, in-place sorting algorithm.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In merge sort execution time, roughly the same amount of work is done at each level of tree.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following recursive function:What is the worst case time complexity of the above function?",
+      "question_latex": "Consider the following recursive function:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nWhat is the worst case time complexity of the above function?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(logn)",
+          "latex": "Ο(log \\textit{n})"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(n)",
+          "latex": "Ο(\\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(nlogn)",
+          "latex": "Ο(\\textit{n} log \\textit{n})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(n2)",
+          "latex": "Ο(\\textit{n}\\textsuperscript{2})"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following python code:What is output of the above code?",
+      "question_latex": "Consider the following python code:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\nWhat is output of the above code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10 + 20+",
+          "latex": "10 + 20+"
+        },
+        {
+          "option": "B",
+          "text": "B.1020",
+          "latex": "1020"
+        },
+        {
+          "option": "C",
+          "text": "C.+10 +20",
+          "latex": "+10 +20"
+        },
+        {
+          "option": "D",
+          "text": "D.+10 20+",
+          "latex": "+10 20+"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are false?S1: Every directed acyclic graph has exactly one topological order.S2: Dijkstra’s may not terminate if graph contains negative height edges.",
+      "question_latex": "Which of the following statements is/are false?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Every directed acyclic graph has exactly one topological order.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Dijkstra's may not terminate if graph contains negative height edges.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S\\textsubscript{2}}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S\\textsubscript{2}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider a complete bipartite graph with ‘m’ and ‘n’ vertices. Ifm,nare 3, 3 respectively then the number of spanning trees of bipartite graph ________.",
+      "question_latex": "Consider a complete bipartite graph with `\\textit{m}' and `\\textit{n}' vertices. If \\textit{m}, \\textit{n} are 3, 3 respectively then the number of spanning trees of bipartite graph \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "81",
+      "solution_text": "81",
+      "solution_latex": "81\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following function:Which of the following recurrence relation depicts the running time of a function, as function of ‘n’?",
+      "question_latex": "Consider the following function:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\nWhich of the following recurrence relation depicts the running time of a function, as function of `n'?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following graph:Which of the following sequences are BFS traversal?",
+      "question_latex": "Consider the following graph:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\nWhich of the following sequences are BFS traversal?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0021.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}}"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Radix sort works in a linear time only if the elements to sort are integers in the range {0, 1 .....cn} for samec= Ο(1).S2: The running time of radix sort is effectively independent of whether the input is already sorted.Which of the above is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Radix sort works in a linear time only if the elements to sort are integers in the range \\{0, 1 ..... \\textit{c\\textsubscript{n}}\\} for same \\textit{c} = Ο(1).\n\\newline\n\n\\textit{S}\\textsubscript{2} : The running time of radix sort is effectively independent of whether the input is already sorted.\n\\newline\n\n\tWhich of the above is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S\\textsubscript{2}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following Python code:",
+      "question_latex": "Consider the following Python code:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Print all leaf node of a BT from left to right.",
+          "latex": "Print all leaf node of a BT from left to right."
+        },
+        {
+          "option": "B",
+          "text": "B.Print all internal node form left to right.",
+          "latex": "Print all internal node form left to right."
+        },
+        {
+          "option": "C",
+          "text": "C.Print all leaf node of BT from right to left.",
+          "latex": "Print all leaf node of BT from right to left."
+        },
+        {
+          "option": "D",
+          "text": "D.Print all internal node right to left.",
+          "latex": "Print all internal node right to left."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "The preorder traversal of a binary search tree:60 40 55 50 80 70 75The what will be its postorder traversal.",
+      "question_latex": "The preorder traversal of a binary search tree:\n\\newline\n\n\t60 40 55 50 80 70 75\n\\newline\n\n\tThe what will be its postorder traversal.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.55 50 40 75 80 70 60",
+          "latex": "55 50 40 75 80 70 60"
+        },
+        {
+          "option": "B",
+          "text": "B.50 40 55 70 75 80 60",
+          "latex": "50 40 55 70 75 80 60"
+        },
+        {
+          "option": "C",
+          "text": "C.50 55 40 75 70 80 60",
+          "latex": "50 55 40 75 70 80 60"
+        },
+        {
+          "option": "D",
+          "text": "D.50 55 40 70 75 80 60",
+          "latex": "50 55 40 70 75 80 60"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following represents most appropriate asymptotic solution for given recurrence.",
+      "question_latex": "Which of the following represents most appropriate asymptotic solution for given recurrence.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0028.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0030.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following cases of quick sort to sort an array of n elements:(i) Choosing the pivot element randomly from the given array.(ii) Choosing middle element as pivot.(iii) Choosing median element as pivot.For which of the above cases quick sort always gives Ο(nlogn) time complexity?",
+      "question_latex": "Consider the following cases of quick sort to sort an array of n elements:\n\\newline\n\n\t(i) Choosing the pivot element randomly from the given array.\n\\newline\n\n\t(ii) Choosing middle element as pivot.\n\\newline\n\n\t(iii) Choosing median element as pivot.\n\\newline\n\n\tFor which of the above cases quick sort always gives Ο(\\textit{n} log \\textit{n}) time complexity?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(i) and (ii)",
+          "latex": "(i) and (ii)"
+        },
+        {
+          "option": "B",
+          "text": "B.(ii) and (iii)",
+          "latex": "(ii) and (iii)"
+        },
+        {
+          "option": "C",
+          "text": "C.(i) and (iii)",
+          "latex": "(i) and (iii)"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following graph:The maximum number of queue entries required when performing BFS on the above graph is ________.Note:Size of queue is represented by maximum number of element of any point of time.",
+      "question_latex": "Consider the following graph:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\nThe maximum number of queue entries required when performing BFS on the above graph is \\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n\\textbf{Note:} Size of queue is represented by maximum number of element of any point of time.",
+      "options": [],
+      "answer": "5",
+      "solution_text": "5",
+      "solution_latex": "5\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?S1: Given an max-heap of height Ο(log n) it will take Ο(n) time to delete the root element of the max heap.S2: In quick sort at first iteration, no element change its position iff given input is already sorted.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Given an max-heap of height Ο(log n) it will take Ο(n) time to delete the root element of the max heap.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In quick sort at first iteration, no element change its position iff given input is already sorted.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Given a max-heap of height Ο(logn) to delete root if set Ο(n) time, heap property is not maintained, to maintain heap property Ο(logn) time required, total time Ο(logn).",
+      "solution_latex": "(d)\n\\newline\n\n\tGiven a max-heap of height Ο(log \\textit{n}) to delete root if set Ο(\\textit{n}) time, heap property is not maintained, to maintain heap property Ο(log \\textit{n}) time required, total time Ο(log \\textit{n})."
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Conider the following Python code:What will be time complexity of given code?",
+      "question_latex": "Conider the following Python code:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\nWhat will be time complexity of given code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.O(n2)",
+          "latex": "O(\\textit{n}\\textsuperscript{2}\\textsubscript{ })"
+        },
+        {
+          "option": "B",
+          "text": "B.O(logn)",
+          "latex": "O(log \\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.O(nlogn)",
+          "latex": "O(\\textit{n} log \\textit{n})"
+        },
+        {
+          "option": "D",
+          "text": "D.O(n3)",
+          "latex": "O(\\textit{n}\\textsuperscript{3})"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are true?S1: The bidirection Dijkstra algorithm runs asymptotically faster than the Dijkstra algorithm.S2: Bellman Ford algorithm for every weighted graph which contain two vertices u andalways produce a shortest path.",
+      "question_latex": "Which of the following statements is/are true?\n\\newline\n\n\\textit{S}\\textsubscript{1} : The bidirection Dijkstra algorithm runs asymptotically faster than the Dijkstra algorithm.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Bellman Ford algorithm for every weighted graph which contain two vertices u and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}} always produce a shortest path.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following ‘python’ function foo1( ) and foo2( ) take a single linked list of integers as a parameters and print the elements of the list in random order. The function is called with linked list containing the integers 7, 6, 5, 4, 3, 2, 1 in given orders:Let the order of the elements printed by foo1( ) beand the order of elements printed by foo2( )be ‘y’. An element that are at same index in bothand ‘y’ are ________.",
+      "question_latex": "Consider the following `python' function foo1( ) and foo2( ) take a single linked list of integers as a parameters and print the elements of the list in random order. The function is called with linked list containing the integers 7, 6, 5, 4, 3, 2, 1 in given orders:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\nLet the order of the elements printed by foo1( ) be \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0040.png}} and the order of elements printed by foo2( )\n\\newline\n\n\tbe `\\textit{y}'. An element that are at same index in both \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0041.png}} and `y' are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following python code:What will be output of the above code?",
+      "question_latex": "Consider the following python code:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n\n\n\n\nWhat will be output of the above code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Niraj 1030",
+          "latex": "Niraj 1030"
+        },
+        {
+          "option": "B",
+          "text": "B.3010 Niraj",
+          "latex": "3010 Niraj"
+        },
+        {
+          "option": "C",
+          "text": "C.1030 Niraj",
+          "latex": "1030 Niraj"
+        },
+        {
+          "option": "D",
+          "text": "D.Compile time error",
+          "latex": "Compile time error"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Using Kruskal’s algorithm how many distinct minimum cost spanning trees are possible?",
+      "question_latex": "Using Kruskal's algorithm how many distinct minimum cost spanning trees are possible?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.4",
+          "latex": "4"
+        },
+        {
+          "option": "C",
+          "text": "C.5",
+          "latex": "5"
+        },
+        {
+          "option": "D",
+          "text": "D.6",
+          "latex": "6"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements are true?S1: Time complexity to construct binary heap ofnelements by inserting elements is θ(nlogn).S2: A label binary tree can be uniquely constructed using the level order with inorder traversals.",
+      "question_latex": "Which of the following statements are true?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Time complexity to construct binary heap of \\textit{n} elements by inserting elements is $\\theta$(\\textit{n} log \\textit{n}).\n\\newline\n\n\\textit{S}\\textsubscript{2}: A label binary tree can be uniquely constructed using the level order with inorder traversals.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)S1: Because build heap method take Ο(n).S2: Combination with inorder and level order we can construct unique binary tree.",
+      "solution_latex": "(c)\n\\newline\n\n\\textit{S}\\textsubscript{1} : Because build heap method take Ο(n).\n\\newline\n\n\\textit{S}\\textsubscript{2}: Combination with inorder and level order we can construct unique binary tree."
+    },
+    {
+      "qnum": "26",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "What will be the output of Python code :",
+      "question_latex": "What will be the output of Python code :\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}",
+      "options": [],
+      "answer": "15",
+      "solution_text": "15",
+      "solution_latex": "15"
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a max heap, represented by array:Now consider that value 87 is inserted into this heap and inorder predecessor of root is deleted from the tree the new heap is",
+      "question_latex": "Consider a max heap, represented by array:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}\n\n\n\n\nNow consider that value 87 is inserted into this heap and inorder predecessor of root is deleted from the tree the new heap is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.89, 87, 77, 40, 52, 57, 63, 35, 31",
+          "latex": "89, 87, 77, 40, 52, 57, 63, 35, 31"
+        },
+        {
+          "option": "B",
+          "text": "B.89, 77, 87, 52, 40, 63, 57, 31, 35",
+          "latex": "89, 77, 87, 52, 40, 63, 57, 31, 35"
+        },
+        {
+          "option": "C",
+          "text": "C.89, 87, 77, 52, 40, 63, 57, 31, 35",
+          "latex": "89, 87, 77, 52, 40, 63, 57, 31, 35"
+        },
+        {
+          "option": "D",
+          "text": "D.89, 87, 77, 52, 40, 57, 63, 35, 31",
+          "latex": "89, 87, 77, 52, 40, 57, 63, 35, 31"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statement:S1: Merge sort on linked list take Ο(n log n) time to sort input of length n.S2: Inplace merge sort on array will take Ο(n log n) time.S3: Merge sort on linked list give better space complexity then on array.Which of the following is correct?",
+      "question_latex": "Consider the following statement:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Merge sort on linked list take Ο(n log n) time to sort input of length n.\n\\newline\n\n\\textit{S}\\textsubscript{2}: Inplace merge sort on array will take Ο(n log n) time.\n\\newline\n\n\\textit{S}\\textsubscript{3}: Merge sort on linked list give better space complexity then on array.\n\\newline\n\n\tWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.S1andS3",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.OnlyS3",
+          "latex": "Only \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)S2: Inplace merge sort on array will take Ο(n2) time.",
+      "solution_latex": "(c)\n\\newline\n\n\\textit{S}\\textsubscript{2}: Inplace merge sort on array will take Ο(\\textit{n}\\textsuperscript{2}) time."
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following Python code:What will be the output above code?",
+      "question_latex": "Consider the following Python code:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n\n\n\n\nWhat will be the output above code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Equal",
+          "latex": "Equal"
+        },
+        {
+          "option": "B",
+          "text": "B.Not equal",
+          "latex": "Not equal"
+        },
+        {
+          "option": "C",
+          "text": "C.Run time error",
+          "latex": "Run time error"
+        },
+        {
+          "option": "D",
+          "text": "D.Compile time error",
+          "latex": "Compile time error"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider a modified binary search tree given below with each nodes storing value and its priority.The priority of parent always higher than it’s children. The priority of root node is higher than other nodes.After insertion of value 26 with priority 28.The level at which 13, 16 present in modified binary search tree at level ________ (assume root at level 0).",
+      "question_latex": "Consider a modified binary search tree given below with each nodes storing value and its priority.\n\\newline\n\n\tThe priority of parent always higher than it's children. The priority of root node is higher than other nodes.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}\n\n\n\n\nAfter insertion of value 26 with priority 28.\n\\newline\n\n\tThe level at which 13, 16 present in modified binary search tree at level \\_\\_\\_\\_\\_\\_\\_\\_ (assume root at level 0).",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are true?",
+      "question_latex": "Which of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A binary min-heap with n elements supports INSERT in Ο(logn) time and DELETE-MIN in constant time.",
+          "latex": "A binary min-heap with n elements supports INSERT in Ο(logn) time and DELETE-MIN in constant time."
+        },
+        {
+          "option": "B",
+          "text": "B.The quick sort algorithm that uses linear-time median finding algorithm takes θ(n2) time in worst-case.",
+          "latex": "The quick sort algorithm that uses linear-time median finding algorithm takes $\\theta$(\\textit{n}\\textsuperscript{2}) time in worst-case."
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following statements:The number of statements holds true are ______.",
+      "question_latex": "Consider the following statements:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}\n\n\n\n\nThe number of statements holds true are \\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following graph:Which one of the following represents the sequence of edges added in order to make a minimum spanning tree using Prim’s algorithm?",
+      "question_latex": "Consider the following graph:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}\n\n\n\n\nWhich one of the following represents the sequence of edges added in order to make a minimum spanning tree using Prim's algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    }
+  ]
+}

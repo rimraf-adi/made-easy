@@ -27,7 +27,10 @@ import io
 
 BASE_URL = "https://bijzlitestseries.netlify.app/"
 MANIFEST_URL = BASE_URL + "data/series-manifest.json"
-TARGET_BRANCH = "ELECTRONICS ENGINEERING"
+BRANCH_MAP = {
+    "EC": "ELECTRONICS ENGINEERING",
+    "DA": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE"
+}
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 ssl_ctx = ssl._create_unverified_context()
@@ -127,9 +130,9 @@ def fetch_manifest():
     with urllib.request.urlopen(req, context=ssl_ctx) as response:
         return json.loads(response.read().decode('utf-8'))
 
-def get_electronics_tests(manifest, year="2026"):
+def get_electronics_tests(manifest, target_branch_name, year="2026"):
     for branch in manifest.get('branches', []):
-        if TARGET_BRANCH in branch.get('name', ''):
+        if target_branch_name in branch.get('name', ''):
             for provider in branch.get('providers', []):
                 for series in provider.get('series', []):
                     if year in series.get('name', ''):
@@ -274,15 +277,16 @@ def process_test(test_meta, test_index, total_tests, output_dir):
     print(f"[{test_index:2d}/{total_tests}] Scraped: {title} ({len(questions_data)} Qs, {len(extracted_images)} images)")
     return True
 
-def scrape_year(year="2026"):
-    out_dir_name = f"gate_{year}_ec"
+def scrape_year(year="2026", branch="EC"):
+    out_dir_name = os.path.join(branch.upper(), f"gate_{year}")
+    target_branch_name = BRANCH_MAP.get(branch.upper(), "ELECTRONICS ENGINEERING")
     target_dir = os.path.join(BASE_DIR, out_dir_name)
     os.makedirs(target_dir, exist_ok=True)
     
     manifest = fetch_manifest()
-    tests = get_electronics_tests(manifest, year=year)
+    tests = get_electronics_tests(manifest, target_branch_name, year=year)
     total = len(tests)
-    print(f"Scraping {total} tests for GATE {year} EC -> {out_dir_name}/")
+    print(f"Scraping {total} tests for GATE {year} {branch.upper()} -> {out_dir_name}/")
     
     with ThreadPoolExecutor(max_workers=5) as executor:
         futures = [executor.submit(process_test, test, idx + 1, total, target_dir) for idx, test in enumerate(tests)]
@@ -290,14 +294,15 @@ def scrape_year(year="2026"):
             f.result()
 
 def main():
-    parser = argparse.ArgumentParser(description="Scrape GATE EC Test Series")
+    parser = argparse.ArgumentParser(description="Scrape GATE Test Series")
     parser.add_argument("--year", default="2026", help="2026, 2025, or all")
+    parser.add_argument("--branch", default="EC", help="EC or DA")
     args = parser.parse_args()
     if args.year == "all":
-        scrape_year("2026")
-        scrape_year("2025")
+        scrape_year("2026", args.branch)
+        scrape_year("2025", args.branch)
     else:
-        scrape_year(args.year)
+        scrape_year(args.year, args.branch)
 
 if __name__ == '__main__':
     main()

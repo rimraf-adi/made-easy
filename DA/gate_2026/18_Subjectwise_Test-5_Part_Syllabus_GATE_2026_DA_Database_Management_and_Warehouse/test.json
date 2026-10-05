@@ -1,0 +1,1005 @@
+{
+  "num": 18,
+  "title": "Subjectwise Test-5 Part Syllabus GATE 2026 DA Database Management and Warehouse",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/035_Subjectwise Test-5 Part Syllabus GATE 2026 DA Database Management and Warehouse.html",
+  "question_count": 33,
+  "image_count": 27,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the codes given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the codes given below the lists:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• 2NF can’t have partial functional dependencies.• 3NF can’t have transitive dependencies.• 4NF deals with multi-valued dependencies.• 5NF deals with join dependencies.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ 2NF can't have partial functional dependencies.\n\\newline\n\n$\\bullet$ 3NF can't have transitive dependencies.\n\\newline\n\n$\\bullet$ 4NF deals with multi-valued dependencies.\n\\newline\n\n$\\bullet$ 5NF deals with join dependencies."
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "A software company monitors the average number of bugs per release over 100 releases, which is recorded as 12. If the 101st release has 16 bugs, what is the updated average number of bugs per release after including the 101st release? ______.",
+      "question_latex": "A software company monitors the average number of bugs per release over 100 releases, which is recorded as 12. If the 101st release has 16 bugs, what is the updated average number of bugs per release after including the 101st release? \\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "12.03",
+      "solution_text": "12.03 [12.01 - 12.08]",
+      "solution_latex": "12.03 [12.01 - 12.08]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following relationR(A, B, C, D, E, F, G, H).The maximum number of super key possible it 5 simple candidate keys in relationRare ________.",
+      "question_latex": "Consider the following relation \\textit{R}(A, B, C, D, E, F, G, H).\n\\newline\n\nThe maximum number of super key possible it 5 simple candidate keys in relation \\textit{R} are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "248",
+      "solution_text": "248= (25– 1) (23)= 31 × 8 = 248",
+      "solution_latex": "248\n\\newline\n\n= (2\\textsuperscript{5} -- 1) (2\\textsuperscript{3})\n\\newline\n\n= 31 $\\times$ 8 = 248"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Min-max normalization is useful when data boundaries are known and fixed.S2: Z-score is suitable when the data follows a Gaussian distribution.Which of the above statement is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Min-max normalization is useful when data boundaries are known and fixed.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Z-score is suitable when the data follows a Gaussian distribution.\n\\newline\n\nWhich of the above statement is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Min-max normalization rescales data to a fixed range (commonly [0, 1]).It is most useful when minimum and maximum boundaries are known and stable, such as in image pixel normalization. So,S1is correct.• Z-score normalization standardizes data to have mean = 0 and standard deviation = 1.It assumes data is approximately normally distributed (bell-shaped) for effectiveness in taskslike PCA or statistical analysis. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Min-max normalization rescales data to a fixed range (commonly [0, 1]).\n\\newline\n\nIt is most useful when minimum and maximum boundaries are known and stable, such as in image pixel normalization. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Z-score normalization standardizes data to have mean = 0 and standard deviation = 1.\n\\newline\n\nIt assumes data is approximately normally distributed (bell-shaped) for effectiveness in tasks\n\\newline\n\nlike PCA or statistical analysis. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A file is organized so that the ordering of data record is same as or close to the ordering of data block in some index. Then that index is called",
+      "question_latex": "A file is organized so that the ordering of data record is same as or close to the ordering of data block in some index. Then that index is called",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Dense",
+          "latex": "Dense"
+        },
+        {
+          "option": "B",
+          "text": "B.Sparse",
+          "latex": "Sparse"
+        },
+        {
+          "option": "C",
+          "text": "C.Clustered",
+          "latex": "Clustered"
+        },
+        {
+          "option": "D",
+          "text": "D.Unclustered",
+          "latex": "Unclustered"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• In sparse index number of entries depends on number of data block in previous level.• In dense index number of entries depends on number of data record in previous level.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ In sparse index number of entries depends on number of data block in previous level.\n\\newline\n\n$\\bullet$ In dense index number of entries depends on number of data record in previous level."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: The data field records in secondary index can be in hashed form.S2: The attribute or set of attributes which is used to look up records in a file is called search field.",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The data field records in secondary index can be in hashed form.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The attribute or set of attributes which is used to look up records in a file is called search field.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1only",
+          "latex": "\\textit{S}\\textsubscript{1} only"
+        },
+        {
+          "option": "B",
+          "text": "B.S2only",
+          "latex": "\\textit{S}\\textsubscript{2} only"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• A secondary index provides a secondary means of accessing a data file for which some primaryaccess already exists. The data file records could be ordered, unordered or hashed.• Search Key is an attribute or set of attributes used to look up records in a file.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ A secondary index provides a secondary means of accessing a data file for which some primary\n\\newline\n\naccess already exists. The data file records could be ordered, unordered or hashed.\n\\newline\n\n$\\bullet$ Search Key is an attribute or set of attributes used to look up records in a file."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a relation S = (A, B, C, D). For which of the following sets of FD’s in S is not in 3rdnormal form?",
+      "question_latex": "Consider a relation S = (A, B, C, D). For which of the following sets of FD's in S is not in 3\\textsuperscript{rd} normal form?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.{ABC → D, ACD → B, A → D, BCD → A}",
+          "latex": "\\{ABC $\\to$ D, ACD $\\to$ B, A $\\to$ D, BCD $\\to$ A\\}"
+        },
+        {
+          "option": "B",
+          "text": "B.{AD → C, BC → A, BD → C, CD → B}",
+          "latex": "\\{AD $\\to$ C, BC $\\to$ A, BD $\\to$ C, CD $\\to$ B\\}"
+        },
+        {
+          "option": "C",
+          "text": "C.{AC → D, D → A, D → B, D → C}",
+          "latex": "\\{AC $\\to$ D, D $\\to$ A, D $\\to$ B, D $\\to$ C\\}"
+        },
+        {
+          "option": "D",
+          "text": "D.{AC → B, A → D, C → A, D → B}",
+          "latex": "\\{AC $\\to$ B, A $\\to$ D, C $\\to$ A, D $\\to$ B\\}"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(d)For (i): For FD A → D, the LHS is not the super key but RHS is a prime attribute. Therefore, it isin 3NF.For (ii): The candidate keys are AD, BD and CD. Thus, for FD BC → A, the LHS is not thesuperkey but RHS is a prime attribute. Therefore, it is in 3NF.For (iii), The candidate keys are AC and D. Thus, all the FD's satisfy the 3NF condition and thusit is in 3NF.For (iv), the candidate key is C, therefore, FD AC → B, A → D, D → B neither LHS is the superkey nor RHS is having the prime attribute, therefore, it is not in 3NF.",
+      "solution_latex": "(d)\n\\newline\n\nFor (i): For FD A $\\to$ D, the LHS is not the super key but RHS is a prime attribute. Therefore, it is\n\\newline\n\nin 3NF.\n\\newline\n\nFor (ii): The candidate keys are AD, BD and CD. Thus, for FD BC $\\to$ A, the LHS is not the\n\\newline\n\nsuperkey but RHS is a prime attribute. Therefore, it is in 3NF.\n\\newline\n\nFor (iii), The candidate keys are AC and D. Thus, all the FD's satisfy the 3NF condition and thus\n\\newline\n\nit is in 3NF.\n\\newline\n\nFor (iv), the candidate key is C, therefore, FD AC $\\to$ B, A $\\to$ D, D $\\to$ B neither LHS is the super\n\\newline\n\nkey nor RHS is having the prime attribute, therefore, it is not in 3NF."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the relation Recruitment (CandidateNo, InterviewDate, InterviewTime, StaffNo, RoomNo) and the following functional dependenciesFD1:CandidateNo, InterviewDate → InterviewTime, StaffNo, RoomNoFD2:RoomNo, InterviewDate, InterviewTime → StaffNo, CandidateNoFD3:StaffNo, InterviewDate → RoomNoWhich of the following is correct?",
+      "question_latex": "Consider the relation Recruitment (CandidateNo, InterviewDate, InterviewTime, StaffNo, RoomNo) and the following functional dependencies\n\\newline\n\n\\textbf{FD\\textsubscript{1} :} CandidateNo, InterviewDate $\\to$ InterviewTime, StaffNo, RoomNo\n\\newline\n\n\\textbf{FD\\textsubscript{2} :} RoomNo, InterviewDate, InterviewTime $\\to$ StaffNo, CandidateNo\n\\newline\n\n\\textbf{FD\\textsubscript{3} :} StaffNo, InterviewDate $\\to$ RoomNo\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The relation recruitment is in 3NF.",
+          "latex": "The relation recruitment is in 3NF."
+        },
+        {
+          "option": "B",
+          "text": "B.The relation recruitment is in BCNF.",
+          "latex": "The relation recruitment is in BCNF."
+        },
+        {
+          "option": "C",
+          "text": "C.The FD3violates 3NF.",
+          "latex": "The FD\\textsubscript{3} violates 3NF."
+        },
+        {
+          "option": "D",
+          "text": "D.The FD2violates 2NF.",
+          "latex": "The FD\\textsubscript{2} violates 2NF."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following relations:R1has 500 records andR2has 800 records. The non-Null attribute ‘P’ in R2is referencing attribute ‘P’ inR1. The maximum number of records present inare ________.",
+      "question_latex": "Consider the following relations:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\n\n\n\n\n\\textit{R}\\textsubscript{1} has 500 records and \\textit{R}\\textsubscript{2} has 800 records. The non-Null attribute `\\textit{P} ' in R\\textsubscript{2} is referencing attribute `\\textit{P}' in \\textit{R}\\textsubscript{1}. The maximum number of records present in \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}} are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "800",
+      "solution_text": "800Since ‘P’ inR2is not key, hence all value of ‘P’ may or may not be unique. Hence every entryunder ‘P’ inR2will match with ‘P’ inR1. Hence maximum is 800.",
+      "solution_latex": "800\n\\newline\n\nSince `\\textit{P} ' in \\textit{R}\\textsubscript{2} is not key, hence all value of `\\textit{P}' may or may not be unique. Hence every entry\n\\newline\n\nunder `\\textit{P}' in \\textit{R}\\textsubscript{2} will match with `\\textit{P}' in \\textit{R}\\textsubscript{1}. Hence maximum is 800."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A salary of $ 96000 has been normalized to a Z-score of 4. What must be the mean of the data if the standard deviation is $ 3000?",
+      "question_latex": "A salary of \\$ 96000 has been normalized to a Z-score of 4. What must be the mean of the data if the standard deviation is \\$ 3000?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.92000",
+          "latex": "92000"
+        },
+        {
+          "option": "B",
+          "text": "B.84000",
+          "latex": "84000"
+        },
+        {
+          "option": "C",
+          "text": "C.87000",
+          "latex": "87000"
+        },
+        {
+          "option": "D",
+          "text": "D.88000",
+          "latex": "88000"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are false?",
+      "question_latex": "Which of the following is/are false?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The expressive power of basic RA queries is not same as safe TRC queries.",
+          "latex": "The expressive power of basic RA queries is not same as safe TRC queries."
+        },
+        {
+          "option": "B",
+          "text": "B.Average of attribute values can be calculated in safe TRC.",
+          "latex": "Average of attribute values can be calculated in safe TRC."
+        },
+        {
+          "option": "C",
+          "text": "C.‘NOT IN’ never true if result of inner query to test NOT IN function is consist NULL value.",
+          "latex": "`NOT IN' never true if result of inner query to test NOT IN function is consist NULL value."
+        },
+        {
+          "option": "D",
+          "text": "D.Every query with having clause condition over aggregate function may not be rewrite with where clause condition.",
+          "latex": "Every query with having clause condition over aggregate function may not be rewrite with where clause condition."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)• The expressive power of basic RA queries is same as safe TRC queries.• Average of attribute values cannot be calculated in safe TRC.• Every query with having clause condition over aggregate function can rewrite where clausecondition.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n$\\bullet$ The expressive power of basic RA queries is same as safe TRC queries.\n\\newline\n\n$\\bullet$ Average of attribute values cannot be calculated in safe TRC.\n\\newline\n\n$\\bullet$ Every query with having clause condition over aggregate function can rewrite where clause\n\\newline\n\ncondition."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Suppose we have a relation R(A, B, C, D, E) with FD’s {A → B, AB → C, D → AC, D → E}. R is decomposed asR1(A, C, D),R2(D, E), R3(A, B, C). Which of the following statement is true regarding the decomposition?",
+      "question_latex": "Suppose we have a relation R(A, B, C, D, E) with FD's \\{A $\\to$ B, AB $\\to$ C, D $\\to$ AC, D $\\to$ E\\}. R is decomposed as \\textit{R}\\textsubscript{1}(A, C, D), \\textit{R}\\textsubscript{2}(D, E), R3(A, B, C). Which of the following statement is true regarding the decomposition?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Lossless and depending preserving.",
+          "latex": "Lossless and depending preserving."
+        },
+        {
+          "option": "B",
+          "text": "B.Lossless but not depending preserving.",
+          "latex": "Lossless but not depending preserving."
+        },
+        {
+          "option": "C",
+          "text": "C.Lossy and dependency preserving.",
+          "latex": "Lossy and dependency preserving."
+        },
+        {
+          "option": "D",
+          "text": "D.Lossy and not dependency preserving.",
+          "latex": "Lossy and not dependency preserving."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Equal-width binning divides the range of data into fixed-size intervals, while equal-frequency binning adjusts interval size to balance record count.S2: Equal-width binning is range-based, whereas equal-frequency binning is count-based.Which of the above statement is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Equal-width binning divides the range of data into fixed-size intervals, while equal-frequency binning adjusts interval size to balance record count.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Equal-width binning is range-based, whereas equal-frequency binning is count-based.\n\\newline\n\nWhich of the above statement is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Equal-width binning divides the total data range into fixed-size bins, while equal-frequencybinning adapts bin widths to ensure equal number of records per bin. So,S1is correct.• Equal-width binning is based on the range of data, while equal-frequency binning is based onmaintaining the same number of records in each bin. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Equal-width binning divides the total data range into fixed-size bins, while equal-frequency\n\\newline\n\nbinning adapts bin widths to ensure equal number of records per bin. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Equal-width binning is based on the range of data, while equal-frequency binning is based on\n\\newline\n\nmaintaining the same number of records in each bin. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: SQL’s aggregation Sum, Avg, Count can not be expressed in relational algebra.S2: Select clause with distinct in SQL is same as project in relational algebra.S3: In SQL the arithmetic operator (+, –, *, ÷,) all return null if one of the their arguments is null.Which of the above statement is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : SQL's aggregation Sum, Avg, Count can not be expressed in relational algebra.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Select clause with distinct in SQL is same as project in relational algebra.\n\\newline\n\n\\textit{S}\\textsubscript{3} : In SQL the arithmetic operator (+, --, *, $\\div$,) all return null if one of the their arguments is null.\n\\newline\n\nWhich of the above statement is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1andS2only",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} only"
+        },
+        {
+          "option": "B",
+          "text": "B.S1andS3only",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3} only"
+        },
+        {
+          "option": "C",
+          "text": "C.S1,S2andS3",
+          "latex": "\\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.S2andS3only",
+          "latex": "\\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3} only"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)S1: SQL’s aggregation can not be expressed in relational algebra.S2: Select clause is same as project in relation algebra.S3: Arithmetic operation is return null if one of the value is null.AllS1,S2andS3are correct.",
+      "solution_latex": "(c)\n\\newline\n\n\\textit{S}\\textsubscript{1} : SQL's aggregation can not be expressed in relational algebra.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Select clause is same as project in relation algebra.\n\\newline\n\n\\textit{S}\\textsubscript{3} : Arithmetic operation is return null if one of the value is null.\n\\newline\n\nAll \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3} are correct."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statement(s) is/are correct?",
+      "question_latex": "Which of the following statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Equal frequency discretization always ensures bins of equal width.",
+          "latex": "Equal frequency discretization always ensures bins of equal width."
+        },
+        {
+          "option": "B",
+          "text": "B.Min-max normalization may distort data relationships if outliers are present.",
+          "latex": "Min-max normalization may distort data relationships if outliers are present."
+        },
+        {
+          "option": "C",
+          "text": "C.A fact table in a star schema contains quantitative data and foreign keys to dimension tables.",
+          "latex": "A fact table in a star schema contains quantitative data and foreign keys to dimension tables."
+        },
+        {
+          "option": "D",
+          "text": "D.In a star schema, dimension tables are connected hierarchically before linking to the fact table.",
+          "latex": "In a star schema, dimension tables are connected hierarchically before linking to the fact table."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)• Equal frequency discretization creates bins with an equal number of data points, not equalwidthranges. Bin widths may vary based on data distribution. So, option (a) is incorrect.• Min-max normalization uses extreme values (min and max) for scaling, so outliers can skewthe transformation, compressing the majority of data. So, option (b) is correct.• A fact table contains measurable numerical data (facts) and foreign keys referencing theassociated dimension tables in a star schema. So, option (c) is correct.• That describes a snowflake schema. In a star schema, each dimension table connects directlyto the central fact table without hierarchy. So, option (d) is incorrect.",
+      "solution_latex": "(b, c)\n\\newline\n\n$\\bullet$ Equal frequency discretization creates bins with an equal number of data points, not equalwidth\n\\newline\n\nranges. Bin widths may vary based on data distribution. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ Min-max normalization uses extreme values (min and max) for scaling, so outliers can skew\n\\newline\n\nthe transformation, compressing the majority of data. So, option (b) is correct.\n\\newline\n\n$\\bullet$ A fact table contains measurable numerical data (facts) and foreign keys referencing the\n\\newline\n\nassociated dimension tables in a star schema. So, option (c) is correct.\n\\newline\n\n$\\bullet$ That describes a snowflake schema. In a star schema, each dimension table connects directly\n\\newline\n\nto the central fact table without hierarchy. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Given relation R(A, B, C, D, E) and set of functional dependenciesF = {AB → C, AB → D, D → A, BC → D, BC → E}What will be the highest normal form satisfied by R?",
+      "question_latex": "Given relation R(A, B, C, D, E) and set of functional dependencies\n\\newline\n\nF = \\{AB $\\to$ C, AB $\\to$ D, D $\\to$ A, BC $\\to$ D, BC $\\to$ E\\}\n\\newline\n\nWhat will be the highest normal form satisfied by R?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1NF",
+          "latex": "1NF"
+        },
+        {
+          "option": "B",
+          "text": "B.2NF",
+          "latex": "2NF"
+        },
+        {
+          "option": "C",
+          "text": "C.3NF",
+          "latex": "3NF"
+        },
+        {
+          "option": "D",
+          "text": "D.BCNF",
+          "latex": "BCNF"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Candidate keys for the relation are: AB, BD and BCD → A, prime attribute → prime attribute (not allowed in BCNF but allowed in 3NF).⇒ Relation R is in 3NF but not in BCNF since D → A does not have a superkey on the left handside.",
+      "solution_latex": "(c)\n\\newline\n\nCandidate keys for the relation are: AB, BD and BC\n\\newline\n\nD $\\to$ A, prime attribute $\\to$ prime attribute (not allowed in BCNF but allowed in 3NF).\n\\newline\n\n$\\implies$ Relation R is in 3NF but not in BCNF since D $\\to$ A does not have a superkey on the left hand\n\\newline\n\nside."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the relation database, where primary keys are underlined:What does the following tuple relational calculus query produce?",
+      "question_latex": "Consider the relation database, where primary keys are underlined:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\n\n\nWhat does the following tuple relational calculus query produce?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Name of students whose marks are less than any of the students living in city Mumbai.",
+          "latex": "Name of students whose marks are less than any of the students living in city Mumbai."
+        },
+        {
+          "option": "B",
+          "text": "B.Name of students whose marks are more than equal to any of the students living in city Mumbai.",
+          "latex": "Name of students whose marks are more than equal to any of the students living in city Mumbai."
+        },
+        {
+          "option": "C",
+          "text": "C.Name of students whose marks are less than all students living in city Mumbai.",
+          "latex": "Name of students whose marks are less than all students living in city Mumbai."
+        },
+        {
+          "option": "D",
+          "text": "D.Name of students whose marks are more than all students living in city Mumbai.",
+          "latex": "Name of students whose marks are more than all students living in city Mumbai."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Given query produces the name of students whose marks are more than that of student living in city Mumbai.According to option (d), there should not exist a studentS2who has more marks thanS1, when S2lives in Mumbai. Which is another way of sayingS1 has more marks than all students living in Mumbai.",
+      "solution_latex": "(d)\n\\newline\n\nGiven query produces the name of students whose marks are more than that of student living in city Mumbai.\n\\newline\n\nAccording to option (d), there should not exist a student \\textit{S}\\textsubscript{2} who has more marks than \\textit{S}\\textsubscript{1}, when S\\textsubscript{2} lives in Mumbai. Which is another way of saying \\textit{S}1 has more marks than all students living in Mumbai."
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the relationR(A,B,C,D) which of the following relational algebra expression returns the lowest value ofB? (R1andR2are renames ofR)",
+      "question_latex": "Consider the relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}) which of the following relational algebra expression returns the lowest value of \\textit{B}? (\\textit{R}\\textsubscript{1} and \\textit{R}\\textsubscript{2} are renames of \\textit{R})",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a hospital which has various departments. Each doctor belongs to only one department.A patient gets registered to a department under one doctor in that department. It may be required that he/she may be treated by other doctor of same/different departments also. Doctor suggests various tests for patients, and these are noted along with their reports.If we want to design a schema for the above system what are the possible entities?",
+      "question_latex": "Consider a hospital which has various departments. Each doctor belongs to only one department.\n\\newline\n\nA patient gets registered to a department under one doctor in that department. It may be required that he/she may be treated by other doctor of same/different departments also. Doctor suggests various tests for patients, and these are noted along with their reports.\n\\newline\n\nIf we want to design a schema for the above system what are the possible entities?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Report",
+          "latex": "Report"
+        },
+        {
+          "option": "B",
+          "text": "B.Doctor",
+          "latex": "Doctor"
+        },
+        {
+          "option": "C",
+          "text": "C.Patient",
+          "latex": "Patient"
+        },
+        {
+          "option": "D",
+          "text": "D.Test",
+          "latex": "Test"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following relation:R(A B C D E F) with FD set of relationR. {A→B,C→D,E→F}What is the minimum number of relations required to decompose relationRinto 2NF which satisfy lossless join and dependency preserving decomposition?",
+      "question_latex": "Consider the following relation:\n\\newline\n\n\\textit{R}(\\textit{A B C D E F}) with FD set of relation \\textit{R}. \\{\\textit{A} $\\to$ \\textit{B}, \\textit{C} $\\to$ \\textit{D}, \\textit{E} $\\to$ \\textit{F}\\}\n\\newline\n\nWhat is the minimum number of relations required to decompose relation \\textit{R} into 2NF which satisfy lossless join and dependency preserving decomposition?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.3",
+          "latex": "3"
+        },
+        {
+          "option": "C",
+          "text": "C.4",
+          "latex": "4"
+        },
+        {
+          "option": "D",
+          "text": "D.5",
+          "latex": "5"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following ER diagram:The minimum number of RDBMS tables required for the above ER diagram is",
+      "question_latex": "Consider the following ER diagram:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\nThe minimum number of RDBMS tables required for the above ER diagram is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4",
+          "latex": "4"
+        },
+        {
+          "option": "B",
+          "text": "B.5",
+          "latex": "5"
+        },
+        {
+          "option": "C",
+          "text": "C.6",
+          "latex": "6"
+        },
+        {
+          "option": "D",
+          "text": "D.3",
+          "latex": "3"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following relations:The number of tuples returned by the above SQL query is ________.",
+      "question_latex": "Consider the following relations:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\n\n\nThe number of tuples returned by the above SQL query is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: In a Fact Constellation schema, dimension tables are shared among multiple fact tables.S2: In a Star Schema, dimension tables are shared among multiple fact tables.S3: In a Snowflake Schema, dimension tables are shared among multiple fact tables.Which of the above statements is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In a Fact Constellation schema, dimension tables are shared among multiple fact tables.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In a Star Schema, dimension tables are shared among multiple fact tables.\n\\newline\n\n\\textit{S}\\textsubscript{3} : In a Snowflake Schema, dimension tables are shared among multiple fact tables.\n\\newline\n\nWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.S1and S2",
+          "latex": "\\textit{S}\\textsubscript{1} and S\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Fact Constellation supports multiple fact tables sharing common dimension tables.It is suitable for complex systems involving interrelated subjects. So,S1is correct.• In Star Schema, each fact table has its own dimension tables.Dimension tables are not typically shared across multiple fact tables. So,S2is incorrect.• Snowflake Schema normalizes dimension tables into sub-tables for optimization.It does not imply sharing of dimension tables between fact tables. So,S3is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Fact Constellation supports multiple fact tables sharing common dimension tables.\n\\newline\n\nIt is suitable for complex systems involving interrelated subjects. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ In Star Schema, each fact table has its own dimension tables.\n\\newline\n\nDimension tables are not typically shared across multiple fact tables. So, \\textit{S}\\textsubscript{2} is incorrect.\n\\newline\n\n$\\bullet$ Snowflake Schema normalizes dimension tables into sub-tables for optimization.\n\\newline\n\nIt does not imply sharing of dimension tables between fact tables. So, \\textit{S}\\textsubscript{3} is incorrect."
+    },
+    {
+      "qnum": "24",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is true?",
+      "question_latex": "Which of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.Projection operation is commutative",
+          "latex": "Projection operation is commutative"
+        },
+        {
+          "option": "C",
+          "text": "C.Selection operation is commutative",
+          "latex": "Selection operation is commutative"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• First operation holds true only becauseA1is subset ofA2.• Projection operation is not commutative.• Selection operation is commutative.• It is not equivalent because first one contains duplicate values and second one doesn’t. Alsoequality is not checked in first one.",
+      "solution_latex": "(a, c)\n\\newline\n\n$\\bullet$ First operation holds true only because \\textit{A}\\textsubscript{1} is subset of \\textit{A}\\textsubscript{2}.\n\\newline\n\n$\\bullet$ Projection operation is not commutative.\n\\newline\n\n$\\bullet$ Selection operation is commutative.\n\\newline\n\n$\\bullet$ It is not equivalent because first one contains duplicate values and second one doesn't. Also\n\\newline\n\nequality is not checked in first one."
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a B-tree in the given figure, where each node has atleast 2 and atmost 4 keys.",
+      "question_latex": "Consider a B-tree in the given figure, where each node has atleast 2 and atmost 4 keys.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Drill-down provides insight into specific trends by unfolding summarized information.",
+          "latex": "Drill-down provides insight into specific trends by unfolding summarized information."
+        },
+        {
+          "option": "B",
+          "text": "B.Pivot operation reduces data volume by aggregating facts into higher levels.",
+          "latex": "Pivot operation reduces data volume by aggregating facts into higher levels."
+        },
+        {
+          "option": "C",
+          "text": "C.Roll-up uses random grouping of data without considering dimension hierarchies.",
+          "latex": "Roll-up uses random grouping of data without considering dimension hierarchies."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a)• Drill-down increases data granularity by navigating from higher to lower levels in a hierarchy.It helps analyze finer details hidden under aggregated summaries. So, option (a) is correct• Pivot operation rearranges the orientation of dimensions for alternative views.It does not perform aggregation or reduce data volume like roll-up. So, option (b) is incorrect• Roll-up aggregates data using well-defined concept hierarchies, not random groupings.This structured hierarchy guides summarization from detailed to general levels. So, option (c)is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Drill-down increases data granularity by navigating from higher to lower levels in a hierarchy.\n\\newline\n\nIt helps analyze finer details hidden under aggregated summaries. So, option (a) is correct\n\\newline\n\n$\\bullet$ Pivot operation rearranges the orientation of dimensions for alternative views.\n\\newline\n\nIt does not perform aggregation or reduce data volume like roll-up. So, option (b) is incorrect\n\\newline\n\n$\\bullet$ Roll-up aggregates data using well-defined concept hierarchies, not random groupings.\n\\newline\n\nThis structured hierarchy guides summarization from detailed to general levels. So, option (c)\n\\newline\n\nis incorrect."
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a tableTin a relational database with a key fieldK. A B-tree of orderpis used as an access structure onK, wherepdenotes the maximum number of tree pointers in a B-tree index node. Assume thatKis 12 bytes long; disk block size is 256 bytes; each data pointerPDis 10 bytes along and each block pointerPBis 7 bytes long in order for eachBtree node to fit in a single disk block, the maximum value ofpis ________.",
+      "question_latex": "Consider a table \\textit{T} in a relational database with a key field \\textit{K}. A B-tree of order \\textit{p} is used as an access structure on \\textit{K}, where \\textit{p} denotes the maximum number of tree pointers in a B-tree index node. Assume that \\textit{K} is 12 bytes long; disk block size is 256 bytes; each data pointer \\textit{P\\textsubscript{D}} is 10 bytes along and each block pointer \\textit{P\\textsubscript{B}} is 7 bytes long in order for each \\textit{B} tree node to fit in a single disk block, the maximum value of \\textit{p} is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "9",
+      "solution_text": "9",
+      "solution_latex": "9\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a dataset containing income values as follows:$ 52,000, $ 64,000, $ 72,000, $ 88,000, $ 96,000If the income attribute is to be normalized to a new scale ranging from 2 to 5 using min-maxnormalization, calculate the normalized value corresponding to $ 72,000. Additionally, determinethe normalized value for $ 64,000 within the same scale.",
+      "question_latex": "Consider a dataset containing income values as follows:\n\\newline\n\n\\$ 52,000, \\$ 64,000, \\$ 72,000, \\$ 88,000, \\$ 96,000\n\\newline\n\nIf the income attribute is to be normalized to a new scale ranging from 2 to 5 using min-max\n\\newline\n\nnormalization, calculate the normalized value corresponding to \\$ 72,000. Additionally, determine\n\\newline\n\nthe normalized value for \\$ 64,000 within the same scale.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Normalized value of $ 72000 is 3.36",
+          "latex": "Normalized value of \\$ 72000 is 3.36"
+        },
+        {
+          "option": "B",
+          "text": "B.Normalized value of $ 72000 is 2.81",
+          "latex": "Normalized value of \\$ 72000 is 2.81"
+        },
+        {
+          "option": "C",
+          "text": "C.Normalized value of $ 64000 is 2.81",
+          "latex": "Normalized value of \\$ 64000 is 2.81"
+        },
+        {
+          "option": "D",
+          "text": "D.Normalized value of $ 64000 is 3.36",
+          "latex": "Normalized value of \\$ 64000 is 3.36"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A dataset contains the following 20 sorted pollution index readings (in μg/m3):12, 14, 18, 19, 21, 24, 27, 30, 33, 35, 39, 41, 44, 48, 51, 53, 55, 59, 63, 68The data is divided into 4 equal width bins, where each bin is of the form:Lower bound (inclusive) ≤x≤ upper bound (inclusive).Which bin contains the median value of the dataset?",
+      "question_latex": "A dataset contains the following 20 sorted pollution index readings (in $\\mu$g/m\\textsuperscript{3}):\n\\newline\n\n12, 14, 18, 19, 21, 24, 27, 30, 33, 35, 39, 41, 44, 48, 51, 53, 55, 59, 63, 68\n\\newline\n\nThe data is divided into 4 equal width bins, where each bin is of the form:\n\\newline\n\nLower bound (inclusive) $\\le$ \\textit{x} $\\le$ upper bound (inclusive).\n\\newline\n\nWhich bin contains the median value of the dataset?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Bin 1",
+          "latex": "Bin 1"
+        },
+        {
+          "option": "B",
+          "text": "B.Bin 2",
+          "latex": "Bin 2"
+        },
+        {
+          "option": "C",
+          "text": "C.Bin 3",
+          "latex": "Bin 3"
+        },
+        {
+          "option": "D",
+          "text": "D.Bin 4",
+          "latex": "Bin 4"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statement false of relation R is in 3NF but not BCNF?",
+      "question_latex": "Which of the following statement false of relation R is in 3NF but not BCNF?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.RelationRmust consist atleast two over-lapped candidate keys.",
+          "latex": "Relation \\textit{R} must consist atleast two over-lapped candidate keys."
+        },
+        {
+          "option": "B",
+          "text": "B.RelationRmust consist proper subset of candidate key determines proper subset of some other candidate key.",
+          "latex": "Relation \\textit{R} must consist proper subset of candidate key determines proper subset of some other candidate key."
+        },
+        {
+          "option": "C",
+          "text": "C.RelationRmust consist atmost one compound candidate key and other candidate keys simple candidate key.",
+          "latex": "Relation \\textit{R} must consist atmost one compound candidate key and other candidate keys simple candidate key."
+        },
+        {
+          "option": "D",
+          "text": "D.RelationRmust consist atleast two compound candidate keys.",
+          "latex": "Relation \\textit{R} must consist atleast two compound candidate keys."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)If relationRin 3NF but not BCNF then atleast two compound keys must exists where non-trivialFD with determinant not superkey.",
+      "solution_latex": "(c)\n\\newline\n\nIf relation \\textit{R} in 3NF but not BCNF then atleast two compound keys must exists where non-trivial\n\\newline\n\nFD with determinant not superkey."
+    },
+    {
+      "qnum": "31",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "In a relationR(A1,A2, .....An). The set of attributes Σ ⊆R{A1,A2, .....An} is called a superkey if :",
+      "question_latex": "In a relation \\textit{R}(\\textit{A}\\textsubscript{1}, \\textit{A}\\textsubscript{2}, ..... \\textit{A\\textsubscript{n}}). The set of attributes $\\Sigma$ $\\subseteq$ \\textit{R}\\{\\textit{A}\\textsubscript{1}, \\textit{A}\\textsubscript{2}, ..... \\textit{A\\textsubscript{n}}\\} is called a superkey if :",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Σ+=R{A2,A3, .....An} and Σ may not minimal.",
+          "latex": "$\\Sigma$\\textsuperscript{+} = \\textit{R}\\{\\textit{A}\\textsubscript{2}, \\textit{A}\\textsubscript{3}, ..... \\textit{A\\textsubscript{n}}\\} and $\\Sigma$ may not minimal."
+        },
+        {
+          "option": "B",
+          "text": "B.Σ+=R{A1,A2, .....An– 1} and Σ is minimal.",
+          "latex": "$\\Sigma$\\textsuperscript{+} = \\textit{R}\\{\\textit{A}\\textsubscript{1}, \\textit{A}\\textsubscript{2}, ..... \\textit{A}\\textsubscript{\\textit{n} -- 1}\\} and $\\Sigma$ is minimal."
+        },
+        {
+          "option": "C",
+          "text": "C.Σ+=R{A1,A2, .....An} and Σ may not minimal.",
+          "latex": "$\\Sigma$\\textsuperscript{+} = \\textit{R}\\{\\textit{A}\\textsubscript{1}, \\textit{A}\\textsubscript{2}, ..... \\textit{A\\textsubscript{n}}\\} and $\\Sigma$ may not minimal."
+        },
+        {
+          "option": "D",
+          "text": "D.Σ+=R{A1,A3, .....An} and Σ is minimal.",
+          "latex": "$\\Sigma$\\textsuperscript{+} = \\textit{R}\\{\\textit{A}\\textsubscript{1}, \\textit{A}\\textsubscript{3}, ..... \\textit{A\\textsubscript{n}}\\} and $\\Sigma$ is minimal."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(c)[Superkey = Candidate key + Optional attributes]A candidate key is always a super key but a super key may not be a minimal candidate key (itmay have extra attributes).",
+      "solution_latex": "(c)\n\\newline\n\n[Superkey = Candidate key + Optional attributes]\n\\newline\n\nA candidate key is always a super key but a super key may not be a minimal candidate key (it\n\\newline\n\nmay have extra attributes)."
+    },
+    {
+      "qnum": "32",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are correct?",
+      "question_latex": "Which of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.MLOP identifies the most frequently taken path and leverages this for future predictions,improving accuracy for stable branching behavior.",
+          "latex": "MLOP identifies the most frequently taken path and leverages this for future predictions,improving accuracy for stable branching behavior."
+        },
+        {
+          "option": "B",
+          "text": "B.ROLP gives higher accuracy than MLOP in irregular branch scenarios because it relies on the most recent path taken.",
+          "latex": "ROLP gives higher accuracy than MLOP in irregular branch scenarios because it relies on the most recent path taken."
+        },
+        {
+          "option": "C",
+          "text": "C.MLOP typically requires maintaining frequency counts or path statistics, leading to higher storage overhead compared to ROLP.",
+          "latex": "MLOP typically requires maintaining frequency counts or path statistics, leading to higher storage overhead compared to ROLP."
+        },
+        {
+          "option": "D",
+          "text": "D.Both MLOP and ROLP are inherently compatible with two-level global branch history predictors without any conflict.",
+          "latex": "Both MLOP and ROLP are inherently compatible with two-level global branch history predictors without any conflict."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• MLOP tracks the most frequently taken execution path to enhance prediction reliability.This approach improves accuracy for branches with consistent and stable behavior. So, option (a)is correct.• ROLP focuses on the most recently observed path, adapting quickly to changes.Hence, it performs better in scenarios with irregular or dynamic control flow. So, option (b)is correct.• MLOP maintains path frequency statistics, which requires additional counters.This leads to a higher storage overhead compared to ROLP's minimal tracking. So, option (c)is correct.• MLOP and ROLP are not inherently conflict-free with two-level global predictors.Integration can cause aliasing or interference depending on indexing and history length.So, option (d) is incorrect.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n$\\bullet$ MLOP tracks the most frequently taken execution path to enhance prediction reliability.\n\\newline\n\nThis approach improves accuracy for branches with consistent and stable behavior. So, option (a)\n\\newline\n\nis correct.\n\\newline\n\n$\\bullet$ ROLP focuses on the most recently observed path, adapting quickly to changes.\n\\newline\n\nHence, it performs better in scenarios with irregular or dynamic control flow. So, option (b)\n\\newline\n\nis correct.\n\\newline\n\n$\\bullet$ MLOP maintains path frequency statistics, which requires additional counters.\n\\newline\n\nThis leads to a higher storage overhead compared to ROLP's minimal tracking. So, option (c)\n\\newline\n\nis correct.\n\\newline\n\n$\\bullet$ MLOP and ROLP are not inherently conflict-free with two-level global predictors.\n\\newline\n\nIntegration can cause aliasing or interference depending on indexing and history length.\n\\newline\n\nSo, option (d) is incorrect."
+    },
+    {
+      "qnum": "33",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a relation R(A, B, C, D, E, F) with the following functional dependencies.{AB → C, C → D, AF → B, B → E}Which of the following is/are true?",
+      "question_latex": "Consider a relation R(A, B, C, D, E, F) with the following functional dependencies.\n\\newline\n\n\\{AB $\\to$ C, C $\\to$ D, AF $\\to$ B, B $\\to$ E\\}\n\\newline\n\nWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Relation is in 2NF, but not in 3NF.",
+          "latex": "Relation is in 2NF, but not in 3NF."
+        },
+        {
+          "option": "B",
+          "text": "B.{B → E} is a partial dependency, so relation violates 2NF.",
+          "latex": "\\{B $\\to$ E\\} is a partial dependency, so relation violates 2NF."
+        },
+        {
+          "option": "C",
+          "text": "C.The FD : {C → D} violates BCNF, as C is not a super key.",
+          "latex": "The FD : \\{C $\\to$ D\\} violates BCNF, as C is not a super key."
+        },
+        {
+          "option": "D",
+          "text": "D.Replacing {C → D} with {AB → D} and keeping all other FD’s, make the relation BCNF complaint.",
+          "latex": "Replacing \\{C $\\to$ D\\} with \\{AB $\\to$ D\\} and keeping all other FD's, make the relation BCNF complaint."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)AF is the only candidate key.• No partial dependency exist, so relation is in 2NF.• There exist transitive dependency from AF → B → E hence relation is not in 3NF.• Replacing FD : {C → D} with {AB → D} do not make relation in BCNF.",
+      "solution_latex": "(a, c)\n\\newline\n\nAF is the only candidate key.\n\\newline\n\n$\\bullet$ No partial dependency exist, so relation is in 2NF.\n\\newline\n\n$\\bullet$ There exist transitive dependency from AF $\\to$ B $\\to$ E hence relation is not in 3NF.\n\\newline\n\n$\\bullet$ Replacing FD : \\{C $\\to$ D\\} with \\{AB $\\to$ D\\} do not make relation in BCNF."
+    }
+  ]
+}

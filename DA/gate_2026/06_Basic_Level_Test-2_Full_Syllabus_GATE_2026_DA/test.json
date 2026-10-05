@@ -1,0 +1,1904 @@
+{
+  "num": 6,
+  "title": "Basic Level Test-2 Full Syllabus GATE 2026 DA",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/012_Basic Level Test-2 Full Syllabus GATE 2026 DA.html",
+  "question_count": 65,
+  "image_count": 128,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0.33",
+      "question_text": "There are four types of candidates in an institute preparing for the UPSC. The number of students of Engineering, Science, Commerce and Humanities is 40, 60, 50 and 30 respectively and the respective percentage of students who qualified the UPSC is 80%, 75%, 60% and 50% respectively. The overall percentage of successful candidates in the institute is :",
+      "question_latex": "There are four types of candidates in an institute preparing for the UPSC. The number of students of Engineering, Science, Commerce and Humanities is 40, 60, 50 and 30 respectively and the respective percentage of students who qualified the UPSC is 80\\%, 75\\%, 60\\% and 50\\% respectively. The overall percentage of successful candidates in the institute is :",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.67.77%",
+          "latex": "67.77\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.66.66%",
+          "latex": "66.66\\%"
+        },
+        {
+          "option": "C",
+          "text": "C.68.5%",
+          "latex": "68.5\\%"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0",
+      "question_text": "The number 12375 is divisible by",
+      "question_latex": "The number 12375 is divisible by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.9",
+          "latex": "9"
+        },
+        {
+          "option": "C",
+          "text": "C.11",
+          "latex": "11"
+        },
+        {
+          "option": "D",
+          "text": "D.7",
+          "latex": "7"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• For a number to be divisible by 3 and 9, the sum of its digits should be divisible by 3 and 9respectively. Here, 1 + 2 + 3 + 7 + 5 = 18, which is divisible 3 and 9 both. Hence, the number isdivisible by both 3 and 9.• For a number to be divisible by 11, the difference between the sum of digits in the oddpositions and even positions must be a multiple of 11 or 0. Here, (5 + 3 + 1) – (7 + 2) = 0. Hence,the number is divisible by 11.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n$\\bullet$ For a number to be divisible by 3 and 9, the sum of its digits should be divisible by 3 and 9\n\\newline\n\nrespectively. Here, 1 + 2 + 3 + 7 + 5 = 18, which is divisible 3 and 9 both. Hence, the number is\n\\newline\n\ndivisible by both 3 and 9.\n\\newline\n\n$\\bullet$ For a number to be divisible by 11, the difference between the sum of digits in the odd\n\\newline\n\npositions and even positions must be a multiple of 11 or 0. Here, (5 + 3 + 1) -- (7 + 2) = 0. Hence,\n\\newline\n\nthe number is divisible by 11."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0.66",
+      "question_text": "Number of even divisor of 5400.",
+      "question_latex": "Number of even divisor of 5400.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.36",
+          "latex": "36"
+        },
+        {
+          "option": "B",
+          "text": "B.48",
+          "latex": "48"
+        },
+        {
+          "option": "C",
+          "text": "C.24",
+          "latex": "24"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0.33",
+      "question_text": "In the given figure, ∠BAC and ∠BDC are the angles of same segments, ∠DBC = 30° and ∠BCD = 110°. ∠BAC is equal to",
+      "question_latex": "In the given figure, $\\angle$BAC and $\\angle$BDC are the angles of same segments, $\\angle$DBC = 30$^\\circ$ and $\\angle$BCD = 110$^\\circ$. $\\angle$BAC is equal to\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.35°",
+          "latex": "35$^\\circ$"
+        },
+        {
+          "option": "B",
+          "text": "B.40°",
+          "latex": "40$^\\circ$"
+        },
+        {
+          "option": "C",
+          "text": "C.55°",
+          "latex": "55$^\\circ$"
+        },
+        {
+          "option": "D",
+          "text": "D.60°",
+          "latex": "60$^\\circ$"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0.66",
+      "question_text": "Sum of all numbers n such that n! ends with 30 zeros.",
+      "question_latex": "Sum of all numbers n such that n! ends with 30 zeros.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.610",
+          "latex": "610"
+        },
+        {
+          "option": "B",
+          "text": "B.590",
+          "latex": "590"
+        },
+        {
+          "option": "C",
+          "text": "C.614",
+          "latex": "614"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)124! ends with 28 zeros and 125! ends with 31 zeros.Therefore, there is no integer n with n! ending in exactly 30 zeros.",
+      "solution_latex": "(d)\n\\newline\n\n124! ends with 28 zeros and 125! ends with 31 zeros.\n\\newline\n\nTherefore, there is no integer n with n! ending in exactly 30 zeros."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0",
+      "question_text": "",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2 (2 - 2)",
+      "solution_latex": "2 (2 - 2)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0.66",
+      "question_text": "Consider the diagram given below:Five hundred candidates appeared in an examination comprising of tests in English, Hindi and Mathematics. The diagram gives the number of candidates who failed in different tests. The percentage of candidates who failed in at least two subjects is",
+      "question_latex": "Consider the diagram given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nFive hundred candidates appeared in an examination comprising of tests in English, Hindi and Mathematics. The diagram gives the number of candidates who failed in different tests. The percentage of candidates who failed in at least two subjects is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.078",
+          "latex": "0.078"
+        },
+        {
+          "option": "B",
+          "text": "B.1.0",
+          "latex": "1.0"
+        },
+        {
+          "option": "C",
+          "text": "C.6.8",
+          "latex": "6.8"
+        },
+        {
+          "option": "D",
+          "text": "D.7.8",
+          "latex": "7.8"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0.33",
+      "question_text": "For the mirror represented by a lineMN, choose the correct mirror-image of the figure, from amongst the four alternatives (a), (b), (c) and (d) given along with it.",
+      "question_latex": "For the mirror represented by a line \\textit{MN}, choose the correct mirror-image of the figure, from amongst the four alternatives (a), (b), (c) and (d) given along with it.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +2 / -0.66",
+      "question_text": "Read the passage carefully and choose the best answer to the following question from the four alternatives given below.Among the natural resources which can be called upon in national plan for development, possiblythe most important is human labour; without productive labour force, including effective leadershipand intelligent middle management, no amount of foreign assistance or natural wealth can ensuresuccessful development and modernisation. One essential factor is usually overlooked or ignored.The forgotten factor is the role of women. Development will be handicapped as long as womenremain second-class citizens, uneducated, without any voice in family or community decisions,without legal or economic status, married when they are still practically children, and thenceforthproducing one baby after another, often only to see half of them die before they are of school age.We can enhance development by improving ‘woman power’ by giving women opportunity to develop themselves.The most important natural resource for national development is",
+      "question_latex": "Read the passage carefully and choose the best answer to the following question from the four alternatives given below.\n\\newline\n\nAmong the natural resources which can be called upon in national plan for development, possibly\n\\newline\n\nthe most important is human labour; without productive labour force, including effective leadership\n\\newline\n\nand intelligent middle management, no amount of foreign assistance or natural wealth can ensure\n\\newline\n\nsuccessful development and modernisation. One essential factor is usually overlooked or ignored.\n\\newline\n\nThe forgotten factor is the role of women. Development will be handicapped as long as women\n\\newline\n\nremain second-class citizens, uneducated, without any voice in family or community decisions,\n\\newline\n\nwithout legal or economic status, married when they are still practically children, and thenceforth\n\\newline\n\nproducing one baby after another, often only to see half of them die before they are of school age.\n\\newline\n\nWe can enhance development by improving `woman power' by giving women opportunity to develop themselves.\n\\newline\n\nThe most important natural resource for national development is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.human labour",
+          "latex": "human labour"
+        },
+        {
+          "option": "B",
+          "text": "B.effective leadership",
+          "latex": "effective leadership"
+        },
+        {
+          "option": "C",
+          "text": "C.intelligent middle management",
+          "latex": "intelligent middle management"
+        },
+        {
+          "option": "D",
+          "text": "D.foreign assistance",
+          "latex": "foreign assistance"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)The passage clearly states that among natural resources, human labour is the most important for national development.",
+      "solution_latex": "(a)\n\\newline\n\nThe passage clearly states that among natural resources, human labour is the most important for national development."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "General Aptitude • COMPUTER SCIENCE • +1 / -0.33",
+      "question_text": "In the following question, a part of the sentence is given in bold. Choose the correct alternative that best improves the bold part. If no improvement is needed, select “No improvement.”He likes to drive his car at a speed of eighty kilometreseach hour.",
+      "question_latex": "In the following question, a part of the sentence is given in bold. Choose the correct alternative that best improves the bold part. If no improvement is needed, select ``No improvement.''\n\\newline\n\nHe likes to drive his car at a speed of eighty kilometres \\textbf{each hour.}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.in every hour",
+          "latex": "in every hour"
+        },
+        {
+          "option": "B",
+          "text": "B.an hour",
+          "latex": "an hour"
+        },
+        {
+          "option": "C",
+          "text": "C.hourly",
+          "latex": "hourly"
+        },
+        {
+          "option": "D",
+          "text": "D.No improvement",
+          "latex": "No improvement"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)The correct expression is “eighty kilometres an hour” (or per hour). The word “each” isgrammatically incorrect in this context. “Correct sentence: “He likes to drive his car at a speed ofeighty kilometres an hour.”",
+      "solution_latex": "(b)\n\\newline\n\nThe correct expression is ``eighty kilometres an hour'' (or per hour). The word ``each'' is\n\\newline\n\ngrammatically incorrect in this context. ``Correct sentence: ``He likes to drive his car at a speed of\n\\newline\n\neighty kilometres an hour.''"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "LetXhave a uniform PDF over –1 ≤X≤ 3. A random variable Z is defined asthen PDF of Z is non-zero in the interval",
+      "question_latex": "Let \\textit{X} have a uniform PDF over --1 $\\le$ \\textit{X} $\\le$ 3. A random variable Z is defined as \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}\n then PDF of Z is non-zero in the interval",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0 ≤ Z ≤ 4",
+          "latex": "0 $\\le$ Z $\\le$ 4"
+        },
+        {
+          "option": "B",
+          "text": "B.–1 ≤ Z ≤ 4",
+          "latex": "--1 $\\le$ Z $\\le$ 4"
+        },
+        {
+          "option": "C",
+          "text": "C.1 ≤ Z ≤ 9",
+          "latex": "1 $\\le$ Z $\\le$ 9"
+        },
+        {
+          "option": "D",
+          "text": "D.0 ≤ Z ≤ 2",
+          "latex": "0 $\\le$ Z $\\le$ 2"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "LetV= [1, 2, 1, 2, 1]Tand A =VVT. Compute the value ofare the eigenvalues ofA________.",
+      "question_latex": "Let \\textit{V} = [1, 2, 1, 2, 1]\\textsuperscript{T} and A = \\textit{VV\\textsuperscript{T}}. Compute the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n are the eigenvalues of \\textit{A} \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "11",
+      "solution_text": "11",
+      "solution_latex": "11\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following python declarations of two lists.A = [10, 11, 12, 13, 14]B = [15, 16, 17, 18, 19]Which one of the following statements results in A = [10, 11, 12, 13, 14, [15, 16, 17, 18, 19]]",
+      "question_latex": "Consider the following python declarations of two lists.\n\\newline\n\nA = [10, 11, 12, 13, 14]\n\\newline\n\nB = [15, 16, 17, 18, 19]\n\\newline\n\nWhich one of the following statements results in A = [10, 11, 12, 13, 14, [15, 16, 17, 18, 19]]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A.insert(B)",
+          "latex": "A.insert(B)"
+        },
+        {
+          "option": "B",
+          "text": "B.A.append(B)",
+          "latex": "A.append(B)"
+        },
+        {
+          "option": "C",
+          "text": "C.A.replace(B)",
+          "latex": "A.replace(B)"
+        },
+        {
+          "option": "D",
+          "text": "D.A.modify(B)",
+          "latex": "A.modify(B)"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A random variableY=X+ β whereE[X] = mX. What value of β minimizeE[Y2]?",
+      "question_latex": "A random variable \\textit{Y} = \\textit{X} + $\\beta$ where \\textit{E}[\\textit{X}] = mX. What value of $\\beta$ minimize \\textit{E}[\\textit{Y}\\textsuperscript{2}]?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Rolle’s theorem cannot be applied for the functionf(x) = |x| in [–2, 2] because",
+      "question_latex": "Rolle's theorem cannot be applied for the function \\textit{f} (\\textit{x}) = |\\textit{x}| in [--2, 2] because",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.f(x) is not continuous in [–2, 2]",
+          "latex": "\\textit{f} (\\textit{x}) is not continuous in [--2, 2]"
+        },
+        {
+          "option": "B",
+          "text": "B.f(x) is not differentiable in [–2, 2]",
+          "latex": "\\textit{f} (\\textit{x}) is not differentiable in [--2, 2]"
+        },
+        {
+          "option": "C",
+          "text": "C.f(–2) ≠ f (2)",
+          "latex": "\\textit{f} (--2) $\\ne$ f (2)"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is/are correct?",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\nWhich of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.ρ(A) is 3",
+          "latex": "$\\rho$(\\textit{A}) is 3"
+        },
+        {
+          "option": "B",
+          "text": "B.ρ(A) is 2",
+          "latex": "$\\rho$(\\textit{A}) is 2"
+        },
+        {
+          "option": "C",
+          "text": "C.ρ(A) is 4",
+          "latex": "$\\rho$(\\textit{A}) is 4"
+        },
+        {
+          "option": "D",
+          "text": "D.ρ(A) is 1",
+          "latex": "$\\rho$(\\textit{A}) is 1"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following data:Calculate the Root Mean Squared Error (RMSE). (Upto 2 decimal places)",
+      "question_latex": "Consider the following data:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nCalculate the Root Mean Squared Error (RMSE). (Upto 2 decimal places)",
+      "options": [],
+      "answer": "3.42",
+      "solution_text": "3.42",
+      "solution_latex": "3.42\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Match the items inList-Iwith the appropriate descriptions inList-II:",
+      "question_latex": "Match the items in \\textbf{List-I} with the appropriate descriptions in \\textbf{List-II:}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Minimax Algorithm → Strategy for decision-making in adversarial gamesUsed in two-player games (like chess, tic-tac-toe) to minimize possible loss.• Priority Queue → Assigns priority to nodes using a queuePriority Queue is a data structure that extracts the element with the highest priority first.• Depth First → Search Explores as far as possible before backtracking.DFS goes deep into a branch, then backtracks.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Minimax Algorithm $\\to$ Strategy for decision-making in adversarial games\n\\newline\n\nUsed in two-player games (like chess, tic-tac-toe) to minimize possible loss.\n\\newline\n\n$\\bullet$ Priority Queue $\\to$ Assigns priority to nodes using a queue\n\\newline\n\nPriority Queue is a data structure that extracts the element with the highest priority first.\n\\newline\n\n$\\bullet$ Depth First $\\to$ Search Explores as far as possible before backtracking.\n\\newline\n\nDFS goes deep into a branch, then backtracks."
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "If the significance level (α) of a test is decreased, then generally:",
+      "question_latex": "If the significance level ($\\alpha$) of a test is decreased, then generally:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Type II error probability increases.",
+          "latex": "Type II error probability increases."
+        },
+        {
+          "option": "B",
+          "text": "B.Type II error probability decreases.",
+          "latex": "Type II error probability decreases."
+        },
+        {
+          "option": "C",
+          "text": "C.Power of the test increases.",
+          "latex": "Power of the test increases."
+        },
+        {
+          "option": "D",
+          "text": "D.Power of the test remains unchanged.",
+          "latex": "Power of the test remains unchanged."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)The significance level (α) controls the probability of committing a Type I error. If α is decreased, the rejection region for the null hypothesis becomes smaller. This makes it harder to rejectH0, even when it is false. Consequently, the probability of failing to rejectH0when it is false (Type II error, β) increases.Since the power of a test is 1 – β, reducing α usually reduces the power.",
+      "solution_latex": "(a)\n\\newline\n\nThe significance level ($\\alpha$) controls the probability of committing a Type I error. If $\\alpha$ is decreased, the rejection region for the null hypothesis becomes smaller. This makes it harder to reject \\textit{H}\\textsubscript{0}, even when it is false. Consequently, the probability of failing to reject \\textit{H}\\textsubscript{0} when it is false (Type II error, $\\beta$) increases.\n\\newline\n\nSince the power of a test is 1 -- $\\beta$, reducing $\\alpha$ usually reduces the power."
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following function:Which of the following is correct forf(x)?",
+      "question_latex": "Consider the following function:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\n\n\nWhich of the following is correct for \\textit{f}(\\textit{x})?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.If a = –3 thenf(x) is continuous.",
+          "latex": "If a = --3 then \\textit{f}(\\textit{x}) is continuous."
+        },
+        {
+          "option": "B",
+          "text": "B.If a = 15 thenf(x) is continuous.",
+          "latex": "If a = 15 then \\textit{f}(\\textit{x}) is continuous."
+        },
+        {
+          "option": "C",
+          "text": "C.If a = –3 thenf(x) is differentiable.",
+          "latex": "If a = --3 then \\textit{f}(\\textit{x}) is differentiable."
+        },
+        {
+          "option": "D",
+          "text": "D.If a = 5 thenf(x) is differentiable.",
+          "latex": "If a = 5 then \\textit{f}(\\textit{x}) is differentiable."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following discrete probability distribution of variableX:E(X) is expectation ofX. Find the value ofE[(X–E(X))2] + [E(X)]2?",
+      "question_latex": "Consider the following discrete probability distribution of variable \\textit{X}:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n\n\n\\textit{E}(\\textit{X}) is expectation of \\textit{X}. Find the value of \\textit{E}[(\\textit{X} -- \\textit{E}(\\textit{X}))\\textsuperscript{2}] + [\\textit{E}(\\textit{X})]\\textsuperscript{2}?",
+      "options": [],
+      "answer": "5.4",
+      "solution_text": "5.4 [5.4 - 5.4]",
+      "solution_latex": "5.4 [5.4 - 5.4]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "If 3 is an eigen value of a diagonal matrix [A]3 × 3with same diagonal elements then the eigen values of A + adj(A)",
+      "question_latex": "If 3 is an eigen value of a diagonal matrix [\\textit{A}]\\textsubscript{3 $\\times$ 3} with same diagonal elements then the eigen values of A + adj(A)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3, 3, 3",
+          "latex": "3, 3, 3"
+        },
+        {
+          "option": "B",
+          "text": "B.9, 9, 9",
+          "latex": "9, 9, 9"
+        },
+        {
+          "option": "C",
+          "text": "C.27, 27, 27",
+          "latex": "27, 27, 27"
+        },
+        {
+          "option": "D",
+          "text": "D.12, 12, 12",
+          "latex": "12, 12, 12"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A variate x has the probability distribution shown below:The value ofE(2x + 6)2is _______.",
+      "question_latex": "A variate x has the probability distribution shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\n\n\nThe value of \\textit{E}(2x + 6)\\textsuperscript{2} is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "266",
+      "solution_text": "266",
+      "solution_latex": "266\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: PCA reduces dimensions by projecting data onto directions that maximize variance.S2: PCA requires class label information to perform dimensionality reduction.Which of the above statements is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : PCA reduces dimensions by projecting data onto directions that maximize variance.\n\\newline\n\n\\textit{S}\\textsubscript{2} : PCA requires class label information to perform dimensionality reduction.\n\\newline\n\nWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Principal Component Analysis (PCA) finds orthogonal directions (principal components) that capture the maximum variance in the data. So,S1is correct.• PCA is unsupervised and does not require class labels; it only depends on the covariancestructure of features. So,S2is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Principal Component Analysis (PCA) finds orthogonal directions (principal components) that capture the maximum variance in the data. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ PCA is unsupervised and does not require class labels; it only depends on the covariance\n\\newline\n\nstructure of features. So, \\textit{S}\\textsubscript{2} is incorrect."
+    },
+    {
+      "qnum": "25",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider an array having the following elements:1, 6, 3, 2, 7, 5, 8, 4Apply merge sort algorithm and find the least comparisons performed to sort the above array.",
+      "question_latex": "Consider an array having the following elements:\n\\newline\n\n1, 6, 3, 2, 7, 5, 8, 4\n\\newline\n\nApply merge sort algorithm and find the least comparisons performed to sort the above array.",
+      "options": [],
+      "answer": "16",
+      "solution_text": "16",
+      "solution_latex": "16\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "The post-order traversal of binary search tree is given by 2, 7, 6, 10, 9, 8, 15, 17, 20, 19, 16, 12. Then the pre-order traversal of this tree is",
+      "question_latex": "The post-order traversal of binary search tree is given by 2, 7, 6, 10, 9, 8, 15, 17, 20, 19, 16, 12. Then the pre-order traversal of this tree is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 20",
+          "latex": "2, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 20"
+        },
+        {
+          "option": "B",
+          "text": "B.20, 17, 19, 15, 16, 10, 9, 7, 2, 6, 8, 12",
+          "latex": "20, 17, 19, 15, 16, 10, 9, 7, 2, 6, 8, 12"
+        },
+        {
+          "option": "C",
+          "text": "C.12, 8, 6, 2, 7, 9, 10, 16, 15, 19, 17, 20",
+          "latex": "12, 8, 6, 2, 7, 9, 10, 16, 15, 19, 17, 20"
+        },
+        {
+          "option": "D",
+          "text": "D.12, 8, 6, 2, 7, 9, 10, 15, 16, 17, 19, 20",
+          "latex": "12, 8, 6, 2, 7, 9, 10, 15, 16, 17, 19, 20"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "27",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider a relation schemar(A,B,C). Number of elements in domain of attributesA,BandCare 4, 10 and 17 respectively. Maximum number of tuples possible in an instance of relationris ________.",
+      "question_latex": "Consider a relation schema \\textit{r}(\\textit{A}, \\textit{B}, \\textit{C}). Number of elements in domain of attributes \\textit{A}, \\textit{B} and \\textit{C} are 4, 10 and 17 respectively. Maximum number of tuples possible in an instance of relation \\textit{r} is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "680",
+      "solution_text": "680",
+      "solution_latex": "680\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A doubly linked list is declared as:Where fwd and bwd represent forward and backward links to adjacent elements of the list.Which of the following code segments deletes the node pointed to by x from the doubly linkedlist, assuming x is neither the first nor the last element of the list?",
+      "question_latex": "A doubly linked list is declared as:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}\n\n\n\n\n\n\nWhere fwd and bwd represent forward and backward links to adjacent elements of the list.\n\\newline\n\nWhich of the following code segments deletes the node pointed to by x from the doubly linked\n\\newline\n\nlist, assuming x is neither the first nor the last element of the list?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "EventX,Y,Zare mutually exclusive event such thatP(X) =andP(Z) =the set of possible values of n are in the interval.",
+      "question_latex": "Event \\textit{X}, \\textit{Y}, \\textit{Z} are mutually exclusive event such that \\textit{P}(\\textit{X}) = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n and \\textit{P}(\\textit{Z}) = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}\n the set of possible values of n are in the interval.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0045.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0046.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "In aB-tree block size is 1 KB, search key size is 8 bytes, data pointer size is 10 bytes and block/tree pointer size is 14 bytes. What is the maximum number of data pointers possible in a non-leaf node of above givenB-tree?",
+      "question_latex": "In a \\textit{B}-tree block size is 1 KB, search key size is 8 bytes, data pointer size is 10 bytes and block/tree pointer size is 14 bytes. What is the maximum number of data pointers possible in a non-leaf node of above given \\textit{B}-tree?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.31",
+          "latex": "31"
+        },
+        {
+          "option": "B",
+          "text": "B.32",
+          "latex": "32"
+        },
+        {
+          "option": "C",
+          "text": "C.30",
+          "latex": "30"
+        },
+        {
+          "option": "D",
+          "text": "D.33",
+          "latex": "33"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.SVMs generally perform better than Naive Bayes when the data is not linearly separable.",
+          "latex": "SVMs generally perform better than Naive Bayes when the data is not linearly separable."
+        },
+        {
+          "option": "B",
+          "text": "B.Naive Bayes requires more hyperparameter tuning than SVMs.",
+          "latex": "Naive Bayes requires more hyperparameter tuning than SVMs."
+        },
+        {
+          "option": "C",
+          "text": "C.SVMs use kernel functions to handle non-linear data.",
+          "latex": "SVMs use kernel functions to handle non-linear data."
+        },
+        {
+          "option": "D",
+          "text": "D.SVMs do not require any hyperparameter tuning for non-linear data.",
+          "latex": "SVMs do not require any hyperparameter tuning for non-linear data."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• SVMs can handle non-linear data better than Naive Bayes because they use optimizationtechniques to find the best separating hyperplane.Non-linear separability can be addressed using Kernels, which Naive Bayes cannot exploiteffectively. So, option (a) is correct.• Naive Bayes is a simple probabilistic classifier and requires very few or no hyperparametersto tune. SVMs, on the other hand, need careful tuning of parameters like C, gamma, andkernel type for good performance. So, option (b) is incorrect.• SVMs use Kernel functions (e.g., RBF, polynomial) to map non-linear data into higherdimensionalspace. This transformation allows the SVM to find a linear separating hyperplanein the transformed space, effectively handling non-linear patterns. So, option (c) is correct.• SVMs do require hyperparameter tuning when using non-linear Kernels. Parameters such asC (regularization) and gamma (for RBF Kernel) significantly affect model performance. So,option (d) is incorrect.",
+      "solution_latex": "(a, c)\n\\newline\n\n$\\bullet$ SVMs can handle non-linear data better than Naive Bayes because they use optimization\n\\newline\n\ntechniques to find the best separating hyperplane.\n\\newline\n\nNon-linear separability can be addressed using Kernels, which Naive Bayes cannot exploit\n\\newline\n\neffectively. So, option (a) is correct.\n\\newline\n\n$\\bullet$ Naive Bayes is a simple probabilistic classifier and requires very few or no hyperparameters\n\\newline\n\nto tune. SVMs, on the other hand, need careful tuning of parameters like C, gamma, and\n\\newline\n\nkernel type for good performance. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ SVMs use Kernel functions (e.g., RBF, polynomial) to map non-linear data into higherdimensional\n\\newline\n\nspace. This transformation allows the SVM to find a linear separating hyperplane\n\\newline\n\nin the transformed space, effectively handling non-linear patterns. So, option (c) is correct.\n\\newline\n\n$\\bullet$ SVMs do require hyperparameter tuning when using non-linear Kernels. Parameters such as\n\\newline\n\nC (regularization) and gamma (for RBF Kernel) significantly affect model performance. So,\n\\newline\n\noption (d) is incorrect."
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a Bayesian network with evidence nodes fixed. Which sampling method is most efficient?",
+      "question_latex": "Consider a Bayesian network with evidence nodes fixed. Which sampling method is most efficient?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Rejection Sampling",
+          "latex": "Rejection Sampling"
+        },
+        {
+          "option": "B",
+          "text": "B.Likelihood Weighting",
+          "latex": "Likelihood Weighting"
+        },
+        {
+          "option": "C",
+          "text": "C.Gibbs Sampling",
+          "latex": "Gibbs Sampling"
+        },
+        {
+          "option": "D",
+          "text": "D.Variable Elimination",
+          "latex": "Variable Elimination"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Likelihood weighting directly conditions on evidence, avoiding wasted samples unlike rejection sampling.",
+      "solution_latex": "(b)\n\\newline\n\nLikelihood weighting directly conditions on evidence, avoiding wasted samples unlike rejection sampling."
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the matrixThe value ofePis",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}\n The value of \\textit{e\\textsuperscript{P}} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+    },
+    {
+      "qnum": "34",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider an MLP model with a single hidden layer and an output layer. The hidden layer has 25 neurons, and the output layer has 4 neurons. The input to the MLP is a 12-dimensional vector. Each neuron is connected to every neuron in the previous layer, and each neuron has a bias term. Calculate the total number of trainable parameters in this MLP model.",
+      "question_latex": "Consider an MLP model with a single hidden layer and an output layer. The hidden layer has 25 neurons, and the output layer has 4 neurons. The input to the MLP is a 12-dimensional vector. Each neuron is connected to every neuron in the previous layer, and each neuron has a bias term. Calculate the total number of trainable parameters in this MLP model.",
+      "options": [],
+      "answer": "429",
+      "solution_text": "429",
+      "solution_latex": "429\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+    },
+    {
+      "qnum": "35",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a circular queue implemented using an arrayA[0 ........n– 1] of size n. Which of the following is incorrect for this circular queue?",
+      "question_latex": "Consider a circular queue implemented using an array \\textit{A}[0 ........ \\textit{n} -- 1] of size n. Which of the following is incorrect for this circular queue?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Enqueue operation insert an element at rear end of queue.",
+          "latex": "Enqueue operation insert an element at rear end of queue."
+        },
+        {
+          "option": "B",
+          "text": "B.Dequeue operation takes Ο(m) time, wheremis number of elements in queue.",
+          "latex": "Dequeue operation takes Ο(\\textit{m}) time, where \\textit{m} is number of elements in queue."
+        },
+        {
+          "option": "C",
+          "text": "C.Overflow condition of queue is (Rear + 1) %n== front.",
+          "latex": "Overflow condition of queue is (Rear + 1) \\% \\textit{n} == front."
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "B,A",
+      "solution_text": "(b)Dequeue operation takes place at front end, and it takes Ο(1) time.",
+      "solution_latex": "(b)\n\\newline\n\nDequeue operation takes place at front end, and it takes Ο(1) time."
+    },
+    {
+      "qnum": "36",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following relational schema from a relational database:Employee(Eid, Ename, SubDep, Department, Address){Eid, SubDep, Department} is primary key of relation Employee.Which of the following query finds the Eid of employee who works in “Madeeasy” and “NextIAS” both department?",
+      "question_latex": "Consider the following relational schema from a relational database:\n\\newline\n\nEmployee(Eid, Ename, SubDep, Department, Address)\n\\newline\n\n\\{Eid, SubDep, Department\\} is primary key of relation Employee.\n\\newline\n\nWhich of the following query finds the Eid of employee who works in ``Madeeasy'' and ``NextIAS'' both department?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        }
+      ],
+      "answer": "D,A,B,C",
+      "solution_text": "(d)We need employee works in both departments, A tuple in a relation can have only one value fordepartment. So option (a) will return 0 tuples.In option (b), it will return id who works in Madeeasy or NextIAS, but we need ‘And’ condition.Same problem with option (c).",
+      "solution_latex": "(d)\n\\newline\n\nWe need employee works in both departments, A tuple in a relation can have only one value for\n\\newline\n\ndepartment. So option (a) will return 0 tuples.\n\\newline\n\nIn option (b), it will return id who works in Madeeasy or NextIAS, but we need `And' condition.\n\\newline\n\nSame problem with option (c)."
+    },
+    {
+      "qnum": "37",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Given the dataset : (0, 0), (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8) and assuming the initial centroids for K = 3 means clustering to beC1= (0, 0), C2 = (4, 4) and C3 = (8, 8). one iteration of the Expectation - Maximization for K-means clustering will updateC1to (____, ____).",
+      "question_latex": "Given the dataset : (0, 0), (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8) and assuming the initial centroids for K = 3 means clustering to be \\textit{C}\\textsubscript{1} = (0, 0), C2 = (4, 4) and C3 = (8, 8). one iteration of the Expectation - Maximization for K-means clustering will update \\textit{C}\\textsubscript{1} to (\\_\\_\\_\\_, \\_\\_\\_\\_).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(3, 3)",
+          "latex": "(3, 3)"
+        },
+        {
+          "option": "B",
+          "text": "B.(4, 4)",
+          "latex": "(4, 4)"
+        },
+        {
+          "option": "C",
+          "text": "C.(1.5, 1.5)",
+          "latex": "(1.5, 1.5)"
+        },
+        {
+          "option": "D",
+          "text": "D.(2.5, 2.5)",
+          "latex": "(2.5, 2.5)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+    },
+    {
+      "qnum": "38",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Backward chaining uses goal-driven inference, starting from the query and breaking it into subgoals until facts are reached.",
+          "latex": "Backward chaining uses goal-driven inference, starting from the query and breaking it into subgoals until facts are reached."
+        },
+        {
+          "option": "B",
+          "text": "B.Backward chaining is typically implemented using depth-first search.",
+          "latex": "Backward chaining is typically implemented using depth-first search."
+        },
+        {
+          "option": "C",
+          "text": "C.Backward chaining starts with a goal and works backward using rules to check supporting facts.",
+          "latex": "Backward chaining starts with a goal and works backward using rules to check supporting facts."
+        },
+        {
+          "option": "D",
+          "text": "D.Backward chaining expands a small set of initial facts into a large amount of derived information.",
+          "latex": "Backward chaining expands a small set of initial facts into a large amount of derived information."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• Backward chaining is goal-driven. It begins with a query (goal) and recursively decomposesit into subgoals. The search continues until the system finds supporting facts or fails. So,option (a) is correct.• Backward chaining is usually implemented with depth-first search (DFS) because DFS ismemory efficient and explores one branch of reasoning (subgoal expansion) at a time.So, option (b) is correct.• This is essentially the step-by-step description of backward chaining: start with the goal →trace backwards through rules → verify against known facts. So, option (c) is correct.• Forward chaining (data-driven reasoning), where a small number of facts can be expandedinto a large number of inferred conclusions. Backward chaining, in contrast, is focused on thegoal and only uses rules necessary to confirm or reject it. So, option (d) is incorrect.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n$\\bullet$ Backward chaining is goal-driven. It begins with a query (goal) and recursively decomposes\n\\newline\n\nit into subgoals. The search continues until the system finds supporting facts or fails. So,\n\\newline\n\noption (a) is correct.\n\\newline\n\n$\\bullet$ Backward chaining is usually implemented with depth-first search (DFS) because DFS is\n\\newline\n\nmemory efficient and explores one branch of reasoning (subgoal expansion) at a time.\n\\newline\n\nSo, option (b) is correct.\n\\newline\n\n$\\bullet$ This is essentially the step-by-step description of backward chaining: start with the goal $\\to$\n\\newline\n\ntrace backwards through rules $\\to$ verify against known facts. So, option (c) is correct.\n\\newline\n\n$\\bullet$ Forward chaining (data-driven reasoning), where a small number of facts can be expanded\n\\newline\n\ninto a large number of inferred conclusions. Backward chaining, in contrast, is focused on the\n\\newline\n\ngoal and only uses rules necessary to confirm or reject it. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "39",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider two entity setsE1andE2, a relationship setR1.E1andE2are participants ofR1. An entity ofE1associated with at most one entity inE2and an entity ofE2associated with exactly one entity inE1. Which of the following ER diagram is correct representation of above situation?",
+      "question_latex": "Consider two entity sets \\textit{E}\\textsubscript{1} and \\textit{E}\\textsubscript{2}, a relationship set \\textit{R}\\textsubscript{1}. \\textit{E}\\textsubscript{1} and \\textit{E}\\textsubscript{2} are participants of \\textit{R}\\textsubscript{1}. An entity of \\textit{E}\\textsubscript{1} associated with at most one entity in \\textit{E}\\textsubscript{2} and an entity of \\textit{E}\\textsubscript{2} associated with exactly one entity in \\textit{E}\\textsubscript{1}. Which of the following ER diagram is correct representation of above situation?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0065.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0066.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0067.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0068.png}\\end{center}"
+    },
+    {
+      "qnum": "40",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "How many distinct minimum weight spanning trees does the following undirected, weighted graph have?",
+      "question_latex": "How many distinct minimum weight spanning trees does the following undirected, weighted graph have?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0069.png}\\end{center}",
+      "options": [],
+      "answer": "64",
+      "solution_text": "64",
+      "solution_latex": "64\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0070.png}\\end{center}"
+    },
+    {
+      "qnum": "41",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statement S:“Someone has visited every city in India except Delhi”Let visited (x, y) = “xhas visited cityy”, where domain ofxis all people and domain of y is all cities in India. Which of the following statement is equivalent to s?",
+      "question_latex": "Consider the following statement S:\n\\newline\n\n``Someone has visited every city in India except Delhi''\n\\newline\n\nLet visited (x, y) = ``\\textit{x} has visited city \\textit{y}'', where domain of \\textit{x} is all people and domain of y is all cities in India. Which of the following statement is equivalent to s?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0071.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0072.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0073.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0074.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0075.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0076.png}\\end{center}"
+    },
+    {
+      "qnum": "42",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "The value ofis ________.",
+      "question_latex": "The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0077.png}\\end{center}\n is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0078.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.0",
+          "latex": "0"
+        },
+        {
+          "option": "C",
+          "text": "C.-1",
+          "latex": "-1"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0079.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0080.png}\\end{center}"
+    },
+    {
+      "qnum": "43",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "In the context of classification performance evaluation, consider the F1-score.Which of the following statements is/are correct?",
+      "question_latex": "In the context of classification performance evaluation, consider the F1-score.\n\\newline\n\nWhich of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The F1-score value always lies between 0 and 1.",
+          "latex": "The F1-score value always lies between 0 and 1."
+        },
+        {
+          "option": "B",
+          "text": "B.The F1-score is the harmonic mean of Precision and Recall.",
+          "latex": "The F1-score is the harmonic mean of Precision and Recall."
+        },
+        {
+          "option": "C",
+          "text": "C.The F1-score can be high even if either Precision or Recall is very low.",
+          "latex": "The F1-score can be high even if either Precision or Recall is very low."
+        },
+        {
+          "option": "D",
+          "text": "D.The F1-score is particularly useful for imbalanced datasets.",
+          "latex": "The F1-score is particularly useful for imbalanced datasets."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)• F1-score is defined based on Precision and Recall, both of which are in [0,1]. Therefore, F1-score also lies between 0 and 1, including 0 and 1. So, option (a) is correct.• F1-score is the harmonic mean of Precision and Recall. So, option (b) is correct.• The harmonic mean penalizes low values. If either Precision or Recall is very low, F1-scorewill also be low. So it cannot be high if either value is very low. So, option (c) is incorrect.• F1-score balances Precision and Recall. It is especially useful for imbalanced datasets, whereaccuracy alone can be misleading. So, option (d) is correct.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n$\\bullet$ F1-score is defined based on Precision and Recall, both of which are in [0,1]. Therefore, F1-\n\\newline\n\nscore also lies between 0 and 1, including 0 and 1. So, option (a) is correct.\n\\newline\n\n$\\bullet$ F1-score is the harmonic mean of Precision and Recall. So, option (b) is correct.\n\\newline\n\n$\\bullet$ The harmonic mean penalizes low values. If either Precision or Recall is very low, F1-score\n\\newline\n\nwill also be low. So it cannot be high if either value is very low. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ F1-score balances Precision and Recall. It is especially useful for imbalanced datasets, where\n\\newline\n\naccuracy alone can be misleading. So, option (d) is correct."
+    },
+    {
+      "qnum": "44",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "The value ofis",
+      "question_latex": "The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0081.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0082.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0083.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0084.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0085.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0086.png}\\end{center}"
+    },
+    {
+      "qnum": "45",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Suppose BFS of a directed graph:Which of the above statements is correct?",
+      "question_latex": "Suppose BFS of a directed graph:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0087.png}\\end{center}\n\n\n\n\nWhich of the above statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Only I",
+          "latex": "Only I"
+        },
+        {
+          "option": "B",
+          "text": "B.Only II",
+          "latex": "Only II"
+        },
+        {
+          "option": "C",
+          "text": "C.Both I and II",
+          "latex": "Both I and II"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0088.png}\\end{center}"
+    },
+    {
+      "qnum": "46",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "IfXis real random variable andE[⋅] indicates an expectation operator, then select the correct one of the following relations.",
+      "question_latex": "If \\textit{X} is real random variable and \\textit{E}[$\\cdot$] indicates an expectation operator, then select the correct one of the following relations.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.E[X2] = (E[X])2",
+          "latex": "\\textit{E}[\\textit{X}\\textsuperscript{2}] = (\\textit{E}[\\textit{X}])\\textsuperscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.E[X2] ≤ (E[X])2",
+          "latex": "\\textit{E}[\\textit{X}\\textsuperscript{2}] $\\le$ (\\textit{E}[\\textit{X}])\\textsuperscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.E[X2] ≥ (E[X])2",
+          "latex": "\\textit{E}[\\textit{X}\\textsuperscript{2}] $\\ge$ (\\textit{E}[\\textit{X}])\\textsuperscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.E[X2] = 2E[X]",
+          "latex": "\\textit{E}[\\textit{X}\\textsuperscript{2}] = 2\\textit{E}[\\textit{X}]"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0089.png}\\end{center}"
+    },
+    {
+      "qnum": "47",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.IDA* reduces memory usage compared to A*.",
+          "latex": "IDA* reduces memory usage compared to A*."
+        },
+        {
+          "option": "B",
+          "text": "B.IDA* may re-expand nodes multiple times.",
+          "latex": "IDA* may re-expand nodes multiple times."
+        },
+        {
+          "option": "C",
+          "text": "C.A heuristic is admissible if it never overestimates the true cost.",
+          "latex": "A heuristic is admissible if it never overestimates the true cost."
+        },
+        {
+          "option": "D",
+          "text": "D.Greedy Best-First Search is always guaranteed to find the optimal solution.",
+          "latex": "Greedy Best-First Search is always guaranteed to find the optimal solution."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• IDA* uses depth-first searches with increasing f-cost thresholds and does not store the fullfrontier/closed set; space is linear in depth Ο(d) versus A*’s worst-case exponential memoryΟ(bd). So, option (a) is correct.• IDA* restarts DFS from the root for each higher threshold, so the same nodes are regeneratedand expanded across iterations, causing multiple re-expansions. So, option (b) is correct.• Formally, an admissible heuristic satisfies h(n) ≤ h * (n) for every node n, where h * (n) is thetrue minimal cost to a goal; this property prevents overestimation and preserves A*’soptimality. So, option (c) is correct.• Greedy Best-First uses only h(n) (ignores path cost g(n)), so it can choose nodes that lookpromising by heuristic but lead to suboptimal solutions; hence it is not guaranteed optimal.So, option (d) is incorrect.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n$\\bullet$ IDA* uses depth-first searches with increasing f-cost thresholds and does not store the full\n\\newline\n\nfrontier/closed set; space is linear in depth Ο(d) versus A*'s worst-case exponential memory\n\\newline\n\nΟ(bd). So, option (a) is correct.\n\\newline\n\n$\\bullet$ IDA* restarts DFS from the root for each higher threshold, so the same nodes are regenerated\n\\newline\n\nand expanded across iterations, causing multiple re-expansions. So, option (b) is correct.\n\\newline\n\n$\\bullet$ Formally, an admissible heuristic satisfies h(n) $\\le$ h * (n) for every node n, where h * (n) is the\n\\newline\n\ntrue minimal cost to a goal; this property prevents overestimation and preserves A*'s\n\\newline\n\noptimality. So, option (c) is correct.\n\\newline\n\n$\\bullet$ Greedy Best-First uses only h(n) (ignores path cost g(n)), so it can choose nodes that look\n\\newline\n\npromising by heuristic but lead to suboptimal solutions; hence it is not guaranteed optimal.\n\\newline\n\nSo, option (d) is incorrect."
+    },
+    {
+      "qnum": "48",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Let A be the result when the postfix expression below in evaluated.6 2 3 + – 3 8 2 / + * 3 ∧ 3 +Let Y be the result of the following expression.2 A * 16 +Then the value ofwill be ________. (Upto 1 decimal place)",
+      "question_latex": "Let A be the result when the postfix expression below in evaluated.\n\\newline\n\n6 2 3 + -- 3 8 2 / + * 3 ∧ 3 +\n\\newline\n\nLet Y be the result of the following expression.\n\\newline\n\n2 A * 16 +\n\\newline\n\nThen the value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0090.png}} will be \\_\\_\\_\\_\\_\\_\\_\\_. (Upto 1 decimal place)",
+      "options": [],
+      "answer": "26.6",
+      "solution_text": "26.6 [26.6 - 26.6]",
+      "solution_latex": "26.6 [26.6 - 26.6]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0091.png}\\end{center}"
+    },
+    {
+      "qnum": "49",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Letf(x) = 3x3– 7x2+ 5x+ 7. The absolute minimum value off(x) over the interval [0, 2] is _______.",
+      "question_latex": "Let \\textit{f}(\\textit{x}) = 3x\\textsuperscript{3} -- 7x\\textsuperscript{2} + 5\\textit{x} + 7. The absolute minimum value of \\textit{f}(\\textit{x}) over the interval [0, 2] is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "7",
+      "solution_text": "7 [7 - 7]",
+      "solution_latex": "7 [7 - 7]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0092.png}\\end{center}"
+    },
+    {
+      "qnum": "50",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Assume a Binary Search Tree is not allowed to have duplicates, there is more than one way to delete a node in the tree when the node has two children. If we resolve the situation in favor of choosing elements for replacement from left subtree, then which of the following is true about replacement element?",
+      "question_latex": "Assume a Binary Search Tree is not allowed to have duplicates, there is more than one way to delete a node in the tree when the node has two children. If we resolve the situation in favor of choosing elements for replacement from left subtree, then which of the following is true about replacement element?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Largest node in the left subtree",
+          "latex": "Largest node in the left subtree"
+        },
+        {
+          "option": "B",
+          "text": "B.Smallest node in the subtree",
+          "latex": "Smallest node in the subtree"
+        },
+        {
+          "option": "C",
+          "text": "C.Root of the left subtree",
+          "latex": "Root of the left subtree"
+        },
+        {
+          "option": "D",
+          "text": "D.Any one from (a) and (c)",
+          "latex": "Any one from (a) and (c)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0093.png}\\end{center}"
+    },
+    {
+      "qnum": "51",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "If the system of equations 2x+ 3y – z = 0,x+ky– 2z = 0 and 2x– y + z = 0 has a non-trivial solution (x, y, z), thenis equal to",
+      "question_latex": "If the system of equations 2\\textit{x} + 3y -- z = 0, \\textit{x} + \\textit{ky} -- 2z = 0 and 2\\textit{x} -- y + z = 0 has a non-trivial solution (x, y, z), then \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0094.png}\\end{center}\n is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.-4",
+          "latex": "-4"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0095.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0096.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0097.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0098.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0099.png}\\end{center}"
+    },
+    {
+      "qnum": "52",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Given thatWhat is the best English translation of",
+      "question_latex": "Given that\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0100.png}\\end{center}\n\n\n\n\n\n\nWhat is the best English translation of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0101.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.All flies eat bats",
+          "latex": "All flies eat bats"
+        },
+        {
+          "option": "B",
+          "text": "B.Every fly is eaten by some bat",
+          "latex": "Every fly is eaten by some bat"
+        },
+        {
+          "option": "C",
+          "text": "C.Only bats eat flies",
+          "latex": "Only bats eat flies"
+        },
+        {
+          "option": "D",
+          "text": "D.Every bat eats flies",
+          "latex": "Every bat eats flies"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)If x is a fly, then for all y which eats x, y is a bat. This means that only bats eat flies.",
+      "solution_latex": "(c)\n\\newline\n\nIf x is a fly, then for all y which eats x, y is a bat. This means that only bats eat flies."
+    },
+    {
+      "qnum": "53",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Suppose 12000 medical images are tested for a certain disease. Out of them, 8000 are actually disease-free and 4000 are actually diseased. For the diseased cases, the test gave a positive result in 3100 cases and a negative result in 900 cases. For the disease-free cases, the test gave a positive result in 500 cases and a negative result in 7500 cases . Find the F1-score of test.________. (Upto 2 decimal places)",
+      "question_latex": "Suppose 12000 medical images are tested for a certain disease. Out of them, 8000 are actually disease-free and 4000 are actually diseased. For the diseased cases, the test gave a positive result in 3100 cases and a negative result in 900 cases. For the disease-free cases, the test gave a positive result in 500 cases and a negative result in 7500 cases . Find the F1-score of test.\\_\\_\\_\\_\\_\\_\\_\\_. (Upto 2 decimal places)",
+      "options": [],
+      "answer": "0.81",
+      "solution_text": "0.81 [0.80 - 0.85]",
+      "solution_latex": "0.81 [0.80 - 0.85]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0102.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0103.png}\\end{center}"
+    },
+    {
+      "qnum": "54",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Slice operation selects a single value for one dimension and reduces the cube to a subcube.S2: Dice operation selects multiple values for multiple dimensions to create a subcube.Which of the above statements is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Slice operation selects a single value for one dimension and reduces the cube to a subcube.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Dice operation selects multiple values for multiple dimensions to create a subcube.\n\\newline\n\nWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Slice operation selects a single value along one dimension, effectively reducing the cube to asubcube containing only that value. So,S1is correct.• Dice operation selects specific values across two or more dimensions, producing a subcubecontaining all combinations of the selected values. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Slice operation selects a single value along one dimension, effectively reducing the cube to a\n\\newline\n\nsubcube containing only that value. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Dice operation selects specific values across two or more dimensions, producing a subcube\n\\newline\n\ncontaining all combinations of the selected values. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "55",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: In a soft-margin SVM, all samples lying on the margin boundary will have a non-zero slack variableS2: In a soft-margin SVM, all samples lying inside the margin will have a non-zero slack variable.Which of the above statements is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1}: In a soft-margin SVM, all samples lying on the margin boundary will have a non-zero slack variable \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0104.png}}\n\\newline\n\n\\textit{S}\\textsubscript{2} : In a soft-margin SVM, all samples lying inside the margin will have a non-zero slack variable.\n\\newline\n\nWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0105.png}\\end{center}"
+    },
+    {
+      "qnum": "56",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Using Masters theorem, what’s the overall asymptotic running time of",
+      "question_latex": "Using Masters theorem, what's the overall asymptotic running time of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0106.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0107.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0108.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0109.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0110.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "57",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A continuous random variable x has Probability Density Function (PDF):If mean of distribution isthen, which of the following is/are correct?",
+      "question_latex": "A continuous random variable x has Probability Density Function (PDF):\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0111.png}\\end{center}\n\n\n\n\n\n\nIf mean of distribution is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0112.png}\\end{center}\n then, which of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The value ofa= 2 andb= 3",
+          "latex": "The value of \\textit{a} = 2 and \\textit{b} = 3"
+        },
+        {
+          "option": "B",
+          "text": "B.The value ofa= 2 andb= 2",
+          "latex": "The value of \\textit{a} = 2 and \\textit{b} = 2"
+        },
+        {
+          "option": "C",
+          "text": "C.The value ofa= 2 andb= –2",
+          "latex": "The value of \\textit{a} = 2 and \\textit{b} = --2"
+        },
+        {
+          "option": "D",
+          "text": "D.The value ofa= 1 andb= –2",
+          "latex": "The value of \\textit{a} = 1 and \\textit{b} = --2"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0113.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0114.png}\\end{center}"
+    },
+    {
+      "qnum": "58",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following statements:How many number of correct statements?",
+      "question_latex": "Consider the following statements:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0115.png}\\end{center}\n\n\n\n\n\n\nHow many number of correct statements?",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0116.png}\\end{center}"
+    },
+    {
+      "qnum": "59",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Find the limit",
+      "question_latex": "Find the limit \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0117.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0118.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0119.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0120.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.0",
+          "latex": "0"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0121.png}\\end{center}"
+    },
+    {
+      "qnum": "60",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Bellman-Ford algorithm should be preferred over Dijkstra’s algorithm in which of the following scenario’s? [Select the most appropriate as the answer]",
+      "question_latex": "Bellman-Ford algorithm should be preferred over Dijkstra's algorithm in which of the following scenario's? [Select the most appropriate as the answer]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The graph contains positive distinct edges.",
+          "latex": "The graph contains positive distinct edges."
+        },
+        {
+          "option": "B",
+          "text": "B.The graph contains positive edges, all with same weight.",
+          "latex": "The graph contains positive edges, all with same weight."
+        },
+        {
+          "option": "C",
+          "text": "C.The graph contains negative edge weights.",
+          "latex": "The graph contains negative edge weights."
+        },
+        {
+          "option": "D",
+          "text": "D.The graph contains negative edge weighted cycle not reachable from the source. Negative\nedge weights are present only in the negative edge weighted cycle.",
+          "latex": "The graph contains negative edge weighted cycle not reachable from the source. Negative\nedge weights are present only in the negative edge weighted cycle."
+        }
+      ],
+      "answer": "C,A,B,D",
+      "solution_text": "(c)Dijkstra’s could easily solve (a) and (b).(d) Can also be solved using Dijkstra’s as the negative edge weighted cycle is unreachable.(c) Dijkstra’s may or may not give the correct result and hence Bellman-Ford has to be used.",
+      "solution_latex": "(c)\n\\newline\n\nDijkstra's could easily solve (a) and (b).\n\\newline\n\n(d) Can also be solved using Dijkstra's as the negative edge weighted cycle is unreachable.\n\\newline\n\n(c) Dijkstra's may or may not give the correct result and hence Bellman-Ford has to be used."
+    },
+    {
+      "qnum": "61",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following sorted dataset of exam scores for a group of 15 students:Score: 35, 45, 50, 52, 60, 63, 65, 70, 72, 75, 80, 82, 85, 90, 100Using the equal frequency method, partition the dataset into 3 bins.Which of the following is/are correct?",
+      "question_latex": "Consider the following sorted dataset of exam scores for a group of 15 students:\n\\newline\n\nScore: 35, 45, 50, 52, 60, 63, 65, 70, 72, 75, 80, 82, 85, 90, 100\n\\newline\n\nUsing the equal frequency method, partition the dataset into 3 bins.\n\\newline\n\nWhich of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Sum of Bin 2 is 345",
+          "latex": "Sum of Bin 2 is 345"
+        },
+        {
+          "option": "B",
+          "text": "B.The value 75 is in the second Bin",
+          "latex": "The value 75 is in the second Bin"
+        },
+        {
+          "option": "C",
+          "text": "C.The value 75 is in the third Bin",
+          "latex": "The value 75 is in the third Bin"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0122.png}\\end{center}"
+    },
+    {
+      "qnum": "62",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "A ladyXis 70% sure that she forget his car key either in roomR1or in roomR2. She is 40% sure that the key is in roomR1and 50% sure that key is inR2. She went in roomR2and did not find the key. What is probability that key is in roomR1? [Upto 1 decimal place]",
+      "question_latex": "A lady \\textit{X} is 70\\% sure that she forget his car key either in room \\textit{R}\\textsubscript{1} or in room \\textit{R}\\textsubscript{2}. She is 40\\% sure that the key is in room \\textit{R}\\textsubscript{1} and 50\\% sure that key is in \\textit{R}\\textsubscript{2}. She went in room \\textit{R}\\textsubscript{2} and did not find the key. What is probability that key is in room \\textit{R}\\textsubscript{1}? [Upto 1 decimal place]",
+      "options": [],
+      "answer": "0.8",
+      "solution_text": "0.8",
+      "solution_latex": "0.8\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0123.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0124.png}\\end{center}"
+    },
+    {
+      "qnum": "63",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following recurrence relation:Which of the following is correct?",
+      "question_latex": "Consider the following recurrence relation:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0125.png}\\end{center}\n\n\n\n\n\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.T(n) = Ο(n3)",
+          "latex": "\\textit{T}(\\textit{n}) = Ο(\\textit{n}\\textsuperscript{3})"
+        },
+        {
+          "option": "B",
+          "text": "B.T(n) = Ο(n2log(n))",
+          "latex": "\\textit{T}(\\textit{n}) = Ο(\\textit{n}\\textsuperscript{2} log(\\textit{n}))"
+        },
+        {
+          "option": "C",
+          "text": "C.T(n) = Ο(n2(logn)2)",
+          "latex": "\\textit{T}(\\textit{n}) = Ο(\\textit{n}\\textsuperscript{2} (log \\textit{n})\\textsuperscript{2})"
+        },
+        {
+          "option": "D",
+          "text": "D.T(n) = Ο(n3logn)",
+          "latex": "\\textit{T}(\\textit{n}) = Ο(\\textit{n}\\textsuperscript{3} log \\textit{n})"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0126.png}\\end{center}"
+    },
+    {
+      "qnum": "64",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Thet-distribution is symmetric and bell-shaped, similar to the normal distribution.",
+          "latex": "The \\textit{t}-distribution is symmetric and bell-shaped, similar to the normal distribution."
+        },
+        {
+          "option": "B",
+          "text": "B.Thet-distribution has heavier tails than the normal distribution, which decreases as degrees of freedom increase.",
+          "latex": "The \\textit{t}-distribution has heavier tails than the normal distribution, which decreases as degrees of freedom increase."
+        },
+        {
+          "option": "C",
+          "text": "C.As the sample size increases, thet-distribution approaches the standard normal distribution.",
+          "latex": "As the sample size increases, the \\textit{t}-distribution approaches the standard normal distribution."
+        },
+        {
+          "option": "D",
+          "text": "D.The mean of the t-distribution is always equal to 1.",
+          "latex": "The mean of the t-distribution is always equal to 1."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• The t-distribution is symmetric and bell-shaped, like the normal distribution. So, option (a) iscorrect.• It has heavier tails to account for extra variability from estimating the population variance.The tails get thinner as degrees of freedom increase. So, option (b) is correct.• As sample size (or degrees of freedom) increases, the t-distribution converges to the standardnormal distribution. So, option (c) is correct.• The mean of the t-distribution is 0, not 1. So, option (d) is incorrect.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n$\\bullet$ The t-distribution is symmetric and bell-shaped, like the normal distribution. So, option (a) is\n\\newline\n\ncorrect.\n\\newline\n\n$\\bullet$ It has heavier tails to account for extra variability from estimating the population variance.\n\\newline\n\nThe tails get thinner as degrees of freedom increase. So, option (b) is correct.\n\\newline\n\n$\\bullet$ As sample size (or degrees of freedom) increases, the t-distribution converges to the standard\n\\newline\n\nnormal distribution. So, option (c) is correct.\n\\newline\n\n$\\bullet$ The mean of the t-distribution is 0, not 1. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "65",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "LetA=is the 2 × 2 identity matrix. The determinant of C is ________.",
+      "question_latex": "Let \\textit{A} = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0127.png}\\end{center}\n is the 2 $\\times$ 2 identity matrix. The determinant of C is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "-720",
+      "solution_text": "-720",
+      "solution_latex": "-720\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0128.png}\\end{center}"
+    }
+  ]
+}

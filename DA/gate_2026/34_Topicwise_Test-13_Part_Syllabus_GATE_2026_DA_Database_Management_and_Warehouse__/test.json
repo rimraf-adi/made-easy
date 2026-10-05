@@ -1,0 +1,566 @@
+{
+  "num": 34,
+  "title": "Topicwise Test-13 Part Syllabus GATE 2026 DA Database Management and Warehouse (Part-2)",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/051_Topicwise Test-13 Part Syllabus GATE 2026 DA Database Management and Warehouse (Part-2).html",
+  "question_count": 17,
+  "image_count": 16,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following statements:S1: The Fact Constellation Schema increases data redundancy.S2: The Fact Constellation Schema reduces the complexity of querying data by merging multiple facts.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The Fact Constellation Schema increases data redundancy.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The Fact Constellation Schema reduces the complexity of querying data by merging multiple facts.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• The Fact Constellation Schema increases data redundancy as it contains multiple fact tableswhich may result in repeated information across the schema. So,S1is correct.• While the schema might simplify some queries by organizing facts more efficiently, it can alsoincrease the complexity of queries due to the increased number of fact tables. So,S2is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ The Fact Constellation Schema increases data redundancy as it contains multiple fact tables\n\\newline\n\nwhich may result in repeated information across the schema. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ While the schema might simplify some queries by organizing facts more efficiently, it can also\n\\newline\n\nincrease the complexity of queries due to the increased number of fact tables. So, \\textit{S}\\textsubscript{2} is incorrect."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a relationR(A,B,C,D,E,G) with the following functional dependencies:Which of the following is true?",
+      "question_latex": "Consider a relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}, \\textit{E}, \\textit{G}) with the following functional dependencies:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ris in 2NF but not in 3NF.",
+          "latex": "\\textit{R} is in 2NF but not in 3NF."
+        },
+        {
+          "option": "B",
+          "text": "B.Rhave only three minimal candidate keys.",
+          "latex": "\\textit{R} have only three minimal candidate keys."
+        },
+        {
+          "option": "C",
+          "text": "C.The FD ‘D→E’ violates 2NF rule.",
+          "latex": "The FD `\\textit{D} $\\to$ \\textit{E}' violates 2NF rule."
+        },
+        {
+          "option": "D",
+          "text": "D.Given FD’s, is in minimal cover form.",
+          "latex": "Given FD's, is in minimal cover form."
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)• BAG, CAG, DBG, DCG are the only candidate keys. Hence ‘D→E’ violate 2NF rule.• Given FD, is in its minimal cover, we cannot remove any FD from relation.",
+      "solution_latex": "(c, d)\n\\newline\n\n$\\bullet$ BAG, CAG, DBG, DCG are the only candidate keys. Hence `\\textit{D} $\\to$ \\textit{E}' violate 2NF rule.\n\\newline\n\n$\\bullet$ Given FD, is in its minimal cover, we cannot remove any FD from relation."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Dice creates a sub-cube by selecting values from two or more dimensions of the original cube.S2: Cubes are a logical representation of multidimensional data used to model complex analytical queriesWhich of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Dice creates a sub-cube by selecting values from two or more dimensions of the original cube.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Cubes are a logical representation of multidimensional data used to model complex analytical queries\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• The Dice operation is a common OLAP operation that extracts a smaller sub-cube from theoriginal cube by selecting specific values across two or more dimensions. This allows focusedanalysis on a subset of the data while preserving multiple dimensions. So,S1is correct.• A cube is a logical representation of multidimensional data, enabling users to model andanalyze complex queries involving several dimensions like time, location, and productcategories. This structure supports efficient data exploration in OLAP systems. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ The Dice operation is a common OLAP operation that extracts a smaller sub-cube from the\n\\newline\n\noriginal cube by selecting specific values across two or more dimensions. This allows focused\n\\newline\n\nanalysis on a subset of the data while preserving multiple dimensions. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ A cube is a logical representation of multidimensional data, enabling users to model and\n\\newline\n\nanalyze complex queries involving several dimensions like time, location, and product\n\\newline\n\ncategories. This structure supports efficient data exploration in OLAP systems. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Suppose the following functional dependency hold on relationR(A,B,D,E,F):Which of the following functional dependency can be inferred fromR.",
+      "question_latex": "Suppose the following functional dependency hold on relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{D}, \\textit{E}, \\textit{F}):\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\nWhich of the following functional dependency can be inferred from \\textit{R}.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.BE→D",
+          "latex": "\\textit{BE} $\\to$ \\textit{D}"
+        },
+        {
+          "option": "B",
+          "text": "B.BEC→A",
+          "latex": "\\textit{BEC} $\\to$ \\textit{A}"
+        },
+        {
+          "option": "C",
+          "text": "C.AF→E",
+          "latex": "\\textit{AF} $\\to$ \\textit{E}"
+        },
+        {
+          "option": "D",
+          "text": "D.AC→BC",
+          "latex": "\\textit{AC} $\\to$ \\textit{BC}"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is correct about the slower data loading in a star schema?",
+      "question_latex": "Which of the following is correct about the slower data loading in a star schema?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Indexing overhead",
+          "latex": "Indexing overhead"
+        },
+        {
+          "option": "B",
+          "text": "B.Queries require more processing",
+          "latex": "Queries require more processing"
+        },
+        {
+          "option": "C",
+          "text": "C.Dimension tables reference multiple fact tables",
+          "latex": "Dimension tables reference multiple fact tables"
+        },
+        {
+          "option": "D",
+          "text": "D.De-normalization increases redundancy",
+          "latex": "De-normalization increases redundancy"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)In a star schema, dimension tables are de-normalized, which leads to data redundancy. This increases the volume of data to be loaded, making the data loading process slower.",
+      "solution_latex": "(d)\n\\newline\n\nIn a star schema, dimension tables are de-normalized, which leads to data redundancy. This increases the volume of data to be loaded, making the data loading process slower."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "The following functional dependency are given:Which of the following options are true?",
+      "question_latex": "The following functional dependency are given:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\n\n\n\n\nWhich of the following options are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}}"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "A feature is normalized to the range [0, 1] using min-max normalization. The minimum and maximum values are 100 and 400 respectively. If the normalized value is 0.6, what was the original value before normalization?",
+      "question_latex": "A feature is normalized to the range [0, 1] using min-max normalization. The minimum and maximum values are 100 and 400 respectively. If the normalized value is 0.6, what was the original value before normalization?",
+      "options": [],
+      "answer": "280",
+      "solution_text": "280",
+      "solution_latex": "280\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a relationR(P,Q,R,S,T,U) with the following functional dependencies:{P→Q,Q→R,PR→S,S→T,T→U}Consider the decomposition of the relationRinto the constituent relation according to the following two decomposition schemas:D1:R1(P,Q,T);R2(Q,R,S);R3(S,T,U);D2:R1(P,Q,R);R2(P,Q,S,T);R3(T,U);",
+      "question_latex": "Consider a relation \\textit{R}(\\textit{P}, \\textit{Q}, \\textit{R}, \\textit{S}, \\textit{T}, \\textit{U}) with the following functional dependencies:\n\\newline\n\n\\{\\textit{P} $\\to$ \\textit{Q}, \\textit{Q} $\\to$ \\textit{R}, \\textit{PR} $\\to$ \\textit{S}, \\textit{S} $\\to$ \\textit{T}, \\textit{T} $\\to$ \\textit{U}\\}\n\\newline\n\nConsider the decomposition of the relation \\textit{R} into the constituent relation according to the following two decomposition schemas:\n\\newline\n\n\\textit{D}\\textsubscript{1} : \\textit{R}\\textsubscript{1}(\\textit{P}, \\textit{Q}, \\textit{T}); \\textit{R}\\textsubscript{2}(\\textit{Q}, \\textit{R}, \\textit{S}); \\textit{R}\\textsubscript{3}(\\textit{S}, \\textit{T}, \\textit{U});\n\\newline\n\n\\textit{D}\\textsubscript{2} : \\textit{R}\\textsubscript{1}(\\textit{P}, \\textit{Q}, \\textit{R}); \\textit{R}\\textsubscript{2}(\\textit{P}, \\textit{Q}, \\textit{S}, \\textit{T}); \\textit{R}\\textsubscript{3}(\\textit{T}, \\textit{U});",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.D1,D2are lossy,D1is dependency preserving but notD1.",
+          "latex": "\\textit{D}\\textsubscript{1}, \\textit{D}\\textsubscript{2} are lossy, \\textit{D}\\textsubscript{1} is dependency preserving but not \\textit{D}\\textsubscript{1}."
+        },
+        {
+          "option": "B",
+          "text": "B.D2is lossy notD1,D1is not dependency preserving butD2is.",
+          "latex": "\\textit{D}\\textsubscript{2} is lossy not \\textit{D}\\textsubscript{1}, \\textit{D}\\textsubscript{1} is not dependency preserving but \\textit{D}\\textsubscript{2} is."
+        },
+        {
+          "option": "C",
+          "text": "C.D1is lossy,D2is lossless andD1,D2are dependency preserving.",
+          "latex": "\\textit{D}\\textsubscript{1} is lossy, \\textit{D}\\textsubscript{2} is lossless and \\textit{D}\\textsubscript{1}, \\textit{D}\\textsubscript{2} are dependency preserving."
+        },
+        {
+          "option": "D",
+          "text": "D.D1is lossy,D2is lossless andD2is dependency preserving but notD1is.",
+          "latex": "\\textit{D}\\textsubscript{1} is lossy, \\textit{D}\\textsubscript{2} is lossless and \\textit{D}\\textsubscript{2} is dependency preserving but not \\textit{D}\\textsubscript{1} is."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A B+tree is used to index a file. Each disk block (node) is 512 bytes in size. Each key field is of size 8 bytes, search key pointer is of 12 Bytes and each block pointer is of size 4 bytes. What is the minimum number of keys that can be stored in one internal node of the B+tree?",
+      "question_latex": "A B\\textsuperscript{+} tree is used to index a file. Each disk block (node) is 512 bytes in size. Each key field is of size 8 bytes, search key pointer is of 12 Bytes and each block pointer is of size 4 bytes. What is the minimum number of keys that can be stored in one internal node of the B\\textsuperscript{+} tree?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.22",
+          "latex": "22"
+        },
+        {
+          "option": "B",
+          "text": "B.42",
+          "latex": "42"
+        },
+        {
+          "option": "C",
+          "text": "C.43",
+          "latex": "43"
+        },
+        {
+          "option": "D",
+          "text": "D.21",
+          "latex": "21"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a dataset with salary values:50000, 60000, 70000, 80000, 90000, 100000, 110000If the mean is 80000 and the standard deviation is 20000, find the Z-score normalized value of 60000.",
+      "question_latex": "Consider a dataset with salary values:\n\\newline\n\n50000, 60000, 70000, 80000, 90000, 100000, 110000\n\\newline\n\nIf the mean is 80000 and the standard deviation is 20000, find the Z-score normalized value of 60000.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.-1",
+          "latex": "-1"
+        },
+        {
+          "option": "D",
+          "text": "D.2",
+          "latex": "2"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a relationR(A,B,C,D) stored on disk whereAis the primary key,Bis a foreign key,Cis a non-key attribute in the relationRand data file is physically sorted on attributeC.Which of the following statements is/are true?",
+      "question_latex": "Consider a relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}) stored on disk where \\textit{A} is the primary key, \\textit{B} is a foreign key, \\textit{C}\n\\newline\n\nis a non-key attribute in the relation \\textit{R} and data file is physically sorted on attribute \\textit{C}.\n\\newline\n\nWhich of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A primary index can be created on attributeA, but not on attributeC, sinceCis not unique.",
+          "latex": "A primary index can be created on attribute \\textit{A}, but not on attribute \\textit{C}, since \\textit{C} is not unique."
+        },
+        {
+          "option": "B",
+          "text": "B.AttributeCcan support a clustered index, whileAcan support a dense index.",
+          "latex": "Attribute \\textit{C} can support a clustered index, while \\textit{A} can support a dense index."
+        },
+        {
+          "option": "C",
+          "text": "C.AttributeCmay form a primary index at the second-level index due to its role in physical ordering.",
+          "latex": "Attribute \\textit{C} may form a primary index at the second-level index due to its role in physical ordering."
+        },
+        {
+          "option": "D",
+          "text": "D.A B+Tree index is well-suited for attribute B if foreign key-based equality and range queries are common.",
+          "latex": "A B\\textsuperscript{+} Tree index is well-suited for attribute B if foreign key-based equality and range queries are common."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)• File is not sorted on A so no primary index can built on it. So, option (a) is false.• The primary index is always the first-level index on the ordering attribute. Second-level indexesare built on top of it, but they are not called “primary indexes”. So, option (c) is false.",
+      "solution_latex": "(b, d)\n\\newline\n\n$\\bullet$ File is not sorted on A so no primary index can built on it. So, option (a) is false.\n\\newline\n\n$\\bullet$ The primary index is always the first-level index on the ordering attribute. Second-level indexes\n\\newline\n\nare built on top of it, but they are not called ``primary indexes''. So, option (c) is false."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: In an OLAP database, tables are generally denormalized to optimize query performance.S2: Normalization in OLAP databases is avoided as it may complicate query execution and slow down performance.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In an OLAP database, tables are generally denormalized to optimize query performance.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Normalization in OLAP databases is avoided as it may complicate query execution and slow down performance.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• OLAP databases are generally denormalized to simplify data retrieval and improve query performance. So,S1is correct.• Normalization in OLAP databases is avoided because it can lead to more complex queries andslower performance due to additional joins. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ OLAP databases are generally denormalized to simplify data retrieval and improve query performance. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Normalization in OLAP databases is avoided because it can lead to more complex queries and\n\\newline\n\nslower performance due to additional joins. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A student-record data file contains 1,20,000 fixed-length records, stored on a disk with a block size of 4096 bytes. Each record is 200 bytes in size. The file is unsorted, and a two-level index on a non-key attribute ANum (size = 10 bytes) and size of record pointer is 7 bytes and block pointer is 6 bytes. If no Record are split across blocks .How many total blocks are required to store the entire two-level index structure?",
+      "question_latex": "A student-record data file contains 1,20,000 fixed-length records, stored on a disk with a block size of 4096 bytes. Each record is 200 bytes in size. The file is unsorted, and a two-level index on a non-key attribute ANum (size = 10 bytes) and size of record pointer is 7 bytes and block pointer is 6 bytes. If no Record are split across blocks .\n\\newline\n\nHow many total blocks are required to store the entire two-level index structure?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.502",
+          "latex": "502"
+        },
+        {
+          "option": "B",
+          "text": "B.503",
+          "latex": "503"
+        },
+        {
+          "option": "C",
+          "text": "C.501",
+          "latex": "501"
+        },
+        {
+          "option": "D",
+          "text": "D.504",
+          "latex": "504"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are correct?",
+      "question_latex": "Which of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.MOLAP may lead to high storage efficiency when handling sparse datasets due to its cube structure.",
+          "latex": "MOLAP may lead to high storage efficiency when handling sparse datasets due to its cube structure."
+        },
+        {
+          "option": "B",
+          "text": "B.Sparse data in MOLAP cubes can result in underutilized storage, affecting overall efficiency.",
+          "latex": "Sparse data in MOLAP cubes can result in underutilized storage, affecting overall efficiency."
+        },
+        {
+          "option": "C",
+          "text": "C.MOLAP uses pre-aggregated multidimensional cubes, limiting its ability to store detailed transactional data.",
+          "latex": "MOLAP uses pre-aggregated multidimensional cubes, limiting its ability to store detailed transactional data."
+        },
+        {
+          "option": "D",
+          "text": "D.MOLAP provides high data granularity, making it ideal for storing detailed transactional records.",
+          "latex": "MOLAP provides high data granularity, making it ideal for storing detailed transactional records."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)• Sparse datasets often result in low storage efficiency in MOLAP due to unused space in preallocated cube structures. So, option (a) is incorrect.• Sparse data in MOLAP cubes can result in underutilized storage, affecting overall efficiency.So, option (b) is correct.• MOLAP uses pre-aggregated multidimensional cubes, limiting its ability to store detailedtransactional data. So, option (c) is correct.• MOLAP generally reduces granularity due to pre-aggregation; it is not ideal for detailed transactional data. So, option (d) is incorrect.",
+      "solution_latex": "(b, c)\n\\newline\n\n$\\bullet$ Sparse datasets often result in low storage efficiency in MOLAP due to unused space in preallocated cube structures. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ Sparse data in MOLAP cubes can result in underutilized storage, affecting overall efficiency.\n\\newline\n\nSo, option (b) is correct.\n\\newline\n\n$\\bullet$ MOLAP uses pre-aggregated multidimensional cubes, limiting its ability to store detailed\n\\newline\n\ntransactional data. So, option (c) is correct.\n\\newline\n\n$\\bullet$ MOLAP generally reduces granularity due to pre-aggregation; it is not ideal for detailed transactional data. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is a characteristic of the Roll-Up operation in OLAP?",
+      "question_latex": "Which of the following is a characteristic of the Roll-Up operation in OLAP?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Roll-up aggregates data from lower levels of hierarchy to higher levels.",
+          "latex": "Roll-up aggregates data from lower levels of hierarchy to higher levels."
+        },
+        {
+          "option": "B",
+          "text": "B.Roll-up shows detailed data within a specific dimension.",
+          "latex": "Roll-up shows detailed data within a specific dimension."
+        },
+        {
+          "option": "C",
+          "text": "C.Roll-up splits data into smaller segments based on attributes.",
+          "latex": "Roll-up splits data into smaller segments based on attributes."
+        },
+        {
+          "option": "D",
+          "text": "D.Roll-up deletes unnecessary data points in the hierarchy.",
+          "latex": "Roll-up deletes unnecessary data points in the hierarchy."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Roll-Up refers to summarizing or aggregating data to a higher level of abstraction, such as from monthly data to yearly data.",
+      "solution_latex": "(a)\n\\newline\n\nRoll-Up refers to summarizing or aggregating data to a higher level of abstraction, such as from monthly data to yearly data."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a dataset with the following values:9, 15, 22, 34, 41, 53, 61, 72, 85Apply equal-width binning to the dataset and divide it into 4 equal-width intervals.Which of the following bin intervals will contain the value 41?",
+      "question_latex": "Consider a dataset with the following values:\n\\newline\n\n9, 15, 22, 34, 41, 53, 61, 72, 85\n\\newline\n\nApply equal-width binning to the dataset and divide it into 4 equal-width intervals.\n\\newline\n\nWhich of the following bin intervals will contain the value 41?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.[9, 28), [28, 47), [47, 66), [66, 85]",
+          "latex": "[9, 28), [28, 47), [47, 66), [66, 85]"
+        },
+        {
+          "option": "B",
+          "text": "B.[9, 30), [30, 50), [50, 70), [70, 85]",
+          "latex": "[9, 30), [30, 50), [50, 70), [70, 85]"
+        },
+        {
+          "option": "C",
+          "text": "C.[9, 25), [25, 45), [45, 65), [65, 85]",
+          "latex": "[9, 25), [25, 45), [45, 65), [65, 85]"
+        },
+        {
+          "option": "D",
+          "text": "D.[9, 22), [22, 35), [35, 48), [48, 85]",
+          "latex": "[9, 22), [22, 35), [35, 48), [48, 85]"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is true about the Drill Down and Roll Up operations in OLAP?",
+      "question_latex": "Which of the following statements is true about the Drill Down and Roll Up operations in OLAP?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Drill down and roll up are opposite operations, with drill down used for aggregation and roll up used for detailed analysis.",
+          "latex": "Drill down and roll up are opposite operations, with drill down used for aggregation and roll up used for detailed analysis."
+        },
+        {
+          "option": "B",
+          "text": "B.Both drill down and roll up are used to navigate between different levels of data in a hierarchy, but drill down shows more detail and roll up provides higher-level summaries.",
+          "latex": "Both drill down and roll up are used to navigate between different levels of data in a hierarchy, but drill down shows more detail and roll up provides higher-level summaries."
+        },
+        {
+          "option": "C",
+          "text": "C.Drill down is used only to navigate within the same level of hierarchy, while roll up is used to summarize data from multiple sources.",
+          "latex": "Drill down is used only to navigate within the same level of hierarchy, while roll up is used to summarize data from multiple sources."
+        },
+        {
+          "option": "D",
+          "text": "D.Drill down and roll up are not related to data hierarchies but are used to filter out unwanted data points.",
+          "latex": "Drill down and roll up are not related to data hierarchies but are used to filter out unwanted data points."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Drill Down and Roll Up are opposite operations used to navigate through a hierarchy: Drill Down provides more detailed data, while Roll Up aggregates data at higher levels.",
+      "solution_latex": "(b)\n\\newline\n\nDrill Down and Roll Up are opposite operations used to navigate through a hierarchy: Drill Down provides more detailed data, while Roll Up aggregates data at higher levels."
+    }
+  ]
+}

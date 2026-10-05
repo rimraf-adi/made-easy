@@ -1,0 +1,1089 @@
+{
+  "num": 19,
+  "title": "Subjectwise Test-7 Part Syllabus GATE 2025 DA Artificial Intelligence",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/038_Subjectwise Test-7 Part Syllabus GATE 2025 DA Artificial Intelligence.html",
+  "question_count": 33,
+  "image_count": 26,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct a heuristic function that makes it ‘consistent’ (or ‘monotonic’)?S1: The heuristic functionh(n) must be non-negative for all nodesn.S2: For any nodenand any successorn′ reached fromn, the heuristic function must satisfyh(n) ≤c(n,n′) +h(n′), wherec(n,n′) is the step cost fromnton′.",
+      "question_latex": "Which of the following statements is/are correct a heuristic function that makes it `consistent' (or `monotonic')?\n\\newline\n\n\\textit{S}\\textsubscript{1} : The heuristic function \\textit{h}(\\textit{n}) must be non-negative for all nodes \\textit{n}.\n\\newline\n\n\\textit{S}\\textsubscript{2} : For any node \\textit{n} and any successor \\textit{n}′ reached from \\textit{n}, the heuristic function must satisfy \\textit{h}(\\textit{n}) $\\le$ \\textit{c}(\\textit{n}, \\textit{n}′) + \\textit{h}(\\textit{n}′), where \\textit{c}(\\textit{n}, \\textit{n}′) is the step cost from \\textit{n} to \\textit{n}′.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Stating that the heuristic function must be non-negative for all nodes, is not a requirement for monotonicity. SoS1is incorrect.• A heuristic is monotonic if, for any node n and its successor n′, the estimated cost h(n) to the goal is less than or equal to the actual cost to move from n to n′ plus the estimated cost h(n′) from n′ to the goal. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ Stating that the heuristic function must be non-negative for all nodes, is not a requirement for monotonicity. So \\textit{S}\\textsubscript{1} is incorrect.\n\\newline\n\n\t$\\bullet$ A heuristic is monotonic if, for any node n and its successor n′, the estimated cost h(n) to the goal is less than or equal to the actual cost to move from n to n′ plus the estimated cost h(n′) from n′ to the goal. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?S1: DLS guarantees finding the shortest path if the depth limit is sufficient.S2: BFS always find the optimal solution, if the path cost is uniform across all edge.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : DLS guarantees finding the shortest path if the depth limit is sufficient.\n\\newline\n\n\\textit{S}\\textsubscript{2} : BFS always find the optimal solution, if the path cost is uniform across all edge.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)BFS explores node level by level. If all edge have the same cost, BFS finds the shortest path in term of the number of edges, thus ensuring the optimal solution.",
+      "solution_latex": "(b)\n\\newline\n\n\tBFS explores node level by level. If all edge have the same cost, BFS finds the shortest path in term of the number of edges, thus ensuring the optimal solution."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "When performing variable elimination, which of the following steps is performed last in the process?",
+      "question_latex": "When performing variable elimination, which of the following steps is performed last in the process?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Marginalizing out all variables except the one of interest.",
+          "latex": "Marginalizing out all variables except the one of interest."
+        },
+        {
+          "option": "B",
+          "text": "B.Combining all factors involving the variable to be eliminated.",
+          "latex": "Combining all factors involving the variable to be eliminated."
+        },
+        {
+          "option": "C",
+          "text": "C.Normalizing the resulting factor to obtain the marginal probability.",
+          "latex": "Normalizing the resulting factor to obtain the marginal probability."
+        },
+        {
+          "option": "D",
+          "text": "D.Computing the joint probability distribution of all variables.",
+          "latex": "Computing the joint probability distribution of all variables."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)The final step in variable elimination is to marginalize out all variables except the one of interest, resulting in the desired marginal distribution.",
+      "solution_latex": "(a)\n\\newline\n\n\tThe final step in variable elimination is to marginalize out all variables except the one of interest, resulting in the desired marginal distribution."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Gibbs sampling involves sampling from the full joint distribution of all variables.S2: In particle filters, resampling helps to focus on particles with higher weights and handle particle depletion.Which of the above is/are true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Gibbs sampling involves sampling from the full joint distribution of all variables.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In particle filters, resampling helps to focus on particles with higher weights and handle particle depletion.\n\\newline\n\n\tWhich of the above is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• Gibbs sampling involves sampling from conditional distributions, not the full joint distribution.So,S1is false.• Resampling in particle filters helps to concentrate on particles with higher weights and manage particle depletion. So,S2is true.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ Gibbs sampling involves sampling from conditional distributions, not the full joint distribution.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{1} is false.\n\\newline\n\n\t$\\bullet$ Resampling in particle filters helps to concentrate on particles with higher weights and manage particle depletion. So, \\textit{S}\\textsubscript{2} is true."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?S1: Variable elimination requires the calculation of marginal probabilities over intermediate factors.S2: Variable elimination can lead to an increase in the size of intermediate factors during the process.S3: In variable elimination, the order of elimination can affect the final result of the inference",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Variable elimination requires the calculation of marginal probabilities over intermediate factors.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Variable elimination can lead to an increase in the size of intermediate factors during the process.\n\\newline\n\n\\textit{S}\\textsubscript{3} : In variable elimination, the order of elimination can affect the final result of the inference",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.AllS1,S2andS3",
+          "latex": "All \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements about systematic sampling:S1: If the list of the population is ordered in some way, systematic sampling might introduce bias.S2: Systematic sampling is particularly useful when the population is small.Which of the above is/are true?",
+      "question_latex": "Consider the following statements about systematic sampling:\n\\newline\n\n\\textit{S}\\textsubscript{1} : If the list of the population is ordered in some way, systematic sampling might introduce bias.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Systematic sampling is particularly useful when the population is small.\n\\newline\n\n\tWhich of the above is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Systematic sampling can introduce bias if the list is ordered in a way that correlates with the sampling interval. It is particularly useful for large populations with an ordered list rather than small populations.",
+      "solution_latex": "(a)\n\\newline\n\n\tSystematic sampling can introduce bias if the list is ordered in a way that correlates with the sampling interval. It is particularly useful for large populations with an ordered list rather than small populations."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following methods is commonly used to compute the ELBO in Variational Inference?",
+      "question_latex": "Which of the following methods is commonly used to compute the ELBO in Variational Inference?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Analytic integration",
+          "latex": "Analytic integration"
+        },
+        {
+          "option": "B",
+          "text": "B.Monte Carlo estimation",
+          "latex": "Monte Carlo estimation"
+        },
+        {
+          "option": "C",
+          "text": "C.Exact inference",
+          "latex": "Exact inference"
+        },
+        {
+          "option": "D",
+          "text": "D.Laplace approximation",
+          "latex": "Laplace approximation"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• Analytic integration is often impractical for computing the ELBO in complex models because it can be difficult or impossible to integrate analytically.• Monte Carlo estimation is commonly used to approximate the ELBO because it provides a flexible method for handling complex distributions by sampling.• Exact inference refers to methods that provide exact posterior distributions, which are typically infeasible for complex models where ELBO is used.• Laplace approximation is used to approximate posterior distributions but not specifically for computing the ELBO.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ Analytic integration is often impractical for computing the ELBO in complex models because it can be difficult or impossible to integrate analytically.\n\\newline\n\n\t$\\bullet$ Monte Carlo estimation is commonly used to approximate the ELBO because it provides a flexible method for handling complex distributions by sampling.\n\n\n\n\n$\\bullet$ Exact inference refers to methods that provide exact posterior distributions, which are typically infeasible for complex models where ELBO is used.\n\\newline\n\n\t$\\bullet$ Laplace approximation is used to approximate posterior distributions but not specifically for computing the ELBO."
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider a Bayesian network with two variables: A and B. The joint probability distribution is given as follows:Using variable elimination, calculate the marginal probabilityP(B= 1).",
+      "question_latex": "Consider a Bayesian network with two variables: A and B. The joint probability distribution is given as follows:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\nUsing variable elimination, calculate the marginal probability \\textit{P}(\\textit{B} = 1).",
+      "options": [],
+      "answer": "0.7",
+      "solution_text": "0.7",
+      "solution_latex": "0.7\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.In IDA*, the heuristic function h(n) must always overestimate the cost to the goal to ensure optimality.",
+          "latex": "In IDA*, the heuristic function h(n) must always overestimate the cost to the goal to ensure optimality."
+        },
+        {
+          "option": "B",
+          "text": "B.IDA* performs worse than A* in terms of memory usage for large search spaces.",
+          "latex": "IDA* performs worse than A* in terms of memory usage for large search spaces."
+        },
+        {
+          "option": "C",
+          "text": "C.IDA* can revisit nodes multiple times due to its iterative nature.",
+          "latex": "IDA* can revisit nodes multiple times due to its iterative nature."
+        },
+        {
+          "option": "D",
+          "text": "D.The time complexity of IDA* is always lower than that of A*.",
+          "latex": "The time complexity of IDA* is always lower than that of A*."
+        }
+      ],
+      "answer": "C,A,B,D",
+      "solution_text": "(c)• The heuristic function h(n) must be admissible (not overestimate) to ensure optimality.So, option (a) is false.• IDA* is designed to be more memory-efficient than A*, especially in large search spaces. So, option (b) is false.• IDA* can revisit nodes multiple times because it performs multiple iterations with increasing cost thresholds. So, option (c) is true.• The time complexity of IDA* can be higher than A* due to the need to revisit nodes.So, option (d) is false.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ The heuristic function h(n) must be admissible (not overestimate) to ensure optimality.\n\\newline\n\n\tSo, option (a) is false.\n\\newline\n\n\t$\\bullet$ IDA* is designed to be more memory-efficient than A*, especially in large search spaces. So, option (b) is false.\n\\newline\n\n\t$\\bullet$ IDA* can revisit nodes multiple times because it performs multiple iterations with increasing cost thresholds. So, option (c) is true.\n\\newline\n\n\t$\\bullet$ The time complexity of IDA* can be higher than A* due to the need to revisit nodes.\n\\newline\n\n\tSo, option (d) is false."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements about Depth-Limited Search (DLS) is/are true?",
+      "question_latex": "Which of the following statements about Depth-Limited Search (DLS) is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.DLS is a variation of DFS that includes a limit on the depth of exploration.",
+          "latex": "DLS is a variation of DFS that includes a limit on the depth of exploration."
+        },
+        {
+          "option": "B",
+          "text": "B.DLS is guaranteed to find the solution if the depth limit is set high enough.",
+          "latex": "DLS is guaranteed to find the solution if the depth limit is set high enough."
+        },
+        {
+          "option": "C",
+          "text": "C.DLS can be more memory-efficient than BFS when the depth limit is set appropriately.",
+          "latex": "DLS can be more memory-efficient than BFS when the depth limit is set appropriately."
+        },
+        {
+          "option": "D",
+          "text": "D.DLS guarantees finding the shortest path in an unweighted graph.",
+          "latex": "DLS guarantees finding the shortest path in an unweighted graph."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• DLS is essentially DFS with a depth limit to prevent infinite exploration. So, option (a) is true.• True. If the depth limit is high enough, DLS will find the solution if one exists within the limit. So, option (a) is true.• DLS can be more memory-efficient than BFS, especially with a depth limit that prevents storing all nodes at once. So, option (c) is true.• DLS does not guarantee finding the shortest path; it only explores up to a specified depth. So, option (d) is false.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n\t$\\bullet$ DLS is essentially DFS with a depth limit to prevent infinite exploration. So, option (a) is true.\n\\newline\n\n\t$\\bullet$ True. If the depth limit is high enough, DLS will find the solution if one exists within the limit. So, option (a) is true.\n\\newline\n\n\t$\\bullet$ DLS can be more memory-efficient than BFS, especially with a depth limit that prevents storing all nodes at once. So, option (c) is true.\n\\newline\n\n\t$\\bullet$ DLS does not guarantee finding the shortest path; it only explores up to a specified depth. So, option (d) is false."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is true about the Evidence Lower Bound (ELBO) in Approximate Inference?S1: The ELBO is a lower bound on the log marginal likelihood of the observed data.S2: Maximizing the ELBO helps in finding the best approximation to the true posterior distribution.",
+      "question_latex": "Which of the following is true about the Evidence Lower Bound (ELBO) in Approximate Inference?\n\\newline\n\n\\textit{S}\\textsubscript{1} : The ELBO is a lower bound on the log marginal likelihood of the observed data.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Maximizing the ELBO helps in finding the best approximation to the true posterior distribution.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• The ELBO is indeed a lower bound on the log marginal likelihood of the observed data. This allows for tractable optimization of the variational distribution. So,S1is correct.• Maximizing the ELBO improves the approximation of the true posterior distribution by optimizing the variational distribution. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ The ELBO is indeed a lower bound on the log marginal likelihood of the observed data. This allows for tractable optimization of the variational distribution. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ Maximizing the ELBO improves the approximation of the true posterior distribution by optimizing the variational distribution. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Importance sampling provides unbiased estimates of the target distribution regardless of the choice of proposal distribution.S2: MCMC methods do not require the target distribution to be normalized.Which of the above is/are true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Importance sampling provides unbiased estimates of the target distribution regardless of the choice of proposal distribution.\n\\newline\n\n\\textit{S}\\textsubscript{2} : MCMC methods do not require the target distribution to be normalized.\n\\newline\n\n\tWhich of the above is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• Importance sampling can be biased if the proposal distribution does not adequately cover the target distribution. S1 is false.• MCMC methods can work with unnormalized target distributions. So, S2 is true.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ Importance sampling can be biased if the proposal distribution does not adequately cover the target distribution. S1 is false.\n\\newline\n\n\t$\\bullet$ MCMC methods can work with unnormalized target distributions. So, S2 is true."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements about cluster sampling is/are correct?S1: Cluster sampling involves dividing the population into clusters and then randomly selecting clusters to be included in the sample.S2: In cluster sampling, every individual within the selected clusters is surveyed.",
+      "question_latex": "Which of the following statements about cluster sampling is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Cluster sampling involves dividing the population into clusters and then randomly selecting clusters to be included in the sample.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In cluster sampling, every individual within the selected clusters is surveyed.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Cluster sampling involves dividing the population into clusters and then randomly selecting some clusters to include in the sample. All individuals within the selected clusters are then surveyed.",
+      "solution_latex": "(c)\n\\newline\n\n\tCluster sampling involves dividing the population into clusters and then randomly selecting some clusters to include in the sample. All individuals within the selected clusters are then surveyed."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is not correct?",
+      "question_latex": "Which of the following is not correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements about factors used in variable elimination in Bayesian networks are false?S1: Factors can be created by multiplying other factors together.S2: Factors must always include all variables in the network.S3: Factors are not affected by the evidence variables.",
+      "question_latex": "Which of the following statements about factors used in variable elimination in Bayesian networks are false?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Factors can be created by multiplying other factors together.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Factors must always include all variables in the network.\n\\newline\n\n\\textit{S}\\textsubscript{3} : Factors are not affected by the evidence variables.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Factors can indeed be created by multiplying other factors together, as this process combines different probability distribution. So,S1is correct.• Factors do not need to include all variables network. Only include the variable that are relevant to the factor itself. So,S2is incorrect.• Factors are affected by evidence variable, when evidence is incorporated. It modifies the factors to reflect the observed values. So,S3is incorrect.",
+      "solution_latex": "(d)\n\\newline\n\n\t$\\bullet$ Factors can indeed be created by multiplying other factors together, as this process combines different probability distribution. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ Factors do not need to include all variables network. Only include the variable that are relevant to the factor itself. So, \\textit{S}\\textsubscript{2} is incorrect.\n\\newline\n\n\t$\\bullet$ Factors are affected by evidence variable, when evidence is incorporated. It modifies the factors to reflect the observed values. So, \\textit{S}\\textsubscript{3} is incorrect."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements about Uniform Cost Search (UCS) is/are true?",
+      "question_latex": "Which of the following statements about Uniform Cost Search (UCS) is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.UCS is similar to BFS but considers the cost of the path when choosing nodes to expand.",
+          "latex": "UCS is similar to BFS but considers the cost of the path when choosing nodes to expand."
+        },
+        {
+          "option": "B",
+          "text": "B.UCS guarantees finding the optimal solution for graphs with varying edge costs.",
+          "latex": "UCS guarantees finding the optimal solution for graphs with varying edge costs."
+        },
+        {
+          "option": "C",
+          "text": "C.UCS can be more efficient than BFS in terms of memory usage if edge costs vary significantly.",
+          "latex": "UCS can be more efficient than BFS in terms of memory usage if edge costs vary significantly."
+        },
+        {
+          "option": "D",
+          "text": "D.UCS can be implemented using a stack data structure.",
+          "latex": "UCS can be implemented using a stack data structure."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• UCS expands nodes based on the lowest path cost, similar to how BFS expands nodes level by level. So, option (a) is true.• UCS guarantees finding the optimal solution when edge costs are non-negative. So, option (b) is true.• UCS may use more memory than BFS if the edge costs vary significantly, as it maintains a priority queue of nodes based on path cost. So, option (c) is false.• UCS uses a priority queue to manage nodes based on their path cost. So, option (d) is false.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n\t$\\bullet$ UCS expands nodes based on the lowest path cost, similar to how BFS expands nodes level by level. So, option (a) is true.\n\\newline\n\n\t$\\bullet$ UCS guarantees finding the optimal solution when edge costs are non-negative. So, option (b) is true.\n\\newline\n\n\t$\\bullet$ UCS may use more memory than BFS if the edge costs vary significantly, as it maintains a priority queue of nodes based on path cost. So, option (c) is false.\n\\newline\n\n\t$\\bullet$ UCS uses a priority queue to manage nodes based on their path cost. So, option (d) is false."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In an α-β pruning algorithm, which of the following best describes the purpose of updating the a value at the MAX nodes and the β value at the MIN nodes?",
+      "question_latex": "In an $\\alpha$-$\\beta$ pruning algorithm, which of the following best describes the purpose of updating the a value at the MAX nodes and the $\\beta$ value at the MIN nodes?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.To maximize the number of nodes evaluated by the algorithm.",
+          "latex": "To maximize the number of nodes evaluated by the algorithm."
+        },
+        {
+          "option": "B",
+          "text": "B.To minimize the number of nodes evaluated by the algorithm.",
+          "latex": "To minimize the number of nodes evaluated by the algorithm."
+        },
+        {
+          "option": "C",
+          "text": "C.To ensure all possible moves are explored without pruning any nodes.",
+          "latex": "To ensure all possible moves are explored without pruning any nodes."
+        },
+        {
+          "option": "D",
+          "text": "D.To determine if a node should be pruned or not.",
+          "latex": "To determine if a node should be pruned or not."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)The purpose of updating α and β values is to determine whether a branch can be pruned, thus minimizing the number of nodes that need to be evaluated.",
+      "solution_latex": "(b)\n\\newline\n\n\tThe purpose of updating $\\alpha$ and $\\beta$ values is to determine whether a branch can be pruned, thus minimizing the number of nodes that need to be evaluated."
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are correct?S1: The complexity of variable elimination is dependent on the order in which variables are eliminated.S2: Variable elimination can be used for both exact and approximate inference in Bayesian networks.S3: The time complexity of variable elimination grows exponentially with the number of variables in the Bayesian network.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : The complexity of variable elimination is dependent on the order in which variables are eliminated.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Variable elimination can be used for both exact and approximate inference in Bayesian networks.\n\\newline\n\n\\textit{S}\\textsubscript{3} : The time complexity of variable elimination grows exponentially with the number of variables in the Bayesian network.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.AllS1,S2andS3",
+          "latex": "All \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• The order in which variables are eliminated significantly affects the computational complexity of the variable elimination process. So,S1is correct.• Variable elimination is typically used for exact inference. Approximate inference methods, like sampling, are different from variable elimination. So,S2is incorrect.• The time complexity of variable elimination is generally exponential in the number of variables, particularly if the network is densely connected. So,S3is correct.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ The order in which variables are eliminated significantly affects the computational complexity of the variable elimination process. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ Variable elimination is typically used for exact inference. Approximate inference methods, like sampling, are different from variable elimination. So, \\textit{S}\\textsubscript{2} is incorrect.\n\\newline\n\n\t$\\bullet$ The time complexity of variable elimination is generally exponential in the number of variables, particularly if the network is densely connected. So, \\textit{S}\\textsubscript{3} is correct."
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements about systematic sampling is/are correct?S1: Systematic sampling involves selecting every kth individual from a list after randomly selecting a starting point.S2: Systematic sampling does not require a complete list of the population.",
+      "question_latex": "Which of the following statements about systematic sampling is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Systematic sampling involves selecting every kth individual from a list after randomly selecting a starting point.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Systematic sampling does not require a complete list of the population.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Systematic sampling involves selecting every kth individual from a list, after randomly choosing a starting point. It does require a complete list of the population for this method to be implemented correctly.",
+      "solution_latex": "(c)\n\\newline\n\n\tSystematic sampling involves selecting every kth individual from a list, after randomly choosing a starting point. It does require a complete list of the population for this method to be implemented correctly."
+    },
+    {
+      "qnum": "20",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following joint probability distribution for binary variablesA,BandC:Calculateusing variable elimination. (Upto 2 decimal places)",
+      "question_latex": "Consider the following joint probability distribution for binary variables \\textit{A}, \\textit{B} and \\textit{C}:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\nCalculate \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} using variable elimination. (Upto 2 decimal places)",
+      "options": [],
+      "answer": "0.33",
+      "solution_text": "0.33",
+      "solution_latex": "0.33\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following scenario:In an A* search algorithm, the heuristic functionis admissible. Suppose this heuristic is modified to+ c, where c is a positive constant.What impact does this change have on the A search algorithm?",
+      "question_latex": "Consider the following scenario:\n\\newline\n\n\tIn an A* search algorithm, the heuristic function \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}} is admissible. Suppose this heuristic is modified to \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}} + c, where c is a positive constant.\n\\newline\n\n\tWhat impact does this change have on the A search algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A* may still find the optimal path, but it will not be admissible.",
+          "latex": "A* may still find the optimal path, but it will not be admissible."
+        },
+        {
+          "option": "B",
+          "text": "B.A* will still be admissible, but the search will be less efficient.",
+          "latex": "A* will still be admissible, but the search will be less efficient."
+        },
+        {
+          "option": "C",
+          "text": "C.A* will no longer be admissible and may not find the optimal path.",
+          "latex": "A* will no longer be admissible and may not find the optimal path."
+        },
+        {
+          "option": "D",
+          "text": "D.The change has no impact on the admissibility or efficiency of the A search algorithm.",
+          "latex": "The change has no impact on the admissibility or efficiency of the A search algorithm."
+        }
+      ],
+      "answer": "B,A,C,D",
+      "solution_text": "(b)• Adding a positive constant to the heuristic can affect admissibility by potentially causing overestimation of the actual cost. So, option (a) is incorrect.• The change in the heuristic affects admissibility, not just efficiency. So, option (b) is incorrect.• Adding a positive constant c to the heuristic function can lead to overestimation, which can make the heuristic non-admissible and potentially affect the optimality of the search. So, option (c) is correct.• The change in heuristic affects admissible and on also impact the efficient of the search. So, option (d) is incorrect.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ Adding a positive constant to the heuristic can affect admissibility by potentially causing overestimation of the actual cost. So, option (a) is incorrect.\n\\newline\n\n\t$\\bullet$ The change in the heuristic affects admissibility, not just efficiency. So, option (b) is incorrect.\n\\newline\n\n\t$\\bullet$ Adding a positive constant c to the heuristic function can lead to overestimation, which can make the heuristic non-admissible and potentially affect the optimality of the search. So, option (c) is correct.\n\\newline\n\n\t$\\bullet$ The change in heuristic affects admissible and on also impact the efficient of the search. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements about Breadth-First Search (BFS) and Depth-First Search (DFS) are correct?S1: DFS can be used to find solutions in graphs with deep solutions efficiently if memory is not a constraint.S2: BFS requires less memory than DFS when dealing with very large search spaces.S3: DFS is more likely to get stuck in infinite loops than BFS if the graph contains cycles.",
+      "question_latex": "Which of the following statements about Breadth-First Search (BFS) and Depth-First Search (DFS) are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : DFS can be used to find solutions in graphs with deep solutions efficiently if memory is not a constraint.\n\\newline\n\n\\textit{S}\\textsubscript{2} : BFS requires less memory than DFS when dealing with very large search spaces.\n\\newline\n\n\\textit{S}\\textsubscript{3} : DFS is more likely to get stuck in infinite loops than BFS if the graph contains cycles.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• DFS is effective for deep solutions but can use significant memory for large spaces. So, (S1) is true.• BFS generally requires more memory than DFS due to storing all nodes at the current level.So, (S2) is false.• DFS can get stuck in infinite loops if cycles are present, unlike BFS. So, (S3) is true.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ DFS is effective for deep solutions but can use significant memory for large spaces. So, (\\textit{S}\\textsubscript{1}) is true.\n\\newline\n\n\t$\\bullet$ BFS generally requires more memory than DFS due to storing all nodes at the current level.\n\\newline\n\n\tSo, (\\textit{S}\\textsubscript{2}) is false.\n\\newline\n\n\t$\\bullet$ DFS can get stuck in infinite loops if cycles are present, unlike BFS. So, (\\textit{S}\\textsubscript{3}) is true."
+    },
+    {
+      "qnum": "23",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following sentence:“Every student who studies hard passes the exam”.Definitions:Which of the following first-order statements correctly translates the sentence?",
+      "question_latex": "Consider the following sentence:\n\\newline\n\n\t``Every student who studies hard passes the exam''.\n\\newline\n\n\tDefinitions:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\nWhich of the following first-order statements correctly translates the sentence?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}}"
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a Bayesian network representing transportation modes with two variables:T(Transportation) andC(Car). The conditional probability tables are as follows:Based on this Bayesian network, which of the following statements is/are correct?S1: The probability of using a car given that the transportation mode is bus is 0.2.S2: The probability that the transportation mode is bus given that a car is used is greater than the probability that the transportation mode is train given that a car is used.S3: The marginal probability of using a carP(C= 1) increases when the conditional probabilityP(C= 1Train) increases.",
+      "question_latex": "Consider a Bayesian network representing transportation modes with two variables:\n\\newline\n\n\\textit{T} (Transportation) and \\textit{C} (Car). The conditional probability tables are as follows:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\nBased on this Bayesian network, which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : The probability of using a car given that the transportation mode is bus is 0.2.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The probability that the transportation mode is bus given that a car is used is greater than the probability that the transportation mode is train given that a car is used.\n\\newline\n\n\\textit{S}\\textsubscript{3} : The marginal probability of using a car \\textit{P}(\\textit{C} = 1) increases when the conditional probability \\textit{P}(\\textit{C} = 1\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}Train) increases.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.AllS1,S2andS3",
+          "latex": "All \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: SMA* can revisit and re-expand nodes previously stored in its limited memory when necessary.S2: Unlike uninformed search methods, SMA* always requires a priority queue to manage node expansions.Which of the above statements is false?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : SMA* can revisit and re-expand nodes previously stored in its limited memory when necessary.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Unlike uninformed search methods, SMA* always requires a priority queue to manage node expansions.\n\\newline\n\n\tWhich of the above statements is false?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• SMA can revisit and re-expand nodes that were previously discarded from memory if needed.So,S1is true.• SMA does not always require a priority queue; it uses a depth-first search approach and handles nodes based on its memory-bound strategy rather than a priority queue. So,S2is false.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ SMA can revisit and re-expand nodes that were previously discarded from memory if needed.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{1} is true.\n\\newline\n\n\t$\\bullet$ SMA does not always require a priority queue; it uses a depth-first search approach and handles nodes based on its memory-bound strategy rather than a priority queue. So, \\textit{S}\\textsubscript{2} is false."
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following scenario in α-β pruning:During the search, if a node for the MAX player is found where its α value is 7 and a node for theMIN player is found with a β value of 5, what happens next in the pruning process?",
+      "question_latex": "Consider the following scenario in $\\alpha$-$\\beta$ pruning:\n\\newline\n\n\tDuring the search, if a node for the MAX player is found where its $\\alpha$ value is 7 and a node for the\n\\newline\n\n\tMIN player is found with a $\\beta$ value of 5, what happens next in the pruning process?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The subtree under the MIN node will be pruned.",
+          "latex": "The subtree under the MIN node will be pruned."
+        },
+        {
+          "option": "B",
+          "text": "B.The subtree under the MAX node will be pruned.",
+          "latex": "The subtree under the MAX node will be pruned."
+        },
+        {
+          "option": "C",
+          "text": "C.No pruning will occur as a is not greater than β.",
+          "latex": "No pruning will occur as a is not greater than $\\beta$."
+        },
+        {
+          "option": "D",
+          "text": "D.Both subtrees will be pruned.",
+          "latex": "Both subtrees will be pruned."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Since α (7) is greater than β (5), the subtree under the MIN node will be pruned because it’s guaranteed that MIN cannot find a value less than or equal to 5, which is worse for MAX.",
+      "solution_latex": "(a)\n\\newline\n\n\tSince $\\alpha$ (7) is greater than $\\beta$ (5), the subtree under the MIN node will be pruned because it's guaranteed that MIN cannot find a value less than or equal to 5, which is worse for MAX."
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Rejection sampling involves generating samples from a proposal distribution and accepting or rejecting them based on a comparison with the target distribution.S2: Importance sampling requires the proposal distribution to be normalized.S3: Rejection sampling is more efficient when the proposal distribution closely covers the support of the target distribution.S4: In rejection sampling, the acceptance probability is uniform across the sample space.Which of the above is/are false?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Rejection sampling involves generating samples from a proposal distribution and accepting or rejecting them based on a comparison with the target distribution.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Importance sampling requires the proposal distribution to be normalized.\n\\newline\n\n\\textit{S}\\textsubscript{3} : Rejection sampling is more efficient when the proposal distribution closely covers the support of the target distribution.\n\\newline\n\n\\textit{S}\\textsubscript{4} : In rejection sampling, the acceptance probability is uniform across the sample space.\n\\newline\n\n\tWhich of the above is/are false?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS3andS4",
+          "latex": "Only \\textit{S}\\textsubscript{3} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "D",
+          "text": "D.OnlyS2andS4",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{4}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Rejection sampling generates samples from a proposal distribution and accepts or rejects them based on the target distribution.S1is true.• Importance sampling does not require the proposal distribution to be normalized.S2is false.• Efficiency in rejection sampling in proves when the proposal distribution covers the target distribution well.S3is true.• The acceptance probability in rejection sampling is not uniform but is proportional to the ratio of the target to the proposal distribution.S4is false.",
+      "solution_latex": "(d)\n\\newline\n\n\t$\\bullet$ Rejection sampling generates samples from a proposal distribution and accepts or rejects them based on the target distribution. \\textit{S}\\textsubscript{1} is true.\n\\newline\n\n\t$\\bullet$ Importance sampling does not require the proposal distribution to be normalized. \\textit{S}\\textsubscript{2} is false.\n\\newline\n\n\t$\\bullet$ Efficiency in rejection sampling in proves when the proposal distribution covers the target distribution well. \\textit{S}\\textsubscript{3} is true.\n\\newline\n\n\t$\\bullet$ The acceptance probability in rejection sampling is not uniform but is proportional to the ratio of the target to the proposal distribution. \\textit{S}\\textsubscript{4} is false."
+    },
+    {
+      "qnum": "28",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is a primary disadvantage of using “Monte Carlo sampling” for summing out in large probabilistic models?",
+      "question_latex": "Which of the following is a primary disadvantage of using ``Monte Carlo sampling'' for summing out in large probabilistic models?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.It can be computationally expensive and require a large number of samples to obtain accurate estimates.",
+          "latex": "It can be computationally expensive and require a large number of samples to obtain accurate estimates."
+        },
+        {
+          "option": "B",
+          "text": "B.It provides exact solutions without any approximation.",
+          "latex": "It provides exact solutions without any approximation."
+        },
+        {
+          "option": "C",
+          "text": "C.It simplifies the model by reducing the number of variables.",
+          "latex": "It simplifies the model by reducing the number of variables."
+        },
+        {
+          "option": "D",
+          "text": "D.It is not suitable for high-dimensional spaces.",
+          "latex": "It is not suitable for high-dimensional spaces."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Monte Carlo sampling estimates probabilities by averaging result from random samples. For large models, achieving accuracy may require a huge number of samples, leading to high computational costs.",
+      "solution_latex": "(a)\n\\newline\n\n\tMonte Carlo sampling estimates probabilities by averaging result from random samples. For large models, achieving accuracy may require a huge number of samples, leading to high computational costs."
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is tautology?",
+      "question_latex": "Which of the following is tautology?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.Both (b) and (c)",
+          "latex": "Both (b) and (c)"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following two statements:S1: All clear explanations are satisfactory.S2: Some excuses are unsatisfactory.Which of the following statements follows fromS1andS2as per inference rules of logic?",
+      "question_latex": "Consider the following two statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : All clear explanations are satisfactory.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Some excuses are unsatisfactory.\n\\newline\n\n\tWhich of the following statements follows from \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} as per inference rules of logic?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Every excuses are not clear explanations.",
+          "latex": "Every excuses are not clear explanations."
+        },
+        {
+          "option": "B",
+          "text": "B.Some excuses are clear explanations.",
+          "latex": "Some excuses are clear explanations."
+        },
+        {
+          "option": "C",
+          "text": "C.Some excuses are not clear explanations.",
+          "latex": "Some excuses are not clear explanations."
+        },
+        {
+          "option": "D",
+          "text": "D.Some explanations are clear excuses.",
+          "latex": "Some explanations are clear excuses."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following statements:(a) If a heuristic is both admissible and consistent, A* search is optimal and complete.(b) A consistent heuristic is always admissible, but an admissible heuristic is not necessarily consistent.(c) The A search algorithm is guaranteed to find the optimal solution, even if the heuristic used is not admissible.(d) A heuristic that always returns the actual cost to the goal is admissible but not useful for reducing the search space.Which of the above is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\t(a) If a heuristic is both admissible and consistent, A* search is optimal and complete.\n\\newline\n\n\t(b) A consistent heuristic is always admissible, but an admissible heuristic is not necessarily consistent.\n\\newline\n\n\t(c) The A search algorithm is guaranteed to find the optimal solution, even if the heuristic used is not admissible.\n\\newline\n\n\t(d) A heuristic that always returns the actual cost to the goal is admissible but not useful for reducing the search space.\n\\newline\n\n\tWhich of the above is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)• A consistent heuristic being admissible guarantees that A* search is both optimal and complete. So, option (a) is true.• Consistency implies admissibility, but not all admissible heuristics are consistent. So, option (b) is true.• A is guaranteed to find the optimal solution only if the heuristic is admissible. So, option (c) is false.• While it is admissible, using the actual cost as the heuristic function does not help in reducing the search space, as it doesn’t guide the search. So, option (d) is true.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n\t$\\bullet$ A consistent heuristic being admissible guarantees that A* search is both optimal and complete. So, option (a) is true.\n\\newline\n\n\t$\\bullet$ Consistency implies admissibility, but not all admissible heuristics are consistent. So, option (b) is true.\n\\newline\n\n\t$\\bullet$ A is guaranteed to find the optimal solution only if the heuristic is admissible. So, option (c) is false.\n\\newline\n\n\t$\\bullet$ While it is admissible, using the actual cost as the heuristic function does not help in reducing the search space, as it doesn't guide the search. So, option (d) is true."
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statement is correct about the Expectimax Algorithm in Adversarial search?",
+      "question_latex": "Which of the following statement is correct about the Expectimax Algorithm in Adversarial search?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Expectimax is used when the game has a deterministic outcome.",
+          "latex": "Expectimax is used when the game has a deterministic outcome."
+        },
+        {
+          "option": "B",
+          "text": "B.Expectimax ignores the opponents possible moves.",
+          "latex": "Expectimax ignores the opponents possible moves."
+        },
+        {
+          "option": "C",
+          "text": "C.Expectimax is useful with a probabilistic chance component and opponent behaviour.",
+          "latex": "Expectimax is useful with a probabilistic chance component and opponent behaviour."
+        },
+        {
+          "option": "D",
+          "text": "D.Expectimax provides the same outcome as minimax when applied to the same game.",
+          "latex": "Expectimax provides the same outcome as minimax when applied to the same game."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Expectimax is useful in adversarial search when there is a probabilistic chance component and opponent behaviour. It accounts for randomness and the opponent’s possible moves where as in minimax which is used for deterministic games.",
+      "solution_latex": "(c)\n\\newline\n\n\tExpectimax is useful in adversarial search when there is a probabilistic chance component and opponent behaviour. It accounts for randomness and the opponent's possible moves where as in minimax which is used for deterministic games."
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements correct about minimax search with heuristic evaluation?S1: Heuristic function estimate the value of incomplete non-terminal states.S2: Minimax with heuristic evaluation always find the optimal move, regardless of heuristic quality.",
+      "question_latex": "Which of the following statements correct about minimax search with heuristic evaluation?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Heuristic function estimate the value of incomplete non-terminal states.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Minimax with heuristic evaluation always find the optimal move, regardless of heuristic quality.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Heuristic function are used to estimate the value of non-terminal state when the search is not complete. So,S1is correct.• Minimax with heuristic evaluation does not always guarantee the optimal move, especially if the heuristic quality is poor.",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ Heuristic function are used to estimate the value of non-terminal state when the search is not complete. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ Minimax with heuristic evaluation does not always guarantee the optimal move, especially if the heuristic quality is poor."
+    }
+  ]
+}

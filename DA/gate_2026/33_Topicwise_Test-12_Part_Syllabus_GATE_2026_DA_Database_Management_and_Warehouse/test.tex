@@ -1,0 +1,662 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in,top=0.9in,bottom=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage[export]{adjustbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{GATE Online Test Series}}
+\fancyhead[R]{\small Topicwise Test-12 Part Syllabus GATE 2026 DA Database Management and Warehouse}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries GATE Data Science and Artificial Intelligence (DA)}\\[0.3em]
+  {\large\bfseries Topicwise Test-12 Part Syllabus GATE 2026 DA Database Management and Warehouse}\\[0.4em]
+  {\normalsize\bfseries QUESTION PAPER}\\[0.6em]
+  \rule{\linewidth}{1pt}
+\end{center}
+
+\vspace{0.2em}
+\noindent\textbf{Instructions:}
+\begin{itemize}[leftmargin=1.5em,itemsep=0.1em,topsep=0.2em]
+  \item Total Questions: 17
+  \item Questions 1 through 17 are arranged in exam sequence.
+  \item Complete Answer Key is attached at the end of this document.
+\end{itemize}
+
+\vspace{0.4em}
+\noindent\rule{\linewidth}{0.6pt}
+\vspace{1em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.1} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Which of the following statements about the ER (Entity-Relationship) model are correct?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item Weak entities must always participate in a total and identifying relationship with their owner entity.
+\item Multi-valued attributes are represented using double ovals in ER diagrams.
+\item A derived attribute can be directly stored in a database to avoid recomputation overhead.
+\item A generalization captures the ``is-a'' relationship between a higher-level entity and lowerlevel sub-entities.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.2} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Match the constraints in \textbf{Column-A} constraints with their correct types in \textbf{Column-B} constraints type.
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0001.png}\end{center}
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item a
+\item b
+\item c
+\item d
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.3} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the roles of different schema levels in a DBMS and their respective mappings. Which of the following statements are correct?
+\newline
+
+A. External-conceptual mapping deals with views and logical restructuring without altering storage.
+\newline
+
+B. Conceptual-internal mapping may involve file formats and compression strategies.
+\newline
+
+C. Internal schema changes affect logical relationships stored in conceptual schema.
+\newline
+
+D. Logical data independence allows modifying how data is stored physically.
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item A, C only
+\item A, B only
+\item B, D only
+\item A, B, and D only
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.4} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following schema:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0002.png}\end{center}
+
+
+
+
+The key fields are underlined, and the domain of each field is listed after the field name. Therefore sid is the key for Suppliers, pid is the key for Parts, and sid and pid together form the key for Catalog. The Catalog relation lists the prices charged for parts by Suppliers.
+\newline
+
+Which of the following queries correctly returns the names of suppliers who supply all red parts?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0003.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0004.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0005.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0006.png}\end{center}
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.5} \hfill \textbf{[MCQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+In a universally database, there are entity sets: Student (SID, Name, Dept), Professor (PID, Name Dept), Cource (CID, Title) and Project (ProjID, Topic). Student register for courses, each registration includes grade. Every student is registered in atleast one course, while some courses may have no registration. Each course is taught by exactly one professor, though same professor may not teach any course. Projects one assigned to one professor and involves one or more students, while each student is involved in atmost one project. The relation model with minimum number of relations is to be derived with suitable foreign keys and constraints. Which of the following statements is true?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item A total of five relations are required to implement the schema, including five foreign keys.
+\item The teacher relationship is optimally implement by adding PID as a foreign key in course table with ON DELETE CASCADE.
+\item A registration table must have a composite key (SID, CID) and store an additional attribute ``Grade''.
+\item None of these
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.6} \hfill \textbf{[MSQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following relations in a library database:
+\newline
+
+Books(bookId: integer, title: string, genre: string)
+\newline
+
+Authors(authorId: integer, name: string)
+\newline
+
+WrittenBy(bookId: integer, authorId: integer)
+\newline
+
+Where each book has a unique bookId, and each author has a unique authorId. The WrittenBy
+\newline
+
+relation links authors to the books they have written.
+\newline
+
+The relational algebra expression:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0008.png}\end{center}
+
+
+
+
+What does the above relational algebra expression represent?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item Books that are missing at least one author who has written fiction books.
+\item Books that are written by all authors who have written fiction books.
+\item Books that have no authors in common with any fiction books.
+\item Books that are written by exactly one author of fiction books.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.7} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following instances of relations \textit{X}, \textit{Y}, \textit{Z}.
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0009.png}\end{center}
+
+
+
+
+Where, only the common attributes in the following relation may refer to another relations attribute with the same name ``ON CASCADE DELETE''.
+\newline
+
+Which of the following is correct?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item DELETE ON \textit{X}, results in cascade delete in \textit{Y}.
+\item DELETE ON \textit{Y}, results in cascade delete in Z but not in \textit{X}.
+\item DELETE ON Z, do not affects other relations.
+\item DELETE ON Z, affects tuples in relation \textit{Y} but not \textit{X}.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.8} \hfill \textbf{[MSQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following SQL statements:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0010.png}\end{center}
+
+
+
+
+Which of the following SQL statements will not generate any error message?
+\newline
+
+(i) SELECT DEPT, COMMISSION FROM EMP WHERE SALARY > 7000 GROUP BY DEPT
+\newline
+
+HAVING COMMISSION > 200;
+\newline
+
+(ii) SELECT EMPNAME, SALARY FROM EMP WHERE COMMISSION = NULL AND DEPT =
+\newline
+
+`IT';
+\newline
+
+(iii) SELECT * FROM EMP WHERE SALARY BETWEEN 6000 AND 8000 GROUP BY DEPT ORDER
+\newline
+
+BY EMPID;
+\newline
+
+(iv)SELECT EMPNAME, DEPT FROM EMP WHERE COMMISSION IS NOT NULL AND SALARY
+\newline
+
+> 6000;
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item (ii) and (iii)
+\item (iv) and (iii)
+\item (i), (iii) and (iv)
+\item Only (iv)
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.9} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Tables: A(X, Y), B(Y, Z)
+\newline
+
+$\bullet$ A has 50 rows.
+\newline
+
+$\bullet$ B has 10 distinct values of Y, each appearing 5 times.
+\newline
+
+$\bullet$ Natural join: \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0011.png}} produces 100 rows.
+\newline
+
+If one row is picked at random from the join, what's the probability that its Y value appears more
+\newline
+
+than once in the joined result?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item 1
+\item 0.9
+\item 0.5
+\item 0.1
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.10} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following relation:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0012.png}\end{center}
+
+
+
+
+
+
+Which of the following is/are true?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0013.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0014.png}\end{center}
+\item \begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0015.png}\end{center}
+\item All of these
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.11} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following relation schema:
+\newline
+
+Following insert operation performed on then.
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0016.png}\end{center}
+
+
+
+
+
+
+Which of the following is true?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item 6 rows and 6 columns in final relation.
+\item 4 rows and 4 columns in final relation.
+\item 6 rows and 4 columns in final relation.
+\item 4 rows and 6 columns in final relation.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.12} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Given the following contents of Student relation:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0018.png}\end{center}
+
+
+
+
+Which of the following is true?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item Query 1 and Query 2 result in equal tuples.
+\item Query 3 result is empty relation, but not Query 1 and Query 2.
+\item Query 2 result in less number of tuples than Query 1.
+\item Query 3 result the name of student got highest marks.
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.13} \hfill \textbf{[MCQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following two relations:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0020.png}\end{center}
+
+
+
+
+Which of the following tuples will not appear in the result of the Full Outer Join?
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item (1, John, NULL)
+\item (3, Sara, HR)
+\item (4, Laura, Sales)
+\item (5, NULL, Sales)
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.14} \hfill \textbf{[NAT $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following Saler database and the relation in it.
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0021.png}\end{center}
+
+
+
+
+
+
+How many tuples will be in the output of the above SQL query \_\_\_\_\_\_\_\_.
+
+\vspace{0.4em}
+\noindent\textbf{[ NAT: Numerical Answer ]}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.15} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the join of a relation \textit{R} with \textit{S}.
+\newline
+
+If R has \textit{m} tuples and \textit{S} has n tuples.
+\newline
+
+The join attribute is a primary key in \textit{R} and a foreign key in \textit{S}.
+\newline
+
+If the right outer join \raisebox{-0.25\height}{\includegraphics[height=1.25em]{images/img_0022.png}} is performed, then the maximum and minimum sizes of the right are:
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item \textit{m} + \textit{n}, 0
+\item \textit{m} + \textit{n} -- 1, \textit{n}
+\item \textit{mn}, \textit{m}
+\item \textit{m} + \textit{n}, \textit{n}
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.16} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Suppose relation \textit{R}(\textit{ABC}) has the tuples:
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0023.png}\end{center}
+
+
+
+
+How many tuples resulted by given Relational Algebra expression?
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0024.png}\end{center}
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item 6
+\item 2
+\item 3
+\item 4
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.17} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\vspace{0.3em}
+\end{minipage}
+
+\noindent
+Consider the following relational schema and instance \textit{R}(\textit{A}, \textit{B}, \textit{C}):
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0026.png}\end{center}
+
+
+
+
+The number of tuples resulted by given SQL query \_\_\_\_\_\_\_\_.
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0027.png}\end{center}
+
+\begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.2em,topsep=0.3em]
+\item 2
+\item 3
+\item 1
+\item 0
+\end{enumerate}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.2pt}
+\vspace{0.8em}
+
+
+\newpage
+\begin{center}
+  {\Large\bfseries Answer Key}\\[0.2em]
+  {\normalsize Topicwise Test-12 Part Syllabus GATE 2026 DA Database Management and Warehouse}\\[0.4em]
+  \rule{\linewidth}{0.8pt}
+\end{center}
+\vspace{1em}
+
+
+\begin{center}
+\small
+\begin{tabular}{l c l @{\hskip 14pt} c @{\hskip 14pt} l c l @{\hskip 14pt} c @{\hskip 14pt} l c l @{\hskip 14pt} c @{\hskip 14pt} l c l}
+\hline
+\textbf{Q} & \textbf{Type} & \textbf{Ans} & & \textbf{Q} & \textbf{Type} & \textbf{Ans} & & \textbf{Q} & \textbf{Type} & \textbf{Ans} & & \textbf{Q} & \textbf{Type} & \textbf{Ans} \\
+\hline
+\textbf{Q1} & MSQ & \textbf{A,B,D} & \quad & \textbf{Q6} & MSQ & \textbf{A,B,C,D} & \quad & \textbf{Q11} & MCQ & \textbf{B} & \quad & \textbf{Q16} & MCQ & \textbf{D} \\
+\textbf{Q2} & MCQ & \textbf{C} & \quad & \textbf{Q7} & MCQ & \textbf{C} & \quad & \textbf{Q12} & MSQ & \textbf{B,C} & \quad & \textbf{Q17} & MCQ & \textbf{B} \\
+\textbf{Q3} & MCQ & \textbf{B} & \quad & \textbf{Q8} & MSQ & \textbf{D,A,B,C} & \quad & \textbf{Q13} & MCQ & \textbf{C} & \quad &  & &  \\
+\textbf{Q4} & MSQ & \textbf{A,C} & \quad & \textbf{Q9} & MCQ & \textbf{A} & \quad & \textbf{Q14} & NAT & \textbf{0} & \quad &  & &  \\
+\textbf{Q5} & MCQ & \textbf{B} & \quad & \textbf{Q10} & MSQ & \textbf{A,C} & \quad & \textbf{Q15} & MCQ & \textbf{B} & \quad &  & &  \\
+\hline
+\end{tabular}
+\end{center}
+
+
+\end{document}

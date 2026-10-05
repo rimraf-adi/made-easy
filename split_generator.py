@@ -57,7 +57,7 @@ def clean_latex(text):
         text = text.replace(orig, rep)
     return text
 
-def build_formal_test_tex(data):
+def build_formal_test_tex(data, branch_full_name="Electronics Engineering (EC)"):
     title = data.get('title', 'GATE Test')
     safe_title = clean_latex(title)
     questions = data.get('questions', [])
@@ -161,7 +161,7 @@ def build_formal_test_tex(data):
 \begin{document}
 
 \begin{center}
-  {\Large\bfseries GATE Electronics Engineering (EC)}\\[0.3em]
+  {\Large\bfseries GATE """ + branch_full_name + r"""}\\[0.3em]
   {\large\bfseries """ + safe_title + r"""}\\[0.4em]
   {\normalsize\bfseries QUESTION PAPER}\\[0.6em]
   \rule{\linewidth}{1pt}
@@ -195,7 +195,7 @@ def build_formal_test_tex(data):
 """
     return tex_content
 
-def build_formal_solution_tex(data):
+def build_formal_solution_tex(data, branch_full_name="Electronics Engineering (EC)"):
     """
     Builds the Solution Booklet.
     Contains ONLY solutions (Question Number, Type/Marks, Correct Answer, and Step-by-Step Explanation).
@@ -256,7 +256,7 @@ def build_formal_solution_tex(data):
 \begin{document}
 
 \begin{center}
-  {\Large\bfseries GATE Electronics Engineering (EC)}\\[0.3em]
+  {\Large\bfseries GATE """ + branch_full_name + r"""}\\[0.3em]
   {\large\bfseries """ + safe_title + r"""}\\[0.4em]
   {\normalsize\bfseries DETAILED SOLUTIONS}\\[0.6em]
   \rule{\linewidth}{1pt}
@@ -272,7 +272,7 @@ def build_formal_solution_tex(data):
 """
     return tex_content
 
-def process_folder(folder_path):
+def process_folder(folder_path, branch_full_name="Electronics Engineering (EC)"):
     json_path = os.path.join(folder_path, "test.json")
     if not os.path.exists(json_path):
         return folder_path, False, "test.json missing"
@@ -281,12 +281,12 @@ def process_folder(folder_path):
         data = json.load(f)
         
     # Write test.tex (Questions only)
-    test_tex = build_formal_test_tex(data)
+    test_tex = build_formal_test_tex(data, branch_full_name)
     with open(os.path.join(folder_path, "test.tex"), 'w', encoding='utf-8') as f:
         f.write(test_tex)
         
     # Write solution.tex (Solutions only)
-    sol_tex = build_formal_solution_tex(data)
+    sol_tex = build_formal_solution_tex(data, branch_full_name)
     with open(os.path.join(folder_path, "solution.tex"), 'w', encoding='utf-8') as f:
         f.write(sol_tex)
         
@@ -311,17 +311,26 @@ def main():
     parser = argparse.ArgumentParser(description="Generate formal test.pdf and solution.pdf")
     parser.add_argument("--compile", action="store_true", help="Compile LaTeX files to PDF")
     parser.add_argument("--workers", type=int, default=6, help="Worker count")
+    parser.add_argument("--branch", default="EC", help="EC or DA")
     args = parser.parse_args()
     
+    BRANCH_TITLES = {
+        "EC": "Electronics Engineering (EC)",
+        "DA": "Data Science and Artificial Intelligence (DA)"
+    }
+    branch_lower = args.branch.lower()
+    branch_full = BRANCH_TITLES.get(args.branch.upper(), f"{args.branch.upper()}")
+    
     all_folders = []
-    for ydir in ["gate_2026_ec", "gate_2025_ec"]:
+    branch_upper = args.branch.upper()
+    for ydir in [os.path.join(branch_upper, "gate_2026"), os.path.join(branch_upper, "gate_2025")]:
         target_dir = os.path.join(BASE_DIR, ydir)
         folders = [d for d in sorted(glob.glob(os.path.join(target_dir, "*"))) if os.path.isdir(d)]
         all_folders.extend(folders)
         
     print(f"Generating separate formal test.tex and solution.tex for {len(all_folders)} tests...")
     for f in all_folders:
-        process_folder(f)
+        process_folder(f, branch_full)
     print("All formal test.tex and solution.tex files generated!")
     
     if args.compile:

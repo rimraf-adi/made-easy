@@ -1,0 +1,921 @@
+{
+  "num": 17,
+  "title": "Subjectwise Test-5 Part Syllabus GATE 2025 DA Database Management and Warehouse",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/034_Subjectwise Test-5 Part Syllabus GATE 2025 DA Database Management and Warehouse.html",
+  "question_count": 33,
+  "image_count": 44,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a relationR(A,B,C,D,E) with functional dependencies:How many candidates key in the above relation?",
+      "question_latex": "Consider a relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}, \\textit{E}) with functional dependencies:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nHow many candidates key in the above relation?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a relationR(A,B,C,D,E) with functional dependenciesF= {A→B,BC→E,ED→A}.How many additional relations required to convert it into 3NF with lossless and dependency preserving?",
+      "question_latex": "Consider a relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}, \\textit{E}) with functional dependencies \\textit{F} = \\{\\textit{A} $\\to$ \\textit{B}, \\textit{BC} $\\to$ \\textit{E}, \\textit{ED} $\\to$ \\textit{A}\\}.\n\\newline\n\n\tHow many additional relations required to convert it into 3NF with lossless and dependency preserving?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.2",
+          "latex": "2"
+        },
+        {
+          "option": "D",
+          "text": "D.3",
+          "latex": "3"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the relationr1(A,B,C) andr2(C, D, E) with primary keysCandDrespectively. The relationr1contains 2000 tupples andr2contains 3500 tupples. The maximum size of the joinis:",
+      "question_latex": "Consider the relation \\textit{r}\\textsubscript{1}(\\textit{A}, \\textit{B}, \\textit{C}) and \\textit{r}\\textsubscript{2}(C, D, E) with primary keys \\textit{C} and \\textit{D} respectively. The relation \\textit{r}\\textsubscript{1} contains 2000 tupples and \\textit{r}\\textsubscript{2} contains 3500 tupples. The maximum size of the join \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}} is:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1500",
+          "latex": "1500"
+        },
+        {
+          "option": "B",
+          "text": "B.2000",
+          "latex": "2000"
+        },
+        {
+          "option": "C",
+          "text": "C.3500",
+          "latex": "3500"
+        },
+        {
+          "option": "D",
+          "text": "D.5000",
+          "latex": "5000"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the Two sets of FD’s for the relationR(ABCDE):Which of the following statement true about FD set?",
+      "question_latex": "Consider the Two sets of FD's for the relation \\textit{R}(\\textit{ABCDE}):\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n\n\n\n\nWhich of the following statement true about FD set?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements about ER models is/are correct?I.Many-many relationships cannot be represented in ERD.II.Relationship sets can have attributes of their own.III.All many to one relationships are represented by the relationships between a weak && a non weak entity set.",
+      "question_latex": "Which of the following statements about ER models is/are correct?\n\\newline\n\n\\textbf{I.} Many-many relationships cannot be represented in ERD.\n\\newline\n\n\\textbf{II.} Relationship sets can have attributes of their own.\n\\newline\n\n\\textbf{III.} All many to one relationships are represented by the relationships between a weak \\&\\& a non weak entity set.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.II only",
+          "latex": "II only"
+        },
+        {
+          "option": "B",
+          "text": "B.III only",
+          "latex": "III only"
+        },
+        {
+          "option": "C",
+          "text": "C.II, III only",
+          "latex": "II, III only"
+        },
+        {
+          "option": "D",
+          "text": "D.I and II only",
+          "latex": "I and II only"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "The order of an internal node in a B+tree index is the maximum number of children it can have. Suppose that a child pointer takes 3 bytes, the search field value takes 17 bytes, and the block size is 1024 bytes. The order of the internal node is ________.",
+      "question_latex": "The order of an internal node in a B\\textsuperscript{+} tree index is the maximum number of children it can have. Suppose that a child pointer takes 3 bytes, the search field value takes 17 bytes, and the block size is 1024 bytes. The order of the internal node is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "52",
+      "solution_text": "52",
+      "solution_latex": "52\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Where EXISTS (Select count (*) FROM S Where R.C > S.D and S.F > 10)",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\nWhere EXISTS (Select count (*) FROM S Where R.C > S.D and S.F > 10)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.2",
+          "latex": "2"
+        },
+        {
+          "option": "D",
+          "text": "D.3",
+          "latex": "3"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Result of inner query is non empty because even no record satisfy where condition of inner query count (*) produces one record.So every record of R where condition true.",
+      "solution_latex": "(d)\n\\newline\n\n\tResult of inner query is non empty because even no record satisfy where condition of inner query count (*) produces one record.\n\\newline\n\n\tSo every record of R where condition true."
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following statements given below:S1: In a relationR(A,B,C),C→Aholds is true thenBC→Aalso holds.S2: The join is a basic operation in a relational algebra.S3: If a relation is in 4NF surely it will be in a BCNF as well.The number of the correct statements is/are _______.",
+      "question_latex": "Consider the following statements given below:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In a relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}), \\textit{C} $\\to$ \\textit{A} holds is true then \\textit{BC} $\\to$ \\textit{A} also holds.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The join is a basic operation in a relational algebra.\n\\newline\n\n\\textit{S}\\textsubscript{3} : If a relation is in 4NF surely it will be in a BCNF as well.\n\\newline\n\n\tThe number of the correct statements is/are \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "LetR1,R2, ...,Rnbe a decomposition of schemaU. Letu(U) be a relation, and theWhich of the following holds true?",
+      "question_latex": "Let \\textit{R}\\textsubscript{1}, \\textit{R}\\textsubscript{2}, ..., \\textit{R}\\textsubscript{n} be a decomposition of schema \\textit{U}. Let \\textit{u}(\\textit{U}) be a relation, and the \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}}\n\\newline\n\n\tWhich of the following holds true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following table SQL query:The tuple (0, 1), (1, 2), (2, 3), (3, 2), (3, 2)Find the number of tuples deleted additionally due to following query:Delete from Gate_DA where y = 3",
+      "question_latex": "Consider the following table SQL query:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\nThe tuple (0, 1), (1, 2), (2, 3), (3, 2), (3, 2)\n\\newline\n\n\tFind the number of tuples deleted additionally due to following query:\n\\newline\n\n\tDelete from Gate\\_DA where y = 3",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following relation:Suppliers (Sid, Sname, Address)Parts (Pid, Pname, Color)Catalog (SidPid, Cost)What does the following relations algebra query produce?",
+      "question_latex": "Consider the following relation:\n\\newline\n\n\tSuppliers (Sid, Sname, Address)\n\\newline\n\n\tParts (Pid, Pname, Color)\n\\newline\n\n\tCatalog (SidPid, Cost)\n\\newline\n\n\tWhat does the following relations algebra query produce?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Supplier names of those supply a red part cost less than 100.",
+          "latex": "Supplier names of those supply a red part cost less than 100."
+        },
+        {
+          "option": "B",
+          "text": "B.Supplier names of those supply a red part cost exact 100.",
+          "latex": "Supplier names of those supply a red part cost exact 100."
+        },
+        {
+          "option": "C",
+          "text": "C.Supplier names of those supply a red part cost more than 100.",
+          "latex": "Supplier names of those supply a red part cost more than 100."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Given query retrieve the names of supplier who provide red parts that cost less than 100 dollars. It first filters red parts and catalog with cost less 100 then join these result to find matching suppliers IDs and finally uses these IDs to get the corresponding supplier names from suppliers table.",
+      "solution_latex": "(a)\n\\newline\n\n\tGiven query retrieve the names of supplier who provide red parts that cost less than 100 dollars. It first filters red parts and catalog with cost less 100 then join these result to find matching suppliers IDs and finally uses these IDs to get the corresponding supplier names from suppliers table."
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following statements:I.Primary index may or may not be sparse.II.Secondary index may or may not be dense.III.Unspanned strategy is suitable for fixed length records.The number of the correct statements is/are _______.",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textbf{I.} Primary index may or may not be sparse.\n\\newline\n\n\\textbf{II.} Secondary index may or may not be dense.\n\\newline\n\n\\textbf{III.} Unspanned strategy is suitable for fixed length records.\n\\newline\n\n\tThe number of the correct statements is/are \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3• Primary index may or may not be sparse. It depends on the attribute used for indexing same case with statement II.• Unspanned strategy is suitable for fixed length records and spanned strategy suitable for variable length records.",
+      "solution_latex": "3\n\\newline\n\n\t$\\bullet$ Primary index may or may not be sparse. It depends on the attribute used for indexing same case with statement II.\n\\newline\n\n\t$\\bullet$ Unspanned strategy is suitable for fixed length records and spanned strategy suitable for variable length records."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "If tableRhas only one candidate key, then which of the following is always true?",
+      "question_latex": "If table \\textit{R} has only one candidate key, then which of the following is always true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.R is in 2NF, but is not in 3NF",
+          "latex": "R is in 2NF, but is not in 3NF"
+        },
+        {
+          "option": "B",
+          "text": "B.R is in 3NF, it is also in BCNF",
+          "latex": "R is in 3NF, it is also in BCNF"
+        },
+        {
+          "option": "C",
+          "text": "C.R is in 2NF, but may not be in 3NF",
+          "latex": "R is in 2NF, but may not be in 3NF"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following is/are incorrect?",
+      "question_latex": "Which of the following is/are incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.B-trees are for storing data on disk and B+ trees are for main memory.",
+          "latex": "B-trees are for storing data on disk and B+ trees are for main memory."
+        },
+        {
+          "option": "B",
+          "text": "B.Range queries are faster on B+ trees.",
+          "latex": "Range queries are faster on B+ trees."
+        },
+        {
+          "option": "C",
+          "text": "C.B-trees are for primary indexes and B+ trees are for secondary indexes.",
+          "latex": "B-trees are for primary indexes and B+ trees are for secondary indexes."
+        },
+        {
+          "option": "D",
+          "text": "D.The height of a B+ tree is independent of the number of records.",
+          "latex": "The height of a B+ tree is independent of the number of records."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)",
+      "solution_latex": "(a, c, d)"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following statements:1. The redundancy in the set of relation that have been arised after decomposing a relationRinto BCNF is zero irrespective of the type of dependencies.2. BCNF decompositions are always lossless as well as dependency preserving.3. A prime attribute of a relation schemaRis an attribute that appears in all candidate key ofR.4. A relationRis in 3NF, if every non-prime attribute ofR, is fully functionally dependent on some key ofR.The number of statements are correct _______.",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\t1. The redundancy in the set of relation that have been arised after decomposing a relation \\textit{R }into BCNF is zero irrespective of the type of dependencies.\n\\newline\n\n\t2. BCNF decompositions are always lossless as well as dependency preserving.\n\\newline\n\n\t3. A prime attribute of a relation schema \\textit{R} is an attribute that appears in all candidate key of \\textit{R}.\n\\newline\n\n\t4. A relation \\textit{R} is in 3NF, if every non-prime attribute of \\textit{R}, is fully functionally dependent on some key of \\textit{R}.\n\\newline\n\n\tThe number of statements are correct \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "1",
+      "solution_text": "11. The redundancy in the set of relation that have been arised after decomposing a relation R into BCNF is more than zero but less than 3NF decomposition if multivalued dependencies are considered.2. BCNF decompositions are lossless but always need not to be dependency preserving.3. A prime attribute of a relation schemaRis an attribute that appears in some candidate key ofR.4. A relationRis in 3NF, if every non-prime attribute ofR, is fully functionally dependent on some key, because then there will be no transitive dependency.",
+      "solution_latex": "1\n\\newline\n\n\t1. The redundancy in the set of relation that have been arised after decomposing a relation R into BCNF is more than zero but less than 3NF decomposition if multivalued dependencies are considered.\n\\newline\n\n\t2. BCNF decompositions are lossless but always need not to be dependency preserving.\n\\newline\n\n\t3. A prime attribute of a relation schema \\textit{R} is an attribute that appears in some candidate key of \\textit{R}.\n\\newline\n\n\t4. A relation \\textit{R} is in 3NF, if every non-prime attribute of \\textit{R}, is fully functionally dependent on some key, because then there will be no transitive dependency."
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider a B-tree in the given figure, where each node has atleast 2 and atmost 4 keys.Keys 6 and 21 are inserted into this tree in that order. The number of nodes (disregarding the links) present with exactly same structure given below in the tree after the two insertions is _______.",
+      "question_latex": "Consider a B-tree in the given figure, where each node has atleast 2 and atmost 4 keys.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nKeys 6 and 21 are inserted into this tree in that order. The number of nodes (disregarding the links) present with exactly same structure given below in the tree after the two insertions is \\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following ER diagram:The minimum number of tables needed to represent ER-diagram are __________ such that the relational database satisfies 1NF.",
+      "question_latex": "Consider the following ER diagram:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\nThe minimum number of tables needed to represent ER-diagram are \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ such that the relational database satisfies 1NF.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following relation:Where of the following is correct regarding the above SQL? (Assume Sid means supplier ID)",
+      "question_latex": "Consider the following relation:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\nWhere of the following is correct regarding the above SQL? (Assume Sid means supplier ID)",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.It returns Pid of parts supplied by atmost two different supplier.",
+          "latex": "It returns Pid of parts supplied by atmost two different supplier."
+        },
+        {
+          "option": "B",
+          "text": "B.It returns Pid of parts supplied by atleast two different supplier.",
+          "latex": "It returns Pid of parts supplied by atleast two different supplier."
+        },
+        {
+          "option": "C",
+          "text": "C.It returns Pid of parts supplied by atleast one different supplier",
+          "latex": "It returns Pid of parts supplied by atleast one different supplier"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(b)Sid is part of candidate key and uniquely identities supplier. If a Pid appears in the result Pid is associated with multiple Sid values.",
+      "solution_latex": "(b)\n\\newline\n\n\tSid is part of candidate key and uniquely identities supplier. If a Pid appears in the result Pid is associated with multiple Sid values."
+    },
+    {
+      "qnum": "19",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following relations:R1has 1000 records andR2has 2000 records. The non-Null attribute ‘P’ inR2is referencing attribute ‘P’ inR1. Let X be minimum number of records inand Y be the maximum number of records inis ________.",
+      "question_latex": "Consider the following relations:\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0031.png}}\n\n\n\n\n\\textit{R}\\textsubscript{1} has 1000 records and \\textit{R}\\textsubscript{2} has 2000 records. The non-Null attribute `\\textit{P} ' in \\textit{R}\\textsubscript{2} is referencing attribute `\\textit{P} ' in \\textit{R}\\textsubscript{1}. Let X be minimum number of records in \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0032.png}} and Y be the maximum number of records in \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}} is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "6000",
+      "solution_text": "6000",
+      "solution_latex": "6000\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following relation:Where of the following queries retrieve the Sid of supplier who supply some red or green part?",
+      "question_latex": "Consider the following relation:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\nWhere of the following queries retrieve the Sid of supplier who supply some red or green part?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statement true about B tree and B+tree index? Assume order of B tree node same as order of B+tree node.",
+      "question_latex": "Which of the following statement true about B tree and B\\textsuperscript{+} tree index? Assume order of B tree node same as order of B\\textsuperscript{+} tree node.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.B tree index has more levels than B+tree index for large number of keys.",
+          "latex": "B tree index has more levels than B\\textsuperscript{+} tree index for large number of keys."
+        },
+        {
+          "option": "B",
+          "text": "B.B+tree index has more levels than B tree index for large number of keys.",
+          "latex": "B\\textsuperscript{+} tree index has more levels than B tree index for large number of keys."
+        },
+        {
+          "option": "C",
+          "text": "C.Both B tree B+tree best for sequential access of records.",
+          "latex": "Both B tree B\\textsuperscript{+} tree best for sequential access of records."
+        },
+        {
+          "option": "D",
+          "text": "D.B tree index nodes more than B+tree for large number of keys.",
+          "latex": "B tree index nodes more than B\\textsuperscript{+} tree for large number of keys."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(b)B+ tree index has more levels than B-tree index for large number of keys. Since in B-tree every key appears at only single level but which is not the case for B+ tree.",
+      "solution_latex": "(b)\n\\newline\n\n\tB+ tree index has more levels than B-tree index for large number of keys. Since in B-tree every key appears at only single level but which is not the case for B+ tree."
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider two relations R and S havenandmtupples respectively. Match the following expression with maximum and minimum number of tupples as result:",
+      "question_latex": "Consider two relations R and S have \\textit{n} and \\textit{m} tupples respectively. Match the following expression with maximum and minimum number of tupples as result:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?S1: Roll-up operation reduces data detail by collapsing lower-level attributes into higher-level summaries.S2: Drill-down decreases data granularity, providing less detailed views of the data.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Roll-up operation reduces data detail by collapsing lower-level attributes into higher-level summaries.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Drill-down decreases data granularity, providing less detailed views of the data.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)S1: Roll-up reduces data detail by summarizing or collapsing lower-level data into higher levels.So,S1is correct.S2: Drill-down increases granularity, providing more detailed view of data. So,S2is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n\\textit{S}\\textsubscript{1} : Roll-up reduces data detail by summarizing or collapsing lower-level data into higher levels.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Drill-down increases granularity, providing more detailed view of data. So, \\textit{S}\\textsubscript{2} is incorrect."
+    },
+    {
+      "qnum": "24",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following are true concerning OLTP systems?",
+      "question_latex": "Which of the following are true concerning OLTP systems?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OLTP systems often involve complex joins in queries.",
+          "latex": "OLTP systems often involve complex joins in queries."
+        },
+        {
+          "option": "B",
+          "text": "B.OLTP systems require strong data consistency and integrity mechanisms.",
+          "latex": "OLTP systems require strong data consistency and integrity mechanisms."
+        },
+        {
+          "option": "C",
+          "text": "C.OLTP systems are primarily used for generating business intelligence reports.",
+          "latex": "OLTP systems are primarily used for generating business intelligence reports."
+        },
+        {
+          "option": "D",
+          "text": "D.OLTP systems typically involve high-frequency transactions with small amounts of data.",
+          "latex": "OLTP systems typically involve high-frequency transactions with small amounts of data."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)(a) OLTP systems focus on fast transaction with simple queries. So, option (a) is incorrect.(b) OLTP systems need strong data consistency and integrity due to high volume of transaction.So, option (b) is correct.(c) OLTP systems are for transaction processing, not generating business intelligence reports. So,option (c) is incorrect.(d) OLTP systems handle many high frequency transaction with small amount of data. So,option (d) is correct.",
+      "solution_latex": "(b, d)\n\\newline\n\n\t(a) OLTP systems focus on fast transaction with simple queries. So, option (a) is incorrect.\n\\newline\n\n\t(b) OLTP systems need strong data consistency and integrity due to high volume of transaction.\n\\newline\n\n\tSo, option (b) is correct.\n\\newline\n\n\t(c) OLTP systems are for transaction processing, not generating business intelligence reports. So,\n\\newline\n\n\toption (c) is incorrect.\n\\newline\n\n\t(d) OLTP systems handle many high frequency transaction with small amount of data. So,\n\\newline\n\n\toption (d) is correct."
+    },
+    {
+      "qnum": "25",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is an accurate description of the equal-width binning method in discretization?",
+      "question_latex": "Which of the following is an accurate description of the equal-width binning method in discretization?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The range of data is divided into intervals of equal size, and each data point is assigned to the corresponding interval.",
+          "latex": "The range of data is divided into intervals of equal size, and each data point is assigned to the corresponding interval."
+        },
+        {
+          "option": "B",
+          "text": "B.Data is grouped based on frequency, ensuring each bin contains an equal number of data points.",
+          "latex": "Data is grouped based on frequency, ensuring each bin contains an equal number of data points."
+        },
+        {
+          "option": "C",
+          "text": "C.Data points are assigned to bins based on their proximity to the bin's mean value.",
+          "latex": "Data points are assigned to bins based on their proximity to the bin's mean value."
+        },
+        {
+          "option": "D",
+          "text": "D.The data range is split into bins based on predefined thresholds that vary in width.",
+          "latex": "The data range is split into bins based on predefined thresholds that vary in width."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)(a) Equal-width binning divides the entire data range into intervals (bins) of equal size, with each data point assigned to the appropriate bin based on its value. So, option (a) is correct.(b) This describes equal-frequency binning, not equal-width binning. So, option (b) is incorrect.(c) Bins in equal-width binning are not based on proximity to a mean but are of uniform width.So, option (c) is incorrect.(d) In equal-width binning, the intervals have the same width, not varying widths. So, option (d) is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n\t(a) Equal-width binning divides the entire data range into intervals (bins) of equal size, with each data point assigned to the appropriate bin based on its value. So, option (a) is correct.\n\\newline\n\n\t(b) This describes equal-frequency binning, not equal-width binning. So, option (b) is incorrect.\n\\newline\n\n\t(c) Bins in equal-width binning are not based on proximity to a mean but are of uniform width.\n\\newline\n\n\tSo, option (c) is incorrect.\n\\newline\n\n\t(d) In equal-width binning, the intervals have the same width, not varying widths. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "26",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In binning, which of the following methods replaces each value in a bin with the bin’s mean value?",
+      "question_latex": "In binning, which of the following methods replaces each value in a bin with the bin's mean value?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Mean binning",
+          "latex": "Mean binning"
+        },
+        {
+          "option": "B",
+          "text": "B.Median binning",
+          "latex": "Median binning"
+        },
+        {
+          "option": "C",
+          "text": "C.Equal-width binning",
+          "latex": "Equal-width binning"
+        },
+        {
+          "option": "D",
+          "text": "D.Frequency binning",
+          "latex": "Frequency binning"
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)(a) Mean binning replaces each value in a bin with the mean (average) value of all the data points within that bin. So, option (a) is correct.(b) Median binning would replace each value with the median, not the mean. So, option (b) is incorrect.(c) Equal-width binning refers to dividing the data range into equal-sized bins, not replacing values with the mean. So, option (c) is incorrect.(d) Frequency binning refers to bins containing equal numbers of data points, not mean replacement. So, option (d) is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n\t(a) Mean binning replaces each value in a bin with the mean (average) value of all the data points within that bin. So, option (a) is correct.\n\\newline\n\n\t(b) Median binning would replace each value with the median, not the mean. So, option (b) is incorrect.\n\\newline\n\n\t(c) Equal-width binning refers to dividing the data range into equal-sized bins, not replacing values with the mean. So, option (c) is incorrect.\n\\newline\n\n\t(d) Frequency binning refers to bins containing equal numbers of data points, not mean replacement. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "27",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following are true about the data storage in OLTP systems?",
+      "question_latex": "Which of the following are true about the data storage in OLTP systems?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OLTP systems use normalized tables to reduce redundancy.",
+          "latex": "OLTP systems use normalized tables to reduce redundancy."
+        },
+        {
+          "option": "B",
+          "text": "B.OLTP systems store historical data for long-term analysis.",
+          "latex": "OLTP systems store historical data for long-term analysis."
+        },
+        {
+          "option": "C",
+          "text": "C.OLTP systems require efficient indexing to ensure fast data retrieval.",
+          "latex": "OLTP systems require efficient indexing to ensure fast data retrieval."
+        },
+        {
+          "option": "D",
+          "text": "D.OLTP systems are typically used for strategic decision-making.",
+          "latex": "OLTP systems are typically used for strategic decision-making."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)(a) OLTP systems use normalized tables to reduce data redundancy and ensure data integrity. So, option (a) is correct.(b) OLTP systems focus on current transaction data, not on storing historical data for long-term analysis, which is more typical of OLAP systems. So, option (b) is incorrect.(c) Efficient indexing is crucial in OLTP systems to allow for quick retrieval of transaction data.So, option (c) is correct.(d) OLTP systems are used for day-to-day transaction processing, not for strategic decisionmaking, which is the role of OLAP systems. So, option (d) is incorrect.",
+      "solution_latex": "(a, c)\n\\newline\n\n\t(a) OLTP systems use normalized tables to reduce data redundancy and ensure data integrity. So, option (a) is correct.\n\\newline\n\n\t(b) OLTP systems focus on current transaction data, not on storing historical data for long-term analysis, which is more typical of OLAP systems. So, option (b) is incorrect.\n\\newline\n\n\t(c) Efficient indexing is crucial in OLTP systems to allow for quick retrieval of transaction data.\n\\newline\n\n\tSo, option (c) is correct.\n\\newline\n\n\t(d) OLTP systems are used for day-to-day transaction processing, not for strategic decisionmaking, which is the role of OLAP systems. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "28",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "A factory monitors the average number of defects per batch over the first 50 batches, which is recorded as 8. If the 51st batch has 12 defects, what is the updated average number of defects per batch after including the 51st batch? ________ (Upto 2 decimal places)",
+      "question_latex": "A factory monitors the average number of defects per batch over the first 50 batches, which is recorded as 8. If the 51st batch has 12 defects, what is the updated average number of defects per batch after including the 51st batch? \\_\\_\\_\\_\\_\\_\\_\\_ (Upto 2 decimal places)",
+      "options": [],
+      "answer": "8.06 to 8.07",
+      "solution_text": "8.07 [8.06 - 8.09]",
+      "solution_latex": "8.07 [8.06 - 8.09]\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?S1: Roll-up is an OLAP operation that reduces the dimensionality of data.S2: Drill-down operation can be used to decrease the number of dimensions in an OLAP cube.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Roll-up is an OLAP operation that reduces the dimensionality of data.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Drill-down operation can be used to decrease the number of dimensions in an OLAP cube.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1orS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} or \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)S1: Roll-up does not reduce dimensionality; it aggregates data within existing dimensions. So,S1is incorrect.S2: Drill-down is an OLAP operation that increase data details by moving down a concept hierarchy, providing more specific, granular data. So,S2is incorrect.",
+      "solution_latex": "(d)\n\\newline\n\n\\textit{S}\\textsubscript{1} : Roll-up does not reduce dimensionality; it aggregates data within existing dimensions. So, \\textit{S}\\textsubscript{1 }is incorrect.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Drill-down is an OLAP operation that increase data details by moving down a concept hierarchy, providing more specific, granular data. So, \\textit{S}\\textsubscript{2} is incorrect."
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are false?S1: A snowflake schema generally provides better performance for complex queries due to its normalized structure.S2: In a star schema, dimension tables are often highly normalized.",
+      "question_latex": "Which of the following statements is/are false?\n\\newline\n\n\\textit{S}\\textsubscript{1} : A snowflake schema generally provides better performance for complex queries due to its normalized structure.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In a star schema, dimension tables are often highly normalized.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Snowflake schema generally does not provide better performance for complex queries; it often requires more joins. SoS1, is incorrect.• Dimension tables in a star schema are typically denormalized. SoS2, is incorrect.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ Snowflake schema generally does not provide better performance for complex queries; it often requires more joins. So \\textit{S}\\textsubscript{1}, is incorrect.\n\\newline\n\n\t$\\bullet$ Dimension tables in a star schema are typically denormalized. So \\textit{S}\\textsubscript{2}, is incorrect."
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are correct?S1: In a snowflake schema, dimension tables are normalized into multiple related tables.S2: The star schema is typically more scalable compared to snowflake schema.S3: Snowflake schema is ideal for scenarios where minimizing redundancy is a priority.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : In a snowflake schema, dimension tables are normalized into multiple related tables.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The star schema is typically more scalable compared to snowflake schema.\n\\newline\n\n\\textit{S}\\textsubscript{3} : Snowflake schema is ideal for scenarios where minimizing redundancy is a priority.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Snowflake schema involves normalized dimension tables. SoS1, is correct.• Star schema is generally more scalable due to its simpler structure. SoS2, is incorrect.• Snowflake schema is preferred for minimizing data redundancy. SoS3, is correct.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ Snowflake schema involves normalized dimension tables. So \\textit{S}\\textsubscript{1}, is correct.\n\\newline\n\n\t$\\bullet$ Star schema is generally more scalable due to its simpler structure. So \\textit{S}\\textsubscript{2}, is incorrect.\n\\newline\n\n\t$\\bullet$ Snowflake schema is preferred for minimizing data redundancy. So \\textit{S}\\textsubscript{3}, is correct."
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "A Gate DA candidate scored 85 in an exam where the average score (μ) was 70, with a standard deviation (σ) of 10. Calculate the z-score normalized value of the candidate’s score.",
+      "question_latex": "A Gate DA candidate scored 85 in an exam where the average score ($\\mu$) was 70, with a standard deviation ($\\sigma$) of 10. Calculate the z-score normalized value of the candidate's score.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.5",
+          "latex": "1.5"
+        },
+        {
+          "option": "B",
+          "text": "B.0.5",
+          "latex": "0.5"
+        },
+        {
+          "option": "C",
+          "text": "C.2.0",
+          "latex": "2.0"
+        },
+        {
+          "option": "D",
+          "text": "D.1.0",
+          "latex": "1.0"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}"
+    },
+    {
+      "qnum": "33",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Suppose a group of 12 sales price records has been sorted methods as follows:5, 10, 11, 13, 15, 35, 50, 55, 72, 92, 204, 215Partition into three bins using equal-width partitioning what will be the value of Bin 2",
+      "question_latex": "Suppose a group of 12 sales price records has been sorted methods as follows:\n\\newline\n\n\t5, 10, 11, 13, 15, 35, 50, 55, 72, 92, 204, 215\n\\newline\n\n\tPartition into three bins using equal-width partitioning what will be the value of Bin 2",
+      "options": [],
+      "answer": "92",
+      "solution_text": "92",
+      "solution_latex": "92\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    }
+  ]
+}

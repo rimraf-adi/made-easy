@@ -1,0 +1,482 @@
+{
+  "num": 31,
+  "title": "Topicwise Test-10 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/045_Topicwise Test-10 Part Syllabus GATE 2026 DA Programming, Data Structures and Algorithms-1.html",
+  "question_count": 17,
+  "image_count": 41,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following Python code:What will be the output of the above code?",
+      "question_latex": "Consider the following Python code:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nWhat will be the output of the above code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.90",
+          "latex": "90"
+        },
+        {
+          "option": "B",
+          "text": "B.100",
+          "latex": "100"
+        },
+        {
+          "option": "C",
+          "text": "C.81",
+          "latex": "81"
+        },
+        {
+          "option": "D",
+          "text": "D.80",
+          "latex": "80"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is the correct output for the code given below:",
+      "question_latex": "Which of the following is the correct output for the code given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1525",
+          "latex": "1525"
+        },
+        {
+          "option": "B",
+          "text": "B.1532",
+          "latex": "1532"
+        },
+        {
+          "option": "C",
+          "text": "C.1424",
+          "latex": "1424"
+        },
+        {
+          "option": "D",
+          "text": "D.2532",
+          "latex": "2532"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A queue is implemented using two stack A and B.If enqueue( ) is implemented using two stacks A and B, using append( ) for push and pop( ) for pop, then what should replace the missing statement X to correctly implement the dequeue( ) operation",
+      "question_latex": "A queue is implemented using two stack A and B.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\nIf enqueue( ) is implemented using two stacks A and B, using append( ) for push and pop( ) for pop, then what should replace the missing statement X to correctly implement the dequeue( ) operation",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A.append(B.pop( ))",
+          "latex": "A.append(B.pop( ))"
+        },
+        {
+          "option": "B",
+          "text": "B.B.append(A.pop( ))",
+          "latex": "B.append(A.pop( ))"
+        },
+        {
+          "option": "C",
+          "text": "C.A.pop(B.append( ))",
+          "latex": "A.pop(B.append( ))"
+        },
+        {
+          "option": "D",
+          "text": "D.B.pop(A.append( ))",
+          "latex": "B.pop(A.append( ))"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A binary tree can always be uniquely constructed from its postorder and inorder traversals.",
+          "latex": "A binary tree can always be uniquely constructed from its postorder and inorder traversals."
+        },
+        {
+          "option": "B",
+          "text": "B.A binary tree can always be uniquely constructed from its postorder and preorder traversals.",
+          "latex": "A binary tree can always be uniquely constructed from its postorder and preorder traversals."
+        },
+        {
+          "option": "C",
+          "text": "C.In a binary search tree, the smallest node always lies at a leaf position.",
+          "latex": "In a binary search tree, the smallest node always lies at a leaf position."
+        },
+        {
+          "option": "D",
+          "text": "D.Postorder traversal takes Ο(V) time complexity for a binary tree with V vertices.",
+          "latex": "Postorder traversal takes Ο(V) time complexity for a binary tree with V vertices."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a hash table of size 10 that uses open addressing with linear probing. Let the hash function be defined ash(k) =kmod 10.A sequence of records with keys 73, 74, 85, 64, 13, 76, 31, 52, 62 is inserted into an initially emptyhash table, where the bins are indexed from 0 to 9.The number of unsuccessful probes required to find the index of the bin that contains the last inserted element (62) is ________.",
+      "question_latex": "Consider a hash table of size 10 that uses open addressing with linear probing. Let the hash function be defined as \\textit{h}(\\textit{k}) = \\textit{k} mod 10.\n\\newline\n\nA sequence of records with keys 73, 74, 85, 64, 13, 76, 31, 52, 62 is inserted into an initially empty\n\\newline\n\nhash table, where the bins are indexed from 0 to 9.\n\\newline\n\nThe number of unsuccessful probes required to find the index of the bin that contains the last inserted element (62) is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "7",
+      "solution_text": "7",
+      "solution_latex": "7\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Lists can be modified after creation.",
+          "latex": "Lists can be modified after creation."
+        },
+        {
+          "option": "B",
+          "text": "B.Tuples can be modified after creation.",
+          "latex": "Tuples can be modified after creation."
+        },
+        {
+          "option": "C",
+          "text": "C.In a tuple, heterogeneous objects are allowed.",
+          "latex": "In a tuple, heterogeneous objects are allowed."
+        },
+        {
+          "option": "D",
+          "text": "D.In, a list, we can increase and decrease the size.",
+          "latex": "In, a list, we can increase and decrease the size."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)• Lists are mutable, contents can be modified after creation by adding, removing, or changing elements.• Tuples are immutable, once they are created, their contents cannot be changed, includingadding, removing, or modifying elements.• Tuples can contain heterogeneous objects.• A list is dynamic in size.",
+      "solution_latex": "(a, c, d)\n\\newline\n\n$\\bullet$ Lists are mutable, contents can be modified after creation by adding, removing, or changing elements.\n\\newline\n\n$\\bullet$ Tuples are immutable, once they are created, their contents cannot be changed, including\n\\newline\n\nadding, removing, or modifying elements.\n\\newline\n\n$\\bullet$ Tuples can contain heterogeneous objects.\n\\newline\n\n$\\bullet$ A list is dynamic in size."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following expressions represents the number of labelled binary tree with ‘n’ nodes that have the same preorder traversal?",
+      "question_latex": "Which of the following expressions represents the number of labelled binary tree with `\\textit{n}' nodes that have the same preorder traversal?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider a binary tree where for every noderepresents number of nodes in left sub tree for node S and Q represents the number of nodes in right sub tree for node S forh> 0. The minimum number of nodes present in such binary tree of heighth= 4 _________. (Assume root is at height 0)",
+      "question_latex": "Consider a binary tree where for every node \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}} represents number of nodes in left sub tree for node S and Q represents the number of nodes in right sub tree for node S for \\textit{h} > 0. The minimum number of nodes present in such binary tree of height \\textit{h} = 4 \\_\\_\\_\\_\\_\\_\\_\\_\\_. (Assume root is at height 0)",
+      "options": [],
+      "answer": "9",
+      "solution_text": "9",
+      "solution_latex": "9\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following:Which of the following represent Inorder and Postorder of the tree?",
+      "question_latex": "Consider the following:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\n\n\nWhich of the following represent Inorder and Postorder of the tree?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following permutations can be obtained in the output (in the same order) using a stack assuming that the input is the sequence 5, 7, 8, 4, 6 in that order?",
+      "question_latex": "Which of the following permutations can be obtained in the output (in the same order) using a stack assuming that the input is the sequence 5, 7, 8, 4, 6 in that order?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6, 8, 4, 7, 5",
+          "latex": "6, 8, 4, 7, 5"
+        },
+        {
+          "option": "B",
+          "text": "B.6, 4, 5, 7, 8",
+          "latex": "6, 4, 5, 7, 8"
+        },
+        {
+          "option": "C",
+          "text": "C.6, 4, 7, 8, 5",
+          "latex": "6, 4, 7, 8, 5"
+        },
+        {
+          "option": "D",
+          "text": "D.7, 8, 4, 6, 5",
+          "latex": "7, 8, 4, 6, 5"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "The number of binary search trees possible with 12 keys, when keys 1, 2, 3, 4, ........ 12 are inserted into empty Binary Search Tree with condition such thatis the root of binary search tree andis immediate right child ofare ________.",
+      "question_latex": "The number of binary search trees possible with 12 keys, when keys 1, 2, 3, 4, ........ 12 are inserted into empty Binary Search Tree with condition such that \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}} is the root of binary search tree and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}} is immediate right child of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}} are \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "350",
+      "solution_text": "350",
+      "solution_latex": "350\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Suppose you are given an implementation of a queue of integers. The operations that can be performed on the queue are:1. is_empty(Q): returns true if the queue is empty, false otherwise.2. delete(Q): delete the element at the front of the queue and returns its value.3. insert(Q, i): insert the integer i at the rear of the queue.Consider the following function:The function must reverse the element of queue(Q). Which of the following options can be filled in the blank to perform the above operation?",
+      "question_latex": "Suppose you are given an implementation of a queue of integers. The operations that can be performed on the queue are:\n\\newline\n\n1. is\\_empty(Q): returns true if the queue is empty, false otherwise.\n\\newline\n\n2. delete(Q): delete the element at the front of the queue and returns its value.\n\\newline\n\n3. insert(Q, i): insert the integer i at the rear of the queue.\n\\newline\n\nConsider the following function:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\nThe function must reverse the element of queue(Q). Which of the following options can be filled in the blank to perform the above operation?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "The minimum size of stack required to evaluate given postfix expression is ________.25 × 6 + 43 × –",
+      "question_latex": "The minimum size of stack required to evaluate given postfix expression is \\_\\_\\_\\_\\_\\_\\_\\_.\n\\newline\n\n25 $\\times$ 6 + 43 $\\times$ --",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a linked list of length n is implemented using a circular arrayP[0,n– 1], two variables first and last are used to point the first and last element of the list present in array respectively i.e., first =Pand last = (P+x) modn, wherexis the size of linked list.Consider the following operations:S1: Deletekthelement in linked list.S2: Reverse the elements of linked list.Which of the following represent the time complexity of above two operations respectively?",
+      "question_latex": "Consider a linked list of length n is implemented using a circular array \\textit{P}[0, \\textit{n} -- 1], two variables first and last are used to point the first and last element of the list present in array respectively i.e., first = \\textit{P} and last = (\\textit{P} + \\textit{x}) mod \\textit{n}, where \\textit{x} is the size of linked list.\n\\newline\n\nConsider the following operations:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Delete \\textit{k\\textsuperscript{th}} element in linked list.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Reverse the elements of linked list.\n\\newline\n\nWhich of the following represent the time complexity of above two operations respectively?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(n), Ο(n)",
+          "latex": "Ο(\\textit{n}), Ο(\\textit{n})"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(n), Ο(1)",
+          "latex": "Ο(\\textit{n}), Ο(1)"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(1), Ο(1)",
+          "latex": "Ο(1), Ο(1)"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(1), Ο(n)",
+          "latex": "Ο(1), Ο(n)"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Operation 1• Search kthelement in array take Ο(1) time.• Delete take Ο(1) time• Shift all element to left if space is there Ο(n)Total time = Ο(1) + Ο(1) + Ο(n) = Ο(n)Operation 2• Reversal of linked list will take Ο(n) time since circular array has to follow the properties oflinked list.",
+      "solution_latex": "(a)\n\\newline\n\nOperation 1\n\\newline\n\n$\\bullet$ Search k\\textsuperscript{th} element in array take Ο(1) time.\n\\newline\n\n$\\bullet$ Delete take Ο(1) time\n\\newline\n\n$\\bullet$ Shift all element to left if space is there Ο(n)\n\\newline\n\nTotal time = Ο(1) + Ο(1) + Ο(n) = Ο(n)\n\\newline\n\nOperation 2\n\\newline\n\n$\\bullet$ Reversal of linked list will take Ο(n) time since circular array has to follow the properties of\n\\newline\n\nlinked list."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the linked list of integers represented by the following:Which of the following is effect of this code?",
+      "question_latex": "Consider the linked list of integers represented by the following:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\nWhich of the following is effect of this code?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Element 24 becomes the first element of the list",
+          "latex": "Element 24 becomes the first element of the list"
+        },
+        {
+          "option": "B",
+          "text": "B.Element 24 becomes the second element of the list",
+          "latex": "Element 24 becomes the second element of the list"
+        },
+        {
+          "option": "C",
+          "text": "C.Element 24 becomes the third element of the list",
+          "latex": "Element 24 becomes the third element of the list"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Suppose we used a hash functionH(n) to hash ‘n’ distinct elements (keys) into an arrayTof length ‘m’. What is the expected number of colliding pairs of elements, if we used simple uniform hashing?",
+      "question_latex": "Suppose we used a hash function \\textit{H}(\\textit{n}) to hash `\\textit{n}' distinct elements (keys) into an array \\textit{T} of length `\\textit{m}'. What is the expected number of colliding pairs of elements, if we used simple uniform hashing?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following statements:I. Dictionary preserve the insertion order of elements.II. A set can contain mutable objects.III. Keys in a dictionary must be immutable types.How many statements are true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\nI. Dictionary preserve the insertion order of elements.\n\\newline\n\nII. A set can contain mutable objects.\n\\newline\n\nIII. Keys in a dictionary must be immutable types.\n\\newline\n\nHow many statements are true?",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3"
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "num": 29,
+  "title": "Topicwise Test-8 Part Syllabus GATE 2026 DA General Aptitude-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/075_Topicwise Test-8 Part Syllabus GATE 2026 DA General Aptitude-1.html",
+  "question_count": 17,
+  "image_count": 39,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "The digits of a three digit numberxare written in the reverse order to form another three digit number y. Ify>xand y –xis perfectly divisible by 7, then which of the following is maximum possible value of x?",
+      "question_latex": "The digits of a three digit number \\textit{x} are written in the reverse order to form another three digit number y. If \\textit{y} > \\textit{x} and y -- \\textit{x} is perfectly divisible by 7, then which of the following is maximum possible value of x?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.108",
+          "latex": "108"
+        },
+        {
+          "option": "B",
+          "text": "B.156",
+          "latex": "156"
+        },
+        {
+          "option": "C",
+          "text": "C.208",
+          "latex": "208"
+        },
+        {
+          "option": "D",
+          "text": "D.299",
+          "latex": "299"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0",
+      "question_text": "In a rare coin collection, there is one gold coin for every three non-gold coins. 10 more gold coins are added to the collection and the ratio of gold coins to non-gold coins becomes 1 : 2. Based on the information, the total number of coins in the collection now becomes ____.",
+      "question_latex": "In a rare coin collection, there is one gold coin for every three non-gold coins. 10 more gold coins are added to the collection and the ratio of gold coins to non-gold coins becomes 1 : 2. Based on the information, the total number of coins in the collection now becomes \\_\\_\\_\\_.",
+      "options": [],
+      "answer": "90",
+      "solution_text": "90 (90 - 90)",
+      "solution_latex": "90 (90 - 90)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "Amar, Akbar and Anthony are friends, being looked after by a matron Farah. Amar weighs 50% more than Akbar and Anthony weighs 25% less than Amar. Farah weighs a third of the combined weight of three boys. All four together weigh 232 kg. The correct arrangement of the persons in the descending order of their weights is",
+      "question_latex": "Amar, Akbar and Anthony are friends, being looked after by a matron Farah. Amar weighs 50\\% more than Akbar and Anthony weighs 25\\% less than Amar. Farah weighs a third of the combined weight of three boys. All four together weigh 232 kg. The correct arrangement of the persons in the descending order of their weights is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Amar, Farah, Akbar, Anthony",
+          "latex": "Amar, Farah, Akbar, Anthony"
+        },
+        {
+          "option": "B",
+          "text": "B.Farah, Amar, Akbar, Anthony",
+          "latex": "Farah, Amar, Akbar, Anthony"
+        },
+        {
+          "option": "C",
+          "text": "C.Farah, Amar, Anthony, Akbar",
+          "latex": "Farah, Amar, Anthony, Akbar"
+        },
+        {
+          "option": "D",
+          "text": "D.Amar, Farah, Anthony, Akbar",
+          "latex": "Amar, Farah, Anthony, Akbar"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "A,B,C,D,EandFare cousins. No two cousins are of the same age, but all have birthdays on the same day of the same month. The Youngest is 17 years old and the oldestEis 22 years old.Fis somewhere betweenBandDin age.Ais older thanB.Cis older thanD.Ais one yearolder thanC. Which one of the following is possible?",
+      "question_latex": "\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}, \\textit{E} and \\textit{F} are cousins. No two cousins are of the same age, but all have birthdays on the same day of the same month. The Youngest is 17 years old and the oldest \\textit{E} is 22 years old. \\textit{F} is somewhere between \\textit{B} and \\textit{D} in age. \\textit{A} is older than \\textit{B}. \\textit{C} is older than \\textit{D}. \\textit{A} is one year\n\\newline\n\nolder than \\textit{C}. Which one of the following is possible?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Dis 20 years old",
+          "latex": "\\textit{D} is 20 years old"
+        },
+        {
+          "option": "B",
+          "text": "B.Fis 18 years old",
+          "latex": "\\textit{F} is 18 years old"
+        },
+        {
+          "option": "C",
+          "text": "C.Fis 19 years old",
+          "latex": "\\textit{F} is 19 years old"
+        },
+        {
+          "option": "D",
+          "text": "D.Fis 20 years old",
+          "latex": "\\textit{F} is 20 years old"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Choose the mirror image of following figure.",
+      "question_latex": "Choose the mirror image of following figure.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.I",
+          "latex": "I"
+        },
+        {
+          "option": "B",
+          "text": "B.II",
+          "latex": "II"
+        },
+        {
+          "option": "C",
+          "text": "C.III",
+          "latex": "III"
+        },
+        {
+          "option": "D",
+          "text": "D.IV",
+          "latex": "IV"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "Consider the following figure and answer the item that follows:A square is divided into four rectangles as shown above. The length of the sides of rectangles are natural numbers, and the areas of two rectangles are indicated in the figure. What is the length of each side of the square?",
+      "question_latex": "Consider the following figure and answer the item that follows:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nA square is divided into four rectangles as shown above. The length of the sides of rectangles are natural numbers, and the areas of two rectangles are indicated in the figure. What is the length of each side of the square?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10",
+          "latex": "10"
+        },
+        {
+          "option": "B",
+          "text": "B.11",
+          "latex": "11"
+        },
+        {
+          "option": "C",
+          "text": "C.15",
+          "latex": "15"
+        },
+        {
+          "option": "D",
+          "text": "D.cannot be determined as the given data insufficient",
+          "latex": "cannot be determined as the given data insufficient"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "A cuboid has six sides of different colours. The red side is opposite to black. The blue side is adjacent to white. The brown side is adjacent to blue. The red side is face down. Which one of the following would be the opposite to brown?",
+      "question_latex": "A cuboid has six sides of different colours. The red side is opposite to black. The blue side is adjacent to white. The brown side is adjacent to blue. The red side is face down. Which one of the following would be the opposite to brown?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Red",
+          "latex": "Red"
+        },
+        {
+          "option": "B",
+          "text": "B.Black",
+          "latex": "Black"
+        },
+        {
+          "option": "C",
+          "text": "C.While",
+          "latex": "While"
+        },
+        {
+          "option": "D",
+          "text": "D.Blue",
+          "latex": "Blue"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following statements:There are six villagesA,B,C,D,EandF.Fis 1 km to the west ofD.Bis 1 km to the east ofE.Ais 2 km to the north ofE.Cis 1 km to the east ofA.Dis 1 km to the south ofA.Which three villages are in a line?",
+      "question_latex": "Consider the following statements:\n\\newline\n\nThere are six villages \\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}, \\textit{E} and \\textit{F}.\n\\newline\n\n\\textit{F} is 1 km to the west of \\textit{D}.\n\\newline\n\n\\textit{B} is 1 km to the east of \\textit{E}.\n\\newline\n\n\\textit{A} is 2 km to the north of \\textit{E}.\n\\newline\n\n\\textit{C} is 1 km to the east of \\textit{A}.\n\\newline\n\n\\textit{D} is 1 km to the south of \\textit{A}.\n\\newline\n\nWhich three villages are in a line?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A,C,B",
+          "latex": "\\textit{A}, \\textit{C}, \\textit{B}"
+        },
+        {
+          "option": "B",
+          "text": "B.A,D,E",
+          "latex": "\\textit{A}, \\textit{D}, \\textit{E}"
+        },
+        {
+          "option": "C",
+          "text": "C.C,B,F",
+          "latex": "\\textit{C}, \\textit{B}, \\textit{F}"
+        },
+        {
+          "option": "D",
+          "text": "D.E,B,D",
+          "latex": "\\textit{E}, \\textit{B}, \\textit{D}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "A,B,C,D,EandFnot necessarilly in that order, are sitting in six chairs regularly placed around a round table. It is observed thatAis betweenDandF,Cis opposite toDandDandEare not on neighbouring chairs. Which of the following pairs must be sitting on neighbouring chairs?",
+      "question_latex": "\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}, \\textit{E} and \\textit{F} not necessarilly in that order, are sitting in six chairs regularly placed around a round table. It is observed that \\textit{A} is between \\textit{D} and \\textit{F}, \\textit{C} is opposite to \\textit{D} and \\textit{D} and \\textit{E} are not on neighbouring chairs. Which of the following pairs must be sitting on neighbouring chairs?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.AandB",
+          "latex": "\\textit{A} and \\textit{B}"
+        },
+        {
+          "option": "B",
+          "text": "B.CandE",
+          "latex": "\\textit{C} and \\textit{E}"
+        },
+        {
+          "option": "C",
+          "text": "C.BandF",
+          "latex": "\\textit{B} and \\textit{F}"
+        },
+        {
+          "option": "D",
+          "text": "D.AandC",
+          "latex": "\\textit{A} and \\textit{C}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "The piechart given below shows the distribution of workforce by occupational category for countryXin 1981 and 1995. Study the chart and answer the below question.The percentage decrease in the number of Blue-Collar workers in the workforce of countryXfrom 1981 to 1995 is",
+      "question_latex": "The piechart given below shows the distribution of workforce by occupational category for country \\textit{X} in 1981 and 1995. Study the chart and answer the below question.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\nThe percentage decrease in the number of Blue-Collar workers in the workforce of country \\textit{X }from 1981 to 1995 is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.20%",
+          "latex": "20\\%"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.35%",
+          "latex": "35\\%"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Consider the following statements:1. All artists are whimsical.2. Some artists are drug addicts.3. Frustrated people are prone to become drug addicts.From the above three statements, it may be concluded that",
+      "question_latex": "Consider the following statements:\n\\newline\n\n1. All artists are whimsical.\n\\newline\n\n2. Some artists are drug addicts.\n\\newline\n\n3. Frustrated people are prone to become drug addicts.\n\\newline\n\nFrom the above three statements, it may be concluded that",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Artists are frustrated",
+          "latex": "Artists are frustrated"
+        },
+        {
+          "option": "B",
+          "text": "B.Some drug addicts are whimsical",
+          "latex": "Some drug addicts are whimsical"
+        },
+        {
+          "option": "C",
+          "text": "C.Whimsical people are generally frustrated",
+          "latex": "Whimsical people are generally frustrated"
+        },
+        {
+          "option": "D",
+          "text": "D.All frustrated people are drug addicts",
+          "latex": "All frustrated people are drug addicts"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "The value ofis",
+      "question_latex": "The value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.0.4",
+          "latex": "0.4"
+        },
+        {
+          "option": "C",
+          "text": "C.2.2",
+          "latex": "2.2"
+        },
+        {
+          "option": "D",
+          "text": "D.4.4",
+          "latex": "4.4"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0",
+      "question_text": "The number of 4-digit integers in the closed interval [2022, 4482] formed by using the digits 0, 2, 3, 4, 6, 7 is",
+      "question_latex": "The number of 4-digit integers in the closed interval [2022, 4482] formed by using the digits 0, 2, 3, 4, 6, 7 is",
+      "options": [],
+      "answer": "569",
+      "solution_text": "569 (569 - 569)",
+      "solution_latex": "569 (569 - 569)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "A square paper is folded in a particular manner and a punch is made. When unfolded the paper appears as given below :Select the manner in which the paper is folded and punch is made from the responses given.",
+      "question_latex": "A square paper is folded in a particular manner and a punch is made. When unfolded the paper appears as given below :\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\n\n\nSelect the manner in which the paper is folded and punch is made from the responses given.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • MECHANICAL ENGINEERING • +2 / -0.66",
+      "question_text": "At a point on ground, the angle of elevation of a vertical tower, is found to be such that it’s tangent isOn walking 192 meters towards the tower, the tangent of the angle of elevation is found to beThe height of the tower is",
+      "question_latex": "At a point on ground, the angle of elevation of a vertical tower, is found to be such that it's tangent is \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n On walking 192 meters towards the tower, the tangent of the angle of elevation is found to be \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}\n The height of the tower is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.160 meters",
+          "latex": "160 meters"
+        },
+        {
+          "option": "B",
+          "text": "B.180 meters",
+          "latex": "180 meters"
+        },
+        {
+          "option": "C",
+          "text": "C.240 meters",
+          "latex": "240 meters"
+        },
+        {
+          "option": "D",
+          "text": "D.260 meters",
+          "latex": "260 meters"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "The graph ofis given by",
+      "question_latex": "The graph of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}} is given by",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • MECHANICAL ENGINEERING • +1 / -0.33",
+      "question_text": "Which of the following cubes in the answer figure cannot be made based on the unfolded cube in the question figure?",
+      "question_latex": "Which of the following cubes in the answer figure cannot be made based on the unfolded cube in the question figure?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)From the given unfolded cube, star and dot appear opposite to each other and thus, cannot beadjacent to each other. Hence, the cube depicted in option (c) cannot be made.",
+      "solution_latex": "(c)\n\\newline\n\nFrom the given unfolded cube, star and dot appear opposite to each other and thus, cannot be\n\\newline\n\nadjacent to each other. Hence, the cube depicted in option (c) cannot be made."
+    }
+  ]
+}

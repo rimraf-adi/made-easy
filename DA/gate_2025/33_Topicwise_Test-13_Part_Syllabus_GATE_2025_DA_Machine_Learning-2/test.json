@@ -1,0 +1,482 @@
+{
+  "num": 33,
+  "title": "Topicwise Test-13 Part Syllabus GATE 2025 DA Machine Learning-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/050_Topicwise Test-13 Part Syllabus GATE 2025 DA Machine Learning-2.html",
+  "question_count": 17,
+  "image_count": 9,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Linear Discriminant Analysis (LDA) is a dimensionality reduction technique that",
+      "question_latex": "Linear Discriminant Analysis (LDA) is a dimensionality reduction technique that",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Maximize the variance in the original features.",
+          "latex": "Maximize the variance in the original features."
+        },
+        {
+          "option": "B",
+          "text": "B.Minimize the correlation between features.",
+          "latex": "Minimize the correlation between features."
+        },
+        {
+          "option": "C",
+          "text": "C.Create new feature that are linear combinations of the original features.",
+          "latex": "Create new feature that are linear combinations of the original features."
+        },
+        {
+          "option": "D",
+          "text": "D.Maximizes the separability between different class.",
+          "latex": "Maximizes the separability between different class."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)LDA aims to maximize the distinction between different classes with in the data by deriving a linear combination of features. This facilitates effective separation between classes.",
+      "solution_latex": "(d)\n\\newline\n\n\tLDA aims to maximize the distinction between different classes with in the data by deriving a linear combination of features. This facilitates effective separation between classes."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "What does the assumption of linearity in linear regression imply?",
+      "question_latex": "What does the assumption of linearity in linear regression imply?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The relationship between the independent and dependent variables is non-linear.",
+          "latex": "The relationship between the independent and dependent variables is non-linear."
+        },
+        {
+          "option": "B",
+          "text": "B.The residuals exhibit a constant variance.",
+          "latex": "The residuals exhibit a constant variance."
+        },
+        {
+          "option": "C",
+          "text": "C.The relationship between the independent and dependent variables can be represented by a straight line.",
+          "latex": "The relationship between the independent and dependent variables can be represented by a straight line."
+        },
+        {
+          "option": "D",
+          "text": "D.The residuals are normally distributed.",
+          "latex": "The residuals are normally distributed."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(c)The assumption of linearity in linear regression implies that the relationship between theindependent and dependent variables can be captured by a straight-line model.Therefore, option (c) is the correct answer.",
+      "solution_latex": "(c)\n\\newline\n\n\tThe assumption of linearity in linear regression implies that the relationship between the\n\\newline\n\n\tindependent and dependent variables can be captured by a straight-line model.\n\\newline\n\n\tTherefore, option (c) is the correct answer."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following may help to reduce underfitting demonstrated by a model.S1: Increase model complexity.S2: Increase the number of optimization routine step.",
+      "question_latex": "Which of the following may help to reduce underfitting demonstrated by a model.\n\\newline\n\n\\textit{S}\\textsubscript{1} : Increase model complexity.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Increase the number of optimization routine step.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Reduce underfittingS1: Increase model complexity.S2: Increase the number of optimization routine step.",
+      "solution_latex": "(b)\n\\newline\n\n\tReduce underfitting\n\\newline\n\n\\textit{S}\\textsubscript{1} : Increase model complexity.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Increase the number of optimization routine step."
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider a simple linear regression modelWhat is the predicted value of y when",
+      "question_latex": "Consider a simple linear regression model \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n What is the predicted value of y when \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}",
+      "options": [],
+      "answer": "13",
+      "solution_text": "13",
+      "solution_latex": "13\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In Ridge Regression, what does the penalty term added to the cost function in ridge regression penalize?",
+      "question_latex": "In Ridge Regression, what does the penalty term added to the cost function in ridge regression penalize?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Large coefficients",
+          "latex": "Large coefficients"
+        },
+        {
+          "option": "B",
+          "text": "B.Small coefficients",
+          "latex": "Small coefficients"
+        },
+        {
+          "option": "C",
+          "text": "C.Constant terms",
+          "latex": "Constant terms"
+        },
+        {
+          "option": "D",
+          "text": "D.Residuals",
+          "latex": "Residuals"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)In Ridge Regression, the penalty term (L2regularization) penalizes large coefficients by adding the sum of squared coefficients to the cost function. This helps in preventing overfitting by shrinking the coefficients towards zero.",
+      "solution_latex": "(a)\n\\newline\n\n\tIn Ridge Regression, the penalty term (\\textit{L}\\textsubscript{2} regularization) penalizes large coefficients by adding the sum of squared coefficients to the cost function. This helps in preventing overfitting by shrinking the coefficients towards zero."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "In a linear regression model, if the observed value of y is 8 and the predicted value is 10, what is the residual?",
+      "question_latex": "In a linear regression model, if the observed value of y is 8 and the predicted value is 10, what is the residual?",
+      "options": [],
+      "answer": "-2",
+      "solution_text": "-2",
+      "solution_latex": "-2\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In Lasso Regression, what does the penalty term added to the cost function encourage?",
+      "question_latex": "In Lasso Regression, what does the penalty term added to the cost function encourage?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Sparse coefficients",
+          "latex": "Sparse coefficients"
+        },
+        {
+          "option": "B",
+          "text": "B.Large coefficients",
+          "latex": "Large coefficients"
+        },
+        {
+          "option": "C",
+          "text": "C.Small coefficients",
+          "latex": "Small coefficients"
+        },
+        {
+          "option": "D",
+          "text": "D.Constant terms",
+          "latex": "Constant terms"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)In Lasso Regression, the penalty term (L1regularization) encourages sparsity in the coefficients by adding the sum of absolute values of coefficients to the cost function. This leads to some coefficients being exactly zero, effectively performing feature selection.",
+      "solution_latex": "(a)\n\\newline\n\n\tIn Lasso Regression, the penalty term (\\textit{L}\\textsubscript{1} regularization) encourages sparsity in the coefficients by adding the sum of absolute values of coefficients to the cost function. This leads to some coefficients being exactly zero, effectively performing feature selection."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a decision tree with 5 levels and 32 leaves. How many nodes does it have?",
+      "question_latex": "Consider a decision tree with 5 levels and 32 leaves. How many nodes does it have?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.32",
+          "latex": "32"
+        },
+        {
+          "option": "B",
+          "text": "B.64",
+          "latex": "64"
+        },
+        {
+          "option": "C",
+          "text": "C.63",
+          "latex": "63"
+        },
+        {
+          "option": "D",
+          "text": "D.31",
+          "latex": "31"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of following statements is/are correct?S1: Linear support vector machine is a parametric algorithm.S2: KNN is a non-parametric algorithm.",
+      "question_latex": "Which of following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Linear support vector machine is a parametric algorithm.\n\\newline\n\n\\textit{S}\\textsubscript{2} : KNN is a non-parametric algorithm.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)S1: Linear support vector machine is a parametric because it can only produce linear boundaries.So,S1is true.S2: KNN is a non-parametric algorithm because it avoids a priori assumption about the shape of the class boundary and can thus adapt more closely to non-linear boundaries as the amount of training data increases.So,S2is true.",
+      "solution_latex": "(c)\n\\newline\n\n\\textit{S}\\textsubscript{1} : Linear support vector machine is a parametric because it can only produce linear boundaries.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{1} is true.\n\\newline\n\n\\textit{S}\\textsubscript{2} : KNN is a non-parametric algorithm because it avoids a priori assumption about the shape of the class boundary and can thus adapt more closely to non-linear boundaries as the amount of training data increases.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{2} is true."
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "In a linear regression model with 50 observations and 2 predictor variables, if the confidence level for a confidence interval is 95%, what is the degrees of freedom for the t-distribution?",
+      "question_latex": "In a linear regression model with 50 observations and 2 predictor variables, if the confidence level for a confidence interval is 95\\%, what is the degrees of freedom for the t-distribution?",
+      "options": [],
+      "answer": "47",
+      "solution_text": "47",
+      "solution_latex": "47\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is the correct way to preprocess the data for performing classification and regression?",
+      "question_latex": "Which of the following is the correct way to preprocess the data for performing classification and regression?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Normalize the data → PCA → training",
+          "latex": "Normalize the data $\\to$ PCA $\\to$ training"
+        },
+        {
+          "option": "B",
+          "text": "B.PCA → normalize PCA output → training",
+          "latex": "PCA $\\to$ normalize PCA output $\\to$ training"
+        },
+        {
+          "option": "C",
+          "text": "C.Normalize the data → PCA → normalize PCA output → training",
+          "latex": "Normalize the data $\\to$ PCA $\\to$ normalize PCA output $\\to$ training"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Need to always normalize the data first, if not PCA or other techniques that are used to reduce dimension will give different result.",
+      "solution_latex": "(a)\n\\newline\n\n\tNeed to always normalize the data first, if not PCA or other techniques that are used to reduce dimension will give different result."
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "In a linear regression model, if the Total Sum of Squares (TSS) is 100 and the Residual Sum of Squares (RSS) is 20, what is the coefficient of determination (R2)?",
+      "question_latex": "In a linear regression model, if the Total Sum of Squares (TSS) is 100 and the Residual Sum of Squares (RSS) is 20, what is the coefficient of determination (\\textit{R}\\textsuperscript{2})?",
+      "options": [],
+      "answer": "0.8",
+      "solution_text": "0.8",
+      "solution_latex": "0.8\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements regarding bias and variance are true?",
+      "question_latex": "Which of the following statements regarding bias and variance are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Models which overfit have a high bias and underfit have a high variance.",
+          "latex": "Models which overfit have a high bias and underfit have a high variance."
+        },
+        {
+          "option": "B",
+          "text": "B.Models which overfit have a high bias and underfit have a low variance.",
+          "latex": "Models which overfit have a high bias and underfit have a low variance."
+        },
+        {
+          "option": "C",
+          "text": "C.Models which overfit have a low bias and underfit have a high variance.",
+          "latex": "Models which overfit have a low bias and underfit have a high variance."
+        },
+        {
+          "option": "D",
+          "text": "D.Models which overfit have a low bias and underfit have a low variance.",
+          "latex": "Models which overfit have a low bias and underfit have a low variance."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Models which overfit have a high bias and underfit have a high variance.",
+      "solution_latex": "(a)\n\\newline\n\n\tModels which overfit have a high bias and underfit have a high variance."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "In a decision tree, if a node has 6 possible outcomes with probabilities 0.1, 0.2, 0.1, 0.2, 0.2 and 0.2.What is its Gini index?",
+      "question_latex": "In a decision tree, if a node has 6 possible outcomes with probabilities 0.1, 0.2, 0.1, 0.2, 0.2 and 0.2.\n\\newline\n\n\tWhat is its Gini index?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.16",
+          "latex": "0.16"
+        },
+        {
+          "option": "B",
+          "text": "B.0.20",
+          "latex": "0.20"
+        },
+        {
+          "option": "C",
+          "text": "C.0.82",
+          "latex": "0.82"
+        },
+        {
+          "option": "D",
+          "text": "D.1",
+          "latex": "1"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "How, can one address the bias-variance tradeoff in practice to enhance model performance?",
+      "question_latex": "How, can one address the bias-variance tradeoff in practice to enhance model performance?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.By increasing the complexity of the model.",
+          "latex": "By increasing the complexity of the model."
+        },
+        {
+          "option": "B",
+          "text": "B.By decreasing the complexity of the model.",
+          "latex": "By decreasing the complexity of the model."
+        },
+        {
+          "option": "C",
+          "text": "C.By collecting more training data.",
+          "latex": "By collecting more training data."
+        },
+        {
+          "option": "D",
+          "text": "D.By using a more complex optimization algorithm.",
+          "latex": "By using a more complex optimization algorithm."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)To address the bias-variance tradeoff, one can reduce model complexity by using simpler models, regularization techniques, or feature selection methods to prevent overfitting and improve generalization to unseen data.",
+      "solution_latex": "(b)\n\\newline\n\n\tTo address the bias-variance tradeoff, one can reduce model complexity by using simpler models, regularization techniques, or feature selection methods to prevent overfitting and improve generalization to unseen data."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of following statements is/are correct?",
+      "question_latex": "Which of following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Large K value implies less bias for K cross-validation.",
+          "latex": "Large K value implies less bias for K cross-validation."
+        },
+        {
+          "option": "B",
+          "text": "B.Large K-value implies more bias for K cross-validation.",
+          "latex": "Large K-value implies more bias for K cross-validation."
+        },
+        {
+          "option": "C",
+          "text": "C.Smaller K-value implies less variance for K cross-validation.",
+          "latex": "Smaller K-value implies less variance for K cross-validation."
+        },
+        {
+          "option": "D",
+          "text": "D.Large K-value implies more variance for K cross-validation.",
+          "latex": "Large K-value implies more variance for K cross-validation."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)• K cross-validation large K value implies less bias.• K cross-validation smaller K-value implies less variance.• K cross-validation large K-value implies more variance.",
+      "solution_latex": "(a, c, d)\n\\newline\n\n\t$\\bullet$ K cross-validation large K value implies less bias.\n\\newline\n\n\t$\\bullet$ K cross-validation smaller K-value implies less variance.\n\\newline\n\n\t$\\bullet$ K cross-validation large K-value implies more variance."
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "In a decision tree, if a node has 3 possible outcomes with probabilities 0.4, 0.3 and 0.3 what is the entropy? (Rounded up to 2 decimal)",
+      "question_latex": "In a decision tree, if a node has 3 possible outcomes with probabilities 0.4, 0.3 and 0.3 what is the entropy? (Rounded up to 2 decimal)",
+      "options": [],
+      "answer": "1.57",
+      "solution_text": "1.57",
+      "solution_latex": "1.57\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    }
+  ]
+}

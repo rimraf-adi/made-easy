@@ -1,0 +1,524 @@
+{
+  "num": 22,
+  "title": "Topicwise Test-1 Part Syllabus GATE 2026 DA Linear Algebra-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/043_Topicwise Test-1 Part Syllabus GATE 2026 DA Linear Algebra-1.html",
+  "question_count": 17,
+  "image_count": 64,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Ifcompute theL2- norm over [0, 2]",
+      "question_latex": "If \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} compute the \\textit{L}\\textsubscript{2} - norm over [0, 2]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:Which of the following is true?",
+      "question_latex": "Consider the following statements:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Let A be a real symmetricn×nmatrix. Ify ∈Rn, then eigenvectors corresponding todistinct eigenvalues are orthogonal.S2: Let A be a real symmetricn×nmatrix. Ify ∈Rn, the eigenvectors corresponding to thesame eigenvalue are orthogonal.Which of the following is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Let A be a real symmetric \\textit{n} $\\times$ \\textit{n} matrix. If \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}} y $\\in$ \\textit{R\\textsuperscript{n}}, then eigenvectors corresponding to\n\\newline\n\ndistinct eigenvalues are orthogonal.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Let A be a real symmetric \\textit{n} $\\times$ \\textit{n} matrix. If \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}} y $\\in$ \\textit{R\\textsuperscript{n}}, the eigenvectors corresponding to the\n\\newline\n\nsame eigenvalue are orthogonal.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "",
+      "solution_text": "(a)",
+      "solution_latex": "(a\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\n\n\n)"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Letand suppose the matrix with columnshas rank 3.Which of the following is/are true?",
+      "question_latex": "Let \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}} and suppose the matrix with columns \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}} has rank 3.\n\\newline\n\nWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.The column space of the matrix is a 3-D subspace ofR4.",
+          "latex": "The column space of the matrix is a 3-D subspace of \\textit{R}\\textsuperscript{4}."
+        },
+        {
+          "option": "D",
+          "text": "D.The null space is one-dimensional.",
+          "latex": "The null space is one-dimensional."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the set of column vector defined byWhich of the following statement is/are true?",
+      "question_latex": "Consider the set of column vector defined by\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\nWhich of the following statement is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.{[1, –1, 0, 0]T, [1, 0, –1, 0]T} is linearly independent set.",
+          "latex": "\\{[1, --1, 0, 0]\\textit{\\textsuperscript{T}}, [1, 0, --1, 0]\\textit{\\textsuperscript{T}}\\} is linearly independent set."
+        },
+        {
+          "option": "B",
+          "text": "B.{[1, –1, 0, 0]T, [1, 0, –1, 0]T} is a basis for subspaceX.",
+          "latex": "\\{[1, --1, 0, 0]\\textsuperscript{T}, [1, 0, --1, 0]\\textsuperscript{T}\\} is a basis for subspace \\textit{X}."
+        },
+        {
+          "option": "C",
+          "text": "C.Xis not a subspace ofR4.",
+          "latex": "\\textit{X} is not a subspace of \\textit{R}\\textsuperscript{4}."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "LetU⊂R3be the subspace defined by equation:Which of the following is/are correct?",
+      "question_latex": "Let \\textit{U} $\\subset$ \\textit{R}\\textsuperscript{3} be the subspace defined by equation:\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}\n\n\n\n\nWhich of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Uis a 2-dimensional subspace",
+          "latex": "\\textit{U} is a 2-dimensional subspace"
+        },
+        {
+          "option": "B",
+          "text": "B.Uis a 3-dimensional subspace",
+          "latex": "\\textit{U} is a 3-dimensional subspace"
+        },
+        {
+          "option": "C",
+          "text": "C.Uis null space of rank-2 matrix",
+          "latex": "\\textit{U} is null space of rank-2 matrix"
+        },
+        {
+          "option": "D",
+          "text": "D.Uis null space of rank-1 matrix",
+          "latex": "\\textit{U} is null space of rank-1 matrix"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "LetA∈R3 × 3, and supposeis a common basis for both the null space and left null space ofA.Determine the rank of the matrixA.",
+      "question_latex": "Let \\textit{A} $\\in$ \\textit{R}\\textsuperscript{3 $\\times$ 3}, and suppose \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n is a common basis for both the null space and left null space of \\textit{A}.\n\\newline\n\nDetermine the rank of the matrix \\textit{A}.",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "LetA∈R4 × 2be a matrix with linearly independent columns.Consider the matrix:Which of the following is true?",
+      "question_latex": "Let \\textit{A} $\\in$ \\textit{R}\\textsuperscript{4 $\\times$ 2} be a matrix with linearly independent columns.\n\\newline\n\nConsider the matrix:\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}}\n\n\n\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.Mis symmetric and idempotent",
+          "latex": "\\textit{M} is symmetric and idempotent"
+        },
+        {
+          "option": "C",
+          "text": "C.Mis invertible",
+          "latex": "\\textit{M} is invertible"
+        },
+        {
+          "option": "D",
+          "text": "D.M=ATA",
+          "latex": "\\textit{M} = \\textit{A\\textsuperscript{T} A}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following is/are true?",
+      "question_latex": "Which of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A matrix is singular if and only if 0 is characteristic root (eigenvalue) of the matrix.",
+          "latex": "A matrix is singular if and only if 0 is characteristic root (eigenvalue) of the matrix."
+        },
+        {
+          "option": "B",
+          "text": "B.A matrix is singular if and only if its determinant is not equal to zero.",
+          "latex": "A matrix is singular if and only if its determinant is not equal to zero."
+        },
+        {
+          "option": "C",
+          "text": "C.Multiplication of real valued square matrices is associative.",
+          "latex": "Multiplication of real valued square matrices is associative."
+        },
+        {
+          "option": "D",
+          "text": "D.Multiplication of real-value square matrices is cumulative.",
+          "latex": "Multiplication of real-value square matrices is cumulative."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Letbe a 2 × 2 matrix, suppose it satisfies the equation:Find the value of",
+      "question_latex": "Let \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n be a 2 $\\times$ 2 matrix, suppose it satisfies the equation:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}\n\n\n\n\n\n\nFind the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}",
+      "options": [],
+      "answer": "-2",
+      "solution_text": "-2",
+      "solution_latex": "-2\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Given 4 × 4 matrix:Find the rank of matrix.",
+      "question_latex": "Given 4 $\\times$ 4 matrix:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\nFind the rank of matrix.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A 3 × 3 matrixAhas rank 1Two vector are given in the null space ofA.Which of the following vectors also belongs to the null space ofA?",
+      "question_latex": "A 3 $\\times$ 3 matrix \\textit{A} has rank 1\n\\newline\n\nTwo vector are given in the null space of \\textit{A}.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\n\n\nWhich of the following vectors also belongs to the null space of \\textit{A}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0036.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0037.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0038.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Ifis a unit matrix of order 2 × 2, then trace ofAis __________.",
+      "question_latex": "If \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n is a unit matrix of order 2 $\\times$ 2, then trace of \\textit{A} is \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4",
+          "latex": "4"
+        },
+        {
+          "option": "B",
+          "text": "B.5",
+          "latex": "5"
+        },
+        {
+          "option": "C",
+          "text": "C.6",
+          "latex": "6"
+        },
+        {
+          "option": "D",
+          "text": "D.7",
+          "latex": "7"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Hamilton theorem states that a square matrix satisfies its own characteristic equation. Consider a matrixThe relation satisfied by the matrix is",
+      "question_latex": "Hamilton theorem states that a square matrix satisfies its own characteristic equation. Consider a matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n The relation satisfied by the matrix is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0044.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0047.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is true?",
+      "question_latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}\n\n\n\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0054.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following matrices is not invertible?",
+      "question_latex": "Which of the following matrices is not invertible?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0055.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0056.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0057.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0058.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0059.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "IfA=then for every positive integern,Anis equal to",
+      "question_latex": "If \\textit{A} =\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0060.png}\\end{center}\n then for every positive integer \\textit{n}, \\textit{A\\textsuperscript{n}} is equal to",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0061.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0062.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0063.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.Undefined",
+          "latex": "Undefined"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0064.png}\\end{center}"
+    }
+  ]
+}

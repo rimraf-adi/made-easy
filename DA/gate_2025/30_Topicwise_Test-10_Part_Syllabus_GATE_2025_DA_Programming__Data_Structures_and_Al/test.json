@@ -1,0 +1,524 @@
+{
+  "num": 30,
+  "title": "Topicwise Test-10 Part Syllabus GATE 2025 DA Programming, Data Structures and Algorithms-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/044_Topicwise Test-10 Part Syllabus GATE 2025 DA Programming, Data Structures and Algorithms-1.html",
+  "question_count": 17,
+  "image_count": 10,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following statements correctly initializes a list in Python?",
+      "question_latex": "Which of the following statements correctly initializes a list in Python?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.list = [1, 2, 3, 4]",
+          "latex": "list = [1, 2, 3, 4]"
+        },
+        {
+          "option": "B",
+          "text": "B.‘list = (1, 2, 3, 4)’",
+          "latex": "`list = (1, 2, 3, 4)'"
+        },
+        {
+          "option": "C",
+          "text": "C.list = list[(1, 2, 3, 4)]",
+          "latex": "list = list[(1, 2, 3, 4)]"
+        },
+        {
+          "option": "D",
+          "text": "D.‘list = {1: ‘a’, 2: ‘b’, 3: ‘c’, 4: ‘d’}’",
+          "latex": "`list = \\{1: `a', 2: `b', 3: `c', 4: `d'\\}'"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)The correct way to initialize a list in Python is using square brackets ‘[ ]’.Option (a) ‘list = [1, 2, 3, 4]’ initializes a list with four elements.",
+      "solution_latex": "(a, c)\n\\newline\n\n\tThe correct way to initialize a list in Python is using square brackets `[ ]'.\n\\newline\n\n\tOption (a) `list = [1, 2, 3, 4]' initializes a list with four elements."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the code given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the code given below the lists:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Binary search → Divide and conquer• Quick sort → Divide and conquer• Insertion sort → Comparison based• 0/1 Knapsack problem → Dynamic programming",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ Binary search $\\to$ Divide and conquer\n\\newline\n\n\t$\\bullet$ Quick sort $\\to$ Divide and conquer\n\\newline\n\n\t$\\bullet$ Insertion sort $\\to$ Comparison based\n\\newline\n\n\t$\\bullet$ 0/1 Knapsack problem $\\to$ Dynamic programming"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Given an array of n element [not necessarily distinct], find the time complexity of the most efficient algorithm which moves the maximum and minimum elements to rightmost [ending] position and left most position [starting] respectively.[Note:Only adjacent element can be swapped]",
+      "question_latex": "Given an array of n element [not necessarily distinct], find the time complexity of the most efficient algorithm which moves the maximum and minimum elements to rightmost [ending] position and left most position [starting] respectively.\n\\newline\n\n\t[\\textbf{Note:} Only adjacent element can be swapped]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(n)",
+          "latex": "Ο(\\textit{n})"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(logn)",
+          "latex": "Ο(log \\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(nlogn)",
+          "latex": "Ο(\\textit{n} log \\textit{n})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(1)",
+          "latex": "Ο(1)"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What does the following code snippet do?x = [1, 2, 3, 4]y = [i*2 for i in x if i%2 == 0]",
+      "question_latex": "What does the following code snippet do?\n\\newline\n\n\tx = [1, 2, 3, 4]\n\\newline\n\n\ty = [i*2 for i in x if i\\%2 == 0]",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Doubles the elements of list ‘x’",
+          "latex": "Doubles the elements of list `x'"
+        },
+        {
+          "option": "B",
+          "text": "B.Doubles the even elements of list ‘x’",
+          "latex": "Doubles the even elements of list `x'"
+        },
+        {
+          "option": "C",
+          "text": "C.Doubles all elements of list ‘x’",
+          "latex": "Doubles all elements of list `x'"
+        },
+        {
+          "option": "D",
+          "text": "D.Filters out odd elements of list ‘x’",
+          "latex": "Filters out odd elements of list `x'"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)This code snippet uses a list comprehension to create a new list ‘y’ containing the doubled values of even elements from list ‘x’.So, option (b) is correct.",
+      "solution_latex": "(b)\n\\newline\n\n\tThis code snippet uses a list comprehension to create a new list `y' containing the doubled values of even elements from list `x'.\n\\newline\n\n\tSo, option (b) is correct."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following sorting algorithm is best for a linked list data structure?",
+      "question_latex": "Which of the following sorting algorithm is best for a linked list data structure?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Quick sort",
+          "latex": "Quick sort"
+        },
+        {
+          "option": "B",
+          "text": "B.Merge sort",
+          "latex": "Merge sort"
+        },
+        {
+          "option": "C",
+          "text": "C.Bubble sort",
+          "latex": "Bubble sort"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "The inorder traversal of which tree will yield a sorted listing of elements of tree in",
+      "question_latex": "The inorder traversal of which tree will yield a sorted listing of elements of tree in",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Binary tree",
+          "latex": "Binary tree"
+        },
+        {
+          "option": "B",
+          "text": "B.Binary search tree",
+          "latex": "Binary search tree"
+        },
+        {
+          "option": "C",
+          "text": "C.Heaps",
+          "latex": "Heaps"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Since, in a binary search tree the value at parent is greater than every value in the left subtree of parent and is less than every value in the right subtree of parent.Therefore, this property guarantees that the inorder traversal of T will yield a sorted listing of the element of T.",
+      "solution_latex": "(b)\n\\newline\n\n\tSince, in a binary search tree the value at parent is greater than every value in the left subtree of parent and is less than every value in the right subtree of parent.\n\\newline\n\n\tTherefore, this property guarantees that the inorder traversal of T will yield a sorted listing of the element of T."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In a stack, if a user tries to remove an element from an empty stack is called ________.",
+      "question_latex": "In a stack, if a user tries to remove an element from an empty stack is called \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Under flow",
+          "latex": "Under flow"
+        },
+        {
+          "option": "B",
+          "text": "B.Empty collection",
+          "latex": "Empty collection"
+        },
+        {
+          "option": "C",
+          "text": "C.Over flow",
+          "latex": "Over flow"
+        },
+        {
+          "option": "D",
+          "text": "D.Garbage collection",
+          "latex": "Garbage collection"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "What will be the output of the following code:list1 = [10, 20, 30, 40, 50]list2 = [ ]list2 = lit 2 + list 1list2[0] = 100print(list2[0], list2[2])",
+      "question_latex": "What will be the output of the following code:\n\\newline\n\n\tlist1 = [10, 20, 30, 40, 50]\n\\newline\n\n\tlist2 = [ ]\n\\newline\n\n\tlist2 = lit 2 + list 1\n\\newline\n\n\tlist2[0] = 100\n\\newline\n\n\tprint(list2[0], list2[2])",
+      "options": [],
+      "answer": "10030",
+      "solution_text": "10030",
+      "solution_latex": "10030\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "How many statements are true ________?1. List is mutable2. Tuple is immutable3. Dictionary is mutable",
+      "question_latex": "How many statements are true \\_\\_\\_\\_\\_\\_\\_\\_?\n\\newline\n\n\t1. List is mutable\n\\newline\n\n\t2. Tuple is immutable\n\\newline\n\n\t3. Dictionary is mutable",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which data structure follows the Last In, First Out (LIFO) principle?",
+      "question_latex": "Which data structure follows the Last In, First Out (LIFO) principle?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Queue",
+          "latex": "Queue"
+        },
+        {
+          "option": "B",
+          "text": "B.Stack",
+          "latex": "Stack"
+        },
+        {
+          "option": "C",
+          "text": "C.Linked list",
+          "latex": "Linked list"
+        },
+        {
+          "option": "D",
+          "text": "D.Tree",
+          "latex": "Tree"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)The data structure that follows the Last In, First Out (LIFO) principle is the Stack. In a stack, the last element added is the first one to be removed.",
+      "solution_latex": "(b)\n\\newline\n\n\tThe data structure that follows the Last In, First Out (LIFO) principle is the Stack. In a stack, the last element added is the first one to be removed."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statement is/are correct?S1: Post order traversal takes Ο(V) time complexity for V vertices in a binary tree.S2: Pre order and post order traversal combination can always uniquely construct a binary tree.",
+      "question_latex": "Which of the following statement is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Post order traversal takes Ο(V) time complexity for V vertices in a binary tree.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Pre order and post order traversal combination can always uniquely construct a binary tree.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Construct unique binary tree inorder compulsory.",
+      "solution_latex": "(a)\n\\newline\n\n\tConstruct unique binary tree inorder compulsory."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statement is/are correct?",
+      "question_latex": "Which of the following statement is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Stack will be used to implement depth first tree traversal.",
+          "latex": "Stack will be used to implement depth first tree traversal."
+        },
+        {
+          "option": "B",
+          "text": "B.Worst case time complexity of searching an element in a binary search tree is Ο(n).",
+          "latex": "Worst case time complexity of searching an element in a binary search tree is Ο(\\textit{n})."
+        },
+        {
+          "option": "C",
+          "text": "C.Queue will be used to implement breadth fist tree.",
+          "latex": "Queue will be used to implement breadth fist tree."
+        },
+        {
+          "option": "D",
+          "text": "D.Breath First Search (BFS) time complexity is Ο(V + E).",
+          "latex": "Breath First Search (BFS) time complexity is Ο(V + E)."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a, b, c, d)",
+      "solution_latex": "(a, b, c, d)"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statement are correct?S1: Linear probing is easy to implement but it suffers from primary clustering.S2: Worst case time complexity to search an element in BST is Ο(log n).",
+      "question_latex": "Which of the following statement are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Linear probing is easy to implement but it suffers from primary clustering.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Worst case time complexity to search an element in BST is Ο(log n).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)S1: Linear probing suffers from primary clustering.",
+      "solution_latex": "(a)\n\\newline\n\n\\textit{S}\\textsubscript{1} : Linear probing suffers from primary clustering."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the time complexity of the ‘delete( )’ operation in a singly linked list?",
+      "question_latex": "What is the time complexity of the `delete( )' operation in a singly linked list?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(1)",
+          "latex": "Ο(1)"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(log n)",
+          "latex": "Ο(log n)"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(n)",
+          "latex": "Ο(\\textit{n})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(n2)",
+          "latex": "Ο(\\textit{n}\\textsuperscript{2})"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)In a singly linked list, the ‘delete( )’ operation (removing a node from the list) has a time complexity of Ο(n). This is because in the worst case, you may need to traverse the entire list to find the node to be deleted.",
+      "solution_latex": "(c)\n\\newline\n\n\tIn a singly linked list, the `delete( )' operation (removing a node from the list) has a time complexity of Ο(n). This is because in the worst case, you may need to traverse the entire list to find the node to be deleted."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Following function is used to reverse a single linked list:Select which of the following option provides the correct sequence of statements to be filled above.",
+      "question_latex": "Following function is used to reverse a single linked list:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\n\n\nSelect which of the following option provides the correct sequence of statements to be filled above.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Below of the following Python code?list_a = [1, 2, 3]list_b = [4, 5, 6]result_list = list_a * 2 + list_bprint(result_list)What will be sum of items when output is printed?",
+      "question_latex": "Below of the following Python code?\n\\newline\n\n\tlist\\_a = [1, 2, 3]\n\\newline\n\n\tlist\\_b = [4, 5, 6]\n\\newline\n\n\tresult\\_list = list\\_a * 2 + list\\_b\n\\newline\n\n\tprint(result\\_list)\n\\newline\n\n\tWhat will be sum of items when output is printed?",
+      "options": [],
+      "answer": "27",
+      "solution_text": "27• The ‘*’ operator duplicates the elements of a list. In this code, ‘list_a * 2’ duplicates the elements of ‘list_a’, resulting in ‘[1, 2, 3, 1, 2, 3]’.• Then, ‘list_a * 2 + list_b’ concatenates this duplicated list with ‘list_b’, resulting in ‘[1, 2, 3, 1, 2, 3, 4, 5, 6]’.",
+      "solution_latex": "27\n\\newline\n\n\t$\\bullet$ The `*' operator duplicates the elements of a list. In this code, `list\\_a * 2' duplicates the elements of `list\\_a', resulting in `[1, 2, 3, 1, 2, 3]'.\n\\newline\n\n\t$\\bullet$ Then, `list\\_a * 2 + list\\_b' concatenates this duplicated list with `list\\_b', resulting in `[1, 2, 3, 1, 2, 3, 4, 5, 6]'."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following inorder and postorder traversed:Inorder → 7, 14, 5, 2, 1, 9, 3, 6, 8, 4Preorder → 1, 5, 7, 14, 2, 4, 3, 9, 8, 6Find the post order traversal sequence:",
+      "question_latex": "Consider the following inorder and postorder traversed:\n\\newline\n\n\tInorder $\\to$ 7, 14, 5, 2, 1, 9, 3, 6, 8, 4\n\\newline\n\n\tPreorder $\\to$ 1, 5, 7, 14, 2, 4, 3, 9, 8, 6\n\\newline\n\n\tFind the post order traversal sequence:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.14, 7, 2, 5, 9, 8, 6, 3, 4, 1",
+          "latex": "14, 7, 2, 5, 9, 8, 6, 3, 4, 1"
+        },
+        {
+          "option": "B",
+          "text": "B.14, 7, 5, 2, 9, 8, 6, 3, 4, 1",
+          "latex": "14, 7, 5, 2, 9, 8, 6, 3, 4, 1"
+        },
+        {
+          "option": "C",
+          "text": "C.14, 7, 2, 5, 9, 6, 8, 3, 4, 1",
+          "latex": "14, 7, 2, 5, 9, 6, 8, 3, 4, 1"
+        },
+        {
+          "option": "D",
+          "text": "D.14, 7, 5, 2, 9, 6, 8, 3, 4, 1",
+          "latex": "14, 7, 5, 2, 9, 6, 8, 3, 4, 1"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    }
+  ]
+}

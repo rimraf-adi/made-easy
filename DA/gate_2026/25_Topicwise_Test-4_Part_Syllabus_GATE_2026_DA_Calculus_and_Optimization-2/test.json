@@ -1,0 +1,524 @@
+{
+  "num": 25,
+  "title": "Topicwise Test-4 Part Syllabus GATE 2026 DA Calculus and Optimization-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/067_Topicwise Test-4 Part Syllabus GATE 2026 DA Calculus and Optimization-2.html",
+  "question_count": 17,
+  "image_count": 41,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Given the functiondetermine the Taylor expansion off(x) aroundx= π upto the third non-zero term.Which of the following is correct?",
+      "question_latex": "Given the function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n determine the Taylor expansion of \\textit{f}(\\textit{x}) around \\textit{x} = $\\pi$ upto the third non-zero term.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Letf(x) = 3x3–x2+ 4x, determine the number of points wheref(x) has either local maxima or minima is ________?",
+      "question_latex": "Let \\textit{f}(\\textit{x}) = 3\\textit{x}\\textsuperscript{3} -- \\textit{x}\\textsuperscript{2} + 4\\textit{x}, determine the number of points where \\textit{f}(\\textit{x}) has either local maxima or minima is \\_\\_\\_\\_\\_\\_\\_\\_?",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0",
+      "solution_latex": "0\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "The maximum value off(x) =x(x– 1) (x– 2) in the interval [1, 2] is",
+      "question_latex": "The maximum value of \\textit{f} (\\textit{x}) = \\textit{x}(\\textit{x} -- 1) (\\textit{x} -- 2) in the interval [1, 2] is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–2.42",
+          "latex": "--2.42"
+        },
+        {
+          "option": "B",
+          "text": "B.–0.348",
+          "latex": "--0.348"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.0",
+          "latex": "0"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Givenf(x) = ln x, suppose that second degree Taylor polynomial aroundx= 1 is used. If we approximatef(2) using this polynomial, which of the following is the closest result?",
+      "question_latex": "Given \\textit{f} (\\textit{x}) = ln x, suppose that second degree Taylor polynomial around \\textit{x} = 1 is used. If we approximate \\textit{f} (2) using this polynomial, which of the following is the closest result?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.7",
+          "latex": "0.7"
+        },
+        {
+          "option": "B",
+          "text": "B.0.6",
+          "latex": "0.6"
+        },
+        {
+          "option": "C",
+          "text": "C.0.5",
+          "latex": "0.5"
+        },
+        {
+          "option": "D",
+          "text": "D.0.9",
+          "latex": "0.9"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A functionf(x) = 1 –x2+x3is defined in the closed interval [–1, 1]. The value ofxin the open interval (–1, 1) for which the mean value theorem is satisfied, is",
+      "question_latex": "A function \\textit{f}(\\textit{x}) = 1 -- \\textit{x}\\textsuperscript{2} + \\textit{x}\\textsuperscript{3} is defined in the closed interval [--1, 1]. The value of \\textit{x} in the open interval (--1, 1) for which the mean value theorem is satisfied, is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Letf(x) be a continuous and differentiable function, over all real numbers.f′(x) is the first derivative off(x).",
+      "question_latex": "Let \\textit{f} (\\textit{x}) be a continuous and differentiable function, over all real numbers.\n\\newline\n\n\\textit{f} ′(\\textit{x}) is the first derivative of \\textit{f} (\\textit{x}).\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.f(x) has two local maxima and one inflection point.",
+          "latex": "\\textit{f} (\\textit{x}) has two local maxima and one inflection point."
+        },
+        {
+          "option": "B",
+          "text": "B.f(x) is non increasing function from [A,C].",
+          "latex": "\\textit{f} (\\textit{x}) is non increasing function from [\\textit{A}, \\textit{C}]."
+        },
+        {
+          "option": "C",
+          "text": "C.PointA,B,Care real solution off(x).",
+          "latex": "Point \\textit{A}, \\textit{B}, \\textit{C} are real solution of \\textit{f} (\\textit{x})."
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)",
+      "solution_latex": "(b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the Taylor seriescentered atz0= 2 Which of the following statements are true regarding the radius of convergence?",
+      "question_latex": "Consider the Taylor series \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n centered at \\textit{z}\\textsubscript{0} = 2 Which of the following statements are true regarding the radius of convergence?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.If the Taylor series converges at z = 0 the radius of convergenceRis at least 2.",
+          "latex": "If the Taylor series converges at z = 0 the radius of convergence \\textit{R} is at least 2."
+        },
+        {
+          "option": "B",
+          "text": "B.If the Taylor series converges at z = 3 the radius of convergenceRis at least 1.",
+          "latex": "If the Taylor series converges at z = 3 the radius of convergence \\textit{R} is at least 1."
+        },
+        {
+          "option": "C",
+          "text": "C.It is possible for the Taylor series to converge at z = 0 and diverge at z = 3.",
+          "latex": "It is possible for the Taylor series to converge at z = 0 and diverge at z = 3."
+        },
+        {
+          "option": "D",
+          "text": "D.If the Taylor series converges at z = 0, the series must converge at all points inside the disk of radius 2 aroundz0= 2.",
+          "latex": "If the Taylor series converges at z = 0, the series must converge at all points inside the disk of radius 2 around \\textit{z}\\textsubscript{0} = 2."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)• If the Taylor series converges at z = 0 the radius of convergence must be at least the distancefrom z0= 2 to z = 0 which is 2. So, option (a) is true.• If the Taylor series converges at z = 3 the radius of convergence must be at least the distancefrom z0= 2 to z = 3 which is 1. So, option (b) is true.• It is impossible for the Taylor series to converge at z = 0 and diverge at z = 3 If the seriesconverges at z = 0 it will also converge at all points within the disk of radius 2, meaning itwould converge at z = 3 as well. So, option (c) is false.• If the Taylor series converges at z = 0 it will converge at all points within the disk of radius 2around z0= 2 meaning it will also converge at points inside this radius. So, option (d) is true.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n$\\bullet$ If the Taylor series converges at z = 0 the radius of convergence must be at least the distance\n\\newline\n\nfrom z\\textsubscript{0} = 2 to z = 0 which is 2. So, option (a) is true.\n\\newline\n\n$\\bullet$ If the Taylor series converges at z = 3 the radius of convergence must be at least the distance\n\\newline\n\nfrom z\\textsubscript{0} = 2 to z = 3 which is 1. So, option (b) is true.\n\\newline\n\n$\\bullet$ It is impossible for the Taylor series to converge at z = 0 and diverge at z = 3 If the series\n\\newline\n\nconverges at z = 0 it will also converge at all points within the disk of radius 2, meaning it\n\\newline\n\nwould converge at z = 3 as well. So, option (c) is false.\n\\newline\n\n$\\bullet$ If the Taylor series converges at z = 0 it will converge at all points within the disk of radius 2\n\\newline\n\naround z\\textsubscript{0} = 2 meaning it will also converge at points inside this radius. So, option (d) is true."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Considerf(x) =x4+ 4x3, then",
+      "question_latex": "Consider \\textit{f}(\\textit{x}) = \\textit{x}\\textsuperscript{4 }+ 4\\textit{x}\\textsuperscript{3}, then",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Local maxima atx= 0",
+          "latex": "Local maxima at \\textit{x} = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.Inflection point atx= –3",
+          "latex": "Inflection point at \\textit{x} = --3"
+        },
+        {
+          "option": "C",
+          "text": "C.Local minima atx= –3",
+          "latex": "Local minima at \\textit{x} = --3"
+        },
+        {
+          "option": "D",
+          "text": "D.Local maxima atx= 0",
+          "latex": "Local maxima at \\textit{x} = 0"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Let a, b ∈ R – {0} be such that the functionhas extreme values atx= –1 andx= 2.Statement 1:f has local maxima atx= –1 and local minima atx= 2.Statement 2:a = 1 and b =",
+      "question_latex": "Let a, b $\\in$ R -- \\{0\\} be such that the function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n has extreme values at \\textit{x} = --1 and \\textit{x} = 2.\n\\newline\n\n\\textbf{Statement 1:} f has local maxima at \\textit{x} = --1 and local minima at \\textit{x} = 2.\n\\newline\n\n\\textbf{Statement 2:} a = 1 and b = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Statement 1 is true statement 2 is false",
+          "latex": "Statement 1 is true statement 2 is false"
+        },
+        {
+          "option": "B",
+          "text": "B.Both statements are true, statement 2 imply statement 1.",
+          "latex": "Both statements are true, statement 2 imply statement 1."
+        },
+        {
+          "option": "C",
+          "text": "C.Both statements are true, statement 1 imply statement 2.",
+          "latex": "Both statements are true, statement 1 imply statement 2."
+        },
+        {
+          "option": "D",
+          "text": "D.Statements 1 is false, statement 2 is true.",
+          "latex": "Statements 1 is false, statement 2 is true."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Supposef(x) is continuous and differentiable on the interval [–9, 2],f(–9) = –6 andf′(x) < 3.Which is the largest possible value forf(2)?",
+      "question_latex": "Suppose \\textit{f}(\\textit{x}) is continuous and differentiable on the interval [--9, 2], \\textit{f}(--9) = --6 and \\textit{f}′(\\textit{x}) < 3.\n\\newline\n\nWhich is the largest possible value for \\textit{f}(2)?",
+      "options": [],
+      "answer": "26",
+      "solution_text": "26",
+      "solution_latex": "26\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "In the mean value theoremf(b) –f(a) = (b–a)f′(c) determiningclying between a andb, iff(x) =x(x– 1) (x– 2),a= 0 andb=(Upto 2 decimal places)",
+      "question_latex": "In the mean value theorem \\textit{f}(\\textit{b}) -- \\textit{f}(\\textit{a}) = (\\textit{b} -- \\textit{a}) \\textit{f} ′(\\textit{c}) determining \\textit{c} lying between a and \\textit{b}, if \\textit{f}(\\textit{x}) = \\textit{x}(\\textit{x} -- 1) (\\textit{x} -- 2), \\textit{a} = 0 and \\textit{b} =\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n (Upto 2 decimal places)",
+      "options": [],
+      "answer": "0.23",
+      "solution_text": "0.23 [0.22 - 0.24]",
+      "solution_latex": "0.23 [0.22 - 0.24]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Letf(x) = 3x3– 7x2+ 5x+ 6 is a real-valued function over the interval [0, 2].Which of the following is true?",
+      "question_latex": "Let \\textit{f}(\\textit{x}) = 3\\textit{x}\\textsuperscript{3} -- 7\\textit{x}\\textsuperscript{2} + 5\\textit{x} + 6 is a real-valued function over the interval [0, 2].\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.f(x) has only one local maxima.",
+          "latex": "\\textit{f}(x) has only one local maxima."
+        },
+        {
+          "option": "B",
+          "text": "B.f(x) has two local maxima.",
+          "latex": "\\textit{f}(\\textit{x}) has two local maxima."
+        },
+        {
+          "option": "C",
+          "text": "C.f(x) has only one local minima.",
+          "latex": "\\textit{f}(\\textit{x}) has only one local minima."
+        },
+        {
+          "option": "D",
+          "text": "D.f(x) has two local minima.",
+          "latex": "\\textit{f}(\\textit{x}) has two local minima."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A function is defined byf(x) = 2x3– 3x2– 12x+ 5 for –2 ≤x≤ 3. Which one of the following statements is true about this function?",
+      "question_latex": "A function is defined by \\textit{f}(\\textit{x}) = 2\\textit{x}\\textsuperscript{3} -- 3\\textit{x}\\textsuperscript{2} -- 12\\textit{x} + 5 for --2 $\\le$ \\textit{x} $\\le$ 3. Which one of the following statements is true about this function?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.function is decreasing for (–2, –1).",
+          "latex": "function is decreasing for (--2, --1)."
+        },
+        {
+          "option": "B",
+          "text": "B.function has a minima forx= –1.",
+          "latex": "function has a minima for \\textit{x} = --1."
+        },
+        {
+          "option": "C",
+          "text": "C.function has a maxima forx= 2.",
+          "latex": "function has a maxima for \\textit{x} = 2."
+        },
+        {
+          "option": "D",
+          "text": "D.function is decreasing for (–1, 2).",
+          "latex": "function is decreasing for (--1, 2)."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Supposef(x) is a function, such thatf′(x) = 8x7 f ″(x) = 56x6.Which of the following is/are true about behaviour off(x) atx= 0?",
+      "question_latex": "Suppose \\textit{f}(\\textit{x}) is a function, such that \\textit{f}′(\\textit{x}) = 8x7 f ″(\\textit{x}) = 56x6.\n\\newline\n\nWhich of the following is/are true about behaviour of \\textit{f}(\\textit{x}) at \\textit{x} = 0?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.x= 0 is a local minimum by first derivative test.",
+          "latex": "\\textit{x} = 0 is a local minimum by first derivative test."
+        },
+        {
+          "option": "B",
+          "text": "B.The second derivative text fails atx= 0.",
+          "latex": "The second derivative text fails at \\textit{x} = 0."
+        },
+        {
+          "option": "C",
+          "text": "C.The pointx= 0 is an inflection point off(x).",
+          "latex": "The point \\textit{x} = 0 is an inflection point of \\textit{f}(\\textit{x})."
+        },
+        {
+          "option": "D",
+          "text": "D.Higher order derivative is not required in this case.",
+          "latex": "Higher order derivative is not required in this case."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Find the coefficient of (x– 2)3in the Taylor series expansion off(x) = log (1 –x) aboutx= 2.",
+      "question_latex": "Find the coefficient of (\\textit{x} -- 2)\\textsuperscript{3} in the Taylor series expansion of \\textit{f}(\\textit{x}) = log (1 -- \\textit{x}) about \\textit{x} = 2.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Given the functionf(x) = 2x3– 15ax2+ 36a2x+ 1, where a > 0, the function has a local maximum atx=x1and a local minimum atFind the value ofa.",
+      "question_latex": "Given the function \\textit{f} (\\textit{x}) = 2\\textit{x}\\textsuperscript{3} -- 15a\\textit{x}\\textsuperscript{2} + 36a\\textsuperscript{2} \\textit{x} + 1, where a > 0, the function has a local maximum at \\textit{x} = \\textit{x}\\textsubscript{1} and a local minimum at \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0034.png}} Find the value of \\textit{a}.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Let f(z) be a complex function.Consider the following two statements:S1: A point z0 is a singularity off(z) iff(z) is not analytic at z0.S2: A singularity z0is called an isolated singularity iff(z) is analytic on the deleted disk 0 < |z – z0| <rfor somer> 0.Which of the following is/are true?",
+      "question_latex": "Let f(z) be a complex function.\n\\newline\n\nConsider the following two statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : A point z0 is a singularity of \\textit{f}(\\textit{z}) if \\textit{f}(\\textit{z}) is not analytic at z\\textsubscript{0}.\n\\newline\n\n\\textit{S}\\textsubscript{2} : A singularity z\\textsubscript{0} is called an isolated singularity if \\textit{f(z}) is analytic on the deleted disk 0 < |z -- z\\textsubscript{0}| < \\textit{r} for some \\textit{r} > 0.\n\\newline\n\nWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1is true",
+          "latex": "Only \\textit{S}\\textsubscript{1} is true"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2is true",
+          "latex": "Only \\textit{S}\\textsubscript{2} is true"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2are true",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} are true"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2is true",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2} is true"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    }
+  ]
+}

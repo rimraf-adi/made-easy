@@ -1,0 +1,566 @@
+{
+  "num": 33,
+  "title": "Topicwise Test-12 Part Syllabus GATE 2026 DA Database Management and Warehouse",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/049_Topicwise Test-12 Part Syllabus GATE 2026 DA Database Management and Warehouse.html",
+  "question_count": 17,
+  "image_count": 27,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following statements about the ER (Entity-Relationship) model are correct?",
+      "question_latex": "Which of the following statements about the ER (Entity-Relationship) model are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Weak entities must always participate in a total and identifying relationship with their owner entity.",
+          "latex": "Weak entities must always participate in a total and identifying relationship with their owner entity."
+        },
+        {
+          "option": "B",
+          "text": "B.Multi-valued attributes are represented using double ovals in ER diagrams.",
+          "latex": "Multi-valued attributes are represented using double ovals in ER diagrams."
+        },
+        {
+          "option": "C",
+          "text": "C.A derived attribute can be directly stored in a database to avoid recomputation overhead.",
+          "latex": "A derived attribute can be directly stored in a database to avoid recomputation overhead."
+        },
+        {
+          "option": "D",
+          "text": "D.A generalization captures the “is-a” relationship between a higher-level entity and lowerlevel sub-entities.",
+          "latex": "A generalization captures the ``is-a'' relationship between a higher-level entity and lowerlevel sub-entities."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)Derived attributes are not stored, as they are calculated from stored attributes.",
+      "solution_latex": "(a, b, d)\n\\newline\n\nDerived attributes are not stored, as they are calculated from stored attributes."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Match the constraints inColumn-Aconstraints with their correct types inColumn-Bconstraints type.",
+      "question_latex": "Match the constraints in \\textbf{Column-A} constraints with their correct types in \\textbf{Column-B} constraints type.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(d)• Not null → Domain Constraint• Unique → Key Constraint• Foreign key → Referential Integrity• Primary key → Entity Integrity",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ Not null $\\to$ Domain Constraint\n\\newline\n\n$\\bullet$ Unique $\\to$ Key Constraint\n\\newline\n\n$\\bullet$ Foreign key $\\to$ Referential Integrity\n\\newline\n\n$\\bullet$ Primary key $\\to$ Entity Integrity"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the roles of different schema levels in a DBMS and their respective mappings. Which of the following statements are correct?A. External-conceptual mapping deals with views and logical restructuring without altering storage.B. Conceptual-internal mapping may involve file formats and compression strategies.C. Internal schema changes affect logical relationships stored in conceptual schema.D. Logical data independence allows modifying how data is stored physically.",
+      "question_latex": "Consider the roles of different schema levels in a DBMS and their respective mappings. Which of the following statements are correct?\n\\newline\n\nA. External-conceptual mapping deals with views and logical restructuring without altering storage.\n\\newline\n\nB. Conceptual-internal mapping may involve file formats and compression strategies.\n\\newline\n\nC. Internal schema changes affect logical relationships stored in conceptual schema.\n\\newline\n\nD. Logical data independence allows modifying how data is stored physically.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A, C only",
+          "latex": "A, C only"
+        },
+        {
+          "option": "B",
+          "text": "B.A, B only",
+          "latex": "A, B only"
+        },
+        {
+          "option": "C",
+          "text": "C.B, D only",
+          "latex": "B, D only"
+        },
+        {
+          "option": "D",
+          "text": "D.A, B, and D only",
+          "latex": "A, B, and D only"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Logical data independence ensures that conceptual schema remains unaffected by internal changes.Physical data independence, allows modifying storage structures (internal schema) without changing the logical schema.",
+      "solution_latex": "(b)\n\\newline\n\nLogical data independence ensures that conceptual schema remains unaffected by internal changes.\n\\newline\n\nPhysical data independence, allows modifying storage structures (internal schema) without changing the logical schema."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following schema:The key fields are underlined, and the domain of each field is listed after the field name. Therefore sid is the key for Suppliers, pid is the key for Parts, and sid and pid together form the key for Catalog. The Catalog relation lists the prices charged for parts by Suppliers.Which of the following queries correctly returns the names of suppliers who supply all red parts?",
+      "question_latex": "Consider the following schema:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\nThe key fields are underlined, and the domain of each field is listed after the field name. Therefore sid is the key for Suppliers, pid is the key for Parts, and sid and pid together form the key for Catalog. The Catalog relation lists the prices charged for parts by Suppliers.\n\\newline\n\nWhich of the following queries correctly returns the names of suppliers who supply all red parts?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)(b) Only checks if a supplier supplies exclusively red parts (not all).(d) Redundant/incorrect GROUP BY/HAVING with otherwise correct logic.",
+      "solution_latex": "(a, c)\n\\newline\n\n(b) Only checks if a supplier supplies exclusively red parts (not all).\n\\newline\n\n(d) Redundant/incorrect GROUP BY/HAVING with otherwise correct logic."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "In a universally database, there are entity sets: Student (SID, Name, Dept), Professor (PID, Name Dept), Cource (CID, Title) and Project (ProjID, Topic). Student register for courses, each registration includes grade. Every student is registered in atleast one course, while some courses may have no registration. Each course is taught by exactly one professor, though same professor may not teach any course. Projects one assigned to one professor and involves one or more students, while each student is involved in atmost one project. The relation model with minimum number of relations is to be derived with suitable foreign keys and constraints. Which of the following statements is true?",
+      "question_latex": "In a universally database, there are entity sets: Student (SID, Name, Dept), Professor (PID, Name Dept), Cource (CID, Title) and Project (ProjID, Topic). Student register for courses, each registration includes grade. Every student is registered in atleast one course, while some courses may have no registration. Each course is taught by exactly one professor, though same professor may not teach any course. Projects one assigned to one professor and involves one or more students, while each student is involved in atmost one project. The relation model with minimum number of relations is to be derived with suitable foreign keys and constraints. Which of the following statements is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A total of five relations are required to implement the schema, including five foreign keys.",
+          "latex": "A total of five relations are required to implement the schema, including five foreign keys."
+        },
+        {
+          "option": "B",
+          "text": "B.The teacher relationship is optimally implement by adding PID as a foreign key in course table with ON DELETE CASCADE.",
+          "latex": "The teacher relationship is optimally implement by adding PID as a foreign key in course table with ON DELETE CASCADE."
+        },
+        {
+          "option": "C",
+          "text": "C.A registration table must have a composite key (SID, CID) and store an additional attribute “Grade”.",
+          "latex": "A registration table must have a composite key (SID, CID) and store an additional attribute ``Grade''."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following relations in a library database:Books(bookId: integer, title: string, genre: string)Authors(authorId: integer, name: string)WrittenBy(bookId: integer, authorId: integer)Where each book has a unique bookId, and each author has a unique authorId. The WrittenByrelation links authors to the books they have written.The relational algebra expression:What does the above relational algebra expression represent?",
+      "question_latex": "Consider the following relations in a library database:\n\\newline\n\nBooks(bookId: integer, title: string, genre: string)\n\\newline\n\nAuthors(authorId: integer, name: string)\n\\newline\n\nWrittenBy(bookId: integer, authorId: integer)\n\\newline\n\nWhere each book has a unique bookId, and each author has a unique authorId. The WrittenBy\n\\newline\n\nrelation links authors to the books they have written.\n\\newline\n\nThe relational algebra expression:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\nWhat does the above relational algebra expression represent?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Books that are missing at least one author who has written fiction books.",
+          "latex": "Books that are missing at least one author who has written fiction books."
+        },
+        {
+          "option": "B",
+          "text": "B.Books that are written by all authors who have written fiction books.",
+          "latex": "Books that are written by all authors who have written fiction books."
+        },
+        {
+          "option": "C",
+          "text": "C.Books that have no authors in common with any fiction books.",
+          "latex": "Books that have no authors in common with any fiction books."
+        },
+        {
+          "option": "D",
+          "text": "D.Books that are written by exactly one author of fiction books.",
+          "latex": "Books that are written by exactly one author of fiction books."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)(b) The expression finds the opposite - books NOT written by all fiction authors.(c) The books may share some authors with fiction books, just not all.(d) The expression doesn't count authors, just identifies missing ones.",
+      "solution_latex": "(a)\n\\newline\n\n(b) The expression finds the opposite - books NOT written by all fiction authors.\n\\newline\n\n(c) The books may share some authors with fiction books, just not all.\n\\newline\n\n(d) The expression doesn't count authors, just identifies missing ones."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following instances of relationsX,Y,Z.Where, only the common attributes in the following relation may refer to another relations attribute with the same name “ON CASCADE DELETE”.Which of the following is correct?",
+      "question_latex": "Consider the following instances of relations \\textit{X}, \\textit{Y}, \\textit{Z}.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\nWhere, only the common attributes in the following relation may refer to another relations attribute with the same name ``ON CASCADE DELETE''.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.DELETE ONX, results in cascade delete inY.",
+          "latex": "DELETE ON \\textit{X}, results in cascade delete in \\textit{Y}."
+        },
+        {
+          "option": "B",
+          "text": "B.DELETE ONY, results in cascade delete in Z but not inX.",
+          "latex": "DELETE ON \\textit{Y}, results in cascade delete in Z but not in \\textit{X}."
+        },
+        {
+          "option": "C",
+          "text": "C.DELETE ON Z, do not affects other relations.",
+          "latex": "DELETE ON Z, do not affects other relations."
+        },
+        {
+          "option": "D",
+          "text": "D.DELETE ON Z, affects tuples in relationYbut notX.",
+          "latex": "DELETE ON Z, affects tuples in relation \\textit{Y} but not \\textit{X}."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Their might be a referential relation between relation, but it is not guaranteed so deletion in onerelation does not affects other.",
+      "solution_latex": "(c)\n\\newline\n\nTheir might be a referential relation between relation, but it is not guaranteed so deletion in one\n\\newline\n\nrelation does not affects other."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following SQL statements:Which of the following SQL statements will not generate any error message?(i) SELECT DEPT, COMMISSION FROM EMP WHERE SALARY > 7000 GROUP BY DEPTHAVING COMMISSION > 200;(ii) SELECT EMPNAME, SALARY FROM EMP WHERE COMMISSION = NULL AND DEPT =‘IT’;(iii) SELECT * FROM EMP WHERE SALARY BETWEEN 6000 AND 8000 GROUP BY DEPT ORDERBY EMPID;(iv)SELECT EMPNAME, DEPT FROM EMP WHERE COMMISSION IS NOT NULL AND SALARY> 6000;",
+      "question_latex": "Consider the following SQL statements:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\nWhich of the following SQL statements will not generate any error message?\n\\newline\n\n(i) SELECT DEPT, COMMISSION FROM EMP WHERE SALARY > 7000 GROUP BY DEPT\n\\newline\n\nHAVING COMMISSION > 200;\n\\newline\n\n(ii) SELECT EMPNAME, SALARY FROM EMP WHERE COMMISSION = NULL AND DEPT =\n\\newline\n\n`IT';\n\\newline\n\n(iii) SELECT * FROM EMP WHERE SALARY BETWEEN 6000 AND 8000 GROUP BY DEPT ORDER\n\\newline\n\nBY EMPID;\n\\newline\n\n(iv)SELECT EMPNAME, DEPT FROM EMP WHERE COMMISSION IS NOT NULL AND SALARY\n\\newline\n\n> 6000;",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(ii) and (iii)",
+          "latex": "(ii) and (iii)"
+        },
+        {
+          "option": "B",
+          "text": "B.(iv) and (iii)",
+          "latex": "(iv) and (iii)"
+        },
+        {
+          "option": "C",
+          "text": "C.(i), (iii) and (iv)",
+          "latex": "(i), (iii) and (iv)"
+        },
+        {
+          "option": "D",
+          "text": "D.Only (iv)",
+          "latex": "Only (iv)"
+        }
+      ],
+      "answer": "D,A,B,C",
+      "solution_text": "(d)(a) This query is incorrect. HAVING is used to filter after a GROUP BY operation and workswith aggregated function.(b) This query is incorrect. You cannot use = to compare with NULL. The correct way is to use ISNULL for such comparisons (i.e., COMMISSION IS NULL).(c) This query is incorrect. There is a syntax error in the SELECT clause (* is invalid). Additionally,if you use GROUP BY, the columns in the SELECT statement must be part of the GROUP BYclause).(d) This query is valid. It properly checks for non-NULL values in the COMMISSION column andensures SALARY is greater than 6000.",
+      "solution_latex": "(d)\n\\newline\n\n(a) This query is incorrect. HAVING is used to filter after a GROUP BY operation and works\n\\newline\n\nwith aggregated function.\n\\newline\n\n(b) This query is incorrect. You cannot use = to compare with NULL. The correct way is to use IS\n\\newline\n\nNULL for such comparisons (i.e., COMMISSION IS NULL).\n\\newline\n\n(c) This query is incorrect. There is a syntax error in the SELECT clause (* is invalid). Additionally,\n\\newline\n\nif you use GROUP BY, the columns in the SELECT statement must be part of the GROUP BY\n\\newline\n\nclause).\n\\newline\n\n(d) This query is valid. It properly checks for non-NULL values in the COMMISSION column and\n\\newline\n\nensures SALARY is greater than 6000."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Tables: A(X, Y), B(Y, Z)• A has 50 rows.• B has 10 distinct values of Y, each appearing 5 times.• Natural join:produces 100 rows.If one row is picked at random from the join, what’s the probability that its Y value appears morethan once in the joined result?",
+      "question_latex": "Tables: A(X, Y), B(Y, Z)\n\\newline\n\n$\\bullet$ A has 50 rows.\n\\newline\n\n$\\bullet$ B has 10 distinct values of Y, each appearing 5 times.\n\\newline\n\n$\\bullet$ Natural join: \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}} produces 100 rows.\n\\newline\n\nIf one row is picked at random from the join, what's the probability that its Y value appears more\n\\newline\n\nthan once in the joined result?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.0.9",
+          "latex": "0.9"
+        },
+        {
+          "option": "C",
+          "text": "C.0.5",
+          "latex": "0.5"
+        },
+        {
+          "option": "D",
+          "text": "D.0.1",
+          "latex": "0.1"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)A has 50 rows → so 50 values of Y.B has 10 distinct Y values, each appearing 5 times.Natural join happens on Y.For join output to be 100 rows, some Y values from A must match those in B. Since each Y in B has5 rows, any matching Y from A will be joined with all 5 → that Y will appear 5 times in the result.So, each Y in the join result appears more than once, hence probability = 1.",
+      "solution_latex": "(a)\n\\newline\n\nA has 50 rows $\\to$ so 50 values of Y.\n\\newline\n\nB has 10 distinct Y values, each appearing 5 times.\n\\newline\n\nNatural join happens on Y.\n\\newline\n\nFor join output to be 100 rows, some Y values from A must match those in B. Since each Y in B has\n\\newline\n\n5 rows, any matching Y from A will be joined with all 5 $\\to$ that Y will appear 5 times in the result.\n\\newline\n\nSo, each Y in the join result appears more than once, hence probability = 1."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following relation:Which of the following is/are true?",
+      "question_latex": "Consider the following relation:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\n\n\nWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.All of these",
+          "latex": "All of these"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)(R–S) operations is not computable, as domain ofR.A,S.CandR.B,S.Dare different.",
+      "solution_latex": "(a, c)\n\\newline\n\n(\\textit{R} -- \\textit{S}) operations is not computable, as domain of \\textit{R}.\\textit{A}, \\textit{S}.\\textit{C} and \\textit{R}.\\textit{B}, \\textit{S}.\\textit{D} are different."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following relation schema:Following insert operation performed on then.Which of the following is true?",
+      "question_latex": "Consider the following relation schema:\n\\newline\n\nFollowing insert operation performed on then.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\n\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6 rows and 6 columns in final relation.",
+          "latex": "6 rows and 6 columns in final relation."
+        },
+        {
+          "option": "B",
+          "text": "B.4 rows and 4 columns in final relation.",
+          "latex": "4 rows and 4 columns in final relation."
+        },
+        {
+          "option": "C",
+          "text": "C.6 rows and 4 columns in final relation.",
+          "latex": "6 rows and 4 columns in final relation."
+        },
+        {
+          "option": "D",
+          "text": "D.4 rows and 6 columns in final relation.",
+          "latex": "4 rows and 6 columns in final relation."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Given the following contents of Student relation:Which of the following is true?",
+      "question_latex": "Given the following contents of Student relation:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Query 1 and Query 2 result in equal tuples.",
+          "latex": "Query 1 and Query 2 result in equal tuples."
+        },
+        {
+          "option": "B",
+          "text": "B.Query 3 result is empty relation, but not Query 1 and Query 2.",
+          "latex": "Query 3 result is empty relation, but not Query 1 and Query 2."
+        },
+        {
+          "option": "C",
+          "text": "C.Query 2 result in less number of tuples than Query 1.",
+          "latex": "Query 2 result in less number of tuples than Query 1."
+        },
+        {
+          "option": "D",
+          "text": "D.Query 3 result the name of student got highest marks.",
+          "latex": "Query 3 result the name of student got highest marks."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following two relations:Which of the following tuples will not appear in the result of the Full Outer Join?",
+      "question_latex": "Consider the following two relations:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}\n\n\n\n\nWhich of the following tuples will not appear in the result of the Full Outer Join?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(1, John, NULL)",
+          "latex": "(1, John, NULL)"
+        },
+        {
+          "option": "B",
+          "text": "B.(3, Sara, HR)",
+          "latex": "(3, Sara, HR)"
+        },
+        {
+          "option": "C",
+          "text": "C.(4, Laura, Sales)",
+          "latex": "(4, Laura, Sales)"
+        },
+        {
+          "option": "D",
+          "text": "D.(5, NULL, Sales)",
+          "latex": "(5, NULL, Sales)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following Saler database and the relation in it.How many tuples will be in the output of the above SQL query ________.",
+      "question_latex": "Consider the following Saler database and the relation in it.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\n\n\nHow many tuples will be in the output of the above SQL query \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0Inner query counting the number of tuples returned result.So, when no tuples present in inner query to return out, count(*) result ‘0’, which means, thereexist a value.Hence “NOT EXIST” always return false and print no tuples.",
+      "solution_latex": "0\n\\newline\n\nInner query counting the number of tuples returned result.\n\\newline\n\nSo, when no tuples present in inner query to return out, count(*) result `0', which means, there\n\\newline\n\nexist a value.\n\\newline\n\nHence ``NOT EXIST'' always return false and print no tuples."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the join of a relationRwithS.If R hasmtuples andShas n tuples.The join attribute is a primary key inRand a foreign key inS.If the right outer joinis performed, then the maximum and minimum sizes of the right are:",
+      "question_latex": "Consider the join of a relation \\textit{R} with \\textit{S}.\n\\newline\n\nIf R has \\textit{m} tuples and \\textit{S} has n tuples.\n\\newline\n\nThe join attribute is a primary key in \\textit{R} and a foreign key in \\textit{S}.\n\\newline\n\nIf the right outer join \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0022.png}} is performed, then the maximum and minimum sizes of the right are:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.m+n, 0",
+          "latex": "\\textit{m} + \\textit{n}, 0"
+        },
+        {
+          "option": "B",
+          "text": "B.m+n– 1,n",
+          "latex": "\\textit{m} + \\textit{n} -- 1, \\textit{n}"
+        },
+        {
+          "option": "C",
+          "text": "C.mn,m",
+          "latex": "\\textit{mn}, \\textit{m}"
+        },
+        {
+          "option": "D",
+          "text": "D.m+n,n",
+          "latex": "\\textit{m} + \\textit{n}, \\textit{n}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Right outer join have maximumm+n– 1 tuple and minimum ‘n’ tuples.",
+      "solution_latex": "(b)\n\\newline\n\nRight outer join have maximum \\textit{m} + \\textit{n} -- 1 tuple and minimum `\\textit{n}' tuples."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Suppose relationR(ABC) has the tuples:How many tuples resulted by given Relational Algebra expression?",
+      "question_latex": "Suppose relation \\textit{R}(\\textit{ABC}) has the tuples:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n\n\n\n\nHow many tuples resulted by given Relational Algebra expression?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6",
+          "latex": "6"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following relational schema and instanceR(A,B,C):The number of tuples resulted by given SQL query ________.",
+      "question_latex": "Consider the following relational schema and instance \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}):\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n\n\n\n\nThe number of tuples resulted by given SQL query \\_\\_\\_\\_\\_\\_\\_\\_.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.3",
+          "latex": "3"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.0",
+          "latex": "0"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Inner query result not empty so all records ofRin result.",
+      "solution_latex": "(b)\n\\newline\n\nInner query result not empty so all records of \\textit{R} in result."
+    }
+  ]
+}

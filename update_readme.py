@@ -28,23 +28,58 @@ def get_paper_rows(folder):
     return rows
 
 def main():
-    r26 = get_paper_rows("gate_2026_ec")
-    r25 = get_paper_rows("gate_2025_ec")
+    BRANCHES = {
+        "EC": "Electronics Engineering",
+        "DA": "Data Science and Artificial Intelligence"
+    }
+    
+    total_papers = 0
+    total_qs = 0
+    total_imgs = 0
+    
+    catalog_lines = []
+    
+    for branch, branch_name in BRANCHES.items():
+        for year in ["2026", "2025"]:
+            folder = os.path.join(branch, f"gate_{year}")
+            rows = get_paper_rows(folder)
+            
+            if not rows:
+                continue
+                
+            papers = len(rows)
+            qs = sum(int(r[2]) for r in rows if r[2] != 'N/A')
+            imgs = sum(int(r[3]) for r in rows if r[3] != 'N/A')
+            
+            total_papers += papers
+            total_qs += qs
+            total_imgs += imgs
+            
+            catalog_lines.extend([
+                "",
+                "---",
+                "",
+                f"### GATE {year} {branch_name} ({branch}) ({papers} Papers)",
+                "",
+                "| # | Test Title | Folder Link | Qs | Diagrams | Question Paper | Solution Booklet |",
+                "| :-: | :--- | :--- | :-: | :-: | :-: | :-: |"
+            ])
+            for idx, (title, rel_path, qcount, imgcount) in enumerate(rows, 1):
+                bname = os.path.basename(rel_path)
+                catalog_lines.append(f"| {idx:02d} | {title} | [`{bname}`]({rel_path}) | {qcount} | {imgcount} | [`test.pdf`]({rel_path}/test.pdf) | [`solution.pdf`]({rel_path}/solution.pdf) |")
 
     lines = [
-        "# BIJZLI EASY / MADE EASY GATE Electronics Engineering Test Series",
+        "# BIJZLI EASY / MADE EASY GATE Test Series Archive",
         "",
-        "Comprehensive offline archive and formal LaTeX/PDF compilation of the **GATE 2026** and **GATE 2025** Online Test Series for Electronics & Communication Engineering (EC), scraped directly from the test portal.",
+        "Comprehensive offline archive and formal LaTeX/PDF compilation of the **GATE Online Test Series**, scraped directly from the test portal.",
         "",
         "---",
         "",
         "## 📊 Summary Overview",
         "",
-        "| Test Series | Papers | Total Questions | Extracted PNG Images | Question Papers (`test.pdf`) | Solution Booklets (`solution.pdf`) | Total PDFs |",
-        "| :--- | :---: | :---: | :---: | :---: | :---: | :---: |",
-        "| **GATE 2026 EC** | **50** | 1,799 | 4,643 | 50 / 50 | 50 / 50 | **100** |",
-        "| **GATE 2025 EC** | **48** | 1,584 | 5,002 | 48 / 48 | 48 / 48 | **96** |",
-        "| **Grand Total** | **98** | **3,383** | **9,645** | **98 / 98 (100%)** | **98 / 98 (100%)** | **196 / 196 (100%)** |",
+        f"| Branches | Papers | Total Questions | Extracted PNG Images | Question Papers (`test.pdf`) | Solution Booklets (`solution.pdf`) | Total PDFs |",
+        f"| :--- | :---: | :---: | :---: | :---: | :---: | :---: |",
+        f"| **EC, DA** | **{total_papers}** | **{total_qs:,}** | **{total_imgs:,}** | **{total_papers} / {total_papers} (100%)** | **{total_papers} / {total_papers} (100%)** | **{total_papers*2} / {total_papers*2} (100%)** |",
         "",
         "---",
         "",
@@ -56,13 +91,13 @@ def main():
         "- **Exam-Mock Format**: Ideal for timed mock practice under realistic test conditions.",
         "- **Formal Typography**: Clean, black-and-white, ink-friendly layout without colored cards or visual distractions.",
         "- **Question Headers**: Formal minipages displaying question number, category (`MCQ`, `MSQ`, `NAT`), marking scheme (`+1 / -0.33`, `+2 / -0.66`), and subject/topic tags.",
-        "- **Embedded Visuals**: High-resolution circuit diagrams, signal waveforms, and mathematical figures embedded via `\\includegraphics`.",
+        "- **Embedded Visuals**: High-resolution circuit diagrams, signal waveforms, and mathematical figures embedded via `\includegraphics`.",
         "- **Answer Concealment**: **Zero** answers or solutions are revealed in the question body.",
         "- **Answer Key Grid**: A clean, compact 4-column answer key table is provided on the final page of each test paper.",
         "",
         "### 2. Solution Booklet (`solution.pdf` & `solution.tex`)",
         "- **Complete Reference & Revision**: Designed for detailed post-exam analysis and deep study.",
-        "- **Full Problem Restatement**: Complete question statement, metadata, tags, and options for self-contained reading.",
+        "- **No Repeated Questions**: Only solutions! Question Number, Metadata, Correct Answer, Step-by-Step Derivations & Diagrams.",
         "- **Clear Answer Line**: Formal bold correct answer indication (`Correct Answer: D` or NAT numerical value/range).",
         "- **Step-by-Step Solutions**: Detailed theoretical derivations, circuit step-by-step calculations, and annotated solution diagrams.",
         "",
@@ -81,59 +116,23 @@ def main():
         "├── scraper.py                  # Full test scraper CLI (Python)",
         "├── split_generator.py          # Generates formal test.tex/solution.tex & compiles PDFs",
         "│",
-        "├── gate_2026_ec/               # GATE 2026 Series (50 Papers, 100 PDFs)",
-        "│   ├── manifest.json           # Series manifest metadata",
-        "│   ├── 01_Advance_Level_Test-1_Full_Syllabus_GATE_2026_EC/",
-        "│   │   ├── test.pdf            # Question Paper + Answer Key (Formal B&W)",
-        "│   │   ├── solution.pdf        # Detailed Solution Booklet (Formal B&W)",
-        "│   │   ├── test.tex            # Question Paper LaTeX source",
-        "│   │   ├── solution.tex        # Solution Booklet LaTeX source",
-        "│   │   ├── test.json           # Structured JSON database",
-        "│   │   ├── test.html           # Standalone offline HTML",
-        "│   │   └── images/             # Extracted standalone PNG diagrams & formulas",
-        "│   └── ... (50 test folders)",
+        "├── EC/                         # Electronics Engineering",
+        "│   ├── gate_2026/              # GATE 2026 Series",
+        "│   └── gate_2025/              # GATE 2025 Series",
         "│",
-        "└── gate_2025_ec/               # GATE 2025 Series (48 Papers, 96 PDFs)",
-        "    ├── manifest.json",
-        "    ├── 01_Advance_Level_Test-1_Full_Syllabus_GATE_2025_EC/",
-        "    │   ├── test.pdf",
-        "    │   ├── solution.pdf",
-        "    │   ├── test.tex",
-        "    │   ├── solution.tex",
-        "    │   ├── test.json",
-        "    │   ├── test.html",
-        "    │   └── images/",
-        "    └── ... (48 test folders)",
+        "└── DA/                         # Data Science and Artificial Intelligence",
+        "    ├── gate_2026/",
+        "    └── gate_2025/",
         "```",
         "",
         "---",
         "",
         "## 📚 Complete Paper Catalog",
-        "",
-        "### GATE 2026 Electronics Engineering (50 Papers)",
-        "",
-        "| # | Test Title | Folder Link | Qs | Diagrams | Question Paper | Solution Booklet |",
-        "| :-: | :--- | :--- | :-: | :-: | :-: | :-: |"
+        ""
     ]
-
-    for idx, (title, rel_path, qcount, imgcount) in enumerate(r26, 1):
-        bname = os.path.basename(rel_path)
-        lines.append(f"| {idx:02d} | {title} | [`{bname}`]({rel_path}) | {qcount} | {imgcount} | [`test.pdf`]({rel_path}/test.pdf) | [`solution.pdf`]({rel_path}/solution.pdf) |")
-
-    lines.extend([
-        "",
-        "---",
-        "",
-        "### GATE 2025 Electronics Engineering (48 Papers)",
-        "",
-        "| # | Test Title | Folder Link | Qs | Diagrams | Question Paper | Solution Booklet |",
-        "| :-: | :--- | :--- | :-: | :-: | :-: | :-: |"
-    ])
-
-    for idx, (title, rel_path, qcount, imgcount) in enumerate(r25, 1):
-        bname = os.path.basename(rel_path)
-        lines.append(f"| {idx:02d} | {title} | [`{bname}`]({rel_path}) | {qcount} | {imgcount} | [`test.pdf`]({rel_path}/test.pdf) | [`solution.pdf`]({rel_path}/solution.pdf) |")
-
+    
+    lines.extend(catalog_lines)
+    
     lines.extend([
         "",
         "---",
@@ -141,28 +140,23 @@ def main():
         "## ⚙️ CLI Tooling & Recompilation",
         "",
         "### 1. Generating or Updating LaTeX Sources",
-        "To regenerate formal `test.tex` and `solution.tex` files across all 98 tests:",
+        "To regenerate formal `test.tex` and `solution.tex` files across all tests:",
         "```bash",
-        "python3 split_generator.py",
+        "python3 split_generator.py --branch EC",
+        "python3 split_generator.py --branch DA",
         "```",
         "",
         "### 2. Batch PDF Compilation",
-        "To compile all 196 PDFs in parallel using XeLaTeX:",
+        "To compile PDFs in parallel using XeLaTeX:",
         "```bash",
-        "python3 split_generator.py --compile --workers 6",
+        "python3 split_generator.py --branch EC --compile --workers 6",
         "```",
         "",
         "### 3. Running the Scraper",
         "To scrape test series from the portal:",
         "```bash",
-        "# Scrape GATE 2026 EC:",
-        "python3 scraper.py --year 2026",
-        "",
-        "# Scrape GATE 2025 EC:",
-        "python3 scraper.py --year 2025",
-        "",
-        "# Scrape all years:",
-        "python3 scraper.py --year all",
+        "# Scrape all years for a branch:",
+        "python3 scraper.py --branch DA --year all",
         "```",
         ""
     ])

@@ -1,0 +1,1089 @@
+{
+  "num": 18,
+  "title": "Subjectwise Test-6 Part Syllabus GATE 2025 DA Machine Learning",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/036_Subjectwise Test-6 Part Syllabus GATE 2025 DA Machine Learning.html",
+  "question_count": 33,
+  "image_count": 21,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a soft margin SVM with a linear Kernel. The objective function includes a term for the slack variablewith regularization parameter c = 3. If the penalty is",
+      "question_latex": "Consider a soft margin SVM with a linear Kernel. The objective function includes a term for the slack variable \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} with regularization parameter c = 3. If the penalty is\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4",
+          "latex": "4"
+        },
+        {
+          "option": "B",
+          "text": "B.3",
+          "latex": "3"
+        },
+        {
+          "option": "C",
+          "text": "C.2",
+          "latex": "2"
+        },
+        {
+          "option": "D",
+          "text": "D.6",
+          "latex": "6"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider an MLP model with two hidden layers and one output layer. The first hidden layer has 8 neurons, the second hidden layer has 5 neurons, and the output layer has 3 neurons. The input to the MLP is a 4-dimensional vector. Each neuron is fully connected to every neuron in the previous layer, and a bias term is included for each neuron.Calculate the total number of trainable parameters in this MLP model.",
+      "question_latex": "Consider an MLP model with two hidden layers and one output layer. The first hidden layer has 8 neurons, the second hidden layer has 5 neurons, and the output layer has 3 neurons. The input to the MLP is a 4-dimensional vector. Each neuron is fully connected to every neuron in the previous layer, and a bias term is included for each neuron.\n\\newline\n\n\tCalculate the total number of trainable parameters in this MLP model.",
+      "options": [],
+      "answer": "103",
+      "solution_text": "103",
+      "solution_latex": "103\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements about Support Vector Machines (SVMs) is true?S1: SVMs can be used for both classification and regression tasks.S2: SVMs always require the use of Kernel functions to handle non-linearly separable data.S3: The hyperplane in SVM is chosen to maximize the margin between the classes.S4: The complexity of an SVM model is always linear in terms of the number of training samples.Which of the following is/are correct?",
+      "question_latex": "Which of the following statements about Support Vector Machines (SVMs) is true?\n\\newline\n\n\\textit{S}\\textsubscript{1} : SVMs can be used for both classification and regression tasks.\n\\newline\n\n\\textit{S}\\textsubscript{2} : SVMs always require the use of Kernel functions to handle non-linearly separable data.\n\\newline\n\n\\textit{S}\\textsubscript{3} : The hyperplane in SVM is chosen to maximize the margin between the classes.\n\\newline\n\n\\textit{S}\\textsubscript{4} : The complexity of an SVM model is always linear in terms of the number of training samples.\n\\newline\n\n\tWhich of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.OnlyS2andS4",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{4}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• SVMs can be used for classification (SVC) and regression (SVR) tasks. So,S1is correct.• Kernel functions are used when the data is not linearly separable, but SVMs can work withoutKernels if the data is linearly separable. So,S2is incorrect.• The SVM algorithm aims to find a hyperplane that maximizes the margin between the classes.So,S3is correct.• The complexity of SVMs is quadratic with respect to the number of training samples, not linear. So,S4is incorrect.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ SVMs can be used for classification (SVC) and regression (SVR) tasks. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ Kernel functions are used when the data is not linearly separable, but SVMs can work withoutKernels if the data is linearly separable. So, \\textit{S}\\textsubscript{2} is incorrect.\n\\newline\n\n\t$\\bullet$ The SVM algorithm aims to find a hyperplane that maximizes the margin between the classes.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{3} is correct.\n\\newline\n\n\t$\\bullet$ The complexity of SVMs is quadratic with respect to the number of training samples, not linear. So, \\textit{S}\\textsubscript{4} is incorrect."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the codes given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the codes given below the lists:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)K-Nearest Neighbors (KNN) → Discriminative ModelForward selection → Dimensionality ReductionNaive Bayes classifier → Generative Model",
+      "solution_latex": "(a)\n\\newline\n\n\tK-Nearest Neighbors (KNN) $\\to$ Discriminative Model\n\\newline\n\n\tForward selection $\\to$ Dimensionality Reduction\n\\newline\n\n\tNaive Bayes classifier $\\to$ Generative Model"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: The Bias-Variance Trade-Off helps in balancing the complexity of the model and its performance on unseen data.S2: A Multi-Layer Perceptron (MLP) can only approximate linear decision boundaries.Which of the above is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\tS\\textsubscript{1} : The Bias-Variance Trade-Off helps in balancing the complexity of the model and its performance on unseen data.\n\\newline\n\n\tS\\textsubscript{2} : A Multi-Layer Perceptron (MLP) can only approximate linear decision boundaries.\n\\newline\n\n\tWhich of the above is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Only S1",
+          "latex": "Only S\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.Only S2",
+          "latex": "Only S\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.Both S1and S2",
+          "latex": "Both S\\textsubscript{1} and S\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• The Bias-Variance Trade-Off helps balanced model complexity and performance on new data by managing error due to underfitting and overfitting. So, S1is true.• A Multi-Layer Perceptron (MLP) can approximate non-linear decision boundaries, no just linear ones. So, S2is false.",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ The Bias-Variance Trade-Off helps balanced model complexity and performance on new data by managing error due to underfitting and overfitting. So, S\\textsubscript{1} is true.\n\\newline\n\n\t$\\bullet$ A Multi-Layer Perceptron (MLP) can approximate non-linear decision boundaries, no just linear ones. So, S\\textsubscript{2} is false."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Decision Trees are prone to overfitting, especially when they are allowed to grow deep without pruning.S2: Cross-Validation provides an unbiased estimate of model performance by using multiple training and validation splits.Which of the above is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Decision Trees are prone to overfitting, especially when they are allowed to grow deep without pruning.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Cross-Validation provides an unbiased estimate of model performance by using multiple training and validation splits.\n\\newline\n\n\tWhich of the above is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Decision Trees can overfit the training data if they grow too deep without pruning. So,S1is true.• Cross-Validation provides an unbiased performance estimate by using splits of the data for training and validation. So,S2is true.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ Decision Trees can overfit the training data if they grow too deep without pruning. So, \\textit{S}\\textsubscript{1} is true.\n\\newline\n\n\t$\\bullet$ Cross-Validation provides an unbiased performance estimate by using splits of the data for training and validation. So, \\textit{S}\\textsubscript{2} is true."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Linear regression assumes a linear relationship between the independent variables and the dependent variable.",
+          "latex": "Linear regression assumes a linear relationship between the independent variables and the dependent variable."
+        },
+        {
+          "option": "B",
+          "text": "B.In linear regression, the coefficient of determinationR2indicates the proportion of the variance in the dependent variable that is predictable from the independent variables.",
+          "latex": "In linear regression, the coefficient of determination \\textit{R}\\textsuperscript{2} indicates the proportion of the variance in the dependent variable that is predictable from the independent variables."
+        },
+        {
+          "option": "C",
+          "text": "C.The presence of multicollinearity in multiple linear regression increases the interpretability of individual predictors.",
+          "latex": "The presence of multicollinearity in multiple linear regression increases the interpretability of individual predictors."
+        },
+        {
+          "option": "D",
+          "text": "D.Ridge regression is used to reduce the bias in the estimated coefficients.",
+          "latex": "Ridge regression is used to reduce the bias in the estimated coefficients."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)• Linear regression assumes a linear relationship between the dependent variables. So, option (a) is correct.• The coefficient of determination R2 indicates the proportion of the variance in the dependent variable that is explained by the independent variables. So, option (b) is correct.• Multicollinearity decrease the interpretability of predicators by making it hard to isolate their individual effects. So, option (c) is incorrect.• Ridge regression reduce variance and handles multicollinearity, which can introduce some bias but aims to stabilize the model, not reduce bias in coefficients. So, option (d) is incorrect.",
+      "solution_latex": "(a, b)\n\\newline\n\n\t$\\bullet$ Linear regression assumes a linear relationship between the dependent variables. So, option (a) is correct.\n\\newline\n\n\t$\\bullet$ The coefficient of determination R2 indicates the proportion of the variance in the dependent variable that is explained by the independent variables. So, option (b) is correct.\n\\newline\n\n\t$\\bullet$ Multicollinearity decrease the interpretability of predicators by making it hard to isolate their individual effects. So, option (c) is incorrect.\n\\newline\n\n\t$\\bullet$ Ridge regression reduce variance and handles multicollinearity, which can introduce some bias but aims to stabilize the model, not reduce bias in coefficients. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are false?S1: The F1 score is the harmonic mean of precision and recall.S2: K-means clustering is a supervised learning algorithm.S3: The area under the ROC Curve (AUC) is used to measure the accuracy of a regression model.S4: In logistic regression, the output is a continuous probability value.",
+      "question_latex": "Which of the following statements is/are false?\n\\newline\n\n\\textit{S}\\textsubscript{1} : The F1 score is the harmonic mean of precision and recall.\n\\newline\n\n\\textit{S}\\textsubscript{2} : K-means clustering is a supervised learning algorithm.\n\\newline\n\n\\textit{S}\\textsubscript{3} : The area under the ROC Curve (AUC) is used to measure the accuracy of a regression model.\n\\newline\n\n\\textit{S}\\textsubscript{4} : In logistic regression, the output is a continuous probability value.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2,S3andS4",
+          "latex": "Only \\textit{S}\\textsubscript{2}, \\textit{S}\\textsubscript{3} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "D",
+          "text": "D.OnlyS2andS4",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{4}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ink-Nearest Neighbors (k-NN), the classification is based on the majority vote among the k nearest neighbors.",
+          "latex": "In \\textit{k}-Nearest Neighbors (\\textit{k}-NN), the classification is based on the majority vote among the k nearest neighbors."
+        },
+        {
+          "option": "B",
+          "text": "B.Lasso Regression includes all features in the final model, regardless of their relevance.",
+          "latex": "Lasso Regression includes all features in the final model, regardless of their relevance."
+        },
+        {
+          "option": "C",
+          "text": "C.Principal Component Analysis (PCA) uses Euclidean distance to perform dimensionality reduction.",
+          "latex": "Principal Component Analysis (PCA) uses Euclidean distance to perform dimensionality reduction."
+        },
+        {
+          "option": "D",
+          "text": "D.Logistic Regression estimates the probability of a binary outcome using a linear function.",
+          "latex": "Logistic Regression estimates the probability of a binary outcome using a linear function."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)• k-NN classifies based on the majority vote among its k nearest neighbors. So, option (a) is correct.• Lasso regression can set some coefficients to zero, effectively excluding less relevant features.So, option (b) is incorrect.• PCA performs dimensionality reduction using orthogonal transformations, not Euclidean distance. So, option (c) is incorrect.• Logistic regression uses the logistic function (sigmoid) to estimate probabilities, not a linear function. So, option (d) is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ k-NN classifies based on the majority vote among its k nearest neighbors. So, option (a) is correct.\n\\newline\n\n\t$\\bullet$ Lasso regression can set some coefficients to zero, effectively excluding less relevant features.\n\\newline\n\n\tSo, option (b) is incorrect.\n\\newline\n\n\t$\\bullet$ PCA performs dimensionality reduction using orthogonal transformations, not Euclidean distance. So, option (c) is incorrect.\n\\newline\n\n\t$\\bullet$ Logistic regression uses the logistic function (sigmoid) to estimate probabilities, not a linear function. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Lasso Regression is a method that does not perform feature selection.",
+          "latex": "Lasso Regression is a method that does not perform feature selection."
+        },
+        {
+          "option": "B",
+          "text": "B.The F1 Score is a measure of a model’s accuracy considering both precision and recall.",
+          "latex": "The F1 Score is a measure of a model's accuracy considering both precision and recall."
+        },
+        {
+          "option": "C",
+          "text": "C.Gradient Boosting combines multiple models into a single model by averaging their predictions.",
+          "latex": "Gradient Boosting combines multiple models into a single model by averaging their predictions."
+        },
+        {
+          "option": "D",
+          "text": "D.Logistic Regression is a technique used for regression tasks involving multiple classes.",
+          "latex": "Logistic Regression is a technique used for regression tasks involving multiple classes."
+        }
+      ],
+      "answer": "B,A,C,D",
+      "solution_text": "(b)• The F1 Score is the harmonic mean of precision and recall. So, option (a) is correct.• Lasso Regression performs feature selection by setting some coefficients to zero. So, option (b) is incorrect.• Gradient Boosting builds models sequentially, correcting errors of previous models, not by averaging predictions. So, option (c) is incorrect.• Logistic Regression is used for binary classification, not regression tasks. So, option (d) is incorrect.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ The F1 Score is the harmonic mean of precision and recall. So, option (a) is correct.\n\\newline\n\n\t$\\bullet$ Lasso Regression performs feature selection by setting some coefficients to zero. So, option (b) is incorrect.\n\\newline\n\n\t$\\bullet$ Gradient Boosting builds models sequentially, correcting errors of previous models, not by averaging predictions. So, option (c) is incorrect.\n\\newline\n\n\t$\\bullet$ Logistic Regression is used for binary classification, not regression tasks. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.In linear regression, the R-squared value indicates the proportion of variance explained by the model.",
+          "latex": "In linear regression, the R-squared value indicates the proportion of variance explained by the model."
+        },
+        {
+          "option": "B",
+          "text": "B.Decision trees use only mean squared error for regression problems.",
+          "latex": "Decision trees use only mean squared error for regression problems."
+        },
+        {
+          "option": "C",
+          "text": "C.Naive Bayes assumes that features are dependent given the class label.",
+          "latex": "Naive Bayes assumes that features are dependent given the class label."
+        },
+        {
+          "option": "D",
+          "text": "D.Support Vector Machines (SVM) can handle non-linear decision boundaries using the Kernel trick.",
+          "latex": "Support Vector Machines (SVM) can handle non-linear decision boundaries using the Kernel trick."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)• The R-squared value indicates the proportion of variance in the dependent variable explained by the independent variables in linear regression. So, option (a) is correct.• Decision trees can use various criteria like mean squared error for regression, but they are not limited to just that. So, option (b) is incorrect.• Naive Bayes assumes that features are independent given the class label, not dependent. So, option (c) is incorrect.• The Kernel trick enable SVM to handle non-linear data by mapping it to a higher dimensional space where a linear decision boundary can be applied. So, option (d) is correct.",
+      "solution_latex": "(a, d)\n\\newline\n\n\t$\\bullet$ The R-squared value indicates the proportion of variance in the dependent variable explained by the independent variables in linear regression. So, option (a) is correct.\n\\newline\n\n\t$\\bullet$ Decision trees can use various criteria like mean squared error for regression, but they are not limited to just that. So, option (b) is incorrect.\n\\newline\n\n\t$\\bullet$ Naive Bayes assumes that features are independent given the class label, not dependent. So, option (c) is incorrect.\n\\newline\n\n\t$\\bullet$ The Kernel trick enable SVM to handle non-linear data by mapping it to a higher dimensional space where a linear decision boundary can be applied. So, option (d) is correct."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the codes given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the codes given below the lists:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Decision Tree → Discriminative ModelBias-Variance Trade-Off → Model ComplexityMulti-Layer Perceptron (MLP) → Back propagationCross-Validation → Model Validation Technique",
+      "solution_latex": "(a)\n\\newline\n\n\tDecision Tree $\\to$ Discriminative Model\n\\newline\n\n\tBias-Variance Trade-Off $\\to$ Model Complexity\n\\newline\n\n\tMulti-Layer Perceptron (MLP) $\\to$ Back propagation\n\\newline\n\n\tCross-Validation $\\to$ Model Validation Technique"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: A Decision Tree is a generative model.S2: Cross-Validation is used to evaluate the performance of a model on unseen data.Which of the above is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : A Decision Tree is a generative model.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Cross-Validation is used to evaluate the performance of a model on unseen data.\n\\newline\n\n\tWhich of the above is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• A Decision Tree is a discriminative model because it focuses on separating classes based on features, not modeling the data distribution. So,S1is false.• Cross-Validation evaluate a model’s performance on unseen data by splitting the datasets into training and testing subsets. So,S2is true.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ A Decision Tree is a discriminative model because it focuses on separating classes based on features, not modeling the data distribution. So, \\textit{S}\\textsubscript{1} is false.\n\\newline\n\n\t$\\bullet$ Cross-Validation evaluate a model's performance on unseen data by splitting the datasets into training and testing subsets. So, \\textit{S}\\textsubscript{2} is true."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Given an SVM with weight vector:W= [6, –4]Determine the value of b for a decision function",
+      "question_latex": "Given an SVM with weight vector:\n\\newline\n\n\\textit{W} = [6, --4]\n\n\n\n\nDetermine the value of b for a decision function \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.4",
+          "latex": "4"
+        },
+        {
+          "option": "D",
+          "text": "D.6",
+          "latex": "6"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider an SVM with the following parameters:Compute the decision function value",
+      "question_latex": "Consider an SVM with the following parameters:\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}}\n\n\n\n\nCompute the decision function value \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0011.png}}",
+      "options": [],
+      "answer": "0",
+      "solution_text": "0",
+      "solution_latex": "0\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which Kernel function is commonly used with SVMs to handle non-linearly separable data?I. Linear KernelII. Polynomial KernelIII. Radial Basis Function (RBF) KernelIV. Sigmoid Kernel",
+      "question_latex": "Which Kernel function is commonly used with SVMs to handle non-linearly separable data?\n\\newline\n\n\tI. Linear Kernel\n\\newline\n\n\tII. Polynomial Kernel\n\\newline\n\n\tIII. Radial Basis Function (RBF) Kernel\n\\newline\n\n\tIV. Sigmoid Kernel",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.I and II",
+          "latex": "I and II"
+        },
+        {
+          "option": "B",
+          "text": "B.III and IV",
+          "latex": "III and IV"
+        },
+        {
+          "option": "C",
+          "text": "C.II, III and IV",
+          "latex": "II, III and IV"
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• The linear Kernel is used for linearly separable data. So, I is incorrect.• The polynomial kernel can handle non-linearly separable data by transforming it into a higherdimensional space. So, II is correct.• The RBF Kernel is also commonly used to handle non-linearly separable data by mapping it to a higher-dimensional space. So, III is correct.• The sigmoid Kernel can also handle non-linearly separable data but is less commonly used compared to the polynomial and RBF Kernels. So, IV is correct.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ The linear Kernel is used for linearly separable data. So, I is incorrect.\n\\newline\n\n\t$\\bullet$ The polynomial kernel can handle non-linearly separable data by transforming it into a higherdimensional space. So, II is correct.\n\\newline\n\n\t$\\bullet$ The RBF Kernel is also commonly used to handle non-linearly separable data by mapping it to a higher-dimensional space. So, III is correct.\n\\newline\n\n\t$\\bullet$ The sigmoid Kernel can also handle non-linearly separable data but is less commonly used compared to the polynomial and RBF Kernels. So, IV is correct."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The Mean Squared Error (MSE) penalizes larger errors more than smaller ones.",
+          "latex": "The Mean Squared Error (MSE) penalizes larger errors more than smaller ones."
+        },
+        {
+          "option": "B",
+          "text": "B.Lasso Regression decreases some coefficients to zero by penalizing squared values of the coefficient.",
+          "latex": "Lasso Regression decreases some coefficients to zero by penalizing squared values of the coefficient."
+        },
+        {
+          "option": "C",
+          "text": "C.Logistic Regression uses the sum of squared coefficients for regularization.",
+          "latex": "Logistic Regression uses the sum of squared coefficients for regularization."
+        },
+        {
+          "option": "D",
+          "text": "D.k-Nearest Neighbors (k-NN) classifies based on random selection among itsknearest neighbors.",
+          "latex": "\\textit{k}-Nearest Neighbors (k-NN) classifies based on random selection among its \\textit{k} nearest neighbors."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)• MSE penalizes larger errors more because it squares the errors. So, option (a) is correct.• Lasso Regression (L1regularization) penalizes absolute values, not squared values. So, option (b) is incorrect.• Logistic Regression usesL1orL2regularization, not the sum of squared coefficients, which is associated with Ridge Regression. So, option (c) is incorrect.• k-NN classifies based on the majority class among its k nearest neighbors, not random selection. So, option (d) is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ MSE penalizes larger errors more because it squares the errors. So, option (a) is correct.\n\\newline\n\n\t$\\bullet$ Lasso Regression (\\textit{L}\\textsubscript{1} regularization) penalizes absolute values, not squared values. So, option (b) is incorrect.\n\\newline\n\n\t$\\bullet$ Logistic Regression uses \\textit{L}\\textsubscript{1} or \\textit{L}\\textsubscript{2} regularization, not the sum of squared coefficients, which is associated with Ridge Regression. So, option (c) is incorrect.\n\\newline\n\n\t$\\bullet$ k-NN classifies based on the majority class among its k nearest neighbors, not random selection. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a K-class dataset containing V points, where each sample is described by D continuous features. You decide to use a Gaussian Naive Bayes classifier. How many parameters need to be estimated for this model?",
+      "question_latex": "Consider a K-class dataset containing V points, where each sample is described by D continuous features. You decide to use a Gaussian Naive Bayes classifier. How many parameters need to be estimated for this model?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2DK + K",
+          "latex": "2DK + K"
+        },
+        {
+          "option": "B",
+          "text": "B.DK",
+          "latex": "DK"
+        },
+        {
+          "option": "C",
+          "text": "C.3DK",
+          "latex": "3DK"
+        },
+        {
+          "option": "D",
+          "text": "D.2D + K",
+          "latex": "2D + K"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Given the dataset : (0, 0), (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7) and assuming the initial centroids for K = 3 means clustering to beC1= (0, 0),C2= (3, 3) andC3= (6, 6). one iteration of the Expectation - Maximization for K-means clustering will updateC2to (____, ____).",
+      "question_latex": "Given the dataset : (0, 0), (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7) and assuming the initial centroids for K = 3 means clustering to be \\textit{C}\\textsubscript{1} = (0, 0), \\textit{C}\\textsubscript{2} = (3, 3) and \\textit{C}\\textsubscript{3} = (6, 6). one iteration of the Expectation - Maximization for K-means clustering will update \\textit{C}\\textsubscript{2} to (\\_\\_\\_\\_, \\_\\_\\_\\_).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(2.5, 2.5)",
+          "latex": "(2.5, 2.5)"
+        },
+        {
+          "option": "B",
+          "text": "B.(7.5, 7.5)",
+          "latex": "(7.5, 7.5)"
+        },
+        {
+          "option": "C",
+          "text": "C.(1.5, 1.5)",
+          "latex": "(1.5, 1.5)"
+        },
+        {
+          "option": "D",
+          "text": "D.(3.5, 3.5)",
+          "latex": "(3.5, 3.5)"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Ak-nearest neighbors (k-NN) classifier is trained on a small dataset and achieves 100% accuracy by settingk= 1. Which of the following models trained on the same dataset is most likely to also achieve 100% accuracy?(i) A decision tree with maximum depth equal to the number of training samples.(ii) A linear support vector machine (SVM).(iii) A logistic regression model.(iv)A polynomial kernel SVM with degree 2.",
+      "question_latex": "A \\textit{k}-nearest neighbors (\\textit{k}-NN) classifier is trained on a small dataset and achieves 100\\% accuracy by setting \\textit{k} = 1. Which of the following models trained on the same dataset is most likely to also achieve 100\\% accuracy?\n\\newline\n\n\t(i) A decision tree with maximum depth equal to the number of training samples.\n\\newline\n\n\t(ii) A linear support vector machine (SVM).\n\\newline\n\n\t(iii) A logistic regression model.\n\\newline\n\n\t(iv)A polynomial kernel SVM with degree 2.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(i)",
+          "latex": "(i)"
+        },
+        {
+          "option": "B",
+          "text": "B.(i) and (iv)",
+          "latex": "(i) and (iv)"
+        },
+        {
+          "option": "C",
+          "text": "C.All of the above",
+          "latex": "All of the above"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• A decision tree with a maximum depth equal to the number of training samples can perfectly fit the training data, achieving 100% accuracy.• A linear SVM and logistic regression may not achieve 100% accuracy if the data is not linearly separable.• A polynomial kernel SVM with degree 2 could achieve 100% accuracy if the data is polynomially separable, but it’s not guaranteed like the decision tree in this case.",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ A decision tree with a maximum depth equal to the number of training samples can perfectly fit the training data, achieving 100\\% accuracy.\n\\newline\n\n\t$\\bullet$ A linear SVM and logistic regression may not achieve 100\\% accuracy if the data is not linearly separable.\n\\newline\n\n\t$\\bullet$ A polynomial kernel SVM with degree 2 could achieve 100\\% accuracy if the data is polynomially separable, but it's not guaranteed like the decision tree in this case."
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Given the following distance matrix of a set of 4 points:Construct the dendrogram for single-linkage hierarchical clustering and determine the order in which the clusters are merged.",
+      "question_latex": "Given the following distance matrix of a set of 4 points:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n\n\n\n\nConstruct the dendrogram for single-linkage hierarchical clustering and determine the order in which the clusters are merged.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In a K-class dataset, you decide to use a Naïve Bayes classifier. The dataset contains N points, each described using D features, where each feature is categorical and can take V values. If you merge two of the K classes into a single class, how does this affect the number of parameters to estimate?",
+      "question_latex": "In a K-class dataset, you decide to use a Naïve Bayes classifier. The dataset contains N points, each described using D features, where each feature is categorical and can take V values. If you merge two of the K classes into a single class, how does this affect the number of parameters to estimate?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The number of parameters increases.",
+          "latex": "The number of parameters increases."
+        },
+        {
+          "option": "B",
+          "text": "B.The number of parameters decreases.",
+          "latex": "The number of parameters decreases."
+        },
+        {
+          "option": "C",
+          "text": "C.The number of parameters remains the same.",
+          "latex": "The number of parameters remains the same."
+        },
+        {
+          "option": "D",
+          "text": "D.The number of parameters depends on D.",
+          "latex": "The number of parameters depends on D."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)If you merge two classes, the total number of classes K decreases by 1, which reduces the number of parameters that need to be estimated. Specifically, for the Naive Bayes classifier:The number of class priors decreases from K to K – 1.The number of conditional probabilities decreases from K × D × V to (K – 1) × D × V.",
+      "solution_latex": "(b)\n\\newline\n\n\tIf you merge two classes, the total number of classes K decreases by 1, which reduces the number of parameters that need to be estimated. Specifically, for the Naive Bayes classifier:\n\\newline\n\n\tThe number of class priors decreases from K to K -- 1.\n\\newline\n\n\tThe number of conditional probabilities decreases from K $\\times$ D $\\times$ V to (K -- 1) $\\times$ D $\\times$ V."
+    },
+    {
+      "qnum": "23",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a node in a decision tree that contains 80 samples. Out of these, 50 samples belong to Class X, 20 samples belong to Class Y and 10 samples belong to Class Z. Calculate the Gini Index for this node.",
+      "question_latex": "Consider a node in a decision tree that contains 80 samples. Out of these, 50 samples belong to Class X, 20 samples belong to Class Y and 10 samples belong to Class Z. Calculate the Gini Index for this node.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.32",
+          "latex": "0.32"
+        },
+        {
+          "option": "B",
+          "text": "B.0.46",
+          "latex": "0.46"
+        },
+        {
+          "option": "C",
+          "text": "C.0.53",
+          "latex": "0.53"
+        },
+        {
+          "option": "D",
+          "text": "D.0.62",
+          "latex": "0.62"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: The depth of a decision tree directly controls its bias and variance.S2: Decision trees are naturally resistant to overfitting.S3: Entropy in decision trees is a measure of randomness in the data.S4: In decision trees, features are chosen for splitting based on their correlation with the output variable.Which of the above statements is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The depth of a decision tree directly controls its bias and variance.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Decision trees are naturally resistant to overfitting.\n\\newline\n\n\\textit{S}\\textsubscript{3} : Entropy in decision trees is a measure of randomness in the data.\n\\newline\n\n\\textit{S}\\textsubscript{4} : In decision trees, features are chosen for splitting based on their correlation with the output variable.\n\\newline\n\n\tWhich of the above statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.OnlyS2andS4",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{4}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• The depth of a decision tree affects its bias-variance tradeoff. A deeper tree may lead to overfitting (low bias, high variance), while a shallower tree may lead to underfitting (high bias, low variance). So,S1is correct.• Decision trees are prone to overfitting, especially when they are deep and complex. So,S2is incorrect.• Entropy is used in decision trees to measure the uncertainty or randomness in a dataset. So,S3is correct.• Decision trees choose features based on criteria like Information Gain, not directly based on their correlation with the output variable. So,S4is incorrect.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ The depth of a decision tree affects its bias-variance tradeoff. A deeper tree may lead to overfitting (low bias, high variance), while a shallower tree may lead to underfitting (high bias, low variance). So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ Decision trees are prone to overfitting, especially when they are deep and complex. So, \\textit{S}\\textsubscript{2} is incorrect.\n\\newline\n\n\t$\\bullet$ Entropy is used in decision trees to measure the uncertainty or randomness in a dataset. So, \\textit{S}\\textsubscript{3} is correct.\n\\newline\n\n\t$\\bullet$ Decision trees choose features based on criteria like Information Gain, not directly based on their correlation with the output variable. So, \\textit{S}\\textsubscript{4} is incorrect."
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements about hierarchical clustering is/are correct?S1: Hierarchical clustering can be either agglomerative or divisive.S2: In agglomerative clustering, each point starts as its own cluster, and clusters are iteratively merged.S3: In divisive clustering, all points start in one cluster, and clusters are iteratively split.S4: Hierarchical clustering always results in a unique final clustering.",
+      "question_latex": "Which of the following statements about hierarchical clustering is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Hierarchical clustering can be either agglomerative or divisive.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In agglomerative clustering, each point starts as its own cluster, and clusters are iteratively merged.\n\\newline\n\n\\textit{S}\\textsubscript{3} : In divisive clustering, all points start in one cluster, and clusters are iteratively split.\n\\newline\n\n\\textit{S}\\textsubscript{4} : Hierarchical clustering always results in a unique final clustering.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS4",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS4",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS3andS4",
+          "latex": "Only \\textit{S}\\textsubscript{3} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "D",
+          "text": "D.OnlyS1,S2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Hierarchical clustering can indeed be agglomerative or divisive. So,S1is correct.• Agglomerative clustering starts with each point as its own cluster and merges them iteratively.So,S2is correct.• Divisive clustering starts with all points in one cluster and splits them iteratively. So, S3 is correct.• Hierarchical clustering does not always result in a unique final clustering, as different linkage methods may yield different results. So,S4is incorrect.",
+      "solution_latex": "(d)\n\\newline\n\n\t$\\bullet$ Hierarchical clustering can indeed be agglomerative or divisive. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ Agglomerative clustering starts with each point as its own cluster and merges them iteratively.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{2} is correct.\n\\newline\n\n\t$\\bullet$ Divisive clustering starts with all points in one cluster and splits them iteratively. So, S3 is correct.\n\\newline\n\n\t$\\bullet$ Hierarchical clustering does not always result in a unique final clustering, as different linkage methods may yield different results. So, \\textit{S}\\textsubscript{4} is incorrect."
+    },
+    {
+      "qnum": "26",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements about cross-validation methods is/are correct?S1: In k-fold cross-validation, the dataset is split into k equal parts, with each part being used as a validation set exactly once.S2: Leave-One-Out (LOO) cross-validation can be less biased thank-fold cross-validation.S3: k-fold cross-validation always results in a lower variance of performance estimates compared to LOO.S4: LOO cross-validation can be more prone to variance in performance estimates compared to k- fold cross-validation.",
+      "question_latex": "Which of the following statements about cross-validation methods is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : In k-fold cross-validation, the dataset is split into k equal parts, with each part being used as a validation set exactly once.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Leave-One-Out (LOO) cross-validation can be less biased than \\textit{k}-fold cross-validation.\n\\newline\n\n\\textit{S}\\textsubscript{3} : k-fold cross-validation always results in a lower variance of performance estimates compared to LOO.\n\\newline\n\n\\textit{S}\\textsubscript{4} : LOO cross-validation can be more prone to variance in performance estimates compared to k- fold cross-validation.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS4",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS1,S2andS4",
+          "latex": "Only \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{4}"
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• In k-fold cross-validation, each part is used as the validation set once. So,S1is correct.• LOO can be less biased because it uses nearly all data for training. So,S2is correct.• k-fold cross-validation does not always have lower variance; LOO can have lower variance.So,S3is incorrect.• LOO can be more variable because each training set is slightly different. So,S4is correct.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ In k-fold cross-validation, each part is used as the validation set once. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\t$\\bullet$ LOO can be less biased because it uses nearly all data for training. So, \\textit{S}\\textsubscript{2} is correct.\n\\newline\n\n\t$\\bullet$ k-fold cross-validation does not always have lower variance; LOO can have lower variance.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{3} is incorrect.\n\\newline\n\n\t$\\bullet$ LOO can be more variable because each training set is slightly different. So, \\textit{S}\\textsubscript{4} is correct."
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "In PCA, the eigenvalues associated with the principal components indicate:",
+      "question_latex": "In PCA, the eigenvalues associated with the principal components indicate:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The amount of variance explained by each principal component.",
+          "latex": "The amount of variance explained by each principal component."
+        },
+        {
+          "option": "B",
+          "text": "B.The number of features to be selected.",
+          "latex": "The number of features to be selected."
+        },
+        {
+          "option": "C",
+          "text": "C.The computational cost of applying PCA.",
+          "latex": "The computational cost of applying PCA."
+        },
+        {
+          "option": "D",
+          "text": "D.The classification accuracy of the model.",
+          "latex": "The classification accuracy of the model."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)In PCA, the eigenvalues associated with the principal components indicate the amount of variance explained by each principal component. Larger eigenvalues correspond to components that explain more variance.",
+      "solution_latex": "(a)\n\\newline\n\n\tIn PCA, the eigenvalues associated with the principal components indicate the amount of variance explained by each principal component. Larger eigenvalues correspond to components that explain more variance."
+    },
+    {
+      "qnum": "28",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following criteria is used in the top-down decision tree approach to evaluate the best split at a node?",
+      "question_latex": "Which of the following criteria is used in the top-down decision tree approach to evaluate the best split at a node?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Gini Index",
+          "latex": "Gini Index"
+        },
+        {
+          "option": "B",
+          "text": "B.Mean Squared Error (MSE)",
+          "latex": "Mean Squared Error (MSE)"
+        },
+        {
+          "option": "C",
+          "text": "C.Information Gain",
+          "latex": "Information Gain"
+        },
+        {
+          "option": "D",
+          "text": "D.Kappa Statistic",
+          "latex": "Kappa Statistic"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• Gini Index is used to evaluate splits. So, option (a) is correct.• MSE is used in regression trees, not classification. So, option (b) is incorrect.• Information Gain is another criterion for evaluating splits. So, option (c) is correct.• Kappa Statistic is not used for evaluating splits in decision trees. So, option (d) is incorrect.",
+      "solution_latex": "(a, c)\n\\newline\n\n\t$\\bullet$ Gini Index is used to evaluate splits. So, option (a) is correct.\n\\newline\n\n\t$\\bullet$ MSE is used in regression trees, not classification. So, option (b) is incorrect.\n\\newline\n\n\t$\\bullet$ Information Gain is another criterion for evaluating splits. So, option (c) is correct.\n\\newline\n\n\t$\\bullet$ Kappa Statistic is not used for evaluating splits in decision trees. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "29",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements about Leave-One-Out (LOO) cross-validation is/are correct?",
+      "question_latex": "Which of the following statements about Leave-One-Out (LOO) cross-validation is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.LOO is less prone to overfitting compared to k-fold cross-validation.",
+          "latex": "LOO is less prone to overfitting compared to k-fold cross-validation."
+        },
+        {
+          "option": "B",
+          "text": "B.LOO can be very computationally expensive, especially for large datasets.",
+          "latex": "LOO can be very computationally expensive, especially for large datasets."
+        },
+        {
+          "option": "C",
+          "text": "C.LOO uses each sample as a validation set exactly once, ensuring that the model is tested on all available data.",
+          "latex": "LOO uses each sample as a validation set exactly once, ensuring that the model is tested on all available data."
+        },
+        {
+          "option": "D",
+          "text": "D.LOO can lead to high variance in performance estimates due to the small size of the training sets.",
+          "latex": "LOO can lead to high variance in performance estimates due to the small size of the training sets."
+        }
+      ],
+      "answer": "B,C,D",
+      "solution_text": "(b, c, d)• LOO can be more prone to overfitting because each training set is almost the same, and the model is validated on almost the entire dataset. So, option (a) is incorrect.• LOO is computationally expensive since it requires training the model for each sample. So, option (b) is correct.• LOO uses each sample as a validation set exactly once. So, option (c) is correct.• LOO can lead to high variance in performance estimates because each training set is very similar to others, leading to potential overfitting So, option (d) is correct.",
+      "solution_latex": "(b, c, d)\n\\newline\n\n\t$\\bullet$ LOO can be more prone to overfitting because each training set is almost the same, and the model is validated on almost the entire dataset. So, option (a) is incorrect.\n\\newline\n\n\t$\\bullet$ LOO is computationally expensive since it requires training the model for each sample. So, option (b) is correct.\n\\newline\n\n\t$\\bullet$ LOO uses each sample as a validation set exactly once. So, option (c) is correct.\n\\newline\n\n\t$\\bullet$ LOO can lead to high variance in performance estimates because each training set is very similar to others, leading to potential overfitting So, option (d) is correct."
+    },
+    {
+      "qnum": "30",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "In the context of bias-variance trade-off:(a) A model with high bias and high variance will have the lowest total error.(b) Reducing model complexity usually decreases variance and increases bias.(c) A model with low bias and low variance is ideal but often hard to achieve.(d) Bias-variance trade-off is only relevant for linear models.Which of the above statements is/are correct?",
+      "question_latex": "In the context of bias-variance trade-off:\n\\newline\n\n\t(a) A model with high bias and high variance will have the lowest total error.\n\\newline\n\n\t(b) Reducing model complexity usually decreases variance and increases bias.\n\\newline\n\n\t(c) A model with low bias and low variance is ideal but often hard to achieve.\n\\newline\n\n\t(d) Bias-variance trade-off is only relevant for linear models.\n\\newline\n\n\tWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)• High bias and high variance do not result in the lowest total error; instead, it may result in high total error. So, option (a) is incorrect.• Reducing model complexity generally decreases variance and increases bias. So, option (b) is correct.• Achieving low bias and low variance is ideal but challenging. So, option (c) is correct.• The bias-variance trade-off is relevant for all models, not just linear ones. So, option (d) isincorrect.",
+      "solution_latex": "(b, c)\n\\newline\n\n\t$\\bullet$ High bias and high variance do not result in the lowest total error; instead, it may result in high total error. So, option (a) is incorrect.\n\\newline\n\n\t$\\bullet$ Reducing model complexity generally decreases variance and increases bias. So, option (b) is correct.\n\\newline\n\n\t$\\bullet$ Achieving low bias and low variance is ideal but challenging. So, option (c) is correct.\n\\newline\n\n\t$\\bullet$ The bias-variance trade-off is relevant for all models, not just linear ones. So, option (d) is\n\\newline\n\n\tincorrect."
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: A Feed Forward Neural Network can be used for both regression and classification tasks.S2: The Bias-Variance Trade-Off is irrelevant when using deep learning models.Which of the above is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : A Feed Forward Neural Network can be used for both regression and classification tasks.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The Bias-Variance Trade-Off is irrelevant when using deep learning models.\n\\newline\n\n\tWhich of the above is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S\\textsubscript{2}}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Feed Forward Neural Network can handle both regression and classification tasks by adjusting its output layer and loss function. So,S1is true.• The Bias-Variance Trade-Off is still important in deep learning to manage overfitting and underfitting. So,S2is false.",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ Feed Forward Neural Network can handle both regression and classification tasks by adjusting its output layer and loss function. So, \\textit{S}\\textsubscript{1} is true.\n\\newline\n\n\t$\\bullet$ The Bias-Variance Trade-Off is still important in deep learning to manage overfitting and underfitting. So, \\textit{S}\\textsubscript{2} is false."
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following methods is used to estimate the coefficients in a logistic regression model?",
+      "question_latex": "Which of the following methods is used to estimate the coefficients in a logistic regression model?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ordering Least Square (OLS)",
+          "latex": "Ordering Least Square (OLS)"
+        },
+        {
+          "option": "B",
+          "text": "B.Maximum Likelihood Estimation (MLE)",
+          "latex": "Maximum Likelihood Estimation (MLE)"
+        },
+        {
+          "option": "C",
+          "text": "C.Gradient descent",
+          "latex": "Gradient descent"
+        },
+        {
+          "option": "D",
+          "text": "D.Newton-Raphson method",
+          "latex": "Newton-Raphson method"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)MLE estimates the coefficient in logistic regression by maximizing the likelihood of the observed data fitting the model.",
+      "solution_latex": "(b)\n\\newline\n\n\tMLE estimates the coefficient in logistic regression by maximizing the likelihood of the observed data fitting the model."
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is correct in a feed-forward neural network.",
+      "question_latex": "Which of the following is correct in a feed-forward neural network.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Only in one direction from input to output, without cycle.",
+          "latex": "Only in one direction from input to output, without cycle."
+        },
+        {
+          "option": "B",
+          "text": "B.Both forward and backward with recurrent connections.",
+          "latex": "Both forward and backward with recurrent connections."
+        },
+        {
+          "option": "C",
+          "text": "C.In a looped manner, allowing for feedback between layers.",
+          "latex": "In a looped manner, allowing for feedback between layers."
+        },
+        {
+          "option": "D",
+          "text": "D.Between the input and hidden layers only.",
+          "latex": "Between the input and hidden layers only."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Feed-forward neural networks have connection that moves only one direction from input to output without any cycle. So, option (a) is correct.",
+      "solution_latex": "(a)\n\\newline\n\n\tFeed-forward neural networks have connection that moves only one direction from input to output without any cycle. So, option (a) is correct."
+    }
+  ]
+}

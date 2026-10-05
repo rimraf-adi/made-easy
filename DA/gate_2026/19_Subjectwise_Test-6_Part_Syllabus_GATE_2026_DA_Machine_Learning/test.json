@@ -1,0 +1,1131 @@
+{
+  "num": 19,
+  "title": "Subjectwise Test-6 Part Syllabus GATE 2026 DA Machine Learning",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/037_Subjectwise Test-6 Part Syllabus GATE 2026 DA Machine Learning.html",
+  "question_count": 33,
+  "image_count": 21,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A neuron receives two inputx1is 0.6 andx2is 0.4 with weightsand bias is 0.2.The activation function is sigmoid. What will be the output of the neuron?",
+      "question_latex": "A neuron receives two input \\textit{x}\\textsubscript{1} is 0.6 and \\textit{x}\\textsubscript{2} is 0.4 with weights \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}} and bias is 0.2.\n\\newline\n\nThe activation function is sigmoid. What will be the output of the neuron?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.–0.78",
+          "latex": "--0.78"
+        },
+        {
+          "option": "B",
+          "text": "B.–0.54",
+          "latex": "--0.54"
+        },
+        {
+          "option": "C",
+          "text": "C.0.54",
+          "latex": "0.54"
+        },
+        {
+          "option": "D",
+          "text": "D.0.78",
+          "latex": "0.78"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "In a soft margin SVM, decreasing the regularization parameterCwill most likely result in:",
+      "question_latex": "In a soft margin SVM, decreasing the regularization parameter \\textit{C} will most likely result in:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A larger margin and fewer support vectors.",
+          "latex": "A larger margin and fewer support vectors."
+        },
+        {
+          "option": "B",
+          "text": "B.A smaller margin and more margin violations.",
+          "latex": "A smaller margin and more margin violations."
+        },
+        {
+          "option": "C",
+          "text": "C.A larger margin and more margin violations.",
+          "latex": "A larger margin and more margin violations."
+        },
+        {
+          "option": "D",
+          "text": "D.No change in decision boundary.",
+          "latex": "No change in decision boundary."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "In logistic regression, the output of the sigmoid function is interpreted as",
+      "question_latex": "In logistic regression, the output of the sigmoid function is interpreted as",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Decision boundary",
+          "latex": "Decision boundary"
+        },
+        {
+          "option": "B",
+          "text": "B.Class probability",
+          "latex": "Class probability"
+        },
+        {
+          "option": "C",
+          "text": "C.Margin",
+          "latex": "Margin"
+        },
+        {
+          "option": "D",
+          "text": "D.Loss value",
+          "latex": "Loss value"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: ReLU function can be used in the output layers for binary classification.S2: ReLU function is used in the hidden layer of a neural network.Which of the following is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : ReLU function can be used in the output layers for binary classification.\n\\newline\n\n\\textit{S}\\textsubscript{2} : ReLU function is used in the hidden layer of a neural network.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)ReLU is not used in the output layer for binary classification because it does not produce outputin the [0, 1] range like the sigmoid function. It is used in hidden layer to maintain non-zerogradients for positive inputs improving training efficiency.",
+      "solution_latex": "(b)\n\\newline\n\nReLU is not used in the output layer for binary classification because it does not produce output\n\\newline\n\nin the [0, 1] range like the sigmoid function. It is used in hidden layer to maintain non-zero\n\\newline\n\ngradients for positive inputs improving training efficiency."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Decision tree pruning decreases training error.S2: Decision tree increases the overfitting.Which of the following is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Decision tree pruning decreases training error.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Decision tree increases the overfitting.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is a dimensionality reduction technique?",
+      "question_latex": "Which of the following is a dimensionality reduction technique?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.K-means",
+          "latex": "K-means"
+        },
+        {
+          "option": "B",
+          "text": "B.Logistic regression",
+          "latex": "Logistic regression"
+        },
+        {
+          "option": "C",
+          "text": "C.T-distributed stochastic neighbor embedding",
+          "latex": "T-distributed stochastic neighbor embedding"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(c)T-distributed Stochastic Neighbor Embedding (t-SNE) is a non-linear dimensionality reductiontechnique mainly used for visualizing high-dimensional data in 2D or 3D. It preserves local structureand is effective at showing clusters.K-means is a clustering algorithm, and Logistic Regression is a classification method-neither reducesdimensionality.",
+      "solution_latex": "(c)\n\\newline\n\nT-distributed Stochastic Neighbor Embedding (t-SNE) is a non-linear dimensionality reduction\n\\newline\n\ntechnique mainly used for visualizing high-dimensional data in 2D or 3D. It preserves local structure\n\\newline\n\nand is effective at showing clusters.\n\\newline\n\nK-means is a clustering algorithm, and Logistic Regression is a classification method-neither reduces\n\\newline\n\ndimensionality."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Data fragmentation increases as the depth of the decision tree increases.S2: Excessive data fragmentation can lead to overfitting in decision trees.Which of the following is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Data fragmentation increases as the depth of the decision tree increases.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Excessive data fragmentation can lead to overfitting in decision trees.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• In a decision tree, each internal node splits data based on a threshold. As the tree growsdeeper, data is split into smaller subsets at each level. This is called data fragmentation -fewer data points per node. Deeper trees mean more fragmentation. So,S1is correct.• When data becomes highly fragmented, nodes contain very few samples. The tree may thenfit noise instead of patterns, leading to overfitting and poor generalization. SoS2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ In a decision tree, each internal node splits data based on a threshold. As the tree grows\n\\newline\n\ndeeper, data is split into smaller subsets at each level. This is called data fragmentation -\n\\newline\n\nfewer data points per node. Deeper trees mean more fragmentation. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ When data becomes highly fragmented, nodes contain very few samples. The tree may then\n\\newline\n\nfit noise instead of patterns, leading to overfitting and poor generalization. So \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: In agglomerative hierarchical clustering, the process starts with each data point as a separate cluster and merges the closest pairs iteratively.S2: In divisive hierarchical clustering, the algorithm starts with all data points in a single cluster and recursively splits it into smaller clusters.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In agglomerative hierarchical clustering, the process starts with each data point as a separate cluster and merges the closest pairs iteratively.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In divisive hierarchical clustering, the algorithm starts with all data points in a single cluster and recursively splits it into smaller clusters.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Agglomerative hierarchical clustering is a bottom-up approach where the algorithm startswith each data point as an individual cluster and merges the closest pairs step by step until allpoints are grouped into one cluster or the desired number of clusters is reached. SoS1is correct.• Divisive hierarchical clustering is a top-down approach, beginning with all data points in asingle cluster, and then recursively splitting it into smaller, more refined clusters based ondissimilarity measures. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Agglomerative hierarchical clustering is a bottom-up approach where the algorithm starts\n\\newline\n\nwith each data point as an individual cluster and merges the closest pairs step by step until all\n\\newline\n\npoints are grouped into one cluster or the desired number of clusters is reached. So \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Divisive hierarchical clustering is a top-down approach, beginning with all data points in a\n\\newline\n\nsingle cluster, and then recursively splitting it into smaller, more refined clusters based on\n\\newline\n\ndissimilarity measures. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "An SVM uses the following weight vector:The total margin (i.e., the distance between two support hyperplanes) is know to beIf the one of the support vectors belongs to the positive class and is given asThen calculate the bias term b used by the SVM.",
+      "question_latex": "An SVM uses the following weight vector:\n\n\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}}\n\n\n\n\n\n\nThe total margin (i.e., the distance between two support hyperplanes) is know to be \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n If the one of the support vectors belongs to the positive class and is given as\n\n\n\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}}\n\n\n\n\nThen calculate the bias term b used by the SVM.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.+1",
+          "latex": "+1"
+        },
+        {
+          "option": "B",
+          "text": "B.-1",
+          "latex": "-1"
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.-2",
+          "latex": "-2"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: A model with low bias and low variance is ideal but hard to achieve in practice.S2: Reducing variance often requires increasing bias slightly, which is the essence of the tradeoff.Which of the following is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : A model with low bias and low variance is ideal but hard to achieve in practice.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Reducing variance often requires increasing bias slightly, which is the essence of the tradeoff.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• In the best-performing model is one with both low bias (accurate predictions) and low variance (stable predictions). But in practice, such a model is hard to achieve due to the nature of realworld data and finite sample sizes. So, S1is correct.• The bias-variance tradeoff means that reducing one often increases the other. To reduce variance (i.e., overfitting), we usually simplify the model, which slightly increases bias-this tradeoff is fundamental in machine learning. So S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ In the best-performing model is one with both low bias (accurate predictions) and low variance (stable predictions). But in practice, such a model is hard to achieve due to the nature of realworld data and finite sample sizes. So, S\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ The bias-variance tradeoff means that reducing one often increases the other. To reduce variance (i.e., overfitting), we usually simplify the model, which slightly increases bias-this tradeoff is fundamental in machine learning. So S\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: SVM can handle only non-linear classification.S2: Hard margin can be used when data points are separated outside of the support vector.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : SVM can handle only non-linear classification.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Hard margin can be used when data points are separated outside of the support vector.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• SVM is not limited to non-linear classification. It can handle both linear and non-linear problems.So, S1is incorrect.• A hard margin SVM assumes that all data points are perfectly separable and lie outside of thesupport vectors, meaning no data points are within or on the margin boundaries. So, S2iscorrect.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ SVM is not limited to non-linear classification. It can handle both linear and non-linear problems.\n\\newline\n\nSo, S\\textsubscript{1} is incorrect.\n\\newline\n\n$\\bullet$ A hard margin SVM assumes that all data points are perfectly separable and lie outside of the\n\\newline\n\nsupport vectors, meaning no data points are within or on the margin boundaries. So, S\\textsubscript{2} is\n\\newline\n\ncorrect."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "An MLP has 4 input features, one hidden layer with 6 neurons, and an output layer with 3 neurons.The total number of trainable parameters is 51, including weights and biases. How many bias terms are in the network?",
+      "question_latex": "An MLP has 4 input features, one hidden layer with 6 neurons, and an output layer with 3 neurons.\n\\newline\n\nThe total number of trainable parameters is 51, including weights and biases. How many bias terms are in the network?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.7",
+          "latex": "7"
+        },
+        {
+          "option": "B",
+          "text": "B.8",
+          "latex": "8"
+        },
+        {
+          "option": "C",
+          "text": "C.9",
+          "latex": "9"
+        },
+        {
+          "option": "D",
+          "text": "D.10",
+          "latex": "10"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: The F1-score lies in the range 0 ≤ F1-score ≤ 1, and it is equal to 1 only when both precision and recall are 1.S2: Recall is the ratio of true positives to the total actual positives, and its value lies in the range 0 ≤ Recall ≤ 1.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The F1-score lies in the range 0 $\\le$ F1-score $\\le$ 1, and it is equal to 1 only when both precision and recall are 1.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Recall is the ratio of true positives to the total actual positives, and its value lies in the range 0 $\\le$ Recall $\\le$ 1.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Feature selection can help reduce overfitting.S2: Feature extraction can improve performance and capture nonlinear relationships in the data.Which of the following is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Feature selection can help reduce overfitting.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Feature extraction can improve performance and capture nonlinear relationships in the data.\n\\newline\n\nWhich of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Feature selection removes irrelevant or redundant features. This simplifies the model andhelps reduce overfitting. So,S1is correct• Feature extraction transforms data into informative new features. It can improve performanceand capture nonlinear relationships. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Feature selection removes irrelevant or redundant features. This simplifies the model and\n\\newline\n\nhelps reduce overfitting. So, \\textit{S}\\textsubscript{1} is correct\n\\newline\n\n$\\bullet$ Feature extraction transforms data into informative new features. It can improve performance\n\\newline\n\nand capture nonlinear relationships. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "The IIT Bombay admission committee uses a model to predict whether a student should be admitted. The confusion matrix for the population is shown below:What is the F1-score for the admitted class?",
+      "question_latex": "The IIT Bombay admission committee uses a model to predict whether a student should be admitted. The confusion matrix for the population is shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nWhat is the F1-score for the admitted class?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.726",
+          "latex": "0.726"
+        },
+        {
+          "option": "B",
+          "text": "B.0.426",
+          "latex": "0.426"
+        },
+        {
+          "option": "C",
+          "text": "C.0.321",
+          "latex": "0.321"
+        },
+        {
+          "option": "D",
+          "text": "D.0.852",
+          "latex": "0.852"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.ReLU activation suffers from vanishing gradient problem.",
+          "latex": "ReLU activation suffers from vanishing gradient problem."
+        },
+        {
+          "option": "B",
+          "text": "B.LDA is not applicable when the classes have unequal covariance matrices.",
+          "latex": "LDA is not applicable when the classes have unequal covariance matrices."
+        },
+        {
+          "option": "C",
+          "text": "C.The bias-variance trade-off shows that both high bias and high variance can lead to high test error.",
+          "latex": "The bias-variance trade-off shows that both high bias and high variance can lead to high test error."
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "D,A,B,C",
+      "solution_text": "(d)• ReLU helps to reduce to vanishing gradient problem. Change it may case dead neuron. Sooption (a) is correct.• LDA assumes equal covariance for all classes. If the covariance matrices are unequal, theassumption is violated, and LDA may perform poorly. In such cases, Quadratic DiscriminantAnalysis (QDA) is more appropriate. So, option (b) is correct.• This is a foundational concept in learning theory.High bias → underfitting → poor performanceHigh variance → overfitting → poor generalizationThe total test error is minimized by balancing the two. So, option (c) is correct.",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ ReLU helps to reduce to vanishing gradient problem. Change it may case dead neuron. So\n\\newline\n\noption (a) is correct.\n\\newline\n\n$\\bullet$ LDA assumes equal covariance for all classes. If the covariance matrices are unequal, the\n\\newline\n\nassumption is violated, and LDA may perform poorly. In such cases, Quadratic Discriminant\n\\newline\n\nAnalysis (QDA) is more appropriate. So, option (b) is correct.\n\\newline\n\n$\\bullet$ This is a foundational concept in learning theory.\n\\newline\n\nHigh bias $\\to$ underfitting $\\to$ poor performance\n\\newline\n\nHigh variance $\\to$ overfitting $\\to$ poor generalization\n\\newline\n\nThe total test error is minimized by balancing the two. So, option (c) is correct."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statement(s) is/are correct?",
+      "question_latex": "Which of the following statement(s) is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Multicollinearity is reduced as the number of dimensions increases.",
+          "latex": "Multicollinearity is reduced as the number of dimensions increases."
+        },
+        {
+          "option": "B",
+          "text": "B.Redundant or correlated features make interpretation harder in high-dimensional data.",
+          "latex": "Redundant or correlated features make interpretation harder in high-dimensional data."
+        },
+        {
+          "option": "C",
+          "text": "C.Dimensionality reduction increases the number of irrelevant features.",
+          "latex": "Dimensionality reduction increases the number of irrelevant features."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B,A,C",
+      "solution_text": "(b)• Multicollinearity typically increases in high-dimensional spaces because adding more featuresincreases the chance of correlation between them. So, option (a) is incorrect.• Redundant or correlated features (which are common in high-dimensional data) make modelsharder to interpret, especially in linear models where understanding individual feature effectsis important. So, option (b) is correct.• Dimensionality reduction techniques like PCA or LDA are designed to remove irrelevant orredundant features, not increase them. So, option (c) is incorrect.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ Multicollinearity typically increases in high-dimensional spaces because adding more features\n\\newline\n\nincreases the chance of correlation between them. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ Redundant or correlated features (which are common in high-dimensional data) make models\n\\newline\n\nharder to interpret, especially in linear models where understanding individual feature effects\n\\newline\n\nis important. So, option (b) is correct.\n\\newline\n\n$\\bullet$ Dimensionality reduction techniques like PCA or LDA are designed to remove irrelevant or\n\\newline\n\nredundant features, not increase them. So, option (c) is incorrect."
+    },
+    {
+      "qnum": "18",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: LDA assumes that each class has a Gaussian distribution with a shared covariance matrix.S2: LDA always results in nonlinear decision boundaries between the classes.S3: Naive Bayes classification assumes that the features are independent within each class.Which of the following is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : LDA assumes that each class has a Gaussian distribution with a shared covariance matrix.\n\\newline\n\n\\textit{S}\\textsubscript{2} : LDA always results in nonlinear decision boundaries between the classes.\n\\newline\n\n\\textit{S}\\textsubscript{3} : Naive Bayes classification assumes that the features are independent within each class.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• Linear Discriminant Analysis (LDA) is based on the assumption that:(i) Each class follows a multivariate Gaussian distribution, and(ii) All classes share the same covariance matrix (homoscedasticity). So,S1is correct.• This assumption allows LDA to derive linear decision boundaries analytically.• LDA produces linear decision boundaries in the input feature space.• These boundaries are based on solving a linear equation involving the inverse of the sharedcovariance matrix and class means.• Non-linear boundaries may occur in Kernel LDA, but not in standard LDA. So,S2is incorrect.• This is the central assumption of Naive Bayes: given the class label, the features are assumedto be conditionally independent.• This assumption simplifies the joint likelihood into a product of individual feature likelihoods.So,S3is correct.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ Linear Discriminant Analysis (LDA) is based on the assumption that:\n\\newline\n\n(i) Each class follows a multivariate Gaussian distribution, and\n\\newline\n\n(ii) All classes share the same covariance matrix (homoscedasticity). So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ This assumption allows LDA to derive linear decision boundaries analytically.\n\\newline\n\n$\\bullet$ LDA produces linear decision boundaries in the input feature space.\n\\newline\n\n$\\bullet$ These boundaries are based on solving a linear equation involving the inverse of the shared\n\\newline\n\ncovariance matrix and class means.\n\\newline\n\n$\\bullet$ Non-linear boundaries may occur in Kernel LDA, but not in standard LDA. So, \\textit{S}\\textsubscript{2} is incorrect.\n\\newline\n\n$\\bullet$ This is the central assumption of Naive Bayes: given the class label, the features are assumed\n\\newline\n\nto be conditionally independent.\n\\newline\n\n$\\bullet$ This assumption simplifies the joint likelihood into a product of individual feature likelihoods.\n\\newline\n\nSo, \\textit{S}\\textsubscript{3} is correct."
+    },
+    {
+      "qnum": "19",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following statements is correct?",
+      "question_latex": "Which of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Logistic Regression is less sensitive to overfitting compared to SVM.",
+          "latex": "Logistic Regression is less sensitive to overfitting compared to SVM."
+        },
+        {
+          "option": "B",
+          "text": "B.Logistic Regression performs better than SVM on high-dimensional unstructured data.",
+          "latex": "Logistic Regression performs better than SVM on high-dimensional unstructured data."
+        },
+        {
+          "option": "C",
+          "text": "C.Logistic Regression is better suited for low-dimensional unstructured data compared to SVM.",
+          "latex": "Logistic Regression is better suited for low-dimensional unstructured data compared to SVM."
+        },
+        {
+          "option": "D",
+          "text": "D.SVM is less sensitive to overfitting compared to logistic regression.",
+          "latex": "SVM is less sensitive to overfitting compared to logistic regression."
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)SVMs perform better than Logistic Regression on high-dimensional unstructured data. They areless sensitive to overfitting due to margin maximization. SVMs handle complex boundaries wellusing kernels. However, they are more computationally expensive.",
+      "solution_latex": "(c, d)\n\\newline\n\nSVMs perform better than Logistic Regression on high-dimensional unstructured data. They are\n\\newline\n\nless sensitive to overfitting due to margin maximization. SVMs handle complex boundaries well\n\\newline\n\nusing kernels. However, they are more computationally expensive."
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "In a ridge regression model, the residual Sum of Squares (RSS) is 2.7. The model uses a weightvector= [2, 1, 3], and the regularization parameter λ = 0.2.What is the total cost function valueJ()?",
+      "question_latex": "In a ridge regression model, the residual Sum of Squares (RSS) is 2.7. The model uses a weight\n\\newline\n\nvector \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}} = [2, 1, 3], and the regularization parameter $\\lambda$ = 0.2.\n\\newline\n\nWhat is the total cost function value \\textit{J}(\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}})?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4.3",
+          "latex": "4.3"
+        },
+        {
+          "option": "B",
+          "text": "B.6.1",
+          "latex": "6.1"
+        },
+        {
+          "option": "C",
+          "text": "C.5.5",
+          "latex": "5.5"
+        },
+        {
+          "option": "D",
+          "text": "D.4.9",
+          "latex": "4.9"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: The approximation error of a polynomial regression model depends on the number of training points.S2: The structural error of a polynomial regression model depends on the number of training point.Which of the following statements is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The approximation error of a polynomial regression model depends on the number of training points.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The structural error of a polynomial regression model depends on the number of training point.\n\\newline\n\nWhich of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• As the number of training points increases, the fitted polynomial can match the underlying function more closely within the same model class, so the approximation improves. So,S1is correct.• Structural error is related to limitations of the model’s capacity (like fixed polynomial degree) and stays constant regardless of how many data points are used. SoS2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ As the number of training points increases, the fitted polynomial can match the underlying function more closely within the same model class, so the approximation improves. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Structural error is related to limitations of the model's capacity (like fixed polynomial degree) and stays constant regardless of how many data points are used. So \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "22",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A feedforward MLP accepts 5 input features, has three hidden layers with 6, 4, and 3 neurons respectively, followed by an output layer with 2 neurons. Each neuron is fully connected to the previous layer and includes a bias term. Find the total number of trainable parameters",
+      "question_latex": "A feedforward MLP accepts 5 input features, has three hidden layers with 6, 4, and 3 neurons respectively, followed by an output layer with 2 neurons. Each neuron is fully connected to the previous layer and includes a bias term. Find the total number of trainable parameters",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.79",
+          "latex": "79"
+        },
+        {
+          "option": "B",
+          "text": "B.83",
+          "latex": "83"
+        },
+        {
+          "option": "C",
+          "text": "C.84",
+          "latex": "84"
+        },
+        {
+          "option": "D",
+          "text": "D.87",
+          "latex": "87"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "23",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is correct?",
+      "question_latex": "Which of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.In K-Fold Cross Validation, the number of models trained equals the number of folds used.",
+          "latex": "In K-Fold Cross Validation, the number of models trained equals the number of folds used."
+        },
+        {
+          "option": "B",
+          "text": "B.A larger K generally leads to higher bias but lower computational cost.",
+          "latex": "A larger K generally leads to higher bias but lower computational cost."
+        },
+        {
+          "option": "C",
+          "text": "C.Leave-One-Out Cross Validation tends to have lower variance compared to lower K-fold values.",
+          "latex": "Leave-One-Out Cross Validation tends to have lower variance compared to lower K-fold values."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a)• In K-Fold Cross Validation, the dataset is divided into K folds, and the model is trained K times, each time using a different fold as the test set. So, the number of models trained equals the number of folds. So, option (a) is correct.• A larger K usually leads to lower bias but higher computational cost (opposite of what is stated). So, option (b) is incorrect.• Leave-One-Out Cross Validation (LOOCV), which is the case where K = n typically has highervariance, not lower. So, option (c) is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ In K-Fold Cross Validation, the dataset is divided into K folds, and the model is trained K times, each time using a different fold as the test set. So, the number of models trained equals the number of folds. So, option (a) is correct.\n\\newline\n\n$\\bullet$ A larger K usually leads to lower bias but higher computational cost (opposite of what is stated). So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ Leave-One-Out Cross Validation (LOOCV), which is the case where K = n typically has higher\n\\newline\n\nvariance, not lower. So, option (c) is incorrect."
+    },
+    {
+      "qnum": "24",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "K-mean clustering algorithm has clustered the given 8 observations into 3 clusters after1stiteration as follows:C1 : {(2, 2), (4, 4), (6, 6)}C2 : {(0, 5), (5, 0), (2, 0)}C3 : {(7, 7), (3, 3)}What will be the Manhattan distance for observation (3, 3) from cluster centroid C1 in second iteration?",
+      "question_latex": "K-mean clustering algorithm has clustered the given 8 observations into 3 clusters after\n\\newline\n\n1\\textsuperscript{st} iteration as follows:\n\\newline\n\nC1 : \\{(2, 2), (4, 4), (6, 6)\\}\n\\newline\n\nC2 : \\{(0, 5), (5, 0), (2, 0)\\}\n\\newline\n\nC3 : \\{(7, 7), (3, 3)\\}\n\\newline\n\nWhat will be the Manhattan distance for observation (3, 3) from cluster centroid C1 in second iteration?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.18",
+          "latex": "18"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "25",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Suppose 18000 hours of faculty teaching were tested for teaching effectiveness. Out of them, 12000 hours are actually effective, and 6000 hours are actually ineffective. For the ineffective hours, the test predicted positive for 4500 and negative for 1500. For the effective hours, the testpredicted positive for 800 and negative for 11200. Which of the following is/are true?",
+      "question_latex": "Suppose 18000 hours of faculty teaching were tested for teaching effectiveness. Out of them, 12000 hours are actually effective, and 6000 hours are actually ineffective. For the ineffective hours, the test predicted positive for 4500 and negative for 1500. For the effective hours, the test\n\\newline\n\npredicted positive for 800 and negative for 11200. Which of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Accuracy of model is 0.872",
+          "latex": "Accuracy of model is 0.872"
+        },
+        {
+          "option": "B",
+          "text": "B.Accuracy of model is 0.128",
+          "latex": "Accuracy of model is 0.128"
+        },
+        {
+          "option": "C",
+          "text": "C.Error rate of model is 0.128",
+          "latex": "Error rate of model is 0.128"
+        },
+        {
+          "option": "D",
+          "text": "D.Error rate of model is 0.872",
+          "latex": "Error rate of model is 0.872"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "26",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The dropout technique is used to prevent overfitting in neural networks.",
+          "latex": "The dropout technique is used to prevent overfitting in neural networks."
+        },
+        {
+          "option": "B",
+          "text": "B.A confusion matrix is used to evaluate the performance of classification models.",
+          "latex": "A confusion matrix is used to evaluate the performance of classification models."
+        },
+        {
+          "option": "C",
+          "text": "C.Cross-entropy loss is used to measure regression accuracy.",
+          "latex": "Cross-entropy loss is used to measure regression accuracy."
+        },
+        {
+          "option": "D",
+          "text": "D.The Learning rate represents the step size in the gradient descent algorithm.",
+          "latex": "The Learning rate represents the step size in the gradient descent algorithm."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)• Dropout is a regularization method where randomly selected neurons are ignored duringtraining. This helps the model generalize better and prevents overfitting. So, option (a) iscorrect.• A confusion matrix is a table used to measure the performance of a classification algorithm. Itincludes values like True Positives, False Positives, True Negatives, and False Negatives.From this, metrics like accuracy, precision, recall, and F1-score can be calculated. So, option (b)is correct.• Cross-Entropy Loss is used for classification problems, not regression. For regression tasks,common loss functions include Mean Squared Error (MSE) and Mean Absolute Error (MAE).So, option (c) is incorrect.• The learning rate controls how much the model's weights are updated during each step ofoptimization. A higher learning rate might speed up training but can overshoot the minimum,while a smaller learning rate might take more time but converge smoothly. So, option (d) iscorrect.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n$\\bullet$ Dropout is a regularization method where randomly selected neurons are ignored during\n\\newline\n\ntraining. This helps the model generalize better and prevents overfitting. So, option (a) is\n\\newline\n\ncorrect.\n\\newline\n\n$\\bullet$ A confusion matrix is a table used to measure the performance of a classification algorithm. It\n\\newline\n\nincludes values like True Positives, False Positives, True Negatives, and False Negatives.\n\\newline\n\nFrom this, metrics like accuracy, precision, recall, and F1-score can be calculated. So, option (b)\n\\newline\n\nis correct.\n\\newline\n\n$\\bullet$ Cross-Entropy Loss is used for classification problems, not regression. For regression tasks,\n\\newline\n\ncommon loss functions include Mean Squared Error (MSE) and Mean Absolute Error (MAE).\n\\newline\n\nSo, option (c) is incorrect.\n\\newline\n\n$\\bullet$ The learning rate controls how much the model's weights are updated during each step of\n\\newline\n\noptimization. A higher learning rate might speed up training but can overshoot the minimum,\n\\newline\n\nwhile a smaller learning rate might take more time but converge smoothly. So, option (d) is\n\\newline\n\ncorrect."
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a dataset with 20 samples: 12 belong to class A and 8 belong to class B.Calculate the entropy of the dataset",
+      "question_latex": "Consider a dataset with 20 samples: 12 belong to class A and 8 belong to class B.\n\\newline\n\nCalculate the entropy of the dataset",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.74",
+          "latex": "0.74"
+        },
+        {
+          "option": "B",
+          "text": "B.0.97",
+          "latex": "0.97"
+        },
+        {
+          "option": "C",
+          "text": "C.0.32",
+          "latex": "0.32"
+        },
+        {
+          "option": "D",
+          "text": "D.1.56",
+          "latex": "1.56"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is correct?",
+      "question_latex": "Which of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A decision tree selects thresholds that maximize class impurity after each split.",
+          "latex": "A decision tree selects thresholds that maximize class impurity after each split."
+        },
+        {
+          "option": "B",
+          "text": "B.A decision tree selects the threshold at each node by minimizing information gain.",
+          "latex": "A decision tree selects the threshold at each node by minimizing information gain."
+        },
+        {
+          "option": "C",
+          "text": "C.A decision tree selects the threshold at each node by maximizing information gain.",
+          "latex": "A decision tree selects the threshold at each node by maximizing information gain."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C,A,B",
+      "solution_text": "(c)• Decision trees aim to reduce impurity, not increase it. After each split, they try to make childnodes more pure (homogeneous). So, option (a) is incorrect.• Information gain represents the reduction in impurity after a split. The tree chooses thethreshold that maximizes this value, not minimizes it. So, option (b) is incorrect.• A decision tree selects the threshold that results in the highest information gain among allcandidates. This helps create the most informative split. So, option (c) is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Decision trees aim to reduce impurity, not increase it. After each split, they try to make child\n\\newline\n\nnodes more pure (homogeneous). So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ Information gain represents the reduction in impurity after a split. The tree chooses the\n\\newline\n\nthreshold that maximizes this value, not minimizes it. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ A decision tree selects the threshold that results in the highest information gain among all\n\\newline\n\ncandidates. This helps create the most informative split. So, option (c) is correct."
+    },
+    {
+      "qnum": "29",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: MLP with one hidden layer and non-linear activation is a universal approximation.S2: MLP does not use activation function.Which of the following statements is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : MLP with one hidden layer and non-linear activation is a universal approximation.\n\\newline\n\n\\textit{S}\\textsubscript{2} : MLP does not use activation function.\n\\newline\n\nWhich of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)"
+    },
+    {
+      "qnum": "30",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ridge regression is a regularization technique that uses L1 penalty to reduce overfitting.",
+          "latex": "Ridge regression is a regularization technique that uses L1 penalty to reduce overfitting."
+        },
+        {
+          "option": "B",
+          "text": "B.Ridge regression does not help in correcting multicollinearity in linear regression models.",
+          "latex": "Ridge regression does not help in correcting multicollinearity in linear regression models."
+        },
+        {
+          "option": "C",
+          "text": "C.Ridge regression penalizes large model coefficients using L2 regularization.",
+          "latex": "Ridge regression penalizes large model coefficients using L2 regularization."
+        },
+        {
+          "option": "D",
+          "text": "D.Ridge regression can also be applied to logistic regression models.",
+          "latex": "Ridge regression can also be applied to logistic regression models."
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)• Ridge regression uses L2 regularization, not L1. The L1 penalty is used in Lasso Regression,which promotes sparsity in the coefficients. So, option (a) is incorrect.• Multicollinearity-a condition where predictor variables are highly correlated. It does so byadding a penalty term to shrink coefficients, thus stabilizing estimates. So, option (b) is incorrect.• Ridge regression introduces a penalty equal to the square of the magnitude of coefficients (L2norm). This discourages large coefficients and helps reduce overfitting. So, option (c) is correct.• Although Ridge regression is mainly introduced in the context of linear regression, it can alsobe extended to logistic regression for classification problems by applying the L2 penalty tothe cost function. So, option (d) is correct.",
+      "solution_latex": "(c, d)\n\\newline\n\n$\\bullet$ Ridge regression uses L2 regularization, not L1. The L1 penalty is used in Lasso Regression,\n\\newline\n\nwhich promotes sparsity in the coefficients. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ Multicollinearity-a condition where predictor variables are highly correlated. It does so by\n\\newline\n\nadding a penalty term to shrink coefficients, thus stabilizing estimates. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ Ridge regression introduces a penalty equal to the square of the magnitude of coefficients (L2\n\\newline\n\nnorm). This discourages large coefficients and helps reduce overfitting. So, option (c) is correct.\n\\newline\n\n$\\bullet$ Although Ridge regression is mainly introduced in the context of linear regression, it can also\n\\newline\n\nbe extended to logistic regression for classification problems by applying the L2 penalty to\n\\newline\n\nthe cost function. So, option (d) is correct."
+    },
+    {
+      "qnum": "31",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is correct?",
+      "question_latex": "Which of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Normalized margin is used to remove the effect of scaling in feature space.",
+          "latex": "Normalized margin is used to remove the effect of scaling in feature space."
+        },
+        {
+          "option": "B",
+          "text": "B.Normalized margin is used to improve classification accuracy.",
+          "latex": "Normalized margin is used to improve classification accuracy."
+        },
+        {
+          "option": "C",
+          "text": "C.Normalized margin is undefined for nonlinear classifiers.",
+          "latex": "Normalized margin is undefined for nonlinear classifiers."
+        },
+        {
+          "option": "D",
+          "text": "D.Normalized margin helps increase training speed.",
+          "latex": "Normalized margin helps increase training speed."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Raw margin can be arbitrarily increased by scaling the feature vectors. Normalized margin dividesby the weight vector norm to give a meaningful, scale-invariant measure for generalization.",
+      "solution_latex": "(a)\n\\newline\n\nRaw margin can be arbitrarily increased by scaling the feature vectors. Normalized margin divides\n\\newline\n\nby the weight vector norm to give a meaningful, scale-invariant measure for generalization."
+    },
+    {
+      "qnum": "32",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.LDA minimizes the distance between the means of different classes.",
+          "latex": "LDA minimizes the distance between the means of different classes."
+        },
+        {
+          "option": "B",
+          "text": "B.LDA minimizes the variance within each class.",
+          "latex": "LDA minimizes the variance within each class."
+        },
+        {
+          "option": "C",
+          "text": "C.LDA can be applied always when only one class is present in the dataset.",
+          "latex": "LDA can be applied always when only one class is present in the dataset."
+        },
+        {
+          "option": "D",
+          "text": "D.LDA may not perform well when the number of features exceeds the number of samples.",
+          "latex": "LDA may not perform well when the number of features exceeds the number of samples."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)• LDA aims to maximize the between-class scatter, which involves increasing the distance betweenthe class means to enhance class separability. So, option (a) is incorrect.• Minimizing the distance between class means would reduce class separability, which goesagainst the fundamental purpose of LDA.• One of the objectives of LDA is to minimize the within-class scatter (i.e., variance within thesame class), so that samples from the same class are grouped closely together after projection.• This helps in achieving better class separation in the transformed space. So, option (b) iscorrect.• LDA is a supervised classification method that relies on comparing multiple classes.• When only one class is present, there is no between-class information to learn from, so LDAcannot be applied in such cases. So, option (c) is incorrect.• When the number of features (dimensions) is greater than the number of training samples,the within-class scatter matrix becomes singular (non-invertible).• This causes numerical instability and can degrade LDA's performance unless modifications orregularization techniques are applied. So, option (d) is correct.",
+      "solution_latex": "(b, d)\n\\newline\n\n$\\bullet$ LDA aims to maximize the between-class scatter, which involves increasing the distance between\n\\newline\n\nthe class means to enhance class separability. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ Minimizing the distance between class means would reduce class separability, which goes\n\\newline\n\nagainst the fundamental purpose of LDA.\n\\newline\n\n$\\bullet$ One of the objectives of LDA is to minimize the within-class scatter (i.e., variance within the\n\\newline\n\nsame class), so that samples from the same class are grouped closely together after projection.\n\\newline\n\n$\\bullet$ This helps in achieving better class separation in the transformed space. So, option (b) is\n\\newline\n\ncorrect.\n\\newline\n\n$\\bullet$ LDA is a supervised classification method that relies on comparing multiple classes.\n\\newline\n\n$\\bullet$ When only one class is present, there is no between-class information to learn from, so LDA\n\\newline\n\ncannot be applied in such cases. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ When the number of features (dimensions) is greater than the number of training samples,\n\\newline\n\nthe within-class scatter matrix becomes singular (non-invertible).\n\\newline\n\n$\\bullet$ This causes numerical instability and can degrade LDA's performance unless modifications or\n\\newline\n\nregularization techniques are applied. So, option (d) is correct."
+    },
+    {
+      "qnum": "33",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Principal Component Analysis (PCA) is a linear technique that projects data onto directions of maximum variance.",
+          "latex": "Principal Component Analysis (PCA) is a linear technique that projects data onto directions of maximum variance."
+        },
+        {
+          "option": "B",
+          "text": "B.t-SNE is a non-linear technique that preserves local neighborhood structure in high-dimensional data.",
+          "latex": "t-SNE is a non-linear technique that preserves local neighborhood structure in high-dimensional data."
+        },
+        {
+          "option": "C",
+          "text": "C.Dimensionality reduction helps in mitigating the curse of dimensionality and improves model interpretability.",
+          "latex": "Dimensionality reduction helps in mitigating the curse of dimensionality and improves model interpretability."
+        },
+        {
+          "option": "D",
+          "text": "D.In PCA, the principal components are chosen based on the minimum variance in the data.",
+          "latex": "In PCA, the principal components are chosen based on the minimum variance in the data."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)• PCA is a linear dimensionality reduction technique that projects the data onto orthogonaldirections (principal components) that capture the maximum variance in the dataset.So, option (a) is correct.• t-SNE (t-distributed Stochastic Neighbor Embedding) is a non-linear method that is especiallyeffective for visualizing high-dimensional data, as it focuses on preserving local neighborhoodrelationships. So, option (b) is correct.• Dimensionality reduction reduces the number of features, which helps in reducingcomputational cost, overfitting, and improving interpretability, especially in high-dimensionalsettings - thus helping to mitigate the curse of dimensionality. So, option (c) is correct.• PCA selects principal components based on maximum, not minimum, variance. The first principalcomponent captures the largest variance, the second captures the next highest, and so on. So,option (d) is incorrect.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n$\\bullet$ PCA is a linear dimensionality reduction technique that projects the data onto orthogonal\n\\newline\n\ndirections (principal components) that capture the maximum variance in the dataset.\n\\newline\n\nSo, option (a) is correct.\n\\newline\n\n$\\bullet$ t-SNE (t-distributed Stochastic Neighbor Embedding) is a non-linear method that is especially\n\\newline\n\neffective for visualizing high-dimensional data, as it focuses on preserving local neighborhood\n\\newline\n\nrelationships. So, option (b) is correct.\n\\newline\n\n$\\bullet$ Dimensionality reduction reduces the number of features, which helps in reducing\n\\newline\n\ncomputational cost, overfitting, and improving interpretability, especially in high-dimensional\n\\newline\n\nsettings - thus helping to mitigate the curse of dimensionality. So, option (c) is correct.\n\\newline\n\n$\\bullet$ PCA selects principal components based on maximum, not minimum, variance. The first principal\n\\newline\n\ncomponent captures the largest variance, the second captures the next highest, and so on. So,\n\\newline\n\noption (d) is incorrect."
+    }
+  ]
+}

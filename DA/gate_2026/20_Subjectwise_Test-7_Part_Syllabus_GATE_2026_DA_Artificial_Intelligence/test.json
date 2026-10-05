@@ -1,0 +1,1026 @@
+{
+  "num": 20,
+  "title": "Subjectwise Test-7 Part Syllabus GATE 2026 DA Artificial Intelligence",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/039_Subjectwise Test-7 Part Syllabus GATE 2026 DA Artificial Intelligence.html",
+  "question_count": 33,
+  "image_count": 34,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Iterative-Deepening A* (IDA*) search avoids the substantial overhead associated with maintaining a sorted queue of nodes.S2: IDA* uses less memory compared to A* by performing depth-first iterations with a cost threshold.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Iterative-Deepening A* (IDA*) search avoids the substantial overhead associated with maintaining a sorted queue of nodes.\n\\newline\n\n\\textit{S}\\textsubscript{2} : IDA* uses less memory compared to A* by performing depth-first iterations with a cost threshold.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the codes given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the codes given below the lists:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is correct about the blocking in Gibbs sampling?",
+      "question_latex": "Which of the following is correct about the blocking in Gibbs sampling?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ignoring variables with low probability.",
+          "latex": "Ignoring variables with low probability."
+        },
+        {
+          "option": "B",
+          "text": "B.Sampling multiple variables jointly instead of one at a time.",
+          "latex": "Sampling multiple variables jointly instead of one at a time."
+        },
+        {
+          "option": "C",
+          "text": "C.Dividing the sample space into non-overlapping regions.",
+          "latex": "Dividing the sample space into non-overlapping regions."
+        },
+        {
+          "option": "D",
+          "text": "D.Preventing redundant sampling steps.",
+          "latex": "Preventing redundant sampling steps."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: If all edge costs are equal and positive, then Breadth-First Search (BFS) is optimal.S2: Breadth-First Search (BFS) has complete and finite time and space complexity for finite search spaces.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : If all edge costs are equal and positive, then Breadth-First Search (BFS) is optimal.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Breadth-First Search (BFS) has complete and finite time and space complexity for finite search spaces.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• BFS expands nodes in order of increasing depth. If all edge costs are equal and positive, path cost increases with depth. Hence, BFS returns the solution with the lowest path cost and is optimal. So,S1is correct.• BFS is complete in any finite search space because it systematically explores all nodes at each depth level. Its time and space complexity are finite in such spaces, though both can be exponential in the worst case (Ο(bd)). Thus, it guarantees finding a solution if one exists. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ BFS expands nodes in order of increasing depth. If all edge costs are equal and positive, path cost increases with depth. Hence, BFS returns the solution with the lowest path cost and is optimal. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ BFS is complete in any finite search space because it systematically explores all nodes at each depth level. Its time and space complexity are finite in such spaces, though both can be exponential in the worst case (Ο(\\textit{b\\textsuperscript{d}})). Thus, it guarantees finding a solution if one exists. So, \\textit{S}\\textsubscript{2}\n\\newline\n\nis correct."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following methods involves drawing samples from a proposal distribution and accepting them based on a ratio involving the target distribution?",
+      "question_latex": "Which of the following methods involves drawing samples from a proposal distribution and accepting them based on a ratio involving the target distribution?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Gibbs Sampling",
+          "latex": "Gibbs Sampling"
+        },
+        {
+          "option": "B",
+          "text": "B.Rejection Sampling",
+          "latex": "Rejection Sampling"
+        },
+        {
+          "option": "C",
+          "text": "C.Both (a) and (b)",
+          "latex": "Both (a) and (b)"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements related to Bayesian Networks:S1: In a Bayesian network, given its Markov blanket, a node is conditionally independent of all other nodes in the network.S2: The Markov blanket of a node consists of all nodes that are reachable within two edges from it.Which of the following is correct?",
+      "question_latex": "Consider the following statements related to Bayesian Networks:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In a Bayesian network, given its Markov blanket, a node is conditionally independent of all other nodes in the network.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The Markov blanket of a node consists of all nodes that are reachable within two edges from it.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Markov blanket of a node includes all the nodes that directly affect it or are affected by it — that means its parents, children, and co-parents (other parents of its children). Once you know these, the node has no influence from the rest of the network. So, S1is correct.• “All nodes within two edges” is too broad — some of those nodes may have no role in influencing the node. The Markov blanket depends on relationships, not just distance. So, S2is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Markov blanket of a node includes all the nodes that directly affect it or are affected by it --- that means its parents, children, and co-parents (other parents of its children). Once you know these, the node has no influence from the rest of the network. So, S\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ ``All nodes within two edges'' is too broad --- some of those nodes may have no role in influencing the node. The Markov blanket depends on relationships, not just distance. So, S\\textsubscript{2 }is incorrect."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "MatchList-IwithList-II:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II:}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Technically, theA* algorithm should be called simplyAif the heuristic is an underestimate of theactual cost. However it will continued to be calledA* because the implementation is the same andthe game programming community does not distinguishAfromA*.",
+      "solution_latex": "(c)\n\\newline\n\nTechnically, the \\textit{A}* algorithm should be called simply \\textit{A} if the heuristic is an underestimate of the\n\\newline\n\nactual cost. However it will continued to be called \\textit{A}* because the implementation is the same and\n\\newline\n\nthe game programming community does not distinguish \\textit{A} from \\textit{A}*."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the compound propositions given below, identify which of the propositions is/are not tautologies?",
+      "question_latex": "Consider the compound propositions given below, identify which of the propositions is/are not tautologies?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Beam Search is not guaranteed to find a solution even if one exists, due to its limited beam width.S2: Beam Search is a greedy algorithm when the beam width is set to 1.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Beam Search is not guaranteed to find a solution even if one exists, due to its limited beam width.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Beam Search is a greedy algorithm when the beam width is set to 1.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Beam Search limits the number of nodes explored at each level. If the optimal path is outside the top-k nodes, it may be pruned, and no solution will be found-even if one exists. So,S1is correct. • When the beam width is set to 1, beam search behaves like Greedy Best-First Search. It alwaysexpands the single best-looking node based on the heuristic, ignoring all others. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Beam Search limits the number of nodes explored at each level. If the optimal path is outside the top-k nodes, it may be pruned, and no solution will be found-even if one exists. So, \\textit{S}\\textsubscript{1} is correct. $\\bullet$ When the beam width is set to 1, beam search behaves like Greedy Best-First Search. It always\n\\newline\n\nexpands the single best-looking node based on the heuristic, ignoring all others. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is the correct translation in first order logic of the sentence: “All woman who are nurse admire some doctor”.Where for a personplet,",
+      "question_latex": "Which of the following is the correct translation in first order logic of the sentence: ``All woman who are nurse admire some doctor''.\n\n\n\n\nWhere for a person \\textit{p} let,\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)(a) Every woman nurse admire some doctor.∴ Option (a) is correct.(b) Every woman who is a nurse admires every doctor.(c) If a person is not women or is a nurse he/she admires some doctor.(d) The is some doctor who is admired by every woman nurse.",
+      "solution_latex": "(a)\n\\newline\n\n(a) Every woman nurse admire some doctor.\n\\newline\n\n∴ Option (a) is correct.\n\\newline\n\n(b) Every woman who is a nurse admires every doctor.\n\\newline\n\n(c) If a person is not women or is a nurse he/she admires some doctor.\n\\newline\n\n(d) The is some doctor who is admired by every woman nurse."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Belief Propagation performs exact inference only on a single tree-structured graph.S2: Gibbs Sampling guarantees exact results in finite time.Which of the following is/are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Belief Propagation performs exact inference only on a single tree-structured graph.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Gibbs Sampling guarantees exact results in finite time.\n\\newline\n\nWhich of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Belief Propagation gives exact results only on tree-structured graphs, it requires the graph to be a single connected acyclic structure (a tree), If the graph has loops, it becomes approximate (Loopy BP). So,S1is correct.• Gibbs Sampling is a stochastic sampling-based method (MCMC), it does not provide exact results in finite time, Exactness is only achieved asymptotically with infinite samples under certain conditions. So,S2is correct.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Belief Propagation gives exact results only on tree-structured graphs, it requires the graph to be a single connected acyclic structure (a tree), If the graph has loops, it becomes approximate (Loopy BP). So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Gibbs Sampling is a stochastic sampling-based method (MCMC), it does not provide exact results in finite time, Exactness is only achieved asymptotically with infinite samples under certain conditions. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "In a certain town, 30% of the people are conservatives; 50% socialists; and 20% liberals. In this town at last election, 65% of conservatives voted, as did 82% of the socialists and 50% of the liberals. A person from the town is selected at random and states that she voted at the last election what is the probability that she is a socialists? [Upto 2 decimal places]",
+      "question_latex": "In a certain town, 30\\% of the people are conservatives; 50\\% socialists; and 20\\% liberals. In this town at last election, 65\\% of conservatives voted, as did 82\\% of the socialists and 50\\% of the liberals. A person from the town is selected at random and states that she voted at the last election what is the probability that she is a socialists? [Upto 2 decimal places]",
+      "options": [],
+      "answer": "0.5816",
+      "solution_text": "0.5816 [0.58 - 0.59]",
+      "solution_latex": "0.5816 [0.58 - 0.59]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Let p, q and r be propositions and the expression:is true for given conditions. Then which of the following is/are correct for given conditions.",
+      "question_latex": "Let p, q and r be propositions and the expression:\n\\newline\n\n\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}} is true for given conditions. Then which of the following is/are correct for given conditions.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.All three variables are true.",
+          "latex": "All three variables are true."
+        },
+        {
+          "option": "B",
+          "text": "B.One of the variable is true while other two has false truth value.",
+          "latex": "One of the variable is true while other two has false truth value."
+        },
+        {
+          "option": "C",
+          "text": "C.One of the variable is false while other two has true truth value.",
+          "latex": "One of the variable is false while other two has true truth value."
+        },
+        {
+          "option": "D",
+          "text": "D.All three variables are false.",
+          "latex": "All three variables are false."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is correct?",
+      "question_latex": "Which of the following statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.In Greedy Best-First Search, the node to be expanded next is selected based on the lowest heuristic estimate of the distance to the goal node.",
+          "latex": "In Greedy Best-First Search, the node to be expanded next is selected based on the lowest heuristic estimate of the distance to the goal node."
+        },
+        {
+          "option": "B",
+          "text": "B.In Greedy Best-First Search, the node to be expanded next is selected based on the highest heuristic estimate of the distance to the goal node.",
+          "latex": "In Greedy Best-First Search, the node to be expanded next is selected based on the highest heuristic estimate of the distance to the goal node."
+        },
+        {
+          "option": "C",
+          "text": "C.Uniform Cost Search expands the node with the lowest heuristic value to the goal.",
+          "latex": "Uniform Cost Search expands the node with the lowest heuristic value to the goal."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Greedy Best-First Search selects the node with the lowest heuristic value h(n), which estimatesthe cost to reach the goal. It ignores the path cost from the start node (g(n)). So, option (a) iscorrect and option (b) is incorrect.• Uniform Cost Search selects the node with the lowest path cost from the start node (g(n)), notbased on the heuristic estimate to the goal. Hence, it does not use h(n). So, option (c) isincorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Greedy Best-First Search selects the node with the lowest heuristic value h(n), which estimates\n\\newline\n\nthe cost to reach the goal. It ignores the path cost from the start node (g(n)). So, option (a) is\n\\newline\n\ncorrect and option (b) is incorrect.\n\\newline\n\n$\\bullet$ Uniform Cost Search selects the node with the lowest path cost from the start node (g(n)), not\n\\newline\n\nbased on the heuristic estimate to the goal. Hence, it does not use h(n). So, option (c) is\n\\newline\n\nincorrect."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Let square(x):xis a square; white(x):xis white; empty(x,t):xis empty at time t.Consider the sentence S as “White squares are always empty”. Now consider the following first order logic sentences.Which of the above are correct first order logic translations of S?",
+      "question_latex": "Let square(\\textit{x}): \\textit{x} is a square; white(\\textit{x}): \\textit{x} is white; empty(\\textit{x}, \\textit{t}): \\textit{x} is empty at time t.\n\\newline\n\nConsider the sentence S as ``White squares are always empty''. Now consider the following first order logic sentences.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}\n\n\n\n\nWhich of the above are correct first order logic translations of S?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Only I",
+          "latex": "Only I"
+        },
+        {
+          "option": "B",
+          "text": "B.Only II",
+          "latex": "Only II"
+        },
+        {
+          "option": "C",
+          "text": "C.Both I and II",
+          "latex": "Both I and II"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Both are correct translations of the sentence S.Hence (c) is correct.",
+      "solution_latex": "(c)\n\\newline\n\nBoth are correct translations of the sentence S.\n\\newline\n\nHence (c) is correct."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Beam Search algorithm takes the same amount of space as Breadth-First Search (BFS).S2: Best-First Search algorithm takes less space compared to Beam Search.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Beam Search algorithm takes the same amount of space as Breadth-First Search (BFS).\n\\newline\n\n\\textit{S}\\textsubscript{2} : Best-First Search algorithm takes less space compared to Beam Search.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Breadth-First Search (BFS) stores all nodes at the current level, which can result in exponential space complexity in the worst case.Beam Search stores only the top k best nodes per level (where k is the beam width), thereby reducing space usage significantly. So,S1is incorrect.• Best-First Search: Uses a priority queue and can store many generated nodes — space usage can be large.Beam Search: Stores only a fixed number (beam width) of best candidates, making it more memory-efficient. So,S2is incorrect.",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ Breadth-First Search (BFS) stores all nodes at the current level, which can result in exponential space complexity in the worst case.\n\\newline\n\nBeam Search stores only the top k best nodes per level (where k is the beam width), thereby reducing space usage significantly. So, \\textit{S}\\textsubscript{1} is incorrect.\n\\newline\n\n$\\bullet$ Best-First Search: Uses a priority queue and can store many generated nodes --- space usage can be large.\n\\newline\n\nBeam Search: Stores only a fixed number (beam width) of best candidates, making it more memory-efficient. So, \\textit{S}\\textsubscript{2} is incorrect."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Variational Inference performs inference by minimizing KL divergence between approximate and true posteriors.",
+          "latex": "Variational Inference performs inference by minimizing KL divergence between approximate and true posteriors."
+        },
+        {
+          "option": "B",
+          "text": "B.Variational Inference provides exact inference for tree-structured graphs.",
+          "latex": "Variational Inference provides exact inference for tree-structured graphs."
+        },
+        {
+          "option": "C",
+          "text": "C.In Gibbs Sampling, ergodicity ensures convergence to the target joint distribution over time.",
+          "latex": "In Gibbs Sampling, ergodicity ensures convergence to the target joint distribution over time."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+    },
+    {
+      "qnum": "18",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "In a company, employees work in three departments: IT, HR, and Marketing.50% of the employees are in IT, 30% in HR, and 20% in Marketing. Among IT employees, 70% are satisfied with their job. Among HR employees, 80% are satisfied. Among Marketing employees, only 40% are satisfied.If an employee is known to be satisfied with their job, what is the probability that they belong to the HR department?",
+      "question_latex": "In a company, employees work in three departments: IT, HR, and Marketing.\n\\newline\n\n50\\% of the employees are in IT, 30\\% in HR, and 20\\% in Marketing. Among IT employees, 70\\% are satisfied with their job. Among HR employees, 80\\% are satisfied. Among Marketing employees, only 40\\% are satisfied.\n\\newline\n\nIf an employee is known to be satisfied with their job, what is the probability that they belong to the HR department?",
+      "options": [],
+      "answer": "0.36",
+      "solution_text": "0.36",
+      "solution_latex": "0.36\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "19",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a search tree where all actions have unit step cost and multiple goal nodes may exist at different depths. If Breadth-First Search (BFS) is used to find a goal node, which of the following is guaranteed to be true?",
+      "question_latex": "Consider a search tree where all actions have unit step cost and multiple goal nodes may exist at different depths. If Breadth-First Search (BFS) is used to find a goal node, which of the following is guaranteed to be true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.BFS will always find the leftmost goal node.",
+          "latex": "BFS will always find the leftmost goal node."
+        },
+        {
+          "option": "B",
+          "text": "B.BFS may miss the shallowest goal node if it's not on the left.",
+          "latex": "BFS may miss the shallowest goal node if it's not on the left."
+        },
+        {
+          "option": "C",
+          "text": "C.BFS will always find the goal node that is shallowest (least depth).",
+          "latex": "BFS will always find the goal node that is shallowest (least depth)."
+        },
+        {
+          "option": "D",
+          "text": "D.BFS does not guarantee goal finding if the search tree is infinite.",
+          "latex": "BFS does not guarantee goal finding if the search tree is infinite."
+        }
+      ],
+      "answer": "C,A,B,D",
+      "solution_text": "(c)• BFS selects nodes based on depth, not left/right position. If a deeper goal is on the left, BFS may still choose a shallower goal elsewhere. So, option (a) is incorrect.• BFS explores all nodes at the current depth before going deeper, so it cannot miss the shallowest goal. So, option (b) is incorrect.• BFS expands nodes level by level, it is guaranteed to find the first goal at the lowest depth. So, option (c) is correct.• If the goal is at finite depth, BFS will reach it even in an infinite tree. Only DFS can get stuck in infinite branches, not BFS. So, option (d) is incorrect.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ BFS selects nodes based on depth, not left/right position. If a deeper goal is on the left, BFS may still choose a shallower goal elsewhere. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ BFS explores all nodes at the current depth before going deeper, so it cannot miss the shallowest goal. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ BFS expands nodes level by level, it is guaranteed to find the first goal at the lowest depth. So, option (c) is correct.\n\\newline\n\n$\\bullet$ If the goal is at finite depth, BFS will reach it even in an infinite tree. Only DFS can get stuck in infinite branches, not BFS. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "20",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following tree:Each edge has a uniform cost of 1. Iterative Deepening Search (IDS) is used to search the goal node H. At every level, child nodes are explored in right to left order, and a node is counted when it is generated. How many nodes are generated by IDS to reach the goal node H?",
+      "question_latex": "Consider the following tree:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\nEach edge has a uniform cost of 1. Iterative Deepening Search (IDS) is used to search the goal node H. At every level, child nodes are explored in right to left order, and a node is counted when it is generated. How many nodes are generated by IDS to reach the goal node H?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.19",
+          "latex": "19"
+        },
+        {
+          "option": "B",
+          "text": "B.21",
+          "latex": "21"
+        },
+        {
+          "option": "C",
+          "text": "C.23",
+          "latex": "23"
+        },
+        {
+          "option": "D",
+          "text": "D.25",
+          "latex": "25"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "21",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Three personsA,BandCapply for a job of manager in a private company. Chances of their selection (A,BandC) are in the ratio 1 : 2 : 4. The probabilities thatA,BandCcan introduce changes to improve profits of the company are 0.8, 0.5 and 0.3, respectively. If the change does not take place. The probability that it is due to the appointment of C is ________. (Upto 2 decimal places)",
+      "question_latex": "Three persons \\textit{A}, \\textit{B} and \\textit{C} apply for a job of manager in a private company. Chances of their selection (\\textit{A}, \\textit{B} and \\textit{C}) are in the ratio 1 : 2 : 4. The probabilities that \\textit{A}, \\textit{B} and \\textit{C} can introduce changes to improve profits of the company are 0.8, 0.5 and 0.3, respectively. If the change does not take place. The probability that it is due to the appointment of C is \\_\\_\\_\\_\\_\\_\\_\\_. (Upto 2 decimal places)",
+      "options": [],
+      "answer": "0.7",
+      "solution_text": "0.70 [0.68 - 0.72]",
+      "solution_latex": "0.70 [0.68 - 0.72]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "22",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Exact inference in Bayesian networks is always tractable when the network is a polytree.",
+          "latex": "Exact inference in Bayesian networks is always tractable when the network is a polytree."
+        },
+        {
+          "option": "B",
+          "text": "B.The presence of undirected cycles in a Bayesian network can lead to exponential inference complexity.",
+          "latex": "The presence of undirected cycles in a Bayesian network can lead to exponential inference complexity."
+        },
+        {
+          "option": "C",
+          "text": "C.Polytrees support exact marginal computation using message passing in constant time.",
+          "latex": "Polytrees support exact marginal computation using message passing in constant time."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B,A,C",
+      "solution_text": "(b)• Although polytrees (singly connected DAGs) allow for tractable inference using belief propagation, tractability is not unconditional.Algorithmic complexity still scales linearly with network size; thus, the term “always tractable” is an over generalization. So, option (a) is incorrect.• In multiply connected Bayesian networks (with undirected cycles), inference requires computational resources that grow exponentially in the worst case.This problem is proven to be NP-hard, due to the combinatorial explosion of joint dependencies.So, option (b) is correct.• While belief propagation enables exact inference in polytrees, the run time is linear in thenumber of nodes and edges.Claiming it works in constant time is incorrect, as complexity still depends on the network’s topological structure. So, option (c) is incorrect.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ Although polytrees (singly connected DAGs) allow for tractable inference using belief propagation, tractability is not unconditional.\n\\newline\n\nAlgorithmic complexity still scales linearly with network size; thus, the term ``always tractable'' is an over generalization. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ In multiply connected Bayesian networks (with undirected cycles), inference requires computational resources that grow exponentially in the worst case.\n\\newline\n\nThis problem is proven to be NP-hard, due to the combinatorial explosion of joint dependencies.\n\\newline\n\nSo, option (b) is correct.\n\\newline\n\n$\\bullet$ While belief propagation enables exact inference in polytrees, the run time is linear in the\n\\newline\n\nnumber of nodes and edges.\n\\newline\n\nClaiming it works in constant time is incorrect, as complexity still depends on the network's topological structure. So, option (c) is incorrect."
+    },
+    {
+      "qnum": "23",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Suppose a factory has machine I, II and III that produce XYZ phones. The factory’s record shows that Machine I, II and III produce, respectively 2%, 1% and 3% defective XYZ phones. Out of total production, Machine I, II, and III produce, respectively 35%, 25% and 40% of all XYZ phones a XYZ phone is selected at random from the factor if given that phone is defective what is the conditional probability that it was produced by Machine III? [Upto 2 decimal places]",
+      "question_latex": "Suppose a factory has machine I, II and III that produce XYZ phones. The factory's record shows that Machine I, II and III produce, respectively 2\\%, 1\\% and 3\\% defective XYZ phones. Out of total production, Machine I, II, and III produce, respectively 35\\%, 25\\% and 40\\% of all XYZ phones a XYZ phone is selected at random from the factor if given that phone is defective what is the conditional probability that it was produced by Machine III? [Upto 2 decimal places]",
+      "options": [],
+      "answer": "0.56",
+      "solution_text": "0.56 [0.55 - 0.56]",
+      "solution_latex": "0.56 [0.55 - 0.56]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "24",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Iterative Deepening DFS performs search limited to a predefined depth.",
+          "latex": "Iterative Deepening DFS performs search limited to a predefined depth."
+        },
+        {
+          "option": "B",
+          "text": "B.Breadth First Search explores all nodes at a level before going to the next, it is use a predefined depth limit.",
+          "latex": "Breadth First Search explores all nodes at a level before going to the next, it is use a predefined depth limit."
+        },
+        {
+          "option": "C",
+          "text": "C.Depth-Limited Search may fail to find the solution if the depth limit is set too",
+          "latex": "Depth-Limited Search may fail to find the solution if the depth limit is set too"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• Iterative Deepening DFS (IDDFS) combines the benefits of DFS and BFS. It performs depthlimited searches repeatedly, increasing the limit one level at a time. At each iteration, it uses a fixed predefined depth. So, option (a) is correct.• BFS explores all nodes at a particular depth level before moving to the next. It continues until the goal is found and does not stop at any predefined depth, unlike Depth-Limited Search.So, option (b) is incorrect.• DLS restricts the search to a fixed depth. If the goal node lies beyond this limit, it will not beexplored — causing the search to fail even if the goal is reachable. So, option (c) is correct.",
+      "solution_latex": "(a, c)\n\\newline\n\n$\\bullet$ Iterative Deepening DFS (IDDFS) combines the benefits of DFS and BFS. It performs depthlimited searches repeatedly, increasing the limit one level at a time. At each iteration, it uses a fixed predefined depth. So, option (a) is correct.\n\\newline\n\n$\\bullet$ BFS explores all nodes at a particular depth level before moving to the next. It continues until the goal is found and does not stop at any predefined depth, unlike Depth-Limited Search.\n\\newline\n\nSo, option (b) is incorrect.\n\\newline\n\n$\\bullet$ DLS restricts the search to a fixed depth. If the goal node lies beyond this limit, it will not be\n\\newline\n\nexplored --- causing the search to fail even if the goal is reachable. So, option (c) is correct."
+    },
+    {
+      "qnum": "25",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: Stochastic simulation relies on generating random samples to approximate outcomes in probabilistic systems where analytical solutions are hard.S2: Monte Carlo sampling estimates numerical results, such as expectations or integrals, through repeated random trials.S3: In high-dimensional problems, advanced methods like importance sampling or MCMC enhance efficiency by focusing on high-probability regions.Which of the following above statements is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Stochastic simulation relies on generating random samples to approximate outcomes in probabilistic systems where analytical solutions are hard.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Monte Carlo sampling estimates numerical results, such as expectations or integrals, through repeated random trials.\n\\newline\n\n\\textit{S}\\textsubscript{3} : In high-dimensional problems, advanced methods like importance sampling or MCMC enhance efficiency by focusing on high-probability regions.\n\\newline\n\nWhich of the following above statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Stochastic simulation indeed uses random sampling to model or approximate systems where exact analytic computation is difficult or intractable. So,S1is correct.• Monte Carlo methods are classic stochastic techniques for estimating numerical values (like expected values or integrals) using repeated random sampling. So,S2is correct.• In high-dimensional spaces, naive random sampling becomes inefficient. Methods like Importance Sampling and Markov Chain Monte Carlo (MCMC) are used to concentrate sampling in more relevant, high-probability regions-thereby increasing efficiency and accuracy.So,S3is correct.",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ Stochastic simulation indeed uses random sampling to model or approximate systems where exact analytic computation is difficult or intractable. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Monte Carlo methods are classic stochastic techniques for estimating numerical values (like expected values or integrals) using repeated random sampling. So, \\textit{S}\\textsubscript{2} is correct.\n\\newline\n\n$\\bullet$ In high-dimensional spaces, naive random sampling becomes inefficient. Methods like Importance Sampling and Markov Chain Monte Carlo (MCMC) are used to concentrate sampling in more relevant, high-probability regions-thereby increasing efficiency and accuracy.\n\\newline\n\nSo, \\textit{S}\\textsubscript{3} is correct."
+    },
+    {
+      "qnum": "26",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements about Beam Search is/are correct?",
+      "question_latex": "Which of the following statements about Beam Search is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Beam Search is a heuristic search algorithm that maintains only a fixed number of best nodes at each level.",
+          "latex": "Beam Search is a heuristic search algorithm that maintains only a fixed number of best nodes at each level."
+        },
+        {
+          "option": "B",
+          "text": "B.Beam Search is complete and optimal only when the beam width is large enough to include all possible nodes at each level.",
+          "latex": "Beam Search is complete and optimal only when the beam width is large enough to include all possible nodes at each level."
+        },
+        {
+          "option": "C",
+          "text": "C.Beam Search expands all nodes at each level and then selects the k best without regard to memory constraints.",
+          "latex": "Beam Search expands all nodes at each level and then selects the k best without regard to memory constraints."
+        },
+        {
+          "option": "D",
+          "text": "D.Beam Search may discard the optimal path if it is not among the top-k nodes at any level.",
+          "latex": "Beam Search may discard the optimal path if it is not among the top-k nodes at any level."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)• Beam Search is a heuristic search that selects only the top-k scoring nodes at each level. This reduces memory usage while guiding the search using a heuristic function. So, option (a) is correct.• Beam Search becomes complete and optimal only if the beam width is large enough to cover all nodes. In that case, it behaves like Breadth-First Search and does not miss any paths. So, option (b) is correct.• Beam Search does not expand all nodes at each level. It evaluates all, but then keeps only thebest k nodes, limiting memory. So, option (c) is incorrect.• Beam Search may discard the optimal path if it is not in the top-k at any level. Once a path ispruned, it is never reconsidered — even if it could lead to the goal So, option (d) is correct.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n$\\bullet$ Beam Search is a heuristic search that selects only the top-k scoring nodes at each level. This reduces memory usage while guiding the search using a heuristic function. So, option (a) is correct.\n\\newline\n\n$\\bullet$ Beam Search becomes complete and optimal only if the beam width is large enough to cover all nodes. In that case, it behaves like Breadth-First Search and does not miss any paths. So, option (b) is correct.\n\\newline\n\n$\\bullet$ Beam Search does not expand all nodes at each level. It evaluates all, but then keeps only the\n\\newline\n\nbest k nodes, limiting memory. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ Beam Search may discard the optimal path if it is not in the top-k at any level. Once a path is\n\\newline\n\npruned, it is never reconsidered --- even if it could lead to the goal So, option (d) is correct."
+    },
+    {
+      "qnum": "27",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following game tree in which root is a maximizing node and children are visited left to right. What nodes will be pruned by the alpha-beta pruning?",
+      "question_latex": "Consider the following game tree in which root is a maximizing node and children are visited left to right. What nodes will be pruned by the alpha-beta pruning?\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.XR",
+          "latex": "XR"
+        },
+        {
+          "option": "B",
+          "text": "B.VWX",
+          "latex": "VWX"
+        },
+        {
+          "option": "C",
+          "text": "C.RTU",
+          "latex": "RTU"
+        },
+        {
+          "option": "D",
+          "text": "D.WX",
+          "latex": "WX"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "28",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which data structure is used to implement BFS?",
+      "question_latex": "Which data structure is used to implement BFS?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Stack",
+          "latex": "Stack"
+        },
+        {
+          "option": "B",
+          "text": "B.Queue",
+          "latex": "Queue"
+        },
+        {
+          "option": "C",
+          "text": "C.Priority Queue",
+          "latex": "Priority Queue"
+        },
+        {
+          "option": "D",
+          "text": "D.Hash Table",
+          "latex": "Hash Table"
+        }
+      ],
+      "answer": "C,A,B,D",
+      "solution_text": "(c)• Admissibility and consistency are required for A* to guarantee optimality.Greedy Best-First Search can work even with inadmissible heuristics, though it may give nonoptimalsolutions. So, option (a) is incorrect.• This describes the g(n) (path cost so far), which Greedy Best-First Search ignores completely.So, option (b) is incorrect.• This matches the behavior of Greedy Best-First Search: it expands nodes only based on h(n)the estimated cost to the goal. So, option (c) is correct.• This describes f(n) = g(n) + h(n), used in A* Search not in Greedy Best-First Search. So, option(d) is incorrect.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Admissibility and consistency are required for A* to guarantee optimality.\n\\newline\n\nGreedy Best-First Search can work even with inadmissible heuristics, though it may give nonoptimal\n\\newline\n\nsolutions. So, option (a) is incorrect.\n\\newline\n\n$\\bullet$ This describes the g(n) (path cost so far), which Greedy Best-First Search ignores completely.\n\\newline\n\nSo, option (b) is incorrect.\n\\newline\n\n$\\bullet$ This matches the behavior of Greedy Best-First Search: it expands nodes only based on h(n)\n\\newline\n\nthe estimated cost to the goal. So, option (c) is correct.\n\\newline\n\n$\\bullet$ This describes f(n) = g(n) + h(n), used in A* Search not in Greedy Best-First Search. So, option\n\\newline\n\n(d) is incorrect."
+    },
+    {
+      "qnum": "29",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Variable ordering has no effect on the complexity of inference algorithms.",
+          "latex": "Variable ordering has no effect on the complexity of inference algorithms."
+        },
+        {
+          "option": "B",
+          "text": "B.The optimal variable ordering minimizes the size of intermediate factors.",
+          "latex": "The optimal variable ordering minimizes the size of intermediate factors."
+        },
+        {
+          "option": "C",
+          "text": "C.Junction tree construction is independent of variable ordering.",
+          "latex": "Junction tree construction is independent of variable ordering."
+        },
+        {
+          "option": "D",
+          "text": "D.Identifying relevant variables before inference can reduce computation.",
+          "latex": "Identifying relevant variables before inference can reduce computation."
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(b, d)• Variable ordering has a major impact on inference complexity in algorithms like variableelimination and junction tree.A poor ordering can result in large intermediate factors, increasing time and space requirements.So, option (a) is incorrect.• The size of intermediate factors created during variable elimination depends on the variableelimination order.An optimal ordering minimizes these sizes, improving computational efficiency.This is key to keeping inference tractable in large graphs. So, option (b) is correct.• Junction Tree construction involves moralization and triangulation, which are affected by theelimination order.Different orderings can result in different tree widths, impacting the efficiency of messagepassing.So, variable ordering does influence junction tree construction. So, option (c) is incorrect.• If a variable is irrelevant (i.e., conditionally independent of the query given evidence), itdoesn’t affect the result.Removing such variables reduces the number of nodes in the graph.This simplifies the model and saves computational effort during inference. So, option (d) iscorrect.",
+      "solution_latex": "(b, d)\n\\newline\n\n$\\bullet$ Variable ordering has a major impact on inference complexity in algorithms like variable\n\\newline\n\nelimination and junction tree.\n\\newline\n\nA poor ordering can result in large intermediate factors, increasing time and space requirements.\n\\newline\n\nSo, option (a) is incorrect.\n\\newline\n\n$\\bullet$ The size of intermediate factors created during variable elimination depends on the variable\n\\newline\n\nelimination order.\n\\newline\n\nAn optimal ordering minimizes these sizes, improving computational efficiency.\n\\newline\n\nThis is key to keeping inference tractable in large graphs. So, option (b) is correct.\n\\newline\n\n$\\bullet$ Junction Tree construction involves moralization and triangulation, which are affected by the\n\\newline\n\nelimination order.\n\\newline\n\nDifferent orderings can result in different tree widths, impacting the efficiency of message\n\\newline\n\npassing.\n\\newline\n\nSo, variable ordering does influence junction tree construction. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ If a variable is irrelevant (i.e., conditionally independent of the query given evidence), it\n\\newline\n\ndoesn't affect the result.\n\\newline\n\nRemoving such variables reduces the number of nodes in the graph.\n\\newline\n\nThis simplifies the model and saves computational effort during inference. So, option (d) is\n\\newline\n\ncorrect."
+    },
+    {
+      "qnum": "30",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a Bayesian network representing payment methods with two variables:P(PaymentMethod) and O(OnlineTransaction)The conditional probability tables are as follows:Based on this Bayesian network, which of the following statements is/are correct?S1: The probability of doing an online transaction given that the payment method is Card is 0.9.S2: The probability that the payment method is Cash given that an online transaction was done is greater than the probability that the payment method is Card given that an online transaction was done.S3: The marginal probability of doing an online transactionP(O = 1) increases when the conditional probabilityP(O = 1|Card) increases.",
+      "question_latex": "Consider a Bayesian network representing payment methods with two variables:\n\\newline\n\nP(PaymentMethod) and O(OnlineTransaction)\n\\newline\n\nThe conditional probability tables are as follows:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\nBased on this Bayesian network, which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : The probability of doing an online transaction given that the payment method is Card is 0.9.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The probability that the payment method is Cash given that an online transaction was done is greater than the probability that the payment method is Card given that an online transaction was done.\n\\newline\n\n\\textit{S}\\textsubscript{3} : The marginal probability of doing an online transaction \\textit{P}(O = 1) increases when the conditional probability \\textit{P}(O = 1|Card) increases.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.AllS1,S2andS3",
+          "latex": "All \\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "31",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider a Bayesian network with two variables:XandY. The joint probability distribution is given as follows:Using variable elimination, calculate the marginal probabilityP(Y= 1).",
+      "question_latex": "Consider a Bayesian network with two variables: \\textit{X} and \\textit{Y}. The joint probability distribution is given as follows:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\n\n\nUsing variable elimination, calculate the marginal probability \\textit{P}(\\textit{Y} = 1).",
+      "options": [],
+      "answer": "0.4",
+      "solution_text": "0.4",
+      "solution_latex": "0.4\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "32",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Min-Max reduces the number of branches of the search tree to be traversed without affecting the solution.",
+          "latex": "Min-Max reduces the number of branches of the search tree to be traversed without affecting the solution."
+        },
+        {
+          "option": "B",
+          "text": "B.Min-Max increases the number of branches of the search tree to be traversed without affecting the solution.",
+          "latex": "Min-Max increases the number of branches of the search tree to be traversed without affecting the solution."
+        },
+        {
+          "option": "C",
+          "text": "C.Alpha-Beta pruning increases the number of branches of the search tree to be traversed without affecting the solution.",
+          "latex": "Alpha-Beta pruning increases the number of branches of the search tree to be traversed without affecting the solution."
+        },
+        {
+          "option": "D",
+          "text": "D.Alpha-Beta pruning reduces the number of branches of the search tree to be traversed without affecting the solution.",
+          "latex": "Alpha-Beta pruning reduces the number of branches of the search tree to be traversed without affecting the solution."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Alpha-Beta pruning skips branches in the Min-Max tree that cannot affect the final decision.It reduces the number of nodes evaluated without changing the result.This makes the search more efficient while preserving optimality.",
+      "solution_latex": "(d)\n\\newline\n\nAlpha-Beta pruning skips branches in the Min-Max tree that cannot affect the final decision.\n\\newline\n\nIt reduces the number of nodes evaluated without changing the result.\n\\newline\n\nThis makes the search more efficient while preserving optimality."
+    },
+    {
+      "qnum": "33",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the game tree given below:Hererepresent MIN and MAX nodes respectively. The value of the root node of the game tree is:",
+      "question_latex": "Consider the game tree given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}\n\n\n\n\n\n\nHere \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}} represent MIN and MAX nodes respectively. The value of the root node of the game tree is:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.15",
+          "latex": "15"
+        },
+        {
+          "option": "B",
+          "text": "B.18",
+          "latex": "18"
+        },
+        {
+          "option": "C",
+          "text": "C.108",
+          "latex": "108"
+        },
+        {
+          "option": "D",
+          "text": "D.110",
+          "latex": "110"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    }
+  ]
+}

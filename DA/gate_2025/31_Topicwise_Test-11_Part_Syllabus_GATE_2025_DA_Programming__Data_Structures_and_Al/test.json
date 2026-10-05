@@ -1,0 +1,524 @@
+{
+  "num": 31,
+  "title": "Topicwise Test-11 Part Syllabus GATE 2025 DA Programming, Data Structures and Algorithms-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/046_Topicwise Test-11 Part Syllabus GATE 2025 DA Programming, Data Structures and Algorithms-2.html",
+  "question_count": 17,
+  "image_count": 15,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following has best lower bound time complexity?",
+      "question_latex": "Which of the following has best lower bound time complexity?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Merge sort",
+          "latex": "Merge sort"
+        },
+        {
+          "option": "B",
+          "text": "B.Quick sort",
+          "latex": "Quick sort"
+        },
+        {
+          "option": "C",
+          "text": "C.Selection sort",
+          "latex": "Selection sort"
+        },
+        {
+          "option": "D",
+          "text": "D.Insertion sort",
+          "latex": "Insertion sort"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "How many comparisons are needed in the worst case to sort an array of 10 elements using the bubble sort algorithm?",
+      "question_latex": "How many comparisons are needed in the worst case to sort an array of 10 elements using the bubble sort algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.9",
+          "latex": "9"
+        },
+        {
+          "option": "B",
+          "text": "B.25",
+          "latex": "25"
+        },
+        {
+          "option": "C",
+          "text": "C.45",
+          "latex": "45"
+        },
+        {
+          "option": "D",
+          "text": "D.90",
+          "latex": "90"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following algorithm has minimum number of swap in worst case?",
+      "question_latex": "Which of the following algorithm has minimum number of swap in worst case?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Quick sort",
+          "latex": "Quick sort"
+        },
+        {
+          "option": "B",
+          "text": "B.Merge sort",
+          "latex": "Merge sort"
+        },
+        {
+          "option": "C",
+          "text": "C.Selection sort",
+          "latex": "Selection sort"
+        },
+        {
+          "option": "D",
+          "text": "D.Bubble sort",
+          "latex": "Bubble sort"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Selection sort has minimum number of swap Ο(n) in worst case.",
+      "solution_latex": "(c)\n\\newline\n\n\tSelection sort has minimum number of swap Ο(n) in worst case."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the codes given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the codes given below the lists:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)A. Prim’s algorithm → Gready algorithmB. Merge sort → Divide and conquerC. Binary search → Divide and conquerD. 0/1 Knapsack problem → Dynamic programming",
+      "solution_latex": "(b)\n\\newline\n\n\tA. Prim's algorithm $\\to$ Gready algorithm\n\\newline\n\n\tB. Merge sort $\\to$ Divide and conquer\n\\newline\n\n\tC. Binary search $\\to$ Divide and conquer\n\\newline\n\n\tD. 0/1 Knapsack problem $\\to$ Dynamic programming"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the maximum number of minimum cost spanning tree in a complete graph with 4 vertices?",
+      "question_latex": "What is the maximum number of minimum cost spanning tree in a complete graph with 4 vertices?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.16",
+          "latex": "16"
+        },
+        {
+          "option": "B",
+          "text": "B.20",
+          "latex": "20"
+        },
+        {
+          "option": "C",
+          "text": "C.4",
+          "latex": "4"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the time complexity of Merge sort for sorting an array ofnelements?",
+      "question_latex": "What is the time complexity of Merge sort for sorting an array of \\textit{n} elements?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(n)",
+          "latex": "Ο(n)"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(nlogn)",
+          "latex": "Ο(\\textit{n} log \\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(n2)",
+          "latex": "Ο(\\textit{n}\\textsuperscript{2})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(logn)",
+          "latex": "Ο(log \\textit{n})"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Merge sort time complexity in every case Ο(n log n).",
+      "solution_latex": "(b)\n\\newline\n\n\tMerge sort time complexity in every case Ο(n log n)."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "How many passes are required for sorting 8 element list using bubble sort?",
+      "question_latex": "How many passes are required for sorting 8 element list using bubble sort?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.8",
+          "latex": "8"
+        },
+        {
+          "option": "C",
+          "text": "C.9",
+          "latex": "9"
+        },
+        {
+          "option": "D",
+          "text": "D.7",
+          "latex": "7"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Number of passes in bubble sort = (n – 1)",
+      "solution_latex": "(d)\n\\newline\n\n\tNumber of passes in bubble sort = (n -- 1)"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the average-case time complexity of Quick sort for sorting an array of n elements?",
+      "question_latex": "What is the average-case time complexity of Quick sort for sorting an array of n elements?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(n)",
+          "latex": "Ο(n)"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(nlogn)",
+          "latex": "Ο(\\textit{n} log \\textit{n})"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(n2)",
+          "latex": "Ο(\\textit{n}\\textsuperscript{2})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(logn)",
+          "latex": "Ο(log \\textit{n})"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider the following statements:S1: Merge sort always has more number of swap than comparison.S2: Prim’s algorithm always makes a tree in any step for finding MST.The number of correct statements is/are",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Merge sort always has more number of swap than comparison.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Prim's algorithm always makes a tree in any step for finding MST.\n\\newline\n\n\tThe number of correct statements is/are",
+      "options": [],
+      "answer": "1",
+      "solution_text": "(1)• Merge Sort doesn’t perform swaps; it only compares and merges elements. So, it doesn’t have more swaps than comparisons. So, S1is Incorrect.• Prim’s algorithm builds a tree at every step while finding the Minimum Spanning Tree. So, S2is correct.",
+      "solution_latex": "(1)\n\\newline\n\n\t$\\bullet$ Merge Sort doesn't perform swaps; it only compares and merges elements. So, it doesn't have more swaps than comparisons. So, S\\textsubscript{1} is Incorrect.\n\\newline\n\n\t$\\bullet$ Prim's algorithm builds a tree at every step while finding the Minimum Spanning Tree. So, S\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is/are correct?S1: Dijkstra’s shortest path algorithm always gives the correct output for a directed weight graph.S2: Kruskal’s algorithm may create disconnected intermediate spanning tree when it is used on an undirected graph.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Dijkstra's shortest path algorithm always gives the correct output for a directed weight graph.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Kruskal's algorithm may create disconnected intermediate spanning tree when it is used on an undirected graph.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)S1: May give incorrect result for negative (–) weighted graph.",
+      "solution_latex": "(b)\n\\newline\n\n\\textit{S}\\textsubscript{1} : May give incorrect result for negative (--) weighted graph."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Match the following:Let G be the graph with V vertices and E edges time complexity of implementing Dijkstra’s algorithm using heap data structure.",
+      "question_latex": "Match the following:\n\\newline\n\n\tLet G be the graph with V vertices and E edges time complexity of implementing Dijkstra's algorithm using heap data structure.\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• Ο(V): Time taken to build the vertices min heap.• Ο(V log V): Extract minimum vertex and heapify.• Ο(E log V): For each updates have to be node in min heap before next extraction.",
+      "solution_latex": "(a)\n\\newline\n\n\t$\\bullet$ Ο(V): Time taken to build the vertices min heap.\n\\newline\n\n\t$\\bullet$ Ο(V log V): Extract minimum vertex and heapify.\n\\newline\n\n\t$\\bullet$ Ο(E log V): For each updates have to be node in min heap before next extraction."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Find the third iteration using the insertion sort algorithm on the following array of elements.20, 15, 10, 30, 25, 11, 6, 2, 100",
+      "question_latex": "Find the third iteration using the insertion sort algorithm on the following array of elements.\n\\newline\n\n\t20, 15, 10, 30, 25, 11, 6, 2, 100",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.10, 15, 30, 20, 25, 11, 6, 2, 100",
+          "latex": "10, 15, 30, 20, 25, 11, 6, 2, 100"
+        },
+        {
+          "option": "B",
+          "text": "B.10, 15, 20, 30, 25, 11, 6, 2, 100",
+          "latex": "10, 15, 20, 30, 25, 11, 6, 2, 100"
+        },
+        {
+          "option": "C",
+          "text": "C.10, 15, 20, 25, 11, 30, 6, 2, 100",
+          "latex": "10, 15, 20, 25, 11, 30, 6, 2, 100"
+        },
+        {
+          "option": "D",
+          "text": "D.10, 15, 30, 20, 25, 11, 6, 2, 100",
+          "latex": "10, 15, 30, 20, 25, 11, 6, 2, 100"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Find the number of undirected simple graph that can be formed usingndoes.",
+      "question_latex": "Find the number of undirected simple graph that can be formed using \\textit{n} does.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following graph:Which of the following is a depth first search traversal of the given graph?",
+      "question_latex": "Consider the following graph:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}\n\n\n\n\nWhich of the following is a depth first search traversal of the given graph?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.ACFHEBDG",
+          "latex": "ACFHEBDG"
+        },
+        {
+          "option": "B",
+          "text": "B.ACFHGEBD",
+          "latex": "ACFHGEBD"
+        },
+        {
+          "option": "C",
+          "text": "C.ABDEHFCG",
+          "latex": "ABDEHFCG"
+        },
+        {
+          "option": "D",
+          "text": "D.ABEHFCGD",
+          "latex": "ABEHFCGD"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)In ABDEHFCG is not DFS traversal because D, E can not come.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n\tIn ABDEHFCG is not DFS traversal because D, E can not come."
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Assume 4 sorted lists of 8 elements each list. If we merge these list into a single sorted list. The number of key comparison in worst using an efficient algorithm will be ________.",
+      "question_latex": "Assume 4 sorted lists of 8 elements each list. If we merge these list into a single sorted list. The number of key comparison in worst using an efficient algorithm will be \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "61",
+      "solution_text": "61",
+      "solution_latex": "61\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: For every weighted graph with starting vertex at S, Bellman Ford algorithm always gives shortest path to any given vertex V.S2: If a graph contain a negative weight cycle then Dijkstra’s algorithm may not terminate.Which of the above is incorrect?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : For every weighted graph with starting vertex at S, Bellman Ford algorithm always gives shortest path to any given vertex V.\n\\newline\n\n\\textit{S}\\textsubscript{2} : If a graph contain a negative weight cycle then Dijkstra's algorithm may not terminate.\n\\newline\n\n\tWhich of the above is incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)S1: Bellman Ford algorithm may not give shortest path if it contain negative weight cycle. So,S1is incorrect.S2: Dijkstra’s algorithm may give incorrect result if it contain negative weight cycle but it always terminate.So,S2is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n\\textit{S}\\textsubscript{1} : Bellman Ford algorithm may not give shortest path if it contain negative weight cycle. So, \\textit{S}\\textsubscript{1} is incorrect.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Dijkstra's algorithm may give incorrect result if it contain negative weight cycle but it always terminate.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{2} is incorrect."
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "What will be the final position of element 20 after 4thiteration of the insertion sort on the following arrays elements?18, 12, 9, 20, 28, 42, 4, 7[Note: Position of element is considered as 0]",
+      "question_latex": "What will be the final position of element 20 after 4\\textsuperscript{th} iteration of the insertion sort on the following arrays elements?\n\\newline\n\n\t18, 12, 9, 20, 28, 42, 4, 7\n\\newline\n\n\t[Note: Position of element is considered as 0]",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    }
+  ]
+}

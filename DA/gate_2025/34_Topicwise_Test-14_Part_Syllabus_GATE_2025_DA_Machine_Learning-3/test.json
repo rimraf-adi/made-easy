@@ -1,0 +1,566 @@
+{
+  "num": 34,
+  "title": "Topicwise Test-14 Part Syllabus GATE 2025 DA Machine Learning-3",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/052_Topicwise Test-14 Part Syllabus GATE 2025 DA Machine Learning-3.html",
+  "question_count": 17,
+  "image_count": 9,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following clustering algorithm is suitable for categorical data?",
+      "question_latex": "Which of the following clustering algorithm is suitable for categorical data?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.k-Means",
+          "latex": "k-Means"
+        },
+        {
+          "option": "B",
+          "text": "B.k-Medoids",
+          "latex": "k-Medoids"
+        },
+        {
+          "option": "C",
+          "text": "C.k-Median",
+          "latex": "k-Median"
+        },
+        {
+          "option": "D",
+          "text": "D.k-Mode",
+          "latex": "k-Mode"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the function of the hidden layers in a multilayer perceptron (MLP)?",
+      "question_latex": "What is the function of the hidden layers in a multilayer perceptron (MLP)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Hidden layers perform feature extraction and transformation",
+          "latex": "Hidden layers perform feature extraction and transformation"
+        },
+        {
+          "option": "B",
+          "text": "B.Hidden layers provide direct access to the input data",
+          "latex": "Hidden layers provide direct access to the input data"
+        },
+        {
+          "option": "C",
+          "text": "C.Hidden layers perform the final classification or regression task",
+          "latex": "Hidden layers perform the final classification or regression task"
+        },
+        {
+          "option": "D",
+          "text": "D.Hidden layers are not necessary in an MLP",
+          "latex": "Hidden layers are not necessary in an MLP"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)The hidden layers in a multilayer perceptron (MLP) perform feature extraction and transformation by applying nonlinear transformations to the input data. Each hidden layer learns increasingly abstract and complex representations of the input data, allowing the network to capture intricate patterns and relationships in the data.",
+      "solution_latex": "(a)\n\\newline\n\n\tThe hidden layers in a multilayer perceptron (MLP) perform feature extraction and transformation by applying nonlinear transformations to the input data. Each hidden layer learns increasingly abstract and complex representations of the input data, allowing the network to capture intricate patterns and relationships in the data."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following options corresponds to cluster analysis?",
+      "question_latex": "Which of the following options corresponds to cluster analysis?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Simple segmentation",
+          "latex": "Simple segmentation"
+        },
+        {
+          "option": "B",
+          "text": "B.Labeled classification",
+          "latex": "Labeled classification"
+        },
+        {
+          "option": "C",
+          "text": "C.Grouping similar objects",
+          "latex": "Grouping similar objects"
+        },
+        {
+          "option": "D",
+          "text": "D.Query result grouping",
+          "latex": "Query result grouping"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Cluster analysis involves grouping similar objects together based on certain criteria.",
+      "solution_latex": "(c)\n\\newline\n\n\tCluster analysis involves grouping similar objects together based on certain criteria."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the time complexity of naive agglomerative hierarchical clustering using priority queue data structures?",
+      "question_latex": "What is the time complexity of naive agglomerative hierarchical clustering using priority queue data structures?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ο(n)",
+          "latex": "Ο(n)"
+        },
+        {
+          "option": "B",
+          "text": "B.Ο(n2log n)",
+          "latex": "Ο(n\\textsuperscript{2} log n)"
+        },
+        {
+          "option": "C",
+          "text": "C.Ο(n2)",
+          "latex": "Ο(n\\textsuperscript{2})"
+        },
+        {
+          "option": "D",
+          "text": "D.Ο(n3)",
+          "latex": "Ο(n\\textsuperscript{3})"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following activation function is commonly used in feed-forward neural networks for classification tasks?",
+      "question_latex": "Which of the following activation function is commonly used in feed-forward neural networks for classification tasks?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Linear activation function",
+          "latex": "Linear activation function"
+        },
+        {
+          "option": "B",
+          "text": "B.Sigmoid activation function",
+          "latex": "Sigmoid activation function"
+        },
+        {
+          "option": "C",
+          "text": "C.ReLU (Rectified Linear Unit) activation function",
+          "latex": "ReLU (Rectified Linear Unit) activation function"
+        },
+        {
+          "option": "D",
+          "text": "D.Softmax activation function",
+          "latex": "Softmax activation function"
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)• Softmax ensures the network’s output represents class probabilities, adding classification decision.• ReLU: It is used for hidden layer in feed-forward neural network.",
+      "solution_latex": "(c, d)\n\\newline\n\n\t$\\bullet$ Softmax ensures the network's output represents class probabilities, adding classification decision.\n\\newline\n\n\t$\\bullet$ ReLU: It is used for hidden layer in feed-forward neural network."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?S1: K-means clustering reduces the variance with in clusters.S2: Mean-shift clustering identify the modes in the density distribution of data points and assign them to clusters.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : K-means clustering reduces the variance with in clusters.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Mean-shift clustering identify the modes in the density distribution of data points and assign them to clusters.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following sequence of implementation of Agglomerative Hierarchical Clustering (AHC)?I.Preprocessing the data.II.Analyzing the dendrogram to determine the optimal number of clusters.III.Creating visual representations of the clusters.IV.Training the hierarchical clustering algorithm.",
+      "question_latex": "Which of the following sequence of implementation of Agglomerative Hierarchical Clustering (AHC)?\n\\newline\n\n\\textbf{I.} Preprocessing the data.\n\\newline\n\n\\textbf{II.} Analyzing the dendrogram to determine the optimal number of clusters.\n\\newline\n\n\\textbf{III.} Creating visual representations of the clusters.\n\\newline\n\n\\textbf{IV.} Training the hierarchical clustering algorithm.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.I, II, III, IV",
+          "latex": "I, II, III, IV"
+        },
+        {
+          "option": "B",
+          "text": "B.II, IV, III, I",
+          "latex": "II, IV, III, I"
+        },
+        {
+          "option": "C",
+          "text": "C.I, II, IV, III",
+          "latex": "I, II, IV, III"
+        },
+        {
+          "option": "D",
+          "text": "D.IV, III, II, I",
+          "latex": "IV, III, II, I"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Given the distance matrix below, which pair of points will be merged first in single linkage clustering?",
+      "question_latex": "Given the distance matrix below, which pair of points will be merged first in single linkage clustering?\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following sequence of tasks in a preception is correct?I.Initialize the weight of the perception randomly.II.Go to the next batch of data set.III.If the prediction does not match the output, change the weight.IV.For a sample input, compute an output.",
+      "question_latex": "Which of the following sequence of tasks in a preception is correct?\n\\newline\n\n\\textbf{I.} Initialize the weight of the perception randomly.\n\\newline\n\n\\textbf{II.} Go to the next batch of data set.\n\\newline\n\n\\textbf{III.} If the prediction does not match the output, change the weight.\n\\newline\n\n\\textbf{IV.} For a sample input, compute an output.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.I, II, III, IV",
+          "latex": "I, II, III, IV"
+        },
+        {
+          "option": "B",
+          "text": "B.IV, III, II, I",
+          "latex": "IV, III, II, I"
+        },
+        {
+          "option": "C",
+          "text": "C.III, I, II, IV",
+          "latex": "III, I, II, IV"
+        },
+        {
+          "option": "D",
+          "text": "D.I, IV, III, I",
+          "latex": "I, IV, III, I"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following represents the linkage criteria of hierarchical clustering?",
+      "question_latex": "Which of the following represents the linkage criteria of hierarchical clustering?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The distance metric used for measuring dissimilarity between clusters.",
+          "latex": "The distance metric used for measuring dissimilarity between clusters."
+        },
+        {
+          "option": "B",
+          "text": "B.The method used to initialize cluster centroids.",
+          "latex": "The method used to initialize cluster centroids."
+        },
+        {
+          "option": "C",
+          "text": "C.The number of iterations required for convergence.",
+          "latex": "The number of iterations required for convergence."
+        },
+        {
+          "option": "D",
+          "text": "D.The threshold used for merging clusters.",
+          "latex": "The threshold used for merging clusters."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)(a) Describe the distance metric, which measure dissimilarity between clusters using method like Euclidean or Manhattan distance, tailored to the specific data.(d) Outlines the threshold for merging clusters. This threshold sets the maximum dissimilarity permitted between cluster; if it’s exceed, cluster won’t merge.Both are vital in hierarchical clustering, shaping cluster formation and merger based on data or cluster distances.",
+      "solution_latex": "(a, d)\n\\newline\n\n\t(a) Describe the distance metric, which measure dissimilarity between clusters using method like Euclidean or Manhattan distance, tailored to the specific data.\n\\newline\n\n\t(d) Outlines the threshold for merging clusters. This threshold sets the maximum dissimilarity permitted between cluster; if it's exceed, cluster won't merge.\n\\newline\n\n\tBoth are vital in hierarchical clustering, shaping cluster formation and merger based on data or cluster distances."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Manhattan distance captures the distance between two points by aggregating the pairwise absolute difference between each variable.",
+          "latex": "Manhattan distance captures the distance between two points by aggregating the pairwise absolute difference between each variable."
+        },
+        {
+          "option": "B",
+          "text": "B.Manhattan distance captures the distance between two points by aggregating the squared difference in each variable.",
+          "latex": "Manhattan distance captures the distance between two points by aggregating the squared difference in each variable."
+        },
+        {
+          "option": "C",
+          "text": "C.Euclidean distance captures the distance between two points of aggregating the squared difference in each variable.",
+          "latex": "Euclidean distance captures the distance between two points of aggregating the squared difference in each variable."
+        },
+        {
+          "option": "D",
+          "text": "D.Euclidean distance captures the distance between two points by aggregating the pairwise absolute difference between each variable.",
+          "latex": "Euclidean distance captures the distance between two points by aggregating the pairwise absolute difference between each variable."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)",
+      "solution_latex": "(a, c)"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct regarding stopping criteria for K-means algorithm?",
+      "question_latex": "Which of the following statements is/are correct regarding stopping criteria for K-means algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Convergence is a necessary condition for the stopping criteria in clustering algorithm.",
+          "latex": "Convergence is a necessary condition for the stopping criteria in clustering algorithm."
+        },
+        {
+          "option": "B",
+          "text": "B.The variance did not improve by at lease",
+          "latex": "The variance did not improve by at lease \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0007.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.When the maximum number of iterations has been reached.",
+          "latex": "When the maximum number of iterations has been reached."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following best describes the role of eigen values in Principal Component Analysis (PCA)?",
+      "question_latex": "Which of the following best describes the role of eigen values in Principal Component Analysis (PCA)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Eigen values represent the variance captured by each principle component.",
+          "latex": "Eigen values represent the variance captured by each principle component."
+        },
+        {
+          "option": "B",
+          "text": "B.Eigen values indicate the correlation between original variable and principal components.",
+          "latex": "Eigen values indicate the correlation between original variable and principal components."
+        },
+        {
+          "option": "C",
+          "text": "C.Eigen values are not relevant in PCA.",
+          "latex": "Eigen values are not relevant in PCA."
+        },
+        {
+          "option": "D",
+          "text": "D.Eigen values determine the number of principal components to retain.",
+          "latex": "Eigen values determine the number of principal components to retain."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Eigen values in PCA indicate the variance captured by each principal component. Higher eigen values mean more variance explained.",
+      "solution_latex": "(a)\n\\newline\n\n\tEigen values in PCA indicate the variance captured by each principal component. Higher eigen values mean more variance explained."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is the primary goal of Principal Component Analysis (PCA)?",
+      "question_latex": "Which of the following is the primary goal of Principal Component Analysis (PCA)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Maximize the variance of the original variables.",
+          "latex": "Maximize the variance of the original variables."
+        },
+        {
+          "option": "B",
+          "text": "B.Transform the original variables into a new set of orthogonal variables.",
+          "latex": "Transform the original variables into a new set of orthogonal variables."
+        },
+        {
+          "option": "C",
+          "text": "C.Preserve all the information from the original data set.",
+          "latex": "Preserve all the information from the original data set."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)PCA aims to transform the original variables into a new set of orthogonal variables, enabling dimensionality reduction while retaining as much original information as possible.",
+      "solution_latex": "(b)\n\\newline\n\n\tPCA aims to transform the original variables into a new set of orthogonal variables, enabling dimensionality reduction while retaining as much original information as possible."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following steps in top-down approach involves adjusting model parameters to optimize performance?",
+      "question_latex": "Which of the following steps in top-down approach involves adjusting model parameters to optimize performance?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Feature selection",
+          "latex": "Feature selection"
+        },
+        {
+          "option": "B",
+          "text": "B.Model evaluation",
+          "latex": "Model evaluation"
+        },
+        {
+          "option": "C",
+          "text": "C.Hyperparameter tuning",
+          "latex": "Hyperparameter tuning"
+        },
+        {
+          "option": "D",
+          "text": "D.Data preprocessing",
+          "latex": "Data preprocessing"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)In the top-down approach, hyperparameter tuning focuses on adjusting model setting to optimize performance, such as learning rates and regularization strengths.",
+      "solution_latex": "(c)\n\\newline\n\n\tIn the top-down approach, hyperparameter tuning focuses on adjusting model setting to optimize performance, such as learning rates and regularization strengths."
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Given an input layer with three nodeshaving value 0.7, 0.5 and 0.3 respectively, associated with weights 0.2, 0.3 and –0.2. If the bias is 0.48 and a binary sigmoid activation function is used, find the output of the neural network? (Rounded upto 2 decimal)",
+      "question_latex": "Given an input layer with three nodes \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}} having value 0.7, 0.5 and 0.3 respectively, associated with weights 0.2, 0.3 and --0.2. If the bias is 0.48 and a binary sigmoid activation function is used, find the output of the neural network? (Rounded upto 2 decimal)",
+      "options": [],
+      "answer": "0.66 to 0.67",
+      "solution_text": "0.67 [0.66 - 0.68]",
+      "solution_latex": "0.67 [0.66 - 0.68]\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "How does a feedforward neural network differ from other types of neural networks?",
+      "question_latex": "How does a feedforward neural network differ from other types of neural networks?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Feedforward neural networks allow feedback connections between neurons.",
+          "latex": "Feedforward neural networks allow feedback connections between neurons."
+        },
+        {
+          "option": "B",
+          "text": "B.Feedforward neural networks can only have one layer of neurons.",
+          "latex": "Feedforward neural networks can only have one layer of neurons."
+        },
+        {
+          "option": "C",
+          "text": "C.Feedforward neural networks do not contain any hidden layers.",
+          "latex": "Feedforward neural networks do not contain any hidden layers."
+        },
+        {
+          "option": "D",
+          "text": "D.In feedforward neural networks, information flows in one direction, from input to output, without cycles or loops.",
+          "latex": "In feedforward neural networks, information flows in one direction, from input to output, without cycles or loops."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)A feedforward neural network is a type of neural network where information flows in one direction, from the input layer through the hidden layers (if present) to the output layer, without any feedback connections or cycles. This means that the output of one layer serves as the input to the next layer, and there are no loops or recurrent connections that would allow information to flow back to previous layers.",
+      "solution_latex": "(d)\n\\newline\n\n\tA feedforward neural network is a type of neural network where information flows in one direction, from the input layer through the hidden layers (if present) to the output layer, without any feedback connections or cycles. This means that the output of one layer serves as the input to the next layer, and there are no loops or recurrent connections that would allow information to flow back to previous layers."
+    }
+  ]
+}

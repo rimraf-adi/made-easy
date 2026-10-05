@@ -1,0 +1,545 @@
+{
+  "num": 39,
+  "title": "Topicwise Test-18 Part Syllabus GATE 2026 DA Artificial Intelligence (Part-2)",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/061_Topicwise Test-18 Part Syllabus GATE 2026 DA Artificial Intelligence (Part-2).html",
+  "question_count": 17,
+  "image_count": 12,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is an exact inference method in Bayesian Networks?",
+      "question_latex": "Which of the following is an exact inference method in Bayesian Networks?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Enumeration",
+          "latex": "Enumeration"
+        },
+        {
+          "option": "B",
+          "text": "B.Gibbs Sampling",
+          "latex": "Gibbs Sampling"
+        },
+        {
+          "option": "C",
+          "text": "C.Monte Carlo Sampling",
+          "latex": "Monte Carlo Sampling"
+        },
+        {
+          "option": "D",
+          "text": "D.Particle Filtering",
+          "latex": "Particle Filtering"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: In variable elimination, factors are multiplied before summing out a variable.S2: Variable elimination gives the exact value of posterior probability for the query variable(s), given evidence.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In variable elimination, factors are multiplied before summing out a variable.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Variable elimination gives the exact value of posterior probability for the query variable(s), given evidence.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• In variable elimination, we first multiply all factors involving the variable to be eliminated.Only after this, we perform summation over that variable. This maintains the correctness of marginalization. So,S1is correct.• Variable elimination is an exact inference method. It computes the true posterior distribution of the query variable given the observed evidence, without using approximations. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ In variable elimination, we first multiply all factors involving the variable to be eliminated.\n\\newline\n\nOnly after this, we perform summation over that variable. This maintains the correctness of marginalization. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Variable elimination is an exact inference method. It computes the true posterior distribution of the query variable given the observed evidence, without using approximations. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following algorithms is used in Exact Inference methods?",
+      "question_latex": "Which of the following algorithms is used in Exact Inference methods?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Variational Inference",
+          "latex": "Variational Inference"
+        },
+        {
+          "option": "B",
+          "text": "B.Gibbs Sampling",
+          "latex": "Gibbs Sampling"
+        },
+        {
+          "option": "C",
+          "text": "C.Loopy Belief Propagation",
+          "latex": "Loopy Belief Propagation"
+        },
+        {
+          "option": "D",
+          "text": "D.Belief Propagation",
+          "latex": "Belief Propagation"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• Variational Inference approximates the true distribution by optimizing over a simpler family of distributions, making it a fast but approximate method.• Gibbs Sampling is an approximate inference method that uses MCMC to draw samples from the posterior distribution. It is useful when exact inference is computationally infeasible.• Loopy Belief Propagation applies belief propagation in graphs with cycles, but results are only approximate and not guaranteed to converge.• Belief Propagation performs exact inference in tree-structured Bayesian networks by passing messages between nodes. It guarantees correct marginal probabilities when the graph has no loops.",
+      "solution_latex": "(d)\n\\newline\n\n$\\bullet$ Variational Inference approximates the true distribution by optimizing over a simpler family of distributions, making it a fast but approximate method.\n\\newline\n\n$\\bullet$ Gibbs Sampling is an approximate inference method that uses MCMC to draw samples from the posterior distribution. It is useful when exact inference is computationally infeasible.\n\\newline\n\n$\\bullet$ Loopy Belief Propagation applies belief propagation in graphs with cycles, but results are only approximate and not guaranteed to converge.\n\\newline\n\n$\\bullet$ Belief Propagation performs exact inference in tree-structured Bayesian networks by passing messages between nodes. It guarantees correct marginal probabilities when the graph has no loops."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following methods uses random sampling?",
+      "question_latex": "Which of the following methods uses random sampling?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Belief Propagation",
+          "latex": "Belief Propagation"
+        },
+        {
+          "option": "B",
+          "text": "B.Variational Inference",
+          "latex": "Variational Inference"
+        },
+        {
+          "option": "C",
+          "text": "C.Monte Carlo Methods",
+          "latex": "Monte Carlo Methods"
+        },
+        {
+          "option": "D",
+          "text": "D.Variable Elimination",
+          "latex": "Variable Elimination"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Monte Carlo methods use random sampling to approximate complex probability distributions.Other methods like Belief Propagation, Variational Inference, and Variable Elimination do not rely on random sampling.",
+      "solution_latex": "(c)\n\\newline\n\nMonte Carlo methods use random sampling to approximate complex probability distributions.\n\\newline\n\nOther methods like Belief Propagation, Variational Inference, and Variable Elimination do not rely on random sampling."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: In a Markov Chain, the future state depends only on the current state and not on any previous states.S2: The samples generated before reaching the stationary distribution are called burn-in samples.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In a Markov Chain, the future state depends only on the current state and not on any previous states.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The samples generated before reaching the stationary distribution are called burn-in samples.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.Only S2",
+          "latex": "Only S2"
+        },
+        {
+          "option": "C",
+          "text": "C.Both S1 and S2",
+          "latex": "Both S1 and S2"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• This is the Markov property, where the process is memoryless.The next state depends solely on the current state, not on how it got there. So,S1is correct.• Burn-in samples are early outputs from the Markov chain before it reaches equilibrium.These samples are discarded to ensure unbiased inference. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ This is the Markov property, where the process is memoryless.\n\\newline\n\nThe next state depends solely on the current state, not on how it got there. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Burn-in samples are early outputs from the Markov chain before it reaches equilibrium.\n\\newline\n\nThese samples are discarded to ensure unbiased inference. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider a Bayesian network representing daily commute behavior. There are two variables:T (Traffic) and L (Late).The conditional probability tables are as follows:Compute the marginal probabilityP(L= 1) = ______. (Upto 2 decimal places)",
+      "question_latex": "Consider a Bayesian network representing daily commute behavior. There are two variables:\n\\newline\n\nT (Traffic) and L (Late).\n\\newline\n\nThe conditional probability tables are as follows:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nCompute the marginal probability \\textit{P}(\\textit{L} = 1) = \\_\\_\\_\\_\\_\\_. (Upto 2 decimal places)",
+      "options": [],
+      "answer": "0.46",
+      "solution_text": "0.46 [0.40 - 0.48]",
+      "solution_latex": "0.46 [0.40 - 0.48]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Mean-field approximation is more computationally expensive than structured methods.S2: Structured variational methods assume all variables are independent.Which of the following is incorrect?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Mean-field approximation is more computationally expensive than structured methods.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Structured variational methods assume all variables are independent.\n\\newline\n\nWhich of the following is incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• Mean-field approximation assumes all variables are independent, which simplifies the jointdistribution into a product of marginals. This reduces computational complexity but can sacrificeaccuracy when variables are actually dependent. So, S1 is correct.• Structured variational methods capture dependencies between variables instead of assumingindependence. This improves accuracy but requires more computation compared to meanfield.So, S2 is incorrect.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ Mean-field approximation assumes all variables are independent, which simplifies the joint\n\\newline\n\ndistribution into a product of marginals. This reduces computational complexity but can sacrifice\n\\newline\n\naccuracy when variables are actually dependent. So, S1 is correct.\n\\newline\n\n$\\bullet$ Structured variational methods capture dependencies between variables instead of assuming\n\\newline\n\nindependence. This improves accuracy but requires more computation compared to meanfield.\n\\newline\n\nSo, S2 is incorrect."
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following statements:I.Gibbs sampling avoids computing the full joint distribution by sampling from the conditional distribution of each variable.II.Gibbs sampling always converges quickly, even when the variables are highly correlated.III.In Gibbs sampling, each variable is sampled conditionally on the current values of all other variables.How many of the above statements are correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textbf{I.} Gibbs sampling avoids computing the full joint distribution by sampling from the conditional distribution of each variable.\n\\newline\n\n\\textbf{II.} Gibbs sampling always converges quickly, even when the variables are highly correlated.\n\\newline\n\n\\textbf{III.} In Gibbs sampling, each variable is sampled conditionally on the current values of all other variables.\n\\newline\n\nHow many of the above statements are correct?",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2• Gibbs sampling is a type of Markov Chain Monte Carlo (MCMC) method.It avoids computing the full joint distribution by sampling each variable from its conditionaldistribution, keeping all other variables fixed. So, Statement I is correct.• Gibbs sampling does not always converge quickly.If variables are highly correlated, the Markov chain may mix slowly, leading to slowconvergence. So, Statement II is incorrect.• In Gibbs sampling, each variable is indeed sampled conditionally, based on the current valuesof all other variables. This is the core mechanism of the algorithm. So, Statement III is correct.",
+      "solution_latex": "2\n\\newline\n\n$\\bullet$ Gibbs sampling is a type of Markov Chain Monte Carlo (MCMC) method.\n\\newline\n\nIt avoids computing the full joint distribution by sampling each variable from its conditional\n\\newline\n\ndistribution, keeping all other variables fixed. So, Statement I is correct.\n\\newline\n\n$\\bullet$ Gibbs sampling does not always converge quickly.\n\\newline\n\nIf variables are highly correlated, the Markov chain may mix slowly, leading to slow\n\\newline\n\nconvergence. So, Statement II is incorrect.\n\\newline\n\n$\\bullet$ In Gibbs sampling, each variable is indeed sampled conditionally, based on the current values\n\\newline\n\nof all other variables. This is the core mechanism of the algorithm. So, Statement III is correct."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Let the functions logand log q(z) be defined overz∈ {0, 1} as:Given q(z = 0) = 0.4 and q(z = 1) = 0.6, compute the expected value of the difference log– logq(z) , averaged underq(z).The resulting value (rounded to one decimal place) is:",
+      "question_latex": "Let the functions log \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}} and log q(z) be defined over \\textit{z} $\\in$ \\{0, 1\\} as:\n\\newline\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n\n\\newline\n\nGiven q(z = 0) = 0.4 and q(z = 1) = 0.6, compute the expected value of the difference log \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0005.png}} -- log \\textit{q}(\\textit{z}) , averaged under \\textit{q}(\\textit{z}).\n\\newline\n\nThe resulting value (rounded to one decimal place) is:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.0",
+          "latex": "1.0"
+        },
+        {
+          "option": "B",
+          "text": "B.1.4",
+          "latex": "1.4"
+        },
+        {
+          "option": "C",
+          "text": "C.1.6",
+          "latex": "1.6"
+        },
+        {
+          "option": "D",
+          "text": "D.1.8",
+          "latex": "1.8"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following table for factorh(A,B,C):Eliminate variableCby summing it out. Find the resulting factork(A,B) = Σch(A,B,C) and calculate the values ofk(0, 1) andk(1, 0).",
+      "question_latex": "Consider the following table for factor \\textit{h}(\\textit{A}, \\textit{B}, \\textit{C}):\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\nEliminate variable \\textit{C} by summing it out. Find the resulting factor \\textit{k}(\\textit{A}, \\textit{B}) = $\\Sigma$\\textit{c} \\textit{h}(\\textit{A}, \\textit{B}, \\textit{C}) and calculate the values of \\textit{k}(0, 1) and \\textit{k}(1, 0).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(0.25, 0.10)",
+          "latex": "(0.25, 0.10)"
+        },
+        {
+          "option": "B",
+          "text": "B.(0.40, 0.50)",
+          "latex": "(0.40, 0.50)"
+        },
+        {
+          "option": "C",
+          "text": "C.(0.30, 0.15)",
+          "latex": "(0.30, 0.15)"
+        },
+        {
+          "option": "D",
+          "text": "D.(1, 0)",
+          "latex": "(1, 0)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "In a Bayesian Network, what does the Conditional Probability Table (CPT) for a node represent?",
+      "question_latex": "In a Bayesian Network, what does the Conditional Probability Table (CPT) for a node represent?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The marginal probability of the node.",
+          "latex": "The marginal probability of the node."
+        },
+        {
+          "option": "B",
+          "text": "B.The joint probability of all nodes in the network.",
+          "latex": "The joint probability of all nodes in the network."
+        },
+        {
+          "option": "C",
+          "text": "C.The probability of the node given its parents.",
+          "latex": "The probability of the node given its parents."
+        },
+        {
+          "option": "D",
+          "text": "D.The frequency count of the node values.",
+          "latex": "The frequency count of the node values."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Each node has a CPT specifying its probability distribution conditioned on its parent nodes.",
+      "solution_latex": "(c)\n\\newline\n\nEach node has a CPT specifying its probability distribution conditioned on its parent nodes."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Loopy Belief Propagation always converges when the network contains cycles.",
+          "latex": "Loopy Belief Propagation always converges when the network contains cycles."
+        },
+        {
+          "option": "B",
+          "text": "B.Variational Inference can optimize the ELBO.",
+          "latex": "Variational Inference can optimize the ELBO."
+        },
+        {
+          "option": "C",
+          "text": "C.The Junction Tree algorithm is also known as the Clique Tree algorithm.",
+          "latex": "The Junction Tree algorithm is also known as the Clique Tree algorithm."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)• Loopy Belief Propagation is not guaranteed to converge in graphs with cycles.Even if it converges, the results are approximate and may not represent the true marginals.So, option (a) is incorrect.• Variational Inference converts inference into an optimization problem by maximizing theEvidence Lower Bound (ELBO).This approach approximates the true posterior distribution with a simpler distribution. So,option (b) is correct.• The Junction Tree algorithm is also called the Clique Tree algorithm.It converts the graph into a tree of cliques to enable exact inference efficiently. So, option (c)is correct.",
+      "solution_latex": "(b, c)\n\\newline\n\n$\\bullet$ Loopy Belief Propagation is not guaranteed to converge in graphs with cycles.\n\\newline\n\nEven if it converges, the results are approximate and may not represent the true marginals.\n\\newline\n\nSo, option (a) is incorrect.\n\\newline\n\n$\\bullet$ Variational Inference converts inference into an optimization problem by maximizing the\n\\newline\n\nEvidence Lower Bound (ELBO).\n\\newline\n\nThis approach approximates the true posterior distribution with a simpler distribution. So,\n\\newline\n\noption (b) is correct.\n\\newline\n\n$\\bullet$ The Junction Tree algorithm is also called the Clique Tree algorithm.\n\\newline\n\nIt converts the graph into a tree of cliques to enable exact inference efficiently. So, option (c)\n\\newline\n\nis correct."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: In a junction tree, each node (clique) contains a subset of variables that form a complete (fully connected) subgraph.S2: Junction tree representation is used to perform exact inference by propagating messages between cliques.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In a junction tree, each node (clique) contains a subset of variables that form a complete (fully connected) subgraph.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Junction tree representation is used to perform exact inference by propagating messages between cliques.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Each node in a junction tree corresponds to a maximal clique from a triangulated graph, where all variables in the clique are fully connected. So,S1is correct.• Junction trees are used for exact inference through message passing between cliques, enabling efficient marginal and conditional probability computations. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Each node in a junction tree corresponds to a maximal clique from a triangulated graph, where all variables in the clique are fully connected. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Junction trees are used for exact inference through message passing between cliques, enabling efficient marginal and conditional probability computations. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following Bayesian Network:Find the Markov Blanket of node Q?",
+      "question_latex": "Consider the following Bayesian Network:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\nFind the Markov Blanket of node Q?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.R, Q, T, U, V",
+          "latex": "R, Q, T, U, V"
+        },
+        {
+          "option": "B",
+          "text": "B.W, T, R, Q, V",
+          "latex": "W, T, R, Q, V"
+        },
+        {
+          "option": "C",
+          "text": "C.S, R, T, Q, P",
+          "latex": "S, R, T, Q, P"
+        },
+        {
+          "option": "D",
+          "text": "D.P, R, S, T",
+          "latex": "P, R, S, T"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following best describes the burn-in period in Markov Chain Monte Carlo methods?",
+      "question_latex": "Which of the following best describes the burn-in period in Markov Chain Monte Carlo methods?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The initial samples that are discarded before the Markov chain reaches the stationary distribution.",
+          "latex": "The initial samples that are discarded before the Markov chain reaches the stationary distribution."
+        },
+        {
+          "option": "B",
+          "text": "B.The final samples taken after the stationary distribution is reached.",
+          "latex": "The final samples taken after the stationary distribution is reached."
+        },
+        {
+          "option": "C",
+          "text": "C.Samples drawn directly from the target distribution.",
+          "latex": "Samples drawn directly from the target distribution."
+        },
+        {
+          "option": "D",
+          "text": "D.Samples used to initialize the Markov chain randomly.",
+          "latex": "Samples used to initialize the Markov chain randomly."
+        }
+      ],
+      "answer": "A,B,C,D",
+      "solution_text": "(a)• Burn-in samples are discarded to avoid the bias from the early phase of the Markov chain.This ensures only samples from the stationary phase are used. So, option (a) is correct.• Final samples are retained and used for analysis, not discarded. So, option (b) is incorrect.• In MCMC, we sample indirectly via the Markov chain, not directly from the target distribution.Hence, So, option (c) is incorrect.• Initialization refers to the starting point of the chain.It is unrelated to the definition of the burn-in period. So, option (d) is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ Burn-in samples are discarded to avoid the bias from the early phase of the Markov chain.\n\\newline\n\nThis ensures only samples from the stationary phase are used. So, option (a) is correct.\n\\newline\n\n$\\bullet$ Final samples are retained and used for analysis, not discarded. So, option (b) is incorrect.\n\\newline\n\n$\\bullet$ In MCMC, we sample indirectly via the Markov chain, not directly from the target distribution.\n\\newline\n\nHence, So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ Initialization refers to the starting point of the chain.\n\\newline\n\nIt is unrelated to the definition of the burn-in period. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Given factors:Perform variable elimination by:(i) Multiplyingf1andf2to getf(X,Y,Z) =f1(X,Y) ×f2(Y,Z).(ii) Eliminating Y by summing it out to obtaing(X,Z) = Σyf(X,Y,Z).What is g(1, 1)?",
+      "question_latex": "Given factors: \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n\n\n\n\nPerform variable elimination by:\n\\newline\n\n(i) Multiplying \\textit{f}\\textsubscript{1} and \\textit{f}\\textsubscript{2} to get \\textit{f}(\\textit{X}, \\textit{Y}, \\textit{Z}) = \\textit{f}\\textsubscript{1}(\\textit{X}, \\textit{Y}) $\\times$ \\textit{f}\\textsubscript{2}(\\textit{Y}, \\textit{Z}).\n\\newline\n\n(ii) Eliminating Y by summing it out to obtain \\textit{g}(\\textit{X}, \\textit{Z}) = $\\Sigma$\\textit{\\textsubscript{y}} \\textit{f}(\\textit{X}, \\textit{Y}, \\textit{Z}).\n\\newline\n\nWhat is g(1, 1)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.16",
+          "latex": "0.16"
+        },
+        {
+          "option": "B",
+          "text": "B.0.26",
+          "latex": "0.26"
+        },
+        {
+          "option": "C",
+          "text": "C.0.21",
+          "latex": "0.21"
+        },
+        {
+          "option": "D",
+          "text": "D.0.18",
+          "latex": "0.18"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are correct?",
+      "question_latex": "Which of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The elimination of a variable involves summing over its values in the joint factor where it appears.",
+          "latex": "The elimination of a variable involves summing over its values in the joint factor where it appears."
+        },
+        {
+          "option": "B",
+          "text": "B.Introducing evidence in variable elimination means conditioning the relevant factors on observed values.",
+          "latex": "Introducing evidence in variable elimination means conditioning the relevant factors on observed values."
+        },
+        {
+          "option": "C",
+          "text": "C.The complexity of variable elimination is independent of the elimination ordering.",
+          "latex": "The complexity of variable elimination is independent of the elimination ordering."
+        },
+        {
+          "option": "D",
+          "text": "D.Variable elimination can generate intermediate factors with more variables than any original CPT.",
+          "latex": "Variable elimination can generate intermediate factors with more variables than any original CPT."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)• Eliminating a variable means summing over its values in the product of all relevant factors.So, option (a) is correct.• Observing evidence modifies the factors by conditioning-only values consistent with theevidence are retained. So, option (b) is correct.• The order of elimination matters. A poor order may lead to large intermediate factors andincreased complexity. So, option (c) is incorrect.• During elimination, multiplying factors can result in intermediate factors involving morevariables than any original CPT, leading to higher computation. So, option (d) is correct.",
+      "solution_latex": "(a, b, d)\n\\newline\n\n$\\bullet$ Eliminating a variable means summing over its values in the product of all relevant factors.\n\\newline\n\nSo, option (a) is correct.\n\\newline\n\n$\\bullet$ Observing evidence modifies the factors by conditioning-only values consistent with the\n\\newline\n\nevidence are retained. So, option (b) is correct.\n\\newline\n\n$\\bullet$ The order of elimination matters. A poor order may lead to large intermediate factors and\n\\newline\n\nincreased complexity. So, option (c) is incorrect.\n\\newline\n\n$\\bullet$ During elimination, multiplying factors can result in intermediate factors involving more\n\\newline\n\nvariables than any original CPT, leading to higher computation. So, option (d) is correct."
+    }
+  ]
+}

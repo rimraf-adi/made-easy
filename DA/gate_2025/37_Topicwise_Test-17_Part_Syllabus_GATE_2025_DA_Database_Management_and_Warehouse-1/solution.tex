@@ -1,0 +1,418 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in,top=0.9in,bottom=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage[export]{adjustbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{GATE Solutions}}
+\fancyhead[R]{\small Topicwise Test-17 Part Syllabus GATE 2025 DA Database Management and Warehouse-1}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries GATE Data Science and Artificial Intelligence (DA)}\\[0.3em]
+  {\large\bfseries Topicwise Test-17 Part Syllabus GATE 2025 DA Database Management and Warehouse-1}\\[0.4em]
+  {\normalsize\bfseries DETAILED SOLUTIONS}\\[0.6em]
+  \rule{\linewidth}{1pt}
+\end{center}
+
+\vspace{0.4em}
+\noindent\rule{\linewidth}{0.6pt}
+\vspace{1em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.1} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+	Every Student can enroll more than one Course.
+\newline
+
+	Every Course can be enrolled by more than one Student.
+\newline
+
+	Therefore it's many to many relationship.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.2} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+\newline
+
+	In \textit{M} : 1 scenario, the relation will have unique values from the side with cardinality \textit{M}.
+\newline
+
+	Hence when the relations are combined, the key attribute from \textit{M}-cardinality relation will be the key of new relation.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.3} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,B,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a, b, c)
+\newline
+
+	Weak entities can be deleted automatically when their strong entity is deleted. Correct Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity. Correct
+\newline
+
+	A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included. Correct
+\newline
+
+	Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set. This is Incorrect, because tuples in a weak entity set are partitioned according to their relationship with tuples in a strong entity set.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.4} \hfill \textbf{[NAT $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{4}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+4
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0007.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.5} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+\newline
+
+	COUNT(∗) returns a count of the number of rows retrieved, whether they contain NULL or NON NULL values. The group function MAX, SUM and AVG ignore NULL values and perform their respective operations on non-null values only.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.6} \hfill \textbf{[NAT $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{15}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+15
+\newline
+
+	This query Counts the number of tuples with marks > minimum mark. All the tuples will have unique marks. Hence only one tuple with minimum mark. Therefore 15 will be the result of the query (15 records will have marks greater than minimum mark)
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.7} \hfill \textbf{[NAT $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{4000}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+4000
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0011.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.8} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0016.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.9} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a, c)
+\newline
+
+	Option (a) is correct because relation \textit{S} is allowed to take only those value which are part of relation \textit{R}. Hence, \textit{R} is related to 0 or more record of \textit{S}. Option (c) is correct, since relation S is going to have only those values which are part of \textit{R}. Hence, it is related to only 1 value of \textit{R}. But the field with NULL is related to 0 value of \textit{R}.
+\newline
+
+	Hence, option (b) and (d) are false.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.10} \hfill \textbf{[NAT $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{6}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+6
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0017.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.11} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0022.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.12} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0027.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.13} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+\textit{S}\textsubscript{1} : SQL's aggregation can not be expressed in relational algebra.
+\newline
+
+\textit{S}\textsubscript{2} : Select clause is same as project in relational algebra.
+\newline
+
+\textit{S}\textsubscript{3} : Arithmetic operation is return null if one of the value is null.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.14} \hfill \textbf{[NAT $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{56}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+56
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0029.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.15} \hfill \textbf{[NAT $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{3}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+3
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0031.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.16} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0032.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.17} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science and artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0034.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\end{document}

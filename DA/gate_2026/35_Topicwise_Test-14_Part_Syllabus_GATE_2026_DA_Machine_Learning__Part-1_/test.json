@@ -1,0 +1,566 @@
+{
+  "num": 35,
+  "title": "Topicwise Test-14 Part Syllabus GATE 2026 DA Machine Learning (Part-1)",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/053_Topicwise Test-14 Part Syllabus GATE 2026 DA Machine Learning (Part-1).html",
+  "question_count": 17,
+  "image_count": 13,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: Increasing the number of independent features always increases the R-squared value of the model.S2: Increasing the number of independent features can decrease the adjusted R-squared if the added features do not improve the  odel significantly.Which of the following is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : Increasing the number of independent features always increases the R-squared value of the model.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Increasing the number of independent features can decrease the adjusted R-squared if the added features do not improve the  odel significantly.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Adding more independent variables never decreases the R-squared because it measures how well the model fits the data, and more features can only improve or keep the fit same. So,S1is correct.• The Adjusted R-squared penalizes adding unnecessary variables. If the new features don'tadd significant explanatory power, adjusted R-squared can decrease. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Adding more independent variables never decreases the R-squared because it measures how well the model fits the data, and more features can only improve or keep the fit same. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ The Adjusted R-squared penalizes adding unnecessary variables. If the new features don't\n\\newline\n\nadd significant explanatory power, adjusted R-squared can decrease. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: AUC remains constant regardless of model performance.S2: AUC-ROC helps compare different models on classification tasks.S3: ROC curve cannot be used if classes are balanced.Which of the following is false?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : AUC remains constant regardless of model performance.\n\\newline\n\n\\textit{S}\\textsubscript{2} : AUC-ROC helps compare different models on classification tasks.\n\\newline\n\n\\textit{S}\\textsubscript{3} : ROC curve cannot be used if classes are balanced.\n\\newline\n\nWhich of the following is false?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• AUC varies with model performance. As a model improves, AUC generally increases. So, S1is false.• AUC-ROC is useful for comparing different models, as it helps evaluate their ability todistinguish between classes across thresholds. So,S2is true.• ROC curves can be used even if classes are balanced. They provide a visual representation ofperformance regardless of class distribution. So,S1is false.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ AUC varies with model performance. As a model improves, AUC generally increases. So, S\\textsubscript{1} is false.\n\\newline\n\n$\\bullet$ AUC-ROC is useful for comparing different models, as it helps evaluate their ability to\n\\newline\n\ndistinguish between classes across thresholds. So, \\textit{S}\\textsubscript{2} is true.\n\\newline\n\n$\\bullet$ ROC curves can be used even if classes are balanced. They provide a visual representation of\n\\newline\n\nperformance regardless of class distribution. So, \\textit{S}\\textsubscript{1} is false."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "A dataset containing of 5 paired values of a dependent and independent variable. The average of the independent variable is 4.4 and the average of the dependent variable is 11.8. If the slopebof the regression liney=a+ bxis know to be 2.5, then what is the value of intercepta?",
+      "question_latex": "A dataset containing of 5 paired values of a dependent and independent variable. The average of the independent variable is 4.4 and the average of the dependent variable is 11.8. If the slope \\textit{b} of the regression line \\textit{y} = \\textit{a} + b\\textit{x} is know to be 2.5, then what is the value of intercept \\textit{a}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.6",
+          "latex": "0.6"
+        },
+        {
+          "option": "B",
+          "text": "B.0.4",
+          "latex": "0.4"
+        },
+        {
+          "option": "C",
+          "text": "C.0.8",
+          "latex": "0.8"
+        },
+        {
+          "option": "D",
+          "text": "D.0.45",
+          "latex": "0.45"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following Statements:S1: In linear regression, the output is always a continuous value.S2: In logistic regression, the output is always a categorical value.Which of the following is true?",
+      "question_latex": "Consider the following Statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In linear regression, the output is always a continuous value.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In logistic regression, the output is always a categorical value.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• In linear regression, the output is always a continuous value as it predicts a continuous dependent variable. So,S1is correct.• In logistic regression, the output is always a categorical value because logistic regression is used for binary classification, where the model outputs a probability that is mapped to a categorical outcome. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ In linear regression, the output is always a continuous value as it predicts a continuous dependent variable. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ In logistic regression, the output is always a categorical value because logistic regression is used for binary classification, where the model outputs a probability that is mapped to a categorical outcome. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "In a Gaussian Naive Bayes model with 3 continuous features and 3 classes, how many parameters are required to estimate the means and variances plus the class prior probabilities?",
+      "question_latex": "In a Gaussian Naive Bayes model with 3 continuous features and 3 classes, how many parameters are required to estimate the means and variances plus the class prior probabilities?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.19",
+          "latex": "19"
+        },
+        {
+          "option": "B",
+          "text": "B.21",
+          "latex": "21"
+        },
+        {
+          "option": "C",
+          "text": "C.18",
+          "latex": "18"
+        },
+        {
+          "option": "D",
+          "text": "D.20",
+          "latex": "20"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements regarding classification metricsS1: Recall and Sensitivity are two different metrics used for binary classification.S2: Accuracy measures the proportion of total correct predictions among all predictions.S3: Precision is high when the number of false positives is low.Which of the following is correct?",
+      "question_latex": "Consider the following statements regarding classification metrics\n\\newline\n\n\\textit{S}\\textsubscript{1} : Recall and Sensitivity are two different metrics used for binary classification.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Accuracy measures the proportion of total correct predictions among all predictions.\n\\newline\n\n\\textit{S}\\textsubscript{3} : Precision is high when the number of false positives is low.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1andS2",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS1andS3",
+          "latex": "Only \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "C",
+          "text": "C.OnlyS2andS3",
+          "latex": "Only \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "In supervised classification, overfitting occurs when",
+      "question_latex": "In supervised classification, overfitting occurs when",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The model has high training error and low test error.",
+          "latex": "The model has high training error and low test error."
+        },
+        {
+          "option": "B",
+          "text": "B.The model captures noise in the training data leading to poor generalization on test data.",
+          "latex": "The model captures noise in the training data leading to poor generalization on test data."
+        },
+        {
+          "option": "C",
+          "text": "C.The model is too simple to capture the underlying pattern in the data.",
+          "latex": "The model is too simple to capture the underlying pattern in the data."
+        },
+        {
+          "option": "D",
+          "text": "D.Increasing the size of the training dataset increases the test error.",
+          "latex": "Increasing the size of the training dataset increases the test error."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Overfitting occurs when a model learns noise in the training data, performing well on trainingbut poorly on unseen data. This reduces its ability to generalize.",
+      "solution_latex": "(b)\n\\newline\n\nOverfitting occurs when a model learns noise in the training data, performing well on training\n\\newline\n\nbut poorly on unseen data. This reduces its ability to generalize."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following Statements:S1: In k-nearest neighbors (k-NN), outliers do not significantly affect predictions because they are based on the nearest neighbors.S2: In k-nearest neighbors (k-NN), outliers significantly affect predictions, as they distort the majority class or average of the nearest neighbors.Which of the following is true?",
+      "question_latex": "Consider the following Statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In k-nearest neighbors (\\textit{k}-NN), outliers do not significantly affect predictions because they are based on the nearest neighbors.\n\\newline\n\n\\textit{S}\\textsubscript{2} : In k-nearest neighbors (\\textit{k}-NN), outliers significantly affect predictions, as they distort the majority class or average of the nearest neighbors.\n\\newline\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• In k-NN, outliers generally have less influence because predictions depend on the nearest neighbors. While the value ofkcan affect this, outliers are less likely to significantly change the prediction compared to other models. So,S1is true.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ In k-NN, outliers generally have less influence because predictions depend on the nearest neighbors. While the value of \\textit{k} can affect this, outliers are less likely to significantly change the prediction compared to other models. So, \\textit{S}\\textsubscript{1} is true."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following data set for a simple linear regression model, where the actual values and the predicted values are provided:Calculate the R-squared value for the regression model.",
+      "question_latex": "Consider the following data set for a simple linear regression model, where the actual values and the predicted values are provided:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\nCalculate the R-squared value for the regression model.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.405",
+          "latex": "0.405"
+        },
+        {
+          "option": "B",
+          "text": "B.0.825",
+          "latex": "0.825"
+        },
+        {
+          "option": "C",
+          "text": "C.0.175",
+          "latex": "0.175"
+        },
+        {
+          "option": "D",
+          "text": "D.0.095",
+          "latex": "0.095"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Match the following machine learning methods (List-1) with their characteristics (List-2):",
+      "question_latex": "Match the following machine learning methods (\\textbf{List-1}) with their characteristics (\\textbf{List-2}):\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following is correct?",
+      "question_latex": "Which of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.F1-score is equal to accuracy in all balanced datasets.",
+          "latex": "F1-score is equal to accuracy in all balanced datasets."
+        },
+        {
+          "option": "B",
+          "text": "B.F1-score balances precision and recall in a single metric.",
+          "latex": "F1-score balances precision and recall in a single metric."
+        },
+        {
+          "option": "C",
+          "text": "C.F1-score is sensitive to class imbalance.",
+          "latex": "F1-score is sensitive to class imbalance."
+        },
+        {
+          "option": "D",
+          "text": "D.F1-score is always equal to specificity.",
+          "latex": "F1-score is always equal to specificity."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)",
+      "solution_latex": "(b, c)"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following metrics is most sensitive to class imbalance and may give a misleading impression of performance?",
+      "question_latex": "Which of the following metrics is most sensitive to class imbalance and may give a misleading impression of performance?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Precision",
+          "latex": "Precision"
+        },
+        {
+          "option": "B",
+          "text": "B.Recall",
+          "latex": "Recall"
+        },
+        {
+          "option": "C",
+          "text": "C.Accuracy",
+          "latex": "Accuracy"
+        },
+        {
+          "option": "D",
+          "text": "D.F1-score",
+          "latex": "F1-score"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)In imbalanced classification problems, accuracy can be misleading because a model predictingonly the majority class can still achieve high accuracy. F1-score, which balances precision andrecall, provides a better measure of performance by focusing on how well the model detects theminority class. Mean Squared Error and R-squared are regression metrics and not suitable forclassification tasks.",
+      "solution_latex": "(d)\n\\newline\n\nIn imbalanced classification problems, accuracy can be misleading because a model predicting\n\\newline\n\nonly the majority class can still achieve high accuracy. F1-score, which balances precision and\n\\newline\n\nrecall, provides a better measure of performance by focusing on how well the model detects the\n\\newline\n\nminority class. Mean Squared Error and R-squared are regression metrics and not suitable for\n\\newline\n\nclassification tasks."
+    },
+    {
+      "qnum": "13",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A regression model is tested on 4 data points. The observed output (y), predicted outputsand the weight vector used in the model are shown below:What is the total cost associated with model?",
+      "question_latex": "A regression model is tested on 4 data points. The observed output (\\textit{y}), predicted outputs \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}} and the weight vector used in the model are shown below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\nWhat is the total cost associated with model?",
+      "options": [],
+      "answer": "51",
+      "solution_text": "51",
+      "solution_latex": "51\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are true for Naive Bayes classifiers?",
+      "question_latex": "Which of the following is/are true for Naive Bayes classifiers?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.It requires the calculation of prior probabilities of classes.",
+          "latex": "It requires the calculation of prior probabilities of classes."
+        },
+        {
+          "option": "B",
+          "text": "B.It cannot handle continuous data without discretization or distribution assumptions.",
+          "latex": "It cannot handle continuous data without discretization or distribution assumptions."
+        },
+        {
+          "option": "C",
+          "text": "C.It is robust to irrelevant features due to its independence assumption.",
+          "latex": "It is robust to irrelevant features due to its independence assumption."
+        },
+        {
+          "option": "D",
+          "text": "D.It assumes features are dependent on each other.",
+          "latex": "It assumes features are dependent on each other."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• Prior probabilities are needed for posterior calculation. So, option (a) is correct.• Naive Bayes can handle continuous data by assuming distributions like Gaussian. So, option (b) is false.• Independence assumption helps reduce the effect of irrelevant features. So, option (c) is true.• Naive Bayes assumes features are conditionally independent, not dependent. So, option (d) is false.",
+      "solution_latex": "(a, c)\n\\newline\n\n$\\bullet$ Prior probabilities are needed for posterior calculation. So, option (a) is correct.\n\\newline\n\n$\\bullet$ Naive Bayes can handle continuous data by assuming distributions like Gaussian. So, option (b) is false.\n\\newline\n\n$\\bullet$ Independence assumption helps reduce the effect of irrelevant features. So, option (c) is true.\n\\newline\n\n$\\bullet$ Naive Bayes assumes features are conditionally independent, not dependent. So, option (d) is false."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A logistic regression model usesL2regularization for a dataset of size m is 5, the model has three weightIf the regularization parameter is λ = 0.5. What is theL2regularization term added to the cost function?",
+      "question_latex": "A logistic regression model uses \\textit{L}\\textsubscript{2} regularization for a dataset of size m is 5, the model has three weight \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}}\n\\newline\n\nIf the regularization parameter is $\\lambda$ = 0.5. What is the \\textit{L}\\textsubscript{2} regularization term added to the cost function?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.7",
+          "latex": "0.7"
+        },
+        {
+          "option": "B",
+          "text": "B.0.9",
+          "latex": "0.9"
+        },
+        {
+          "option": "C",
+          "text": "C.0.8",
+          "latex": "0.8"
+        },
+        {
+          "option": "D",
+          "text": "D.0.6",
+          "latex": "0.6"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are true?",
+      "question_latex": "Which of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.In linear regression, there may be collinearity between the independent variables.",
+          "latex": "In linear regression, there may be collinearity between the independent variables."
+        },
+        {
+          "option": "B",
+          "text": "B.In linear regression, there may be collinearity between the dependent variables.",
+          "latex": "In linear regression, there may be collinearity between the dependent variables."
+        },
+        {
+          "option": "C",
+          "text": "C.In logistic regression, there should be little to no collinearity between dependent variables.",
+          "latex": "In logistic regression, there should be little to no collinearity between dependent variables."
+        },
+        {
+          "option": "D",
+          "text": "D.In logistic regression, there should be little to no collinearity between independent variables.",
+          "latex": "In logistic regression, there should be little to no collinearity between independent variables."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)• In linear regression, collinearity can occur between independent variables, leading to multicollinearity and unstable estimates. However, there is no collinearity between dependent variables, as there is only one dependent variable in linear regression.• In logistic regression, high collinearity between independent variables can lead to unreliable estimates, so it should be avoided. However, collinearity does not apply to dependent variables, as there is only one dependent variable in logistic regression.",
+      "solution_latex": "(a, d)\n\\newline\n\n$\\bullet$ In linear regression, collinearity can occur between independent variables, leading to multicollinearity and unstable estimates. However, there is no collinearity between dependent variables, as there is only one dependent variable in linear regression.\n\\newline\n\n$\\bullet$ In logistic regression, high collinearity between independent variables can lead to unreliable estimates, so it should be avoided. However, collinearity does not apply to dependent variables, as there is only one dependent variable in logistic regression."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ridge Regression prevents overfitting by shrinking coefficients usingL2regularization..",
+          "latex": "Ridge Regression prevents overfitting by shrinking coefficients using \\textit{L}\\textsubscript{2} regularization.."
+        },
+        {
+          "option": "B",
+          "text": "B.Ridge Regression does perform the feature selection.",
+          "latex": "Ridge Regression does perform the feature selection."
+        },
+        {
+          "option": "C",
+          "text": "C.Lasso Regression does perform the feature selection.",
+          "latex": "Lasso Regression does perform the feature selection."
+        },
+        {
+          "option": "D",
+          "text": "D.Lasso Regression prevents overfitting by eliminating irrelevant features throughL1regularization.",
+          "latex": "Lasso Regression prevents overfitting by eliminating irrelevant features through \\textit{L}\\textsubscript{1 }regularization."
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)• Ridge Regression usesL2regularization to shrink large coefficients, which helps in preventing overfitting. So, option (a) is correct.• Ridge Regression usesL2regularization, which shrinks coefficients but does not reduce them to zero. As a result, it retains all features and does not perform feature selection. So, option(b) is incorrect.• Lasso Regression usesL1regularization, which can shrink some coefficients to exactly zero.This effectively removes those features from the model, so Lasso performs feature selection.So, option (c) is correct• Lasso Regression usesL1regularization, which can shrink some coefficients to exactly zero,effectively performing feature selection. So, option (d) is correct.",
+      "solution_latex": "(a, c, d)\n\\newline\n\n$\\bullet$ Ridge Regression uses \\textit{L}\\textsubscript{2} regularization to shrink large coefficients, which helps in preventing overfitting. So, option (a) is correct.\n\\newline\n\n$\\bullet$ Ridge Regression uses \\textit{L}\\textsubscript{2} regularization, which shrinks coefficients but does not reduce them to zero. As a result, it retains all features and does not perform feature selection. So, option(b) is incorrect.\n\\newline\n\n$\\bullet$ Lasso Regression uses \\textit{L}\\textsubscript{1} regularization, which can shrink some coefficients to exactly zero.\n\\newline\n\nThis effectively removes those features from the model, so Lasso performs feature selection.\n\\newline\n\nSo, option (c) is correct\n\\newline\n\n$\\bullet$ Lasso Regression uses \\textit{L}\\textsubscript{1} regularization, which can shrink some coefficients to exactly zero,\n\\newline\n\neffectively performing feature selection. So, option (d) is correct."
+    }
+  ]
+}

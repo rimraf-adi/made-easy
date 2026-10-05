@@ -1,0 +1,503 @@
+{
+  "num": 36,
+  "title": "Topicwise Test-16 Part Syllabus GATE 2025 DA Artificial Intelligence-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/056_Topicwise Test-16 Part Syllabus GATE 2025 DA Artificial Intelligence-2.html",
+  "question_count": 17,
+  "image_count": 10,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct about variable elimination?S1: Selecting an optimal elimination order in variable elimination minimizes network variable.S2: Selecting an optimal elimination order in variable elimination minimizes intermediate factor size.",
+      "question_latex": "Which of the following statements is/are correct about variable elimination?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Selecting an optimal elimination order in variable elimination minimizes network variable.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Selecting an optimal elimination order in variable elimination minimizes intermediate factor size.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)S1: Variable elimination does not change the number of variable in the original network structure.So,S1is false.S2: The optimal elimination order aims to reduce the size of intermediate factor generated during the elimination process, which improves computational efficiency.",
+      "solution_latex": "(b)\n\\newline\n\n\\textit{S}\\textsubscript{1} : Variable elimination does not change the number of variable in the original network structure.\n\\newline\n\n\tSo, \\textit{S}\\textsubscript{1} is false.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The optimal elimination order aims to reduce the size of intermediate factor generated during the elimination process, which improves computational efficiency."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following best describes the process of “summing out” a variable in Bayesian network?",
+      "question_latex": "Which of the following best describes the process of ``summing out'' a variable in Bayesian network?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Setting the variable to its observed value in the network.",
+          "latex": "Setting the variable to its observed value in the network."
+        },
+        {
+          "option": "B",
+          "text": "B.Adding up the probabilities of all possible value of the variable.",
+          "latex": "Adding up the probabilities of all possible value of the variable."
+        },
+        {
+          "option": "C",
+          "text": "C.Multiplying the factors involving the variable and them marginalizing over it.",
+          "latex": "Multiplying the factors involving the variable and them marginalizing over it."
+        },
+        {
+          "option": "D",
+          "text": "D.Removing the variable from the network structure.",
+          "latex": "Removing the variable from the network structure."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)“Summing out” a variable in Bayesian network involves multiplying the relevant conditionalprobability distributions and then marginalizing over to compute marginal probabilities efficiently.",
+      "solution_latex": "(c)\n\\newline\n\n\t``Summing out'' a variable in Bayesian network involves multiplying the relevant conditional\n\\newline\n\n\tprobability distributions and then marginalizing over to compute marginal probabilities efficiently."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is correct about rejection sampling for approximate inference?",
+      "question_latex": "Which of the following is correct about rejection sampling for approximate inference?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The initial samples are drawn from the proposal distribution.",
+          "latex": "The initial samples are drawn from the proposal distribution."
+        },
+        {
+          "option": "B",
+          "text": "B.The initial samples are drawn from the target distribution.",
+          "latex": "The initial samples are drawn from the target distribution."
+        },
+        {
+          "option": "C",
+          "text": "C.The initial samples are drawn from the uniform distribution.",
+          "latex": "The initial samples are drawn from the uniform distribution."
+        },
+        {
+          "option": "D",
+          "text": "D.The initial samples are drawn from the final distribution after convergence.",
+          "latex": "The initial samples are drawn from the final distribution after convergence."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In a Bayesian network, the impact of an optimal elimination order.(a) It reduces the accuracy of the final inference result.(b) It minimized the number of variable in the network.(c) It reduces the size of the largest intermediate factors created during the elimination process.(d) It reduce the size of the initial factors.Which of the above statement is correct?",
+      "question_latex": "In a Bayesian network, the impact of an optimal elimination order.\n\\newline\n\n\t(a) It reduces the accuracy of the final inference result.\n\\newline\n\n\t(b) It minimized the number of variable in the network.\n\\newline\n\n\t(c) It reduces the size of the largest intermediate factors created during the elimination process.\n\\newline\n\n\t(d) It reduce the size of the initial factors.\n\\newline\n\n\tWhich of the above statement is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)An optimal elimination order minimize the size of the largest intermediate factors formed during variable elimination, reducing computational complexity and memory usage.",
+      "solution_latex": "(c)\n\\newline\n\n\tAn optimal elimination order minimize the size of the largest intermediate factors formed during variable elimination, reducing computational complexity and memory usage."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is NOT a type of sampling method used for approximate inference?",
+      "question_latex": "Which of the following is NOT a type of sampling method used for approximate inference?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Importance Sampling",
+          "latex": "Importance Sampling"
+        },
+        {
+          "option": "B",
+          "text": "B.Gibbs Sampling",
+          "latex": "Gibbs Sampling"
+        },
+        {
+          "option": "C",
+          "text": "C.Rejection Sampling",
+          "latex": "Rejection Sampling"
+        },
+        {
+          "option": "D",
+          "text": "D.Dijkstra Sampling",
+          "latex": "Dijkstra Sampling"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)• This method is used in approximate inference to estimate properties of a target distribution by sampling from a proposal distribution.• This method is used in Markov Chain Monte Carlo (MCMC) methods for approximateinference, particularly in Bayesian statistics, to sample from high-dimensional distributions.• This method generates samples from a proposal distribution and filters them based on acceptance criteria defined by the target distribution.• Dijkstra’s algorithm is a graph search algorithm, not a statistical sampling method used in approximate inference.",
+      "solution_latex": "(d)\n\\newline\n\n\t$\\bullet$ This method is used in approximate inference to estimate properties of a target distribution by sampling from a proposal distribution.\n\\newline\n\n\t$\\bullet$ This method is used in Markov Chain Monte Carlo (MCMC) methods for approximate\n\\newline\n\n\tinference, particularly in Bayesian statistics, to sample from high-dimensional distributions.\n\\newline\n\n\t$\\bullet$ This method generates samples from a proposal distribution and filters them based on acceptance criteria defined by the target distribution.\n\\newline\n\n\t$\\bullet$ Dijkstra's algorithm is a graph search algorithm, not a statistical sampling method used in approximate inference."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statement is/are correct?S1: Likelihood function can be used to directly estimate the parameters of a statistical model.S2: Rejection sampling requires knowledge of the exact shape of the posterior distribution.",
+      "question_latex": "Which of the following statement is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Likelihood function can be used to directly estimate the parameters of a statistical model.\n\\newline\n\n\\textit{S}\\textsubscript{2}: Rejection sampling requires knowledge of the exact shape of the posterior distribution.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)S1 : The likelihood function can indeed be used to estimate the parameters of a statistical model by finding the set of parameters that maximize the likelihood of the observed data. So optionS1is correct.S2: Rejection sampling does not require knowledge of the exact shape of the posterior distribution. It requires a proposal distribution and can generate samples from the target distribution without needing to know its exact shape. So option S2 is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n\tS1 : The likelihood function can indeed be used to estimate the parameters of a statistical model by finding the set of parameters that maximize the likelihood of the observed data. So option \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n\\textit{S}\\textsubscript{2}: Rejection sampling does not require knowledge of the exact shape of the posterior distribution. It requires a proposal distribution and can generate samples from the target distribution without needing to know its exact shape. So option S2 is incorrect."
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider a Bayesian network with three binary variablesA,BandC. The join probability distributionP(A,B,C) is given in the table below:Using variable elimination, calculate the conditional probability",
+      "question_latex": "Consider a Bayesian network with three binary variables \\textit{A}, \\textit{B} and \\textit{C}. The join probability distribution \\textit{P}(\\textit{A}, \\textit{B}, \\textit{C}) is given in the table below:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}\n\n\n\n\nUsing variable elimination, calculate the conditional probability \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}}",
+      "options": [],
+      "answer": "0.5",
+      "solution_text": "0.5",
+      "solution_latex": "0.5\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Exact inference always uses variable elimination while approximate inference always uses sampling methods.",
+          "latex": "Exact inference always uses variable elimination while approximate inference always uses sampling methods."
+        },
+        {
+          "option": "B",
+          "text": "B.Exact inference compute the exact marginal probabilities, while approximate inference estimate them.",
+          "latex": "Exact inference compute the exact marginal probabilities, while approximate inference estimate them."
+        },
+        {
+          "option": "C",
+          "text": "C.Exact inference always faster than approximate inference.",
+          "latex": "Exact inference always faster than approximate inference."
+        },
+        {
+          "option": "D",
+          "text": "D.Exact inference computes the exact probabilities in graphical model.",
+          "latex": "Exact inference computes the exact probabilities in graphical model."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)(a) Both exact and approximate inference methods are not restricted to specific techniques.(b) Exact inference provides precise probabilities where as approximate inference gives estimate probabilities.(c) Speed of inference methods varies based on the characteristics of the model.(d) Exact inference provides accurate probabilities.",
+      "solution_latex": "(b, d)\n\\newline\n\n\t(a) Both exact and approximate inference methods are not restricted to specific techniques.\n\\newline\n\n\t(b) Exact inference provides precise probabilities where as approximate inference gives estimate probabilities.\n\\newline\n\n\t(c) Speed of inference methods varies based on the characteristics of the model.\n\\newline\n\n\t(d) Exact inference provides accurate probabilities."
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider a Bayesian network representing climates patterns, there are two variables:W(weather) andR(rain). The conditional probability tables are follows:Compute the marginal probabilityP(R= 1) ________. (Upto to 2 decimal)",
+      "question_latex": "Consider a Bayesian network representing climates patterns, there are two variables:\n\\newline\n\n\\textit{W}(weather) and \\textit{R}(rain). The conditional probability tables are follows:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\nCompute the marginal probability \\textit{P}(\\textit{R} = 1) \\_\\_\\_\\_\\_\\_\\_\\_. (Upto to 2 decimal)",
+      "options": [],
+      "answer": "0.45 to 0.46",
+      "solution_text": "0.46 [0.45 - 0.47]",
+      "solution_latex": "0.46 [0.45 - 0.47]\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is correct about the use of the Hamiltonian Monte Carlo (HMC) method in approximate inference?",
+      "question_latex": "Which of the following statements is correct about the use of the Hamiltonian Monte Carlo (HMC) method in approximate inference?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.HMC does not use gradient information from the target distribution.",
+          "latex": "HMC does not use gradient information from the target distribution."
+        },
+        {
+          "option": "B",
+          "text": "B.HMC is less efficient than basic Metropolis-Hastings for high-dimensional spaces.",
+          "latex": "HMC is less efficient than basic Metropolis-Hastings for high-dimensional spaces."
+        },
+        {
+          "option": "C",
+          "text": "C.HMC leverages gradient information to propose samples, improving efficiency in highdimensional spaces.",
+          "latex": "HMC leverages gradient information to propose samples, improving efficiency in highdimensional spaces."
+        },
+        {
+          "option": "D",
+          "text": "D.HMC cannot be used for complex probabilistic models.",
+          "latex": "HMC cannot be used for complex probabilistic models."
+        }
+      ],
+      "answer": "C,A,B,D",
+      "solution_text": "(c)• HMC specifically uses gradient information to improve sampling efficiency. So option (a) is false.• HMC is generally more efficient than basic Metropolis-Hastings in high-dimensional spaces.So option (b) is false.• HMC uses gradient information to propose samples, making it more efficient in highdimensional spaces than basic Metropolis-Hastings. So option (c) is true.• HMC is particularly useful for complex probabilistic models. So option (d) is false.",
+      "solution_latex": "(c)\n\\newline\n\n\t$\\bullet$ HMC specifically uses gradient information to improve sampling efficiency. So option (a) is false.\n\\newline\n\n\t$\\bullet$ HMC is generally more efficient than basic Metropolis-Hastings in high-dimensional spaces.\n\\newline\n\n\tSo option (b) is false.\n\\newline\n\n\t$\\bullet$ HMC uses gradient information to propose samples, making it more efficient in highdimensional spaces than basic Metropolis-Hastings. So option (c) is true.\n\\newline\n\n\t$\\bullet$ HMC is particularly useful for complex probabilistic models. So option (d) is false."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements regarding the Metropolis-Hastings algorithm is correct?",
+      "question_latex": "Which of the following statements regarding the Metropolis-Hastings algorithm is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The acceptance probability in Metropolis-Hastings is always 1.",
+          "latex": "The acceptance probability in Metropolis-Hastings is always 1."
+        },
+        {
+          "option": "B",
+          "text": "B.Metropolis-Hastings can be used to sample from a complex target distribution by accepting or rejecting proposed samples based on their likelihood ratios.",
+          "latex": "Metropolis-Hastings can be used to sample from a complex target distribution by accepting or rejecting proposed samples based on their likelihood ratios."
+        },
+        {
+          "option": "C",
+          "text": "C.The Metropolis-Hastings algorithm does not require a proposal distribution.",
+          "latex": "The Metropolis-Hastings algorithm does not require a proposal distribution."
+        },
+        {
+          "option": "D",
+          "text": "D.Metropolis-Hastings cannot be used for approximate inference.",
+          "latex": "Metropolis-Hastings cannot be used for approximate inference."
+        }
+      ],
+      "answer": "B,A,C,D",
+      "solution_text": "(b)• The acceptance probability can be less than 1 and is calculated based on the likelihood ratios of the proposed and current samples. So option (a) is false.• This is the fundamental mechanism of the Metropolis-Hastings algorithm. So option (b) is true.• A proposal distribution is essential for generating candidate samples in the Metropolis-Hastings algorithm. So option (c) is false.• Metropolis-Hastings is a widely used method for approximate inference. So option (d) is false.",
+      "solution_latex": "(b)\n\\newline\n\n\t$\\bullet$ The acceptance probability can be less than 1 and is calculated based on the likelihood ratios of the proposed and current samples. So option (a) is false.\n\\newline\n\n\t$\\bullet$ This is the fundamental mechanism of the Metropolis-Hastings algorithm. So option (b) is true.\n\\newline\n\n\t$\\bullet$ A proposal distribution is essential for generating candidate samples in the Metropolis-Hastings algorithm. So option (c) is false.\n\\newline\n\n\t$\\bullet$ Metropolis-Hastings is a widely used method for approximate inference. So option (d) is false."
+    },
+    {
+      "qnum": "12",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements are correct about Variational Inference (VI) in approximate inference?",
+      "question_latex": "Which of the following statements are correct about Variational Inference (VI) in approximate inference?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.VI aims to approximate the true posterior distribution with a simpler distribution from a predefined family.",
+          "latex": "VI aims to approximate the true posterior distribution with a simpler distribution from a predefined family."
+        },
+        {
+          "option": "B",
+          "text": "B.The objective in VI involves minimizing the Kullback-Leibler (KL) divergence between the approximate distribution and the true posterior.",
+          "latex": "The objective in VI involves minimizing the Kullback-Leibler (KL) divergence between the approximate distribution and the true posterior."
+        },
+        {
+          "option": "C",
+          "text": "C.VI guarantees finding the exact posterior distribution.",
+          "latex": "VI guarantees finding the exact posterior distribution."
+        },
+        {
+          "option": "D",
+          "text": "D.VI is computationally expensive and not suitable for large-scale datasets.",
+          "latex": "VI is computationally expensive and not suitable for large-scale datasets."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)",
+      "solution_latex": "(a, b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider the process of likelihood weighting in approximate Bayesian inference.(a) Likelihood weighting samples from the prior distribution of variables.(b) Likelihood weighting assigns weights to samples based on how well they match the observed evidence.(c) Likelihood weighting always guarantees exact posterior probabilities.(d) Likelihood weighting is computationally efficient for large Bayesian networks.Which of the above statements is/are correct?",
+      "question_latex": "Consider the process of likelihood weighting in approximate Bayesian inference.\n\\newline\n\n\t(a) Likelihood weighting samples from the prior distribution of variables.\n\\newline\n\n\t(b) Likelihood weighting assigns weights to samples based on how well they match the observed evidence.\n\\newline\n\n\t(c) Likelihood weighting always guarantees exact posterior probabilities.\n\\newline\n\n\t(d) Likelihood weighting is computationally efficient for large Bayesian networks.\n\\newline\n\n\tWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)• Likelihood weighting samples from the conditional distribution of variables given the observed evidence, not from the prior distribution. So option (a) is incorrect.• In likelihood weighting, samples are assigned weights proportional to their likelihood under the observed evidence. This allows for estimation of posterior probabilities. So option (b) is correct.• Likelihood weighting provides an approximation to the posterior distribution, especially useful when exact inference is computationally infeasible. So option (c) is incorrect.• Likelihood weighting can be computationally efficient compared to other exact methods, especially for large networks. However, it depends on the complexity of the network and the number of samples required. So option (b) is correct.",
+      "solution_latex": "(b, d)\n\\newline\n\n\t$\\bullet$ Likelihood weighting samples from the conditional distribution of variables given the observed evidence, not from the prior distribution. So option (a) is incorrect.\n\\newline\n\n\t$\\bullet$ In likelihood weighting, samples are assigned weights proportional to their likelihood under the observed evidence. This allows for estimation of posterior probabilities. So option (b) is correct.\n\\newline\n\n\t$\\bullet$ Likelihood weighting provides an approximation to the posterior distribution, especially useful when exact inference is computationally infeasible. So option (c) is incorrect.\n\\newline\n\n\t$\\bullet$ Likelihood weighting can be computationally efficient compared to other exact methods, especially for large networks. However, it depends on the complexity of the network and the number of samples required. So option (b) is correct."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following is/are correct using Markov chain Monte Carlo (MCMC) methods in approximate inference?",
+      "question_latex": "Which of the following is/are correct using Markov chain Monte Carlo (MCMC) methods in approximate inference?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Exact computation of posterior distributions.",
+          "latex": "Exact computation of posterior distributions."
+        },
+        {
+          "option": "B",
+          "text": "B.Ability to handle high-dimensional parameter spaces.",
+          "latex": "Ability to handle high-dimensional parameter spaces."
+        },
+        {
+          "option": "C",
+          "text": "C.Flexibility to model complex posterior distributions.",
+          "latex": "Flexibility to model complex posterior distributions."
+        },
+        {
+          "option": "D",
+          "text": "D.Guarantee of finding the global optimum.",
+          "latex": "Guarantee of finding the global optimum."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)• MCMC methods provide approximate solutions to the posterior distribution rather than exact computations. They rely on sampling methods to approximate the distribution. So, option (a) is incorrect.• MCMC methods are particularly useful in scenarios involving high-dimensional parameter spaces where exact computations or direct sampling methods may not be feasible. So, option (b) is correct.• MCMC methods are versatile and can handle complex posterior distributions, which makes them widely applicable in Bayesian inference for various models and data types. So, option (c) is correct.• MCMC methods are stochastic methods and do not guarantee finding the global optimum. They provide samples that approximate the posterior distribution, but the samples may not necessarily represent the global optimum. So, option (d) is incorrect.",
+      "solution_latex": "(b, c)\n\\newline\n\n\t$\\bullet$ MCMC methods provide approximate solutions to the posterior distribution rather than exact computations. They rely on sampling methods to approximate the distribution. So, option (a) is incorrect.\n\\newline\n\n\t$\\bullet$ MCMC methods are particularly useful in scenarios involving high-dimensional parameter spaces where exact computations or direct sampling methods may not be feasible. So, option (b) is correct.\n\\newline\n\n\t$\\bullet$ MCMC methods are versatile and can handle complex posterior distributions, which makes them widely applicable in Bayesian inference for various models and data types. So, option (c) is correct.\n\\newline\n\n\t$\\bullet$ MCMC methods are stochastic methods and do not guarantee finding the global optimum. They provide samples that approximate the posterior distribution, but the samples may not necessarily represent the global optimum. So, option (d) is incorrect."
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Given the following Bayesian Network consisting of four Bernoulli random variables and the associated conditional probability tables:The value ofP(A= 1,B= 0,C= 0,D= 1) ________. (Rounded off to three decimal places)",
+      "question_latex": "Given the following Bayesian Network consisting of four Bernoulli random variables and the associated conditional probability tables:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\nThe value of \\textit{P}(\\textit{A} = 1, \\textit{B} = 0, \\textit{C} = 0, \\textit{D} = 1) \\_\\_\\_\\_\\_\\_\\_\\_. (Rounded off to three decimal places)",
+      "options": [],
+      "answer": "0.096",
+      "solution_text": "0.096",
+      "solution_latex": "0.096\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the Gibbs Sampling in approximate inference.(a) Gibbs Sampling requires the joint distribution of variables to be known.(b) Gibbs Sampling guarantees convergence to the true posterior distribution.(c) Gibbs Sampling samples all variables simultaneously in each iteration.(d) Gibbs Sampling can handle high-dimensional distributions effectively.Which of the above statements is/are correct?",
+      "question_latex": "Consider the Gibbs Sampling in approximate inference.\n\\newline\n\n\t(a) Gibbs Sampling requires the joint distribution of variables to be known.\n\\newline\n\n\t(b) Gibbs Sampling guarantees convergence to the true posterior distribution.\n\\newline\n\n\t(c) Gibbs Sampling samples all variables simultaneously in each iteration.\n\\newline\n\n\t(d) Gibbs Sampling can handle high-dimensional distributions effectively.\n\\newline\n\n\tWhich of the above statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)• Gibbs Sampling requires knowledge of the joint distribution to sample from the conditional distributions of variables. So, option (a) is correct.• While Gibbs Sampling is designed to sample from the posterior distribution, convergence to the true posterior depends on factors such as the mixing properties of the sampler and the number of iterations. So, option (b) is incorrect.• Gibbs Sampling updates variables one at a time based on their conditional distributions. So, option (c) is incorrect.• Gibbs Sampling is known for its effectiveness in sampling from high-dimensional distributions by sequentially updating variables. So, option (d) is correct.",
+      "solution_latex": "(a, d)\n\\newline\n\n\t$\\bullet$ Gibbs Sampling requires knowledge of the joint distribution to sample from the conditional distributions of variables. So, option (a) is correct.\n\\newline\n\n\t$\\bullet$ While Gibbs Sampling is designed to sample from the posterior distribution, convergence to the true posterior depends on factors such as the mixing properties of the sampler and the number of iterations. So, option (b) is incorrect.\n\\newline\n\n\t$\\bullet$ Gibbs Sampling updates variables one at a time based on their conditional distributions. So, option (c) is incorrect.\n\\newline\n\n\t$\\bullet$ Gibbs Sampling is known for its effectiveness in sampling from high-dimensional distributions by sequentially updating variables. So, option (d) is correct."
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "In a survey conducted among employees of a company, it was found that 60% of the employees use a company-provided mobile phone, 30% use a personal mobile phone, and the remaining 10% do not use any mobile phone. It was also observed that 40% of those who use a company-provided mobile phone are satisfied with its performance, whereas 70% of those who use a personal mobile phone are satisfied with their phone's performance.Given that an employee is satisfied with their mobile phone’s performance, what is the probability that the employee uses a company-provided mobile phone?(Upto 2 decimal places)",
+      "question_latex": "In a survey conducted among employees of a company, it was found that 60\\% of the employees use a company-provided mobile phone, 30\\% use a personal mobile phone, and the remaining 10\\% do not use any mobile phone. It was also observed that 40\\% of those who use a company-provided mobile phone are satisfied with its performance, whereas 70\\% of those who use a personal mobile phone are satisfied with their phone's performance.\n\\newline\n\n\tGiven that an employee is satisfied with their mobile phone's performance, what is the probability that the employee uses a company-provided mobile phone?\n\n\n\n\n(Upto 2 decimal places)",
+      "options": [],
+      "answer": "0.52 to 0.53",
+      "solution_text": "0.53 [0.52 - 0.55]",
+      "solution_latex": "0.53 [0.52 - 0.55]\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    }
+  ]
+}

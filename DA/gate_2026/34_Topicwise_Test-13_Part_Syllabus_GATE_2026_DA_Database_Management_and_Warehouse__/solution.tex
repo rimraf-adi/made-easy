@@ -1,0 +1,465 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in,top=0.9in,bottom=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage[export]{adjustbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{GATE Solutions}}
+\fancyhead[R]{\small Topicwise Test-13 Part Syllabus GATE 2026 DA Database Management and Warehouse (Part-2)}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries GATE Data Science and Artificial Intelligence (DA)}\\[0.3em]
+  {\large\bfseries Topicwise Test-13 Part Syllabus GATE 2026 DA Database Management and Warehouse (Part-2)}\\[0.4em]
+  {\normalsize\bfseries DETAILED SOLUTIONS}\\[0.6em]
+  \rule{\linewidth}{1pt}
+\end{center}
+
+\vspace{0.4em}
+\noindent\rule{\linewidth}{0.6pt}
+\vspace{1em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.1} \hfill \textbf{[MCQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+\newline
+
+$\bullet$ The Fact Constellation Schema increases data redundancy as it contains multiple fact tables
+\newline
+
+which may result in repeated information across the schema. So, \textit{S}\textsubscript{1} is correct.
+\newline
+
+$\bullet$ While the schema might simplify some queries by organizing facts more efficiently, it can also
+\newline
+
+increase the complexity of queries due to the increased number of fact tables. So, \textit{S}\textsubscript{2} is incorrect.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.2} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C,D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c, d)
+\newline
+
+$\bullet$ BAG, CAG, DBG, DCG are the only candidate keys. Hence `\textit{D} $\to$ \textit{E}' violate 2NF rule.
+\newline
+
+$\bullet$ Given FD, is in its minimal cover, we cannot remove any FD from relation.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.3} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+$\bullet$ The Dice operation is a common OLAP operation that extracts a smaller sub-cube from the
+\newline
+
+original cube by selecting specific values across two or more dimensions. This allows focused
+\newline
+
+analysis on a subset of the data while preserving multiple dimensions. So, \textit{S}\textsubscript{1} is correct.
+\newline
+
+$\bullet$ A cube is a logical representation of multidimensional data, enabling users to model and
+\newline
+
+analyze complex queries involving several dimensions like time, location, and product
+\newline
+
+categories. This structure supports efficient data exploration in OLAP systems. So, \textit{S}\textsubscript{2} is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.4} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a, c)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0003.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.5} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+\newline
+
+In a star schema, dimension tables are de-normalized, which leads to data redundancy. This increases the volume of data to be loaded, making the data loading process slower.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.6} \hfill \textbf{[MSQ $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A,D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a, d)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0009.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.7} \hfill \textbf{[NAT $\vert$ +1.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{280}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+280
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0010.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.8} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0011.png}\end{center}
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0012.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.9} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(d)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0013.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.10} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0014.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.11} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B,D}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b, d)
+\newline
+
+$\bullet$ File is not sorted on A so no primary index can built on it. So, option (a) is false.
+\newline
+
+$\bullet$ The primary index is always the first-level index on the ordering attribute. Second-level indexes
+\newline
+
+are built on top of it, but they are not called ``primary indexes''. So, option (c) is false.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.12} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(c)
+\newline
+
+$\bullet$ OLAP databases are generally denormalized to simplify data retrieval and improve query performance. So, \textit{S}\textsubscript{1} is correct.
+\newline
+
+$\bullet$ Normalization in OLAP databases is avoided because it can lead to more complex queries and
+\newline
+
+slower performance due to additional joins. So, \textit{S}\textsubscript{2} is correct.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.13} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0015.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.14} \hfill \textbf{[MSQ $\vert$ +2.0, -0.0]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B,C}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b, c)
+\newline
+
+$\bullet$ Sparse datasets often result in low storage efficiency in MOLAP due to unused space in preallocated cube structures. So, option (a) is incorrect.
+\newline
+
+$\bullet$ Sparse data in MOLAP cubes can result in underutilized storage, affecting overall efficiency.
+\newline
+
+So, option (b) is correct.
+\newline
+
+$\bullet$ MOLAP uses pre-aggregated multidimensional cubes, limiting its ability to store detailed
+\newline
+
+transactional data. So, option (c) is correct.
+\newline
+
+$\bullet$ MOLAP generally reduces granularity due to pre-aggregation; it is not ideal for detailed transactional data. So, option (d) is incorrect.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.15} \hfill \textbf{[MCQ $\vert$ +1.0, -0.33]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +1 / -0.33}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+\newline
+
+Roll-Up refers to summarizing or aggregating data to a higher level of abstraction, such as from monthly data to yearly data.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.16} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{A}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(a)
+
+
+
+
+
+
+\begin{center}\includegraphics[max width=0.85\linewidth,max height=7.5cm]{images/img_0016.png}\end{center}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Q.17} \hfill \textbf{[MCQ $\vert$ +2.0, -0.66]} \\
+\textit{\small Technical $\bullet$ Data Science \& Artificial Intelligence $\bullet$ +2 / -0.66}
+\end{minipage}
+
+\vspace{0.3em}
+\noindent\textbf{Correct Answer:} \textbf{B}
+
+\vspace{0.3em}
+\noindent\textbf{Solution:} \\
+(b)
+\newline
+
+Drill Down and Roll Up are opposite operations used to navigate through a hierarchy: Drill Down provides more detailed data, while Roll Up aggregates data at higher levels.
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.8em}
+
+
+\end{document}

@@ -1,0 +1,545 @@
+{
+  "num": 22,
+  "title": "Topicwise Test-2 Part Syllabus GATE 2025 DA Linear Algebra-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/062_Topicwise Test-2 Part Syllabus GATE 2025 DA Linear Algebra-2.html",
+  "question_count": 17,
+  "image_count": 29,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the main property of the diagonal matrix Σ in Singular Value Decomposition (SVD)?",
+      "question_latex": "What is the main property of the diagonal matrix $\\Sigma$ in Singular Value Decomposition (SVD)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.It contains the eigenvalues of the matrix.",
+          "latex": "It contains the eigenvalues of the matrix."
+        },
+        {
+          "option": "B",
+          "text": "B.It contains the singular values of the matrix.",
+          "latex": "It contains the singular values of the matrix."
+        },
+        {
+          "option": "C",
+          "text": "C.It represents the eigenvectors of the matrix.",
+          "latex": "It represents the eigenvectors of the matrix."
+        },
+        {
+          "option": "D",
+          "text": "D.It represents the null space of the matrix.",
+          "latex": "It represents the null space of the matrix."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)The diagonal matrix Σ in Singular Value Decomposition (SVD) contains the singular values of the matrix A. These singular values are non-negative and represent the scale factors for the corresponding directions in the transformation.",
+      "solution_latex": "(b)\n\\newline\n\nThe diagonal matrix $\\Sigma$ in Singular Value Decomposition (SVD) contains the singular values of the matrix A. These singular values are non-negative and represent the scale factors for the corresponding directions in the transformation."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the relationship between the singular values and the eigenvalues of a matrix?",
+      "question_latex": "What is the relationship between the singular values and the eigenvalues of a matrix?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Singular values are always equal to eigenvalues.",
+          "latex": "Singular values are always equal to eigenvalues."
+        },
+        {
+          "option": "B",
+          "text": "B.Singular values are the square roots of the eigenvalues.",
+          "latex": "Singular values are the square roots of the eigenvalues."
+        },
+        {
+          "option": "C",
+          "text": "C.Singular values are the reciprocals of the eigenvalues.",
+          "latex": "Singular values are the reciprocals of the eigenvalues."
+        },
+        {
+          "option": "D",
+          "text": "D.Singular values are related to eigenvalues but not necessarily equal to them.",
+          "latex": "Singular values are related to eigenvalues but not necessarily equal to them."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)While there is a relationship between singular values and eigenvalues, they are not necessarily equal. For symmetric matrices, the singular values are equal to the absolute values of the eigenvalues.",
+      "solution_latex": "(d)\n\\newline\n\nWhile there is a relationship between singular values and eigenvalues, they are not necessarily equal. For symmetric matrices, the singular values are equal to the absolute values of the eigenvalues."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "What are the dimensions of the matrices in Singular Value Decomposition (SVD)?",
+      "question_latex": "What are the dimensions of the matrices in Singular Value Decomposition (SVD)?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0004.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the matrixWhat is the nullity of matrixC?",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n What is the nullity of matrix \\textit{C}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.2",
+          "latex": "2"
+        },
+        {
+          "option": "D",
+          "text": "D.3",
+          "latex": "3"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "What do eigenvectors do not represent in the context of matrices?",
+      "question_latex": "What do eigenvectors do not represent in the context of matrices?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Vectors that transform a matrix into its inverse",
+          "latex": "Vectors that transform a matrix into its inverse"
+        },
+        {
+          "option": "B",
+          "text": "B.Vectors that span the null space of the matrix",
+          "latex": "Vectors that span the null space of the matrix"
+        },
+        {
+          "option": "C",
+          "text": "C.Vectors that remain in the same direction after transformation by the matrix",
+          "latex": "Vectors that remain in the same direction after transformation by the matrix"
+        },
+        {
+          "option": "D",
+          "text": "D.Vectors that are orthogonal to each other",
+          "latex": "Vectors that are orthogonal to each other"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)Eigenvectors are vectors that, when transformed by a matrix, only scale but do not change direction, except possibly by a scalar factor.",
+      "solution_latex": "(a, b, d)\n\\newline\n\nEigenvectors are vectors that, when transformed by a matrix, only scale but do not change direction, except possibly by a scalar factor."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "In Gaussian elimination, what is not the purpose of row operations?",
+      "question_latex": "In Gaussian elimination, what is not the purpose of row operations?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.To find the determinant of the matrix",
+          "latex": "To find the determinant of the matrix"
+        },
+        {
+          "option": "B",
+          "text": "B.To convert the matrix into row-echelon form",
+          "latex": "To convert the matrix into row-echelon form"
+        },
+        {
+          "option": "C",
+          "text": "C.To calculate the eigenvalues",
+          "latex": "To calculate the eigenvalues"
+        },
+        {
+          "option": "D",
+          "text": "D.To compute the matrix inverse",
+          "latex": "To compute the matrix inverse"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Row operations in Gaussian elimination are performed to transform the matrix into row-echelon form, facilitating further analysis and solving of systems of equations.",
+      "solution_latex": "(c)\n\\newline\n\nRow operations in Gaussian elimination are performed to transform the matrix into row-echelon form, facilitating further analysis and solving of systems of equations."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following system of linear equation:Here,and y are the unknown and k is a real constant. The value ofkfor which there are infinite number of solutions is",
+      "question_latex": "Consider the following system of linear equation:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\nHere, \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} and y are the unknown and k is a real constant. The value of \\textit{k} for which there are infinite number of solutions is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.-3",
+          "latex": "-3"
+        },
+        {
+          "option": "D",
+          "text": "D.-6",
+          "latex": "-6"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider the matrixA=What is the determinant of matrixA?",
+      "question_latex": "Consider the matrix \\textit{A} = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}\n What is the determinant of matrix \\textit{A}?",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2The determinant ofAis calculated as det(A) = (1 × 4) – (2 × 3) = 4 – 6 = 2.",
+      "solution_latex": "2\n\n\n\n\nThe determinant of \\textit{A} is calculated as det(\\textit{A}) = (1 $\\times$ 4) -- (2 $\\times$ 3) = 4 -- 6 = 2."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "If a matrix has distinct eigenvalues, what can be said about its eigenvectors?",
+      "question_latex": "If a matrix has distinct eigenvalues, what can be said about its eigenvectors?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.They are linearly independent",
+          "latex": "They are linearly independent"
+        },
+        {
+          "option": "B",
+          "text": "B.They are linearly dependent",
+          "latex": "They are linearly dependent"
+        },
+        {
+          "option": "C",
+          "text": "C.They do not exist",
+          "latex": "They do not exist"
+        },
+        {
+          "option": "D",
+          "text": "D.They are orthogonal to each other",
+          "latex": "They are orthogonal to each other"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)If a matrix has distinct eigenvalues, then its corresponding eigenvectors are guaranteed to be linearly independent.",
+      "solution_latex": "(a)\n\\newline\n\nIf a matrix has distinct eigenvalues, then its corresponding eigenvectors are guaranteed to be linearly independent."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "What are eigenvalues of a matrix?",
+      "question_latex": "What are eigenvalues of a matrix?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Values of the matrix elements along the main diagonal.",
+          "latex": "Values of the matrix elements along the main diagonal."
+        },
+        {
+          "option": "B",
+          "text": "B.Values obtained by solving the characteristic equation of the matrix.",
+          "latex": "Values obtained by solving the characteristic equation of the matrix."
+        },
+        {
+          "option": "C",
+          "text": "C.Values that result from matrix multiplication.",
+          "latex": "Values that result from matrix multiplication."
+        },
+        {
+          "option": "D",
+          "text": "D.Values representing the rank of the matrix.",
+          "latex": "Values representing the rank of the matrix."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "What is the rank of the coefficient matrix for the system of equations",
+      "question_latex": "What is the rank of the coefficient matrix for the system of equations \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.0",
+          "latex": "0"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the matrixIs matrixBidempotent?",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n Is matrix \\textit{B} idempotent?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Yes, it is idempotent",
+          "latex": "Yes, it is idempotent"
+        },
+        {
+          "option": "B",
+          "text": "B.No, it is not idempotent",
+          "latex": "No, it is not idempotent"
+        },
+        {
+          "option": "C",
+          "text": "C.It cannot be determined",
+          "latex": "It cannot be determined"
+        },
+        {
+          "option": "D",
+          "text": "D.It is not applicable",
+          "latex": "It is not applicable"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "In a system of linear equations, if the determinant of the coefficient matrix is zero, what can be said about the system?",
+      "question_latex": "In a system of linear equations, if the determinant of the coefficient matrix is zero, what can be said about the system?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The system has a unique solution",
+          "latex": "The system has a unique solution"
+        },
+        {
+          "option": "B",
+          "text": "B.The system has infinitely many solutions",
+          "latex": "The system has infinitely many solutions"
+        },
+        {
+          "option": "C",
+          "text": "C.The system has no solution",
+          "latex": "The system has no solution"
+        },
+        {
+          "option": "D",
+          "text": "D.The system may or may not have a solution",
+          "latex": "The system may or may not have a solution"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)If the determinant of the coefficient matrix is zero, it implies that the system either has no solution or infinitely many solutions, but it cannot have a unique solution.",
+      "solution_latex": "(c)\n\\newline\n\nIf the determinant of the coefficient matrix is zero, it implies that the system either has no solution or infinitely many solutions, but it cannot have a unique solution."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the matrixWhat are the eigenvectors corresponding to the eigenvalues of matrixB?",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n What are the eigenvectors corresponding to the eigenvalues of matrix \\textit{B}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the matrixWhat are the eigenvalues of matrixA?",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n What are the eigenvalues of matrix \\textit{A}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2 and 4",
+          "latex": "2 and 4"
+        },
+        {
+          "option": "B",
+          "text": "B.1 and 5",
+          "latex": "1 and 5"
+        },
+        {
+          "option": "C",
+          "text": "C.2 and 6",
+          "latex": "2 and 6"
+        },
+        {
+          "option": "D",
+          "text": "D.3 and 5",
+          "latex": "3 and 5"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the matrixWhat are the eigenvalues of matrixD?What is there product?a",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}\n What are the eigenvalues of matrix \\textit{D}?\n\\newline\n\nWhat is there product?a",
+      "options": [],
+      "answer": "12",
+      "solution_text": "12",
+      "solution_latex": "12\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Let A ben×nreal valued square symmetric matrix of rank 2 withConsider the following statements:I.Once eigen value must be in [–5, 5].II.The eigen value with the largest magnitude must be strictly greater than 5.Which of the above statements about eigen values of A is/are necessarily correct?",
+      "question_latex": "Let A be \\textit{n} $\\times$ \\textit{n} real valued square symmetric matrix of rank 2 with \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n Consider the following statements:\n\\newline\n\n\\textbf{I.} Once eigen value must be in [--5, 5].\n\\newline\n\n\\textbf{II.} The eigen value with the largest magnitude must be strictly greater than 5.\n\\newline\n\nWhich of the above statements about eigen values of A is/are necessarily correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Both I and II",
+          "latex": "Both I and II"
+        },
+        {
+          "option": "B",
+          "text": "B.I only",
+          "latex": "I only"
+        },
+        {
+          "option": "C",
+          "text": "C.II only",
+          "latex": "II only"
+        },
+        {
+          "option": "D",
+          "text": "D.Neithr I nor II",
+          "latex": "Neithr I nor II"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    }
+  ]
+}

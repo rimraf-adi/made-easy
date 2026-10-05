@@ -1,0 +1,545 @@
+{
+  "num": 23,
+  "title": "Topicwise Test-2 Part Syllabus GATE 2026 DA Linear Algebra-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/063_Topicwise Test-2 Part Syllabus GATE 2026 DA Linear Algebra-2.html",
+  "question_count": 17,
+  "image_count": 38,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "The eigen values of the matrix,are 1 and 6. For matrixis the 2 × 2identity matrix and α is a constant. If the eigen values of matrixBare 5 and 10, find the value of α.",
+      "question_latex": "The eigen values of the matrix, \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n are 1 and 6. For matrix \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}} is the 2 $\\times$ 2\n\\newline\n\nidentity matrix and $\\alpha$ is a constant. If the eigen values of matrix \\textit{B} are 5 and 10, find the value of $\\alpha$.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "For the given matrixthe eigen vectors.",
+      "question_latex": "For the given matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}\n the eigen vectors.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "For which values of α and β the following simultaneously equations have an infinite number of solution",
+      "question_latex": "For which values of $\\alpha$ and $\\beta$ the following simultaneously equations have an infinite number of solution\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(14, –5)",
+          "latex": "(14, --5)"
+        },
+        {
+          "option": "B",
+          "text": "B.(4, –1)",
+          "latex": "(4, --1)"
+        },
+        {
+          "option": "C",
+          "text": "C.(1, –4)",
+          "latex": "(1, --4)"
+        },
+        {
+          "option": "D",
+          "text": "D.(5, 14)",
+          "latex": "(5, 14)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The eigen value of skew-symmetric matrix [AT= –A] are purely real.",
+          "latex": "The eigen value of skew-symmetric matrix [\\textit{A\\textsuperscript{T}} = --\\textit{A}] are purely real."
+        },
+        {
+          "option": "B",
+          "text": "B.The eigen value of skew-symmetric matrix [AT= –A] are purely imaginary or zero.",
+          "latex": "The eigen value of skew-symmetric matrix [\\textit{A\\textsuperscript{T}} = --\\textit{A}] are purely imaginary or zero."
+        },
+        {
+          "option": "C",
+          "text": "C.The eigen value of symmetric matrix [AT=A] are purely imaginary.",
+          "latex": "The eigen value of symmetric matrix [\\textit{A\\textsuperscript{T}} = \\textit{A}] are purely imaginary."
+        },
+        {
+          "option": "D",
+          "text": "D.The eigen value of symmetric matrix [AT=A] are purely real.",
+          "latex": "The eigen value of symmetric matrix [\\textit{A\\textsuperscript{T}} = \\textit{A}] are purely real."
+        }
+      ],
+      "answer": "B,D",
+      "solution_text": "(b, d)• The eigen value of symmetric matrix [AT=A] are purely real.• The eigen value of skew-symmetric matrix [AT= –A] are either imaginary or zeros.",
+      "solution_latex": "(b, d)\n\\newline\n\n$\\bullet$ The eigen value of symmetric matrix [\\textit{A\\textsuperscript{T}} = \\textit{A}] are purely real.\n\\newline\n\n$\\bullet$ The eigen value of skew-symmetric matrix [\\textit{A\\textsuperscript{T}} = --\\textit{A}] are either imaginary or zeros."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Let A be a 6 × 6 real matrix whose characteristic polynomial is(y – 1)3⋅ (y – 2)2⋅ (y – 3)1Let λ = 2 be one eigen values ofA.Which of the following is necessarily true?",
+      "question_latex": "Let A be a 6 $\\times$ 6 real matrix whose characteristic polynomial is\n\\newline\n\n(y -- 1)\\textsuperscript{3} $\\cdot$ (y -- 2)\\textsuperscript{2} $\\cdot$ (y -- 3)\\textsuperscript{1}\n\\newline\n\nLet $\\lambda$ = 2 be one eigen values of \\textit{A}.\n\\newline\n\nWhich of the following is necessarily true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.λ = 2 have one independent eigen vector.",
+          "latex": "$\\lambda$ = 2 have one independent eigen vector."
+        },
+        {
+          "option": "B",
+          "text": "B.Rank of the matrix ≤ 3.",
+          "latex": "Rank of the matrix $\\le$ 3."
+        },
+        {
+          "option": "C",
+          "text": "C.Geometric multiplicity of λ = 2 is 2.",
+          "latex": "Geometric multiplicity of $\\lambda$ = 2 is 2."
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "IfAis a 6 × 6 matrix with det(A) = –1Define matrixB= 2A–1(–AT)Determinant of det(B) = ?",
+      "question_latex": "If \\textit{A} is a 6 $\\times$ 6 matrix with det(\\textit{A}) = --1\n\\newline\n\nDefine matrix \\textit{B} = 2\\textit{A}\\textsuperscript{--1} (--\\textit{A\\textsuperscript{T}})\n\\newline\n\nDeterminant of det(\\textit{B}) = ?",
+      "options": [],
+      "answer": "64",
+      "solution_text": "64",
+      "solution_latex": "64\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider k linear algebraic equations in n variable, in matrix form the writeAX=Y.Which of the following is correct?",
+      "question_latex": "Consider k linear algebraic equations in n variable, in matrix form the write \\textit{AX} = \\textit{Y}.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Ifn=k, there is always atmost one solution.",
+          "latex": "If \\textit{n} = \\textit{k}, there is always atmost one solution."
+        },
+        {
+          "option": "B",
+          "text": "B.Ifn>k,AX=Yhave solution.",
+          "latex": "If \\textit{n} > \\textit{k}, \\textit{AX} = \\textit{Y} have solution."
+        },
+        {
+          "option": "C",
+          "text": "C.Ifn>k, the null space ofAhave dimension greater than zero.",
+          "latex": "If \\textit{n} > \\textit{k}, the null space of \\textit{A} have dimension greater than zero."
+        },
+        {
+          "option": "D",
+          "text": "D.Ifn<k,AX=Yhave solution.",
+          "latex": "If \\textit{n} < \\textit{k}, \\textit{AX} = \\textit{Y} have solution."
+        }
+      ],
+      "answer": "",
+      "solution_text": "(c)",
+      "solution_latex": "(c\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}\n\n\n\n\n)"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "ConsiderAn×mandBm×nmatricesn<m.Which of the following is/are true?",
+      "question_latex": "Consider \\textit{A}\\textsubscript{\\textit{n} $\\times$ \\textit{m}} and \\textit{B}\\textsubscript{\\textit{m} $\\times$ \\textit{n}} matrices \\textit{n} < \\textit{m}.\n\\newline\n\nWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.ABhave atmost n linearly independent vectors.",
+          "latex": "\\textit{AB} have atmost n linearly independent vectors."
+        },
+        {
+          "option": "B",
+          "text": "B.BAcan be invertible, having non-zero determinant.",
+          "latex": "\\textit{BA} can be invertible, having non-zero determinant."
+        },
+        {
+          "option": "C",
+          "text": "C.BAhave greater then n non-zero eigen values.",
+          "latex": "\\textit{BA} have greater then n non-zero eigen values."
+        },
+        {
+          "option": "D",
+          "text": "D.BothABandBAhave equal non-zero eigen values.",
+          "latex": "Both \\textit{AB} and \\textit{BA} have equal non-zero eigen values."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)∴ABand BA have same non-zero eigen values.∴ABhave rank atmostn, sonLI vectors possible.∴BAhave greater than equal two (m–n) zero eigen values.",
+      "solution_latex": "(a, d)\n\\newline\n\n∴ \\textit{AB} and BA have same non-zero eigen values.\n\\newline\n\n∴ \\textit{AB} have rank atmost \\textit{n}, so \\textit{n} LI vectors possible.\n\\newline\n\n∴ \\textit{BA} have greater than equal two (\\textit{m} -- \\textit{n}) zero eigen values."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Consider matrixAn×nhaving eigen values λ1, λ2, ..... λn.Which of the following is correct?",
+      "question_latex": "Consider matrix \\textit{A}\\textsubscript{\\textit{n} $\\times$ \\textit{n}} having eigen values $\\lambda$\\textsubscript{1}, $\\lambda$\\textsubscript{2}, ..... $\\lambda$\\textit{\\textsubscript{n}}.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.All are true.",
+          "latex": "All are true."
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(a, b)(c) Matrix may have repeated eigen value, which may lead non-diagonalizable matrix.",
+      "solution_latex": "(a, b)\n\\newline\n\n(c) Matrix may have repeated eigen value, which may lead non-diagonalizable matrix."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following matrix:Which are true regarding matrixA?",
+      "question_latex": "Consider the following matrix:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}\n\n\n\n\nWhich are true regarding matrix \\textit{A}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Rank of the matrix is 4.",
+          "latex": "Rank of the matrix is 4."
+        },
+        {
+          "option": "B",
+          "text": "B.The systemAX= 0 has only trivial solution.",
+          "latex": "The system \\textit{AX} = 0 has only trivial solution."
+        },
+        {
+          "option": "C",
+          "text": "C.The nullity ofAis 1.",
+          "latex": "The nullity of \\textit{A} is 1."
+        },
+        {
+          "option": "D",
+          "text": "D.The maximum number of linearly independent column is 4.",
+          "latex": "The maximum number of linearly independent column is 4."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Let A be a real symmetric 3 × 3 matrix with eigen value 4, λ, λ.Suppose det(A) = 16 and trace(A) = 10What are the possible values of λ.",
+      "question_latex": "Let A be a real symmetric 3 $\\times$ 3 matrix with eigen value 4, $\\lambda$, $\\lambda$.\n\\newline\n\nSuppose det(\\textit{A}) = 16 and trace(\\textit{A}) = 10\n\\newline\n\nWhat are the possible values of $\\lambda$.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2, –2",
+          "latex": "2, --2"
+        },
+        {
+          "option": "B",
+          "text": "B.2, 3",
+          "latex": "2, 3"
+        },
+        {
+          "option": "C",
+          "text": "C.–2, 3",
+          "latex": "--2, 3"
+        },
+        {
+          "option": "D",
+          "text": "D.No value of λ possible",
+          "latex": "No value of $\\lambda$ possible"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: The product of singular values of n × n matrix is equal to the determinant of the matrix.S2: If all singular value of an n × n matrix are non-zero, then the determinant of the matrix is the sum of it’s non-zero singular values.Which of the below is true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The product of singular values of n $\\times$ n matrix is equal to the determinant of the matrix.\n\\newline\n\n\\textit{S}\\textsubscript{2} : If all singular value of an n $\\times$ n matrix are non-zero, then the determinant of the matrix is the sum of it's non-zero singular values.\n\\newline\n\nWhich of the below is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following matrix given below:Which of the following is true about above matrix ?",
+      "question_latex": "Consider the following matrix given below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}\n\n\n\n\n\n\nWhich of the following is true about above matrix ?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.[A]T= [A]–1",
+          "latex": "[\\textit{A}]\\textit{\\textsuperscript{T}} = [\\textit{A}]\\textsuperscript{--1}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.All of the above",
+          "latex": "All of the above"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "The given equations are solved by usingLU-decomposition method.What is the upper triangle matrix value?",
+      "question_latex": "The given equations are solved by using \\textit{LU}-decomposition method.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\n\n\nWhat is the upper triangle matrix value?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of above",
+          "latex": "None of above"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the singular value decomposition of a real matrixA∈Rn×n, given byA= U ΣVT.S1: The matrixATAhas an orthonormal set of eigen vectors given by the columns of V.S2: The diagonal entries of Σ arc the square roots of the non-zero eigen values ofATA.Which of the following is correct?",
+      "question_latex": "Consider the singular value decomposition of a real matrix \\textit{A} $\\in$ \\textit{R}\\textsuperscript{\\textit{n} $\\times$ \\textit{n}}, given by \\textit{A} = U $\\Sigma$ \\textit{V\\textsuperscript{T}}.\n\\newline\n\nS\\textsubscript{1} : The matrix \\textit{A\\textsuperscript{T}A} has an orthonormal set of eigen vectors given by the columns of V.\n\\newline\n\nS\\textsubscript{2} : The diagonal entries of $\\Sigma$ arc the square roots of the non-zero eigen values of \\textit{A\\textsuperscript{T}A}.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Ifuandvare orthogonal vector in the inner product spacev, such thatandthen what is the value ofis _________.",
+      "question_latex": "If \\textit{u} and \\textit{v} are orthogonal vector in the inner product space \\textit{v}, such that \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0033.png}} and \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0034.png}} then what is the value of \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0035.png}} is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.4, 2",
+          "latex": "4, 2"
+        },
+        {
+          "option": "B",
+          "text": "B.8, 12",
+          "latex": "8, 12"
+        },
+        {
+          "option": "C",
+          "text": "C.7, 14",
+          "latex": "7, 14"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "A vectorV= (2, 1, –1)Tlies in R3.Consider the plane defined by the equationx– y + z = 0.Which of the following represents the orthogonal projection ofvonto the plane?",
+      "question_latex": "A vector \\textit{V} = (2, 1, --1)\\textsuperscript{T} lies in R3.\n\\newline\n\nConsider the plane defined by the equation \\textit{x} -- y + z = 0.\n\\newline\n\nWhich of the following represents the orthogonal projection of \\textit{v} onto the plane?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The vector lies on the plane, so it’s projection is (2, 1, –1)T.",
+          "latex": "The vector lies on the plane, so it's projection is (2, 1, --1)\\textit{\\textsuperscript{T}}."
+        },
+        {
+          "option": "B",
+          "text": "B.The projection lies on the plan and is orthogonal to the normal vector (0, –1, 1)T.",
+          "latex": "The projection lies on the plan and is orthogonal to the normal vector (0, --1, 1)\\textsuperscript{T}."
+        },
+        {
+          "option": "C",
+          "text": "C.The projection is obtained by subtracting the component ofVa long the normal fromVitself.",
+          "latex": "The projection is obtained by subtracting the component of \\textit{V} a long the normal from \\textit{V} itself."
+        },
+        {
+          "option": "D",
+          "text": "D.The projection is a scalar multiple of vector (1, –1, 1)T.",
+          "latex": "The projection is a scalar multiple of vector (1, --1, 1)\\textit{\\textsuperscript{T}}."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)",
+      "solution_latex": "(a, b, c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+    }
+  ]
+}

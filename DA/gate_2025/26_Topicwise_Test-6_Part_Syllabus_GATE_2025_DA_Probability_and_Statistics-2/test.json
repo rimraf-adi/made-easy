@@ -1,0 +1,524 @@
+{
+  "num": 26,
+  "title": "Topicwise Test-6 Part Syllabus GATE 2025 DA Probability and Statistics-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/070_Topicwise Test-6 Part Syllabus GATE 2025 DA Probability and Statistics-2.html",
+  "question_count": 17,
+  "image_count": 19,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a random variable X with probability distribution given by:What is the conditional expectation ofXgiven thatX≥ 2?",
+      "question_latex": "Consider a random variable X with probability distribution given by:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nWhat is the conditional expectation of \\textit{X} given that \\textit{X} $\\ge$ 2?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2.5",
+          "latex": "2.5"
+        },
+        {
+          "option": "B",
+          "text": "B.2.2",
+          "latex": "2.2"
+        },
+        {
+          "option": "C",
+          "text": "C.3.3",
+          "latex": "3.3"
+        },
+        {
+          "option": "D",
+          "text": "D.3.5",
+          "latex": "3.5"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "The standard deviation of the set {18, 23 ,14, 3, 17} is",
+      "question_latex": "The standard deviation of the set \\{18, 23 ,14, 3, 17\\} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6.66",
+          "latex": "6.66"
+        },
+        {
+          "option": "B",
+          "text": "B.14.2",
+          "latex": "14.2"
+        },
+        {
+          "option": "C",
+          "text": "C.18.6",
+          "latex": "18.6"
+        },
+        {
+          "option": "D",
+          "text": "D.More than one of the above",
+          "latex": "More than one of the above"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "The mean and standard deviation of 75 observations are 45 and 10, respectively. If 2 is added to each observation, the new mean and standard deviation will be",
+      "question_latex": "The mean and standard deviation of 75 observations are 45 and 10, respectively. If 2 is added to each observation, the new mean and standard deviation will be",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.47, 12",
+          "latex": "47, 12"
+        },
+        {
+          "option": "B",
+          "text": "B.47, 14",
+          "latex": "47, 14"
+        },
+        {
+          "option": "C",
+          "text": "C.47, 10",
+          "latex": "47, 10"
+        },
+        {
+          "option": "D",
+          "text": "D.46, 12",
+          "latex": "46, 12"
+        }
+      ],
+      "answer": "A,B",
+      "solution_text": "(c)If 2 is added to each observation, the mean will also increase by 2.Therefore, the new mean will be 45 + 2 = 47.• The standard deviation is a measure of how spread out the data is. Adding 2 to each observation will not change how spread out the data is. Therefore, the standard deviation will remain the same, which is 10.• Therefore, the new mean and standard deviation will be 47 and 10, respectively.The other options are not correct:• 47, 12: This option is incorrect because the standard deviation will not change when 2 is added to each observation.• 47, 14: This option is incorrect because the standard deviation will not increase by 4 when 2 is added to each observation.• 46, 12: This option is incorrect because the mean will increase by 2 when 2 is added to each observation.Therefore, the correct answer is (c).",
+      "solution_latex": "(c)\n\\newline\n\n\tIf 2 is added to each observation, the mean will also increase by 2.\n\\newline\n\n\tTherefore, the new mean will be 45 + 2 = 47.\n\\newline\n\n\t$\\bullet$ The standard deviation is a measure of how spread out the data is. Adding 2 to each observation will not change how spread out the data is. Therefore, the standard deviation will remain the same, which is 10.\n\\newline\n\n\t$\\bullet$ Therefore, the new mean and standard deviation will be 47 and 10, respectively.\n\\newline\n\n\tThe other options are not correct:\n\\newline\n\n\t$\\bullet$ 47, 12: This option is incorrect because the standard deviation will not change when 2 is added to each observation.\n\\newline\n\n\t$\\bullet$ 47, 14: This option is incorrect because the standard deviation will not increase by 4 when 2 is added to each observation.\n\\newline\n\n\t$\\bullet$ 46, 12: This option is incorrect because the mean will increase by 2 when 2 is added to each observation.\n\\newline\n\n\tTherefore, the correct answer is (c)."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Given the dataset: 4, 5, 6, 8, 10, 12, 15, 15, 18. What is the median of the dataset?",
+      "question_latex": "Given the dataset: 4, 5, 6, 8, 10, 12, 15, 15, 18. What is the median of the dataset?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.8",
+          "latex": "8"
+        },
+        {
+          "option": "B",
+          "text": "B.10",
+          "latex": "10"
+        },
+        {
+          "option": "C",
+          "text": "C.12",
+          "latex": "12"
+        },
+        {
+          "option": "D",
+          "text": "D.15",
+          "latex": "15"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(b)To find the median, we first arrange the dataset in ascending order: 4, 5, 6, 8, 10, 12, 15, 15, 18.Since there are 9 data points, the median is the middle value, which is 10.So, the median of the dataset is 10.Therefore, the correct answer is option (b).",
+      "solution_latex": "(b)\n\\newline\n\n\tTo find the median, we first arrange the dataset in ascending order: 4, 5, 6, 8, 10, 12, 15, 15, 18.\n\\newline\n\n\tSince there are 9 data points, the median is the middle value, which is 10.\n\\newline\n\n\tSo, the median of the dataset is 10.\n\\newline\n\n\tTherefore, the correct answer is option (b)."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "If the correlation coefficient between two variables is –0.8, what does this indicate about the relationship between the variables?",
+      "question_latex": "If the correlation coefficient between two variables is --0.8, what does this indicate about the relationship between the variables?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Strong positive correlation",
+          "latex": "Strong positive correlation"
+        },
+        {
+          "option": "B",
+          "text": "B.Weak positive correlation",
+          "latex": "Weak positive correlation"
+        },
+        {
+          "option": "C",
+          "text": "C.Strong negative correlation",
+          "latex": "Strong negative correlation"
+        },
+        {
+          "option": "D",
+          "text": "D.Weak negative correlation",
+          "latex": "Weak negative correlation"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(c)The correlation coefficient measures the strength and direction of the linear relationship between two variables. A correlation coefficient of –0.8 indicates a strong negative linear relationship between the variables. This means that as one variable increases, the other variable tends to decrease, and vice-versa.So, a correlation coefficient of –0.8 indicates a strong negative correlation.Therefore, the correct answer is (c).",
+      "solution_latex": "(c)\n\\newline\n\n\tThe correlation coefficient measures the strength and direction of the linear relationship between two variables. A correlation coefficient of --0.8 indicates a strong negative linear relationship between the variables. This means that as one variable increases, the other variable tends to decrease, and vice-versa.\n\\newline\n\n\tSo, a correlation coefficient of --0.8 indicates a strong negative correlation.\n\\newline\n\n\tTherefore, the correct answer is (c)."
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "In a dataset, the mode occurs at 12 and the mean is 15. If one value of the dataset is changed to 20,Which of the following are incorrect?",
+      "question_latex": "In a dataset, the mode occurs at 12 and the mean is 15. If one value of the dataset is changed to 20,\n\\newline\n\n\tWhich of the following are incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Mode increases",
+          "latex": "Mode increases"
+        },
+        {
+          "option": "B",
+          "text": "B.Mode decreases",
+          "latex": "Mode decreases"
+        },
+        {
+          "option": "C",
+          "text": "C.Mode remains unchanged",
+          "latex": "Mode remains unchanged"
+        },
+        {
+          "option": "D",
+          "text": "D.Mode cannot be determined",
+          "latex": "Mode cannot be determined"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)The mode represents the most frequently occurring value in a dataset. Since the mode is 12 and  changed to 20, the mode remains unchanged.So, the mode remains unchanged. Therefore, the correct answer is (c).",
+      "solution_latex": "(a, b, d)\n\\newline\n\n\tThe mode represents the most frequently occurring value in a dataset. Since the mode is 12 and  changed to 20, the mode remains unchanged.\n\\newline\n\n\tSo, the mode remains unchanged. Therefore, the correct answer is (c)."
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Given two random variablesXandYwith the following values:X: 1, 2, 3, 4, 5Y: 2, 3, 4, 5, 6Compute the covariance betweenXandY.",
+      "question_latex": "Given two random variables \\textit{X} and \\textit{Y} with the following values:\n\\newline\n\n\\textit{X} : 1, 2, 3, 4, 5\n\\newline\n\n\\textit{Y} : 2, 3, 4, 5, 6\n\\newline\n\n\tCompute the covariance between \\textit{X} and \\textit{Y}.",
+      "options": [],
+      "answer": "2.5",
+      "solution_text": "2.5",
+      "solution_latex": "2.5\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "If the mean of a dataset is 25 and the standard deviation is 5, what is the coefficient of variation (CV)?",
+      "question_latex": "If the mean of a dataset is 25 and the standard deviation is 5, what is the coefficient of variation (CV)?",
+      "options": [],
+      "answer": "0.2",
+      "solution_text": "0.20",
+      "solution_latex": "0.20\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements about joint probability distributions is correct?",
+      "question_latex": "Which of the following statements about joint probability distributions is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Joint probability distributions only deal with discrete random variables.",
+          "latex": "Joint probability distributions only deal with discrete random variables."
+        },
+        {
+          "option": "B",
+          "text": "B.Joint probability distributions describe the probability of multiple events occurring simultaneously.",
+          "latex": "Joint probability distributions describe the probability of multiple events occurring simultaneously."
+        },
+        {
+          "option": "C",
+          "text": "C.Joint probability distributions are only applicable to independent events.",
+          "latex": "Joint probability distributions are only applicable to independent events."
+        },
+        {
+          "option": "D",
+          "text": "D.Joint probability distributions always result in a single probability value.",
+          "latex": "Joint probability distributions always result in a single probability value."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)Joint probability distributions describe the probabilities associated with combinations of values of multiple random variables.",
+      "solution_latex": "(b)\n\\newline\n\n\tJoint probability distributions describe the probabilities associated with combinations of values of multiple random variables."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "LetXbe a random variable representing the number of heads obtained when two fair coins are tossed. What is the probability distribution ofX?",
+      "question_latex": "Let \\textit{X} be a random variable representing the number of heads obtained when two fair coins are tossed. What is the probability distribution of \\textit{X}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.X~ Binomial (2, 0.5)",
+          "latex": "\\textit{X} \\textasciitilde{} Binomial (2, 0.5)"
+        },
+        {
+          "option": "B",
+          "text": "B.X~ Bernoulli (0.5)",
+          "latex": "\\textit{X} \\textasciitilde{} Bernoulli (0.5)"
+        },
+        {
+          "option": "C",
+          "text": "C.X~ Poisson (2)",
+          "latex": "\\textit{X} \\textasciitilde{} Poisson (2)"
+        },
+        {
+          "option": "D",
+          "text": "D.X~ Uniform (0, 2)",
+          "latex": "\\textit{X} \\textasciitilde{} Uniform (0, 2)"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "If X is a discrete random variable with probability mass function given byP(X= 1) = 0.4,P(X= 2) = 0.3 and P(X = 3) = 0.3, what is the expected value ofX?",
+      "question_latex": "If X is a discrete random variable with probability mass function given by \\textit{P}(\\textit{X} = 1) = 0.4, \\textit{P}(\\textit{X} = 2) = 0.3 and P(X = 3) = 0.3, what is the expected value of \\textit{X}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1.1",
+          "latex": "1.1"
+        },
+        {
+          "option": "B",
+          "text": "B.1.9",
+          "latex": "1.9"
+        },
+        {
+          "option": "C",
+          "text": "C.1.7",
+          "latex": "1.7"
+        },
+        {
+          "option": "D",
+          "text": "D.2.0",
+          "latex": "2.0"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Let X be a continuous random variable with probability density function given byfor 0What is the variance of X?",
+      "question_latex": "Let X be a continuous random variable with probability density function given by \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0008.png}} for 0 \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} What is the variance of X?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Covariance measures:",
+      "question_latex": "Covariance measures:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The strength of the relationship between two random variables.",
+          "latex": "The strength of the relationship between two random variables."
+        },
+        {
+          "option": "B",
+          "text": "B.The spread of a single random variable.",
+          "latex": "The spread of a single random variable."
+        },
+        {
+          "option": "C",
+          "text": "C.The sum of squared deviations from the mean.",
+          "latex": "The sum of squared deviations from the mean."
+        },
+        {
+          "option": "D",
+          "text": "D.The probability of two events occurring simultaneously.",
+          "latex": "The probability of two events occurring simultaneously."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Covariance measures how much two random variables change together. It indicates the direction of the linear relationship between variables.",
+      "solution_latex": "(a)\n\\newline\n\n\tCovariance measures how much two random variables change together. It indicates the direction of the linear relationship between variables."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements about correlation coefficient is true?",
+      "question_latex": "Which of the following statements about correlation coefficient is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Correlation coefficient is a measure of the spread of data points.",
+          "latex": "Correlation coefficient is a measure of the spread of data points."
+        },
+        {
+          "option": "B",
+          "text": "B.Correlation coefficient ranges from –1 to 1, where –1 indicates a strong negative correlation.",
+          "latex": "Correlation coefficient ranges from --1 to 1, where --1 indicates a strong negative correlation."
+        },
+        {
+          "option": "C",
+          "text": "C.Correlation coefficient measures the absolute relationship between two variables.",
+          "latex": "Correlation coefficient measures the absolute relationship between two variables."
+        },
+        {
+          "option": "D",
+          "text": "D.Correlation coefficient is always positive when there is a negative correlation between variables.",
+          "latex": "Correlation coefficient is always positive when there is a negative correlation between variables."
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)The correlation coefficient measures the strength and direction of the linear relationship between two variables. It ranges from –1 to 1, where –1 indicates a perfect negative correlation, 1 indicates a perfect positive correlation, and 0 indicates no linear correlation.",
+      "solution_latex": "(b)\n\\newline\n\n\tThe correlation coefficient measures the strength and direction of the linear relationship between two variables. It ranges from --1 to 1, where --1 indicates a perfect negative correlation, 1 indicates a perfect positive correlation, and 0 indicates no linear correlation."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "If the difference between the expectation of the square of a random variableand the square of the expectation of the random variableis denoted byR, then",
+      "question_latex": "If the difference between the expectation of the square of a random variable \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}} and the square of the expectation of the random variable \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0016.png}} is denoted by \\textit{R}, then",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.R= 0",
+          "latex": "\\textit{R} = 0"
+        },
+        {
+          "option": "B",
+          "text": "B.R< 0",
+          "latex": "\\textit{R} < 0"
+        },
+        {
+          "option": "C",
+          "text": "C.R≥ 0",
+          "latex": "\\textit{R} $\\ge$ 0"
+        },
+        {
+          "option": "D",
+          "text": "D.R> 0",
+          "latex": "\\textit{R} > 0"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(C)",
+      "solution_latex": "(C)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements about conditional probability is correct?",
+      "question_latex": "Which of the following statements about conditional probability is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Conditional probability is always equal to the joint probability of two events.",
+          "latex": "Conditional probability is always equal to the joint probability of two events."
+        },
+        {
+          "option": "B",
+          "text": "B.Conditional probability can be calculated using the formula",
+          "latex": "Conditional probability can be calculated using the formula \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.If two events are independent, their conditional probabilities are also independent.",
+          "latex": "If two events are independent, their conditional probabilities are also independent."
+        },
+        {
+          "option": "D",
+          "text": "D.Conditional probability allows us to update our beliefs about an event based on new information.",
+          "latex": "Conditional probability allows us to update our beliefs about an event based on new information."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)Conditional probability helps us update our understanding of the likelihood of an event occurring based on new information or conditions. It is fundamental in Bayesian statistics and decisionmaking processes.",
+      "solution_latex": "(d)\n\\newline\n\n\tConditional probability helps us update our understanding of the likelihood of an event occurring based on new information or conditions. It is fundamental in Bayesian statistics and decisionmaking processes."
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Given the following dataset representing a random variableX:X: 2, 4, 6, 8, 10Calculate the standard deviation ofX.",
+      "question_latex": "Given the following dataset representing a random variable \\textit{X}:\n\\newline\n\n\\textit{X} : 2, 4, 6, 8, 10\n\\newline\n\n\tCalculate the standard deviation of \\textit{X}.",
+      "options": [],
+      "answer": "2.83",
+      "solution_text": "2.83",
+      "solution_latex": "2.83\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    }
+  ]
+}

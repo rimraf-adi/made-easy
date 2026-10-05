@@ -1,0 +1,587 @@
+{
+  "num": 35,
+  "title": "Topicwise Test-15 Part Syllabus GATE 2025 DA Artificial Intelligence-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/054_Topicwise Test-15 Part Syllabus GATE 2025 DA Artificial Intelligence-1.html",
+  "question_count": 17,
+  "image_count": 41,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is evaluation function in the A* technique?",
+      "question_latex": "Which of the following is evaluation function in the A* technique?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Heuristic function.",
+          "latex": "Heuristic function."
+        },
+        {
+          "option": "B",
+          "text": "B.Path cost from the start node to current node.",
+          "latex": "Path cost from the start node to current node."
+        },
+        {
+          "option": "C",
+          "text": "C.Path cost from the start node to current node and heuristic cost.",
+          "latex": "Path cost from the start node to current node and heuristic cost."
+        },
+        {
+          "option": "D",
+          "text": "D.Average of path cost from the start node to the current node and heuristic cost.",
+          "latex": "Average of path cost from the start node to the current node and heuristic cost."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following should be considered to increase the performance of heuristic search?",
+      "question_latex": "Which of the following should be considered to increase the performance of heuristic search?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Quality of nodes.",
+          "latex": "Quality of nodes."
+        },
+        {
+          "option": "B",
+          "text": "B.Quality of heuristic function.",
+          "latex": "Quality of heuristic function."
+        },
+        {
+          "option": "C",
+          "text": "C.A simple form of nodes.",
+          "latex": "A simple form of nodes."
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)A good heuristic function provides accurate cost estimates to goal, improving search efficiency by effectively guiding the search.",
+      "solution_latex": "(b)\n\\newline\n\n\tA good heuristic function provides accurate cost estimates to goal, improving search efficiency by effectively guiding the search."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the negation of the statement: “For every student, there exists a course they dislike”?",
+      "question_latex": "What is the negation of the statement: ``For every student, there exists a course they dislike''?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.There exists a student who dislikes every course.",
+          "latex": "There exists a student who dislikes every course."
+        },
+        {
+          "option": "B",
+          "text": "B.Every student dislikes every course.",
+          "latex": "Every student dislikes every course."
+        },
+        {
+          "option": "C",
+          "text": "C.There exists a course that every student likes.",
+          "latex": "There exists a course that every student likes."
+        },
+        {
+          "option": "D",
+          "text": "D.Every student likes every course.",
+          "latex": "Every student likes every course."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)“There exists a course that every student likes”. The negation of a universal quantifier ∀ is an existential quantifier ∃, and vice-versa.",
+      "solution_latex": "(c)\n\\newline\n\n\t``There exists a course that every student likes''. The negation of a universal quantifier ∀ is an existential quantifier ∃, and vice-versa."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct regarding adversarial?",
+      "question_latex": "Which of the following statements is/are correct regarding adversarial?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Estimate of the utility of a node.",
+          "latex": "Estimate of the utility of a node."
+        },
+        {
+          "option": "B",
+          "text": "B.To calculate the depth of the search tree.",
+          "latex": "To calculate the depth of the search tree."
+        },
+        {
+          "option": "C",
+          "text": "C.To implement alpha-beta pruning.",
+          "latex": "To implement alpha-beta pruning."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following is the correct syntax for expressing that “not all humans are immortal” in first-order logic?",
+      "question_latex": "Which of the following is the correct syntax for expressing that ``not all humans are immortal'' in first-order logic?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Suppose theXandYare events in a sample space andThen which of the following statements are correct?",
+      "question_latex": "Suppose the \\textit{X} and \\textit{Y} are events in a sample space and \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n Then which of the following statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements about informed search algorithm is/are correct?",
+      "question_latex": "Which of the following statements about informed search algorithm is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Informed search algorithm always find the optimal solution regardless of the heuristic function used.",
+          "latex": "Informed search algorithm always find the optimal solution regardless of the heuristic function used."
+        },
+        {
+          "option": "B",
+          "text": "B.The quality of heuristic function does not affect the performance of informed search algorithms.",
+          "latex": "The quality of heuristic function does not affect the performance of informed search algorithms."
+        },
+        {
+          "option": "C",
+          "text": "C.Greedy Best-First Search may not find the optimal solution even with an admissible heuristic.",
+          "latex": "Greedy Best-First Search may not find the optimal solution even with an admissible heuristic."
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Greedy Best-First Search priorities nodes based solely on heuristic values. Which can lead to sub optimal solutions, even with admissible heuristic. This make it possible for Greedy Best-First Search to not find the optimal solution.",
+      "solution_latex": "(c)\n\\newline\n\n\tGreedy Best-First Search priorities nodes based solely on heuristic values. Which can lead to sub optimal solutions, even with admissible heuristic. This make it possible for Greedy Best-First Search to not find the optimal solution."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Identity the equivalent mathematical logic for the following statements:“Some man are player”",
+      "question_latex": "Identity the equivalent mathematical logic for the following statements:\n\\newline\n\n\t``Some man are player''",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0012.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0013.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0015.png}}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following adversarial search algorithm provides optimized solutions?",
+      "question_latex": "Which of the following adversarial search algorithm provides optimized solutions?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Megamax",
+          "latex": "Megamax"
+        },
+        {
+          "option": "B",
+          "text": "B.Alpha-beta pruning",
+          "latex": "Alpha-beta pruning"
+        },
+        {
+          "option": "C",
+          "text": "C.Min-max",
+          "latex": "Min-max"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following is a complete heuristic search algorithm?",
+      "question_latex": "Which of the following is a complete heuristic search algorithm?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Beam search",
+          "latex": "Beam search"
+        },
+        {
+          "option": "B",
+          "text": "B.Greedy best first search",
+          "latex": "Greedy best first search"
+        },
+        {
+          "option": "C",
+          "text": "C.Hill climbing search",
+          "latex": "Hill climbing search"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following statements is/are correct?S1: Depth-limited search algorithm takes larger space complexity than breath first algorithm.S2: Depth-limited search algorithm use the stack data structure.",
+      "question_latex": "Which of the following statements is/are correct?\n\\newline\n\n\\textit{S}\\textsubscript{1} : Depth-limited search algorithm takes larger space complexity than breath first algorithm.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Depth-limited search algorithm use the stack data structure.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following propositions is tautology?",
+      "question_latex": "Which of the following propositions is tautology?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0017.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0018.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.Both (a) and (b)",
+          "latex": "Both (a) and (b)"
+        },
+        {
+          "option": "D",
+          "text": "D.Neither (a) or (b)",
+          "latex": "Neither (a) or (b)"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0019.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In a case, 40% students study mathematics, 25% studying biology and 15% study both mathematics and biology. One student is select at random. Find the probability that he studies mathematics if it is known that he studies biology?",
+      "question_latex": "In a case, 40\\% students study mathematics, 25\\% studying biology and 15\\% study both mathematics and biology. One student is select at random. Find the probability that he studies mathematics if it is known that he studies biology?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0020.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0024.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following graph use the best first search algorithm to find the path from node A to node G (Assume node A is start node and node G is goal node)Which of the following path sequence is correct?",
+      "question_latex": "Consider the following graph use the best first search algorithm to find the path from node A to node G (Assume node A is start node and node G is goal node)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nWhich of the following path sequence is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0027.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0029.png}}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the formula is correct for given sentence.“No students are allowed to carry book”",
+      "question_latex": "Which of the formula is correct for given sentence.\n\\newline\n\n\t``No students are allowed to carry book''",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The best first search algorithm can be implemented using a priority queue.",
+          "latex": "The best first search algorithm can be implemented using a priority queue."
+        },
+        {
+          "option": "B",
+          "text": "B.The best first search algorithm can be implemented using a heap.",
+          "latex": "The best first search algorithm can be implemented using a heap."
+        },
+        {
+          "option": "C",
+          "text": "C.The time complexity of best first search algorithm is Ο(nlogn).",
+          "latex": "The time complexity of best first search algorithm is Ο(\\textit{n} log \\textit{n})."
+        },
+        {
+          "option": "D",
+          "text": "D.The time complexity of best first search algorithm is Ο(bm).",
+          "latex": "The time complexity of best first search algorithm is Ο(\\textit{b\\textsuperscript{m}})."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following logical inferences:Which of the following is true?",
+      "question_latex": "Consider the following logical inferences:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n\n\n\n\nWhich of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}"
+    }
+  ]
+}

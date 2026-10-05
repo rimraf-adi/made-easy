@@ -1,0 +1,461 @@
+{
+  "num": 37,
+  "title": "Topicwise Test-17 Part Syllabus GATE 2025 DA Database Management and Warehouse-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/058_Topicwise Test-17 Part Syllabus GATE 2025 DA Database Management and Warehouse-1.html",
+  "question_count": 17,
+  "image_count": 34,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "The entity set “Student” and “Course” forms a relationship “enrolled” is an example of ________.",
+      "question_latex": "The entity set ``Student'' and ``Course'' forms a relationship ``enrolled'' is an example of \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.One to many relationship",
+          "latex": "One to many relationship"
+        },
+        {
+          "option": "B",
+          "text": "B.Out to one relationship",
+          "latex": "Out to one relationship"
+        },
+        {
+          "option": "C",
+          "text": "C.Many to many relationship",
+          "latex": "Many to many relationship"
+        },
+        {
+          "option": "D",
+          "text": "D.Many to one relationship",
+          "latex": "Many to one relationship"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Every Student can enroll more than one Course.Every Course can be enrolled by more than one Student.Therefore it’s many to many relationship.",
+      "solution_latex": "(c)\n\\newline\n\n\tEvery Student can enroll more than one Course.\n\\newline\n\n\tEvery Course can be enrolled by more than one Student.\n\\newline\n\n\tTherefore it's many to many relationship."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Two relationsR1(A) andR2(B) are combined to form a single relationR. The cardinalities of relationR1andR2inRareMand 1 respectively. Which of the following is the correct representation of keys in relationR?",
+      "question_latex": "Two relations \\textit{R}\\textsubscript{1}(\\textit{A}) and \\textit{R}\\textsubscript{2}(\\textit{B}) are combined to form a single relation \\textit{R}. The cardinalities of relation \\textit{R}\\textsubscript{1} and \\textit{R}\\textsubscript{2} in \\textit{R} are \\textit{M} and 1 respectively. Which of the following is the correct representation of keys in relation \\textit{R}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0001.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0002.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0003.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(b)InM: 1 scenario, the relation will have unique values from the side with cardinalityM.Hence when the relations are combined, the key attribute fromM-cardinality relation will be the key of new relation.",
+      "solution_latex": "(b)\n\\newline\n\n\tIn \\textit{M} : 1 scenario, the relation will have unique values from the side with cardinality \\textit{M}.\n\\newline\n\n\tHence when the relations are combined, the key attribute from \\textit{M}-cardinality relation will be the key of new relation."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are TRUE about weak entity set?",
+      "question_latex": "Which of the following statements is/are TRUE about weak entity set?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Weak entities can be deleted automatically when their strong entity is deleted.",
+          "latex": "Weak entities can be deleted automatically when their strong entity is deleted."
+        },
+        {
+          "option": "B",
+          "text": "B.Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity.",
+          "latex": "Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity."
+        },
+        {
+          "option": "C",
+          "text": "C.A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included",
+          "latex": "A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included"
+        },
+        {
+          "option": "D",
+          "text": "D.Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.",
+          "latex": "Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)Weak entities can be deleted automatically when their strong entity is deleted. Correct Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity. CorrectA weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included. CorrectTuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set. This is Incorrect, because tuples in a weak entity set are partitioned according to their relationship with tuples in a strong entity set.",
+      "solution_latex": "(a, b, c)\n\\newline\n\n\tWeak entities can be deleted automatically when their strong entity is deleted. Correct Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity. Correct\n\\newline\n\n\tA weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included. Correct\n\\newline\n\n\tTuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set. This is Incorrect, because tuples in a weak entity set are partitioned according to their relationship with tuples in a strong entity set."
+    },
+    {
+      "qnum": "4",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following relationsRandS:The number of tuples in[right outer join] are",
+      "question_latex": "Consider the following relations \\textit{R} and \\textit{S}:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\n\n\n\n\nThe number of tuples in \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0006.png}} [right outer join] are",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Which of the following group functions, do not ignore NULL value?",
+      "question_latex": "Which of the following group functions, do not ignore NULL value?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.MAX",
+          "latex": "MAX"
+        },
+        {
+          "option": "B",
+          "text": "B.COUNT(∗)",
+          "latex": "COUNT(∗)"
+        },
+        {
+          "option": "C",
+          "text": "C.AVG",
+          "latex": "AVG"
+        },
+        {
+          "option": "D",
+          "text": "D.SUM",
+          "latex": "SUM"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)COUNT(∗) returns a count of the number of rows retrieved, whether they contain NULL or NON NULL values. The group function MAX, SUM and AVG ignore NULL values and perform their respective operations on non-null values only.",
+      "solution_latex": "(b)\n\\newline\n\n\tCOUNT(∗) returns a count of the number of rows retrieved, whether they contain NULL or NON NULL values. The group function MAX, SUM and AVG ignore NULL values and perform their respective operations on non-null values only."
+    },
+    {
+      "qnum": "6",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Table GATEDA2024 has 16 records. It has a non-null ‘Marks’ column which is also unique consider the following SQL query.SELECT COUNT(∗)FROM GATEDA2024WHERE MARKS > ANY (SELECT MARKS FROMGATEDA2024)The value printed by above query is ________.",
+      "question_latex": "Table GATEDA2024 has 16 records. It has a non-null `Marks' column which is also unique consider the following SQL query.\n\\newline\n\n\tSELECT COUNT(∗)\n\\newline\n\n\tFROM GATEDA2024\n\\newline\n\n\tWHERE MARKS > ANY (SELECT MARKS FROM\n\\newline\n\n\tGATEDA2024)\n\\newline\n\n\tThe value printed by above query is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "15",
+      "solution_text": "15This query Counts the number of tuples with marks > minimum mark. All the tuples will have unique marks. Hence only one tuple with minimum mark. Therefore 15 will be the result of the query (15 records will have marks greater than minimum mark)",
+      "solution_latex": "15\n\\newline\n\n\tThis query Counts the number of tuples with marks > minimum mark. All the tuples will have unique marks. Hence only one tuple with minimum mark. Therefore 15 will be the result of the query (15 records will have marks greater than minimum mark)"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following relation:R1has 1000 records andR2has 2000 records.The non-null attribute ‘A’ inR2is referencing attribute ‘A’ inR1. LetXbe minimum number of records inR1R2and Y be the maximum number of recordsThe sum of (X+Y) is ________.",
+      "question_latex": "Consider the following relation:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}\n\n\n\n\n\\textit{R}\\textsubscript{1} has 1000 records and \\textit{R}\\textsubscript{2} has 2000 records.\n\\newline\n\n\tThe non-null attribute `A' in \\textit{R}\\textsubscript{2} is referencing attribute `A' in \\textit{R}\\textsubscript{1}. Let \\textit{X} be minimum number of records in \\textit{R}\\textsubscript{1 }\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0009.png}} \\textit{R}\\textsubscript{2} and Y be the maximum number of records \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0010.png}} The sum of (\\textit{X} + \\textit{Y}) is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4000",
+      "solution_text": "4000",
+      "solution_latex": "4000\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "A student can take one or more courses and courses can be offered to any number of students.Which of the following represents given scenario in ER-model?",
+      "question_latex": "A student can take one or more courses and courses can be offered to any number of students.\n\\newline\n\n\tWhich of the following represents given scenario in ER-model?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "For two relationsR(A,B,C) andS(D,E) , primary key ofRisA, primary key ofSisEandDofSis foreign key referencing toR. Consider the following statements:(a) Each record ofRis related to 0 or more record ofS.(b) Each record ofSis related to 0 or more record ofR.(c) Each record ofSis related to 0 or 1 record ofR.(d) Each record ofRis related to 0 or 1 record ofS.Which of the following is/are true?",
+      "question_latex": "For two relations \\textit{R}(\\underline{\\textit{A}},\\textit{B},\\textit{C}) and \\textit{S}(\\textit{D},\\underline{\\textit{E}}) , primary key of \\textit{R} is \\textit{A}, primary key of \\textit{S} is \\textit{E} and \\textit{D} of \\textit{S }is foreign key referencing to \\textit{R}. Consider the following statements:\n\n\n\n\n(a) Each record of \\textit{R} is related to 0 or more record of \\textit{S}.\n\\newline\n\n\t(b) Each record of \\textit{S} is related to 0 or more record of \\textit{R}.\n\\newline\n\n\t(c) Each record of \\textit{S} is related to 0 or 1 record of \\textit{R}.\n\\newline\n\n\t(d) Each record of \\textit{R} is related to 0 or 1 record of \\textit{S}.\n\\newline\n\n\tWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Each record ofRis related to 0 or more record ofS.",
+          "latex": "Each record of \\textit{R} is related to 0 or more record of \\textit{S}."
+        },
+        {
+          "option": "B",
+          "text": "B.Each record ofSis related to 0 or more record ofR.",
+          "latex": "Each record of \\textit{S} is related to 0 or more record of \\textit{R}."
+        },
+        {
+          "option": "C",
+          "text": "C.Each record ofSis related to 0 or 1 record ofR.",
+          "latex": "Each record of \\textit{S} is related to 0 or 1 record of \\textit{R}."
+        },
+        {
+          "option": "D",
+          "text": "D.Each record ofRis related to 0 or 1 record ofS.",
+          "latex": "Each record of \\textit{R} is related to 0 or 1 record of \\textit{S}."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)Option (a) is correct because relationSis allowed to take only those value which are part of relationR. Hence,Ris related to 0 or more record ofS. Option (c) is correct, since relation S is going to have only those values which are part ofR. Hence, it is related to only 1 value ofR. But the field with NULL is related to 0 value ofR.Hence, option (b) and (d) are false.",
+      "solution_latex": "(a, c)\n\\newline\n\n\tOption (a) is correct because relation \\textit{S} is allowed to take only those value which are part of relation \\textit{R}. Hence, \\textit{R} is related to 0 or more record of \\textit{S}. Option (c) is correct, since relation S is going to have only those values which are part of \\textit{R}. Hence, it is related to only 1 value of \\textit{R}. But the field with NULL is related to 0 value of \\textit{R}.\n\\newline\n\n\tHence, option (b) and (d) are false."
+    },
+    {
+      "qnum": "10",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider a relation with 4 attribute then number of maximum possible candidate key ________.",
+      "question_latex": "Consider a relation with 4 attribute then number of maximum possible candidate key \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "6",
+      "solution_text": "6",
+      "solution_latex": "6\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following relation with given functional dependencies:Which of the following is canonical cover of relationR?",
+      "question_latex": "Consider the following relation with given functional dependencies:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}\n\n\n\n\nWhich of the following is canonical cover of relation \\textit{R}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "In relational algebra intersection (∩) is not a basic relational operator, which of the given basic operators are not sufficient to express intersection?",
+      "question_latex": "In relational algebra intersection ($\\cap$) is not a basic relational operator, which of the given basic operators are not sufficient to express intersection?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0023.png}}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0025.png}}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0026.png}}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: SQL’s aggregation sum, avg, count cannot be expressed in relational algebra.S2: Select clause with distinct in SQL is same as project in relational algebra.S3: In SQL the arithmetic operator (+, –, *, ÷) all return null if one of the their arguments is null.Which of the above statements is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : SQL's aggregation sum, avg, count cannot be expressed in relational algebra.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Select clause with distinct in SQL is same as project in relational algebra.\n\\newline\n\n\\textit{S}\\textsubscript{3} : In SQL the arithmetic operator (+, --, *, $\\div$) all return null if one of the their arguments is null.\n\\newline\n\n\tWhich of the above statements is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1andS2only",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} only"
+        },
+        {
+          "option": "B",
+          "text": "B.S1andS3only",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{3} only"
+        },
+        {
+          "option": "C",
+          "text": "C.S1,S2andS3",
+          "latex": "\\textit{S}\\textsubscript{1}, \\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3}"
+        },
+        {
+          "option": "D",
+          "text": "D.S2andS3only",
+          "latex": "\\textit{S}\\textsubscript{2} and \\textit{S}\\textsubscript{3} only"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)S1: SQL’s aggregation can not be expressed in relational algebra.S2: Select clause is same as project in relational algebra.S3: Arithmetic operation is return null if one of the value is null.",
+      "solution_latex": "(c)\n\\newline\n\n\\textit{S}\\textsubscript{1} : SQL's aggregation can not be expressed in relational algebra.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Select clause is same as project in relational algebra.\n\\newline\n\n\\textit{S}\\textsubscript{3} : Arithmetic operation is return null if one of the value is null."
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0",
+      "question_text": "Consider a relationR(A,B,C,D,E,F) with the following functional dependencies:The number of super keys present in the relation are _______.",
+      "question_latex": "Consider a relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}, \\textit{E}, \\textit{F}) with the following functional dependencies:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}\n\n\n\n\nThe number of super keys present in the relation are \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "56",
+      "solution_text": "56",
+      "solution_latex": "56\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0",
+      "question_text": "Consider the below table:The numbers of tuples after the above RA execution is _______.",
+      "question_latex": "Consider the below table:\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}\n\n\n\n\nThe numbers of tuples after the above RA execution is \\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "3",
+      "solution_text": "3",
+      "solution_latex": "3\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science and artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider a relationR(A,B,C,D,E) with functional dependenciesF= {A→B,BC→E,ED→A}.How many additional relations required to convert it into 3NF with lossless and dependency preserving?",
+      "question_latex": "Consider a relation \\textit{R}(\\textit{A}, \\textit{B}, \\textit{C}, \\textit{D}, \\textit{E}) with functional dependencies \\textit{F} = \\{\\textit{A} $\\to$ \\textit{B}, \\textit{BC} $\\to$ \\textit{E}, \\textit{ED} $\\to$ \\textit{A}\\}.\n\\newline\n\n\tHow many additional relations required to convert it into 3NF with lossless and dependency preserving?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0",
+          "latex": "0"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.2",
+          "latex": "2"
+        },
+        {
+          "option": "D",
+          "text": "D.3",
+          "latex": "3"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science and artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the relation and queryWhat is the output produced by above query?",
+      "question_latex": "Consider the relation and query\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}\n\n\n\n\nWhat is the output produced by above query?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Name of the projects whose budget is less than atleast one project in KANPUR",
+          "latex": "Name of the projects whose budget is less than atleast one project in KANPUR"
+        },
+        {
+          "option": "B",
+          "text": "B.Name of the projects whose budget is greater than some project in KANPUR",
+          "latex": "Name of the projects whose budget is greater than some project in KANPUR"
+        },
+        {
+          "option": "C",
+          "text": "C.Name of the projects whose budget is less than all project in KANPUR",
+          "latex": "Name of the projects whose budget is less than all project in KANPUR"
+        },
+        {
+          "option": "D",
+          "text": "D.Name of the projects whose budget is greater than all project in KANPUR",
+          "latex": "Name of the projects whose budget is greater than all project in KANPUR"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}"
+    }
+  ]
+}

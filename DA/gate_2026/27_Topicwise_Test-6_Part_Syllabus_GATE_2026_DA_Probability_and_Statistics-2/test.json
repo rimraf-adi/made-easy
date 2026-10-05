@@ -1,0 +1,440 @@
+{
+  "num": 27,
+  "title": "Topicwise Test-6 Part Syllabus GATE 2026 DA Probability and Statistics-2",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/071_Topicwise Test-6 Part Syllabus GATE 2026 DA Probability and Statistics-2.html",
+  "question_count": 17,
+  "image_count": 53,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "LetXbe a continuous random variable with following probability density function.Find the variance ofX?",
+      "question_latex": "Let \\textit{X} be a continuous random variable with following probability density function.\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\n\n\nFind the variance of \\textit{X}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Number of tigers in a reserve is normally distributed with mean and variance respectively as 1200 and 9 × 104. The probability of finding more than 1800 tiger is approx ________. (Upto three decimal places)",
+      "question_latex": "Number of tigers in a reserve is normally distributed with mean and variance respectively as 1200 and 9 $\\times$ 10\\textsuperscript{4}. The probability of finding more than 1800 tiger is approx \\_\\_\\_\\_\\_\\_\\_\\_. (Upto three decimal places)",
+      "options": [],
+      "answer": "0.025",
+      "solution_text": "0.025 [0.020 - 0.030]",
+      "solution_latex": "0.025 [0.020 - 0.030]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "If mean and variance of a binomial distribution arerespectively, the probability of occurrencepis?",
+      "question_latex": "If mean and variance of a binomial distribution are \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n respectively, the probability of occurrence \\textit{p} is?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Given thatXis a discrete random variable and following is its probability distribution:Find the Standard deviation ofX.",
+      "question_latex": "Given that \\textit{X} is a discrete random variable and following is its probability distribution:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}\n\n\n\n\nFind the Standard deviation of \\textit{X}.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.0.32",
+          "latex": "0.32"
+        },
+        {
+          "option": "B",
+          "text": "B.0.48",
+          "latex": "0.48"
+        },
+        {
+          "option": "C",
+          "text": "C.0.54",
+          "latex": "0.54"
+        },
+        {
+          "option": "D",
+          "text": "D.0.64",
+          "latex": "0.64"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "SupposeXandYare random variables such thatE(X) = 1, Var (X) = 1,E(Y) = 2, Var (Y) = 2, Cov (X,Y) = 1By using above values the following expressions are evaluated(i)E(X+ 2Y) = p(ii)E(XY) =q(iii) Var(X– 2Y+ 1) = rThe value ofpq+ris _________.",
+      "question_latex": "Suppose \\textit{X} and \\textit{Y} are random variables such that\n\\newline\n\n\\textit{E}(\\textit{X}) = 1, Var (\\textit{X}) = 1, \\textit{E}(\\textit{Y}) = 2, Var (\\textit{Y}) = 2, Cov (\\textit{X}, \\textit{Y}) = 1\n\\newline\n\nBy using above values the following expressions are evaluated\n\\newline\n\n(i) \\textit{E}(\\textit{X} + 2\\textit{Y}) = p\n\\newline\n\n(ii) \\textit{E}(\\textit{XY}) = \\textit{q}\n\\newline\n\n(iii) Var(\\textit{X} -- 2\\textit{Y} + 1) = r\n\\newline\n\nThe value of \\textit{pq} + \\textit{r} is \\_\\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "20",
+      "solution_text": "20",
+      "solution_latex": "20\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0018.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Letbe a dataset, where μ represents the mean and σ2represents the variance of thedataset. Let the transferred data be given bywhere a and b are constants.Consider the following statements about the new dataset.1. The mean of the transferred dataset is given by aμ +b.2. The variance deviation of the transferred dataset is a2σ2.3. The standard deviation of the transformed dataset is –aσ.4. If the original dataset has mode m. Then transformed dataset have mod –am+b.Which of the above statement is/are incorrect?",
+      "question_latex": "Let \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0019.png}} be a dataset, where $\\mu$ represents the mean and $\\sigma$\\textsuperscript{2} represents the variance of the\n\\newline\n\ndataset. Let the transferred data be given by \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0020.png}} where a and b are constants.\n\\newline\n\nConsider the following statements about the new dataset.\n\\newline\n\n1. The mean of the transferred dataset is given by a$\\mu$ + \\textit{b}.\n\\newline\n\n2. The variance deviation of the transferred dataset is a\\textsuperscript{2} $\\sigma$\\textsuperscript{2}.\n\\newline\n\n3. The standard deviation of the transformed dataset is --\\textit{a}$\\sigma$.\n\\newline\n\n4. If the original dataset has mode m. Then transformed dataset have mod --\\textit{am} + \\textit{b}.\n\\newline\n\nWhich of the above statement is/are incorrect?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1, 3",
+          "latex": "1, 3"
+        },
+        {
+          "option": "B",
+          "text": "B.3",
+          "latex": "3"
+        },
+        {
+          "option": "C",
+          "text": "C.1, 3, 4",
+          "latex": "1, 3, 4"
+        },
+        {
+          "option": "D",
+          "text": "D.2, 4",
+          "latex": "2, 4"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0021.png}\\end{center}"
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Suppose we have 2 bags. Bag 1 contains 3 red and 7 green balls. Bag 2 contains 4 red and 8 green balls. A person tosses a coin and if it is heads goes to bag 1 and draws a ball. If it is tails, he goes to bag 2 and draws a ball. Given that the ball draw is red, then what is probability that it came from bag 1 (upto three decimal places)?",
+      "question_latex": "Suppose we have 2 bags. Bag 1 contains 3 red and 7 green balls. Bag 2 contains 4 red and 8 green balls. A person tosses a coin and if it is heads goes to bag 1 and draws a ball. If it is tails, he goes to bag 2 and draws a ball. Given that the ball draw is red, then what is probability that it came from bag 1 (upto three decimal places)?",
+      "options": [],
+      "answer": "0.474",
+      "solution_text": "0.474 [0.470 - 0.480]",
+      "solution_latex": "0.474 [0.470 - 0.480]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0022.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Letbe a random vector where each component is an independent standard normal random variable i.e.,If the variance of the second component ofY(y2) is 33, then the number of possible values of a is",
+      "question_latex": "Let \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0023.png}\\end{center}\n be a random vector where each component is an independent standard normal random variable i.e., \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0024.png}}\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0025.png}\\end{center}\n\n\n\n\nIf the variance of the second component of \\textit{Y}(\\textit{y}\\textsubscript{2}) is 33, then the number of possible values of a is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.2",
+          "latex": "2"
+        },
+        {
+          "option": "B",
+          "text": "B.1",
+          "latex": "1"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0026.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Box-I contains 6 red, 4 black balls, Box-II contain 4 red, 6 black and Box-III contain 5 red, 5 black balls respectively. One of the box is selected at random and a ball is drawn from it. If the ball drawn is red then the probability that it is selected from the first box ________?",
+      "question_latex": "Box-I contains 6 red, 4 black balls, Box-II contain 4 red, 6 black and Box-III contain 5 red, 5 black balls respectively. One of the box is selected at random and a ball is drawn from it. If the ball drawn is red then the probability that it is selected from the first box \\_\\_\\_\\_\\_\\_\\_\\_?",
+      "options": [],
+      "answer": "0.4",
+      "solution_text": "0.4",
+      "solution_latex": "0.4\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0027.png}\\end{center}"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "A Jar-1 containsmred andngreen marbles Jar-2 contains n red and m green marbles. It a marble is taken from 1stJar and put into 2ndJar, and then a marble is randomly picked from 2nd Jar, what is the probability that the marble selected is red?",
+      "question_latex": "A Jar-1 contains \\textit{m} red and \\textit{n} green marbles Jar-2 contains n red and m green marbles. It a marble is taken from 1\\textsuperscript{st} Jar and put into 2\\textsuperscript{nd} Jar, and then a marble is randomly picked from 2nd Jar, what is the probability that the marble selected is red?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0028.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0029.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0030.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0031.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0032.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.For a symmetric probability distribution (about a point), the mean and the median are equal.",
+          "latex": "For a symmetric probability distribution (about a point), the mean and the median are equal."
+        },
+        {
+          "option": "B",
+          "text": "B.Mean is affected by extreme values more than median.",
+          "latex": "Mean is affected by extreme values more than median."
+        },
+        {
+          "option": "C",
+          "text": "C.Mode is always greater than mean in left-skewed data.",
+          "latex": "Mode is always greater than mean in left-skewed data."
+        },
+        {
+          "option": "D",
+          "text": "D.Mean is always greater than median in any distribution.",
+          "latex": "Mean is always greater than median in any distribution."
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b,c )",
+      "solution_latex": "(a, b,c )"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Two random variableXandYare exponentially distributed, each having a mean of 0.75.Let Z = 2X– 2Yand let r denotes the correlation coefficient betweenXandY.If the variance of Z is zero. Find the value of correlation coefficient (r) ________?",
+      "question_latex": "Two random variable \\textit{X} and \\textit{Y} are exponentially distributed, each having a mean of 0.75.\n\\newline\n\nLet Z = 2\\textit{X} -- 2\\textit{Y} and let r denotes the correlation coefficient between \\textit{X} and \\textit{Y}.\n\\newline\n\nIf the variance of Z is zero. Find the value of correlation coefficient (r) \\_\\_\\_\\_\\_\\_\\_\\_?",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1",
+      "solution_latex": "1\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0033.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "LetXbe a continuous random variable with the following probability density function:Wherekis a constant that normalizes the distribution. Now, assume that a defectDin a product occurs according to the following conditional probability.Given that a product is defective, then probability thatis",
+      "question_latex": "Let \\textit{X} be a continuous random variable with the following probability density function:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0034.png}\\end{center}\n\n\n\n\n\n\nWhere \\textit{k} is a constant that normalizes the distribution. Now, assume that a defect \\textit{D} in a product occurs according to the following conditional probability.\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0035.png}\\end{center}\n\n\n\n\nGiven that a product is defective, then probability that \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0036.png}\\end{center}\n is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0037.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0038.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0039.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0040.png}\\end{center}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0041.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0042.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "LetXbe a continuous random variable uniformly distributed over the interval (2, 10).Compute the value of(Rounded off your answer to two decimal places)",
+      "question_latex": "Let \\textit{X} be a continuous random variable uniformly distributed over the interval (2, 10).\n\\newline\n\nCompute the value of \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0043.png}\\end{center}\n (Rounded off your answer to two decimal places)",
+      "options": [],
+      "answer": "34.04",
+      "solution_text": "34.04 [34.04 - 34.09]",
+      "solution_latex": "34.04 [34.04 - 34.09]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0044.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Which of the following statements is/are correct?",
+      "question_latex": "Which of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.In negative correlation, as one variable increases, the other variable decreases.",
+          "latex": "In negative correlation, as one variable increases, the other variable decreases."
+        },
+        {
+          "option": "B",
+          "text": "B.In negative correlation, as one variable increases, the other variable does not decreases.",
+          "latex": "In negative correlation, as one variable increases, the other variable does not decreases."
+        },
+        {
+          "option": "C",
+          "text": "C.In positive correlation, as one variable decreases, the other variable decreases.",
+          "latex": "In positive correlation, as one variable decreases, the other variable decreases."
+        },
+        {
+          "option": "D",
+          "text": "D.In positive correlation, as one variable increases, the other variable also decreases.",
+          "latex": "In positive correlation, as one variable increases, the other variable also decreases."
+        }
+      ],
+      "answer": "A,C",
+      "solution_text": "(a, c)• In negative correction, when one variable increases, the other variable decreases.• In positive correlation, when one variable increases or decreases, the other variable alsoincreases or decreases.",
+      "solution_latex": "(a, c)\n\\newline\n\n$\\bullet$ In negative correction, when one variable increases, the other variable decreases.\n\\newline\n\n$\\bullet$ In positive correlation, when one variable increases or decreases, the other variable also\n\\newline\n\nincreases or decreases."
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Ifis a zero mean unit variance Gaussian Random variable, then the value of Eis ______.(upto two decimal places) [E [⋅] represents expectation operator]",
+      "question_latex": "If \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0045.png}} is a zero mean unit variance Gaussian Random variable, then the value of E \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0046.png}} is \\_\\_\\_\\_\\_\\_.\n\\newline\n\n(upto two decimal places) [E [$\\cdot$] represents expectation operator]",
+      "options": [],
+      "answer": "3.99",
+      "solution_text": "3.99 [3.80 - 4.20]",
+      "solution_latex": "3.99 [3.80 - 4.20]\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0047.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "IfXis a random variable with PDF given byThe valuekand mean value ofXare respectively.",
+      "question_latex": "If \\textit{X} is a random variable with PDF given by\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0048.png}\\end{center}\n The value \\textit{k} and mean value of \\textit{X} are respectively.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0049.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0050.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0051.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0052.png}\\end{center}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0053.png}\\end{center}"
+    }
+  ]
+}

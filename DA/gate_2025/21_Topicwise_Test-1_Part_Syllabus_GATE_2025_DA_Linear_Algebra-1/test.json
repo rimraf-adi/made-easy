@@ -1,0 +1,503 @@
+{
+  "num": 21,
+  "title": "Topicwise Test-1 Part Syllabus GATE 2025 DA Linear Algebra-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/042_Topicwise Test-1 Part Syllabus GATE 2025 DA Linear Algebra-1.html",
+  "question_count": 17,
+  "image_count": 17,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the vectorsAre these vectors linearly dependent or independent?",
+      "question_latex": "Consider the vectors \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n Are these vectors linearly dependent or independent?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Dependent",
+          "latex": "Dependent"
+        },
+        {
+          "option": "B",
+          "text": "B.Independent",
+          "latex": "Independent"
+        },
+        {
+          "option": "C",
+          "text": "C.Insufficient information",
+          "latex": "Insufficient information"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Let A be ann×nmatrix with rankr(0 <r<n). ThenAX= 0 hasPindependent solutions, wherePis",
+      "question_latex": "Let A be an \\textit{n} $\\times$ \\textit{n} matrix with rank \\textit{r}(0 < \\textit{r} < \\textit{n}). Then \\textit{AX} = 0 has \\textit{P} independent solutions, where \\textit{P} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.r",
+          "latex": "\\textit{r}"
+        },
+        {
+          "option": "B",
+          "text": "B.n",
+          "latex": "\\textit{n}"
+        },
+        {
+          "option": "C",
+          "text": "C.n–r",
+          "latex": "\\textit{n} -- \\textit{r}"
+        },
+        {
+          "option": "D",
+          "text": "D.n+r",
+          "latex": "\\textit{n} + \\textit{r}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Find the rank of the matrix",
+      "question_latex": "Find the rank of the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.3",
+          "latex": "3"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)The rank of a matrix is the maximum number of linearly independent rows or columns. In this case, the rows of matrixAare linearly dependent, and therefore, the rank is 1.The correct answer is option (a).",
+      "solution_latex": "(a)\n\\newline\n\nThe rank of a matrix is the maximum number of linearly independent rows or columns. In this case, the rows of matrix \\textit{A} are linearly dependent, and therefore, the rank is 1.\n\\newline\n\nThe correct answer is option (a)."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the vectorsAre these vectors linearly independent in R2?",
+      "question_latex": "Consider the vectors \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}\nAre these vectors linearly independent in R\\textsuperscript{2}?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Yes",
+          "latex": "Yes"
+        },
+        {
+          "option": "B",
+          "text": "B.No",
+          "latex": "No"
+        },
+        {
+          "option": "C",
+          "text": "C.Insufficient information",
+          "latex": "Insufficient information"
+        },
+        {
+          "option": "D",
+          "text": "D.None of the above",
+          "latex": "None of the above"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "AandBare real non-zero 3 × 3 matrices and satisfy the equation (AB)T+B–1A= 0. IfBis orthogonal, thenAis",
+      "question_latex": "\\textit{A} and \\textit{B} are real non-zero 3 $\\times$ 3 matrices and satisfy the equation (\\textit{AB})\\textit{\\textsuperscript{T}} + \\textit{B}\\textsuperscript{--1} \\textit{A} = 0. If \\textit{B} is orthogonal, then \\textit{A} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Symmetric",
+          "latex": "Symmetric"
+        },
+        {
+          "option": "B",
+          "text": "B.Antisymmetric",
+          "latex": "Antisymmetric"
+        },
+        {
+          "option": "C",
+          "text": "C.Hermitian",
+          "latex": "Hermitian"
+        },
+        {
+          "option": "D",
+          "text": "D.AntiHermitian",
+          "latex": "AntiHermitian"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Which property of determinants does not states that swapping two rows of a square matrix changes the sign of the determinant?",
+      "question_latex": "Which property of determinants does not states that swapping two rows of a square matrix changes the sign of the determinant?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Linearity",
+          "latex": "Linearity"
+        },
+        {
+          "option": "B",
+          "text": "B.Additivity",
+          "latex": "Additivity"
+        },
+        {
+          "option": "C",
+          "text": "C.Antisymmetry",
+          "latex": "Antisymmetry"
+        },
+        {
+          "option": "D",
+          "text": "D.Row exchange property",
+          "latex": "Row exchange property"
+        }
+      ],
+      "answer": "A,B,C",
+      "solution_text": "(a, b, c)The row exchange property of determinants states that swapping two rows of a square matrix changes the sign of the determinant.",
+      "solution_latex": "(a, b, c)\n\\newline\n\nThe row exchange property of determinants states that swapping two rows of a square matrix changes the sign of the determinant."
+    },
+    {
+      "qnum": "7",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "What is the determinant of the identity matrix?",
+      "question_latex": "What is the determinant of the identity matrix?",
+      "options": [],
+      "answer": "1",
+      "solution_text": "1The determinant of the identity matrix is always 1, regardless of its size.",
+      "solution_latex": "1\n\\newline\n\nThe determinant of the identity matrix is always 1, regardless of its size."
+    },
+    {
+      "qnum": "8",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Find the sum of the eigenvalues of the matrixA=",
+      "question_latex": "Find the sum of the eigenvalues of the matrix \\textit{A} = \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [],
+      "answer": "6",
+      "solution_text": "6",
+      "solution_latex": "6\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Which property of matrices states that the transpose of the sum of two matrices is equal to the sum of their transposes?",
+      "question_latex": "Which property of matrices states that the transpose of the sum of two matrices is equal to the sum of their transposes?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Associativity",
+          "latex": "Associativity"
+        },
+        {
+          "option": "B",
+          "text": "B.Distributivity",
+          "latex": "Distributivity"
+        },
+        {
+          "option": "C",
+          "text": "C.Commutativity",
+          "latex": "Commutativity"
+        },
+        {
+          "option": "D",
+          "text": "D.Transposition",
+          "latex": "Transposition"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)The transposition property states that (A+B)T=AT+BTfor matricesAandB.",
+      "solution_latex": "(d)\n\\newline\n\nThe transposition property states that (\\textit{A} + \\textit{B})\\textit{\\textsuperscript{T}} = \\textit{A\\textsuperscript{T}} + \\textit{B\\textsuperscript{T}} for matrices \\textit{A} and \\textit{B}."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "What is a subspace of a vector space?",
+      "question_latex": "What is a subspace of a vector space?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.A set of linearly independent vectors",
+          "latex": "A set of linearly independent vectors"
+        },
+        {
+          "option": "B",
+          "text": "B.A set of vectors that spans the entire space",
+          "latex": "A set of vectors that spans the entire space"
+        },
+        {
+          "option": "C",
+          "text": "C.A subset of the vector space that is itself a vector space",
+          "latex": "A subset of the vector space that is itself a vector space"
+        },
+        {
+          "option": "D",
+          "text": "D.A set of orthogonal vectors",
+          "latex": "A set of orthogonal vectors"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)A subspace of a vector space is a subset of the vector space that is itself a vector space, satisfying all the properties of a vector space.",
+      "solution_latex": "(c)\n\\newline\n\nA subspace of a vector space is a subset of the vector space that is itself a vector space, satisfying all the properties of a vector space."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the matrixIs matrixBorthogonal?",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}\n Is matrix \\textit{B} orthogonal?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Yes",
+          "latex": "Yes"
+        },
+        {
+          "option": "B",
+          "text": "B.No",
+          "latex": "No"
+        },
+        {
+          "option": "C",
+          "text": "C.Cannot be determined",
+          "latex": "Cannot be determined"
+        },
+        {
+          "option": "D",
+          "text": "D.Not applicable",
+          "latex": "Not applicable"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "When are vectors said to be linearly dependent?",
+      "question_latex": "When are vectors said to be linearly dependent?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.When they span the entire vector space",
+          "latex": "When they span the entire vector space"
+        },
+        {
+          "option": "B",
+          "text": "B.When they are orthogonal to each other",
+          "latex": "When they are orthogonal to each other"
+        },
+        {
+          "option": "C",
+          "text": "C.When they can be expressed as linear combinations of each other",
+          "latex": "When they can be expressed as linear combinations of each other"
+        },
+        {
+          "option": "D",
+          "text": "D.When they form a basis for the vector space",
+          "latex": "When they form a basis for the vector space"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Vectors are said to be linearly dependent if one or more of the vectors in the set can be expressed as a linear combination of the others.",
+      "solution_latex": "(c)\n\\newline\n\nVectors are said to be linearly dependent if one or more of the vectors in the set can be expressed as a linear combination of the others."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "What is the rank of a matrix?",
+      "question_latex": "What is the rank of a matrix?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The number of rows in the matrix",
+          "latex": "The number of rows in the matrix"
+        },
+        {
+          "option": "B",
+          "text": "B.The number of columns in the matrix",
+          "latex": "The number of columns in the matrix"
+        },
+        {
+          "option": "C",
+          "text": "C.The maximum number of linearly independent rows or columns",
+          "latex": "The maximum number of linearly independent rows or columns"
+        },
+        {
+          "option": "D",
+          "text": "D.The determinant of the matrix",
+          "latex": "The determinant of the matrix"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)The rank of a matrix is the maximum number of linearly independent rows or columns in the matrix.",
+      "solution_latex": "(c)\n\\newline\n\nThe rank of a matrix is the maximum number of linearly independent rows or columns in the matrix."
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Which of the following statements is true about the determinant of a matrix?",
+      "question_latex": "Which of the following statements is true about the determinant of a matrix?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.It indicates the size of the matrix",
+          "latex": "It indicates the size of the matrix"
+        },
+        {
+          "option": "B",
+          "text": "B.It is always positive",
+          "latex": "It is always positive"
+        },
+        {
+          "option": "C",
+          "text": "C.It is zero if and only if the matrix is singular",
+          "latex": "It is zero if and only if the matrix is singular"
+        },
+        {
+          "option": "D",
+          "text": "D.It is equal to the trace of the matrix",
+          "latex": "It is equal to the trace of the matrix"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)The determinant of a matrix is zero if and only if the matrix is singular, meaning it does not have an inverse.",
+      "solution_latex": "(c)\n\\newline\n\nThe determinant of a matrix is zero if and only if the matrix is singular, meaning it does not have an inverse."
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider the matrixIs matrixAorthogonal?",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}\n Is matrix \\textit{A} orthogonal?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Yes",
+          "latex": "Yes"
+        },
+        {
+          "option": "B",
+          "text": "B.No",
+          "latex": "No"
+        },
+        {
+          "option": "C",
+          "text": "C.Cannot be determined",
+          "latex": "Cannot be determined"
+        },
+        {
+          "option": "D",
+          "text": "D.Not applicable",
+          "latex": "Not applicable"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Suppose that P is a 4 × 5 matrix such that every solution of the equationis a scalar multiple of [2 5 4 3 1]. The rank ofPis ________.",
+      "question_latex": "Suppose that P is a 4 $\\times$ 5 matrix such that every solution of the equation \\raisebox{-0.25\\height}{\\includegraphics[height=1.25em]{images/img_0014.png}} is a scalar multiple of [2 5 4 3 1]. The rank of \\textit{P} is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "options": [],
+      "answer": "4",
+      "solution_text": "4",
+      "solution_latex": "4\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the matrixWhat is the rank of matrixD?",
+      "question_latex": "Consider the matrix \n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}\n What is the rank of matrix \\textit{D}?",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0017.png}\\end{center}"
+    }
+  ]
+}

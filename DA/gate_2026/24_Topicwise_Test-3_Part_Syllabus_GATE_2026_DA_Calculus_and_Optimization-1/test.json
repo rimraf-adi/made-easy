@@ -1,0 +1,524 @@
+{
+  "num": 24,
+  "title": "Topicwise Test-3 Part Syllabus GATE 2026 DA Calculus and Optimization-1",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/065_Topicwise Test-3 Part Syllabus GATE 2026 DA Calculus and Optimization-1.html",
+  "question_count": 17,
+  "image_count": 16,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "",
+      "question_latex": "",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.e5",
+          "latex": "\\textit{e}\\textsuperscript{5}"
+        },
+        {
+          "option": "B",
+          "text": "B.e–10",
+          "latex": "\\textit{e}\\textsuperscript{--10}"
+        },
+        {
+          "option": "C",
+          "text": "C.e10",
+          "latex": "\\textit{e}\\textsuperscript{10}"
+        },
+        {
+          "option": "D",
+          "text": "D.e2",
+          "latex": "\\textit{e}\\textsuperscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}"
+    },
+    {
+      "qnum": "2",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "",
+      "question_latex": "",
+      "options": [],
+      "answer": "0.5",
+      "solution_text": "0.5",
+      "solution_latex": "0.5\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+    },
+    {
+      "qnum": "3",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "",
+      "question_latex": "",
+      "options": [],
+      "answer": "0.5",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+    },
+    {
+      "qnum": "4",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Consider the following graph of derivative off(x).",
+      "question_latex": "Consider the following graph of derivative of \\textit{f}(\\textit{x}).",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.f(x) have atleast three real solution.",
+          "latex": "\\textit{f}(\\textit{x}) have atleast three real solution."
+        },
+        {
+          "option": "B",
+          "text": "B.f(x) is continuous but differentiable at every point.",
+          "latex": "\\textit{f}(\\textit{x}) is continuous but differentiable at every point."
+        },
+        {
+          "option": "C",
+          "text": "C.f(x) have local maxima atYand local minima atZ.",
+          "latex": "\\textit{f}(\\textit{x}) have local maxima at \\textit{Y} and local minima at \\textit{Z}."
+        },
+        {
+          "option": "D",
+          "text": "D.f(x) can be continuous at P but not differentiable.",
+          "latex": "\\textit{f}(\\textit{x}) can be continuous at P but not differentiable."
+        }
+      ],
+      "answer": "C,D",
+      "solution_text": "(c, d)",
+      "solution_latex": "(c, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Calculate the function valueh(x) atx= 1.",
+      "question_latex": "Calculate the function value \\textit{h}(\\textit{x}) at \\textit{x} = 1.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": ""
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": ""
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": ""
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": ""
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MSQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Letf(x) be a piecewise function defined as:Which of the following statements is/are correct?",
+      "question_latex": "Let \\textit{f}(\\textit{x}) be a piecewise function defined as:\n\n\n\n\n\n\n\n\nWhich of the following statements is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.f(x) is discontinuous atx= 1, ∀.k.",
+          "latex": "\\textit{f}(\\textit{x}) is discontinuous at \\textit{x} = 1, ∀.\\textit{k}."
+        },
+        {
+          "option": "B",
+          "text": "B.Ifk= 2,f(x) is continuous atx= 1.",
+          "latex": "If \\textit{k} = 2, \\textit{f}(\\textit{x}) is continuous at \\textit{x} = 1."
+        },
+        {
+          "option": "C",
+          "text": "C.Left hand limit off(x) atx= 1 is 2, right hand limit is",
+          "latex": "Left hand limit of \\textit{f}(\\textit{x}) at \\textit{x} = 1 is 2, right hand limit is"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": ""
+        }
+      ],
+      "answer": "A,C,D",
+      "solution_text": "(a, c, d)(a) Function is continues from one side.",
+      "solution_latex": "(a, c, d)\n\\newline\n\n(a) Function is continues from one side."
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "",
+      "question_latex": "",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.1",
+          "latex": "1"
+        },
+        {
+          "option": "B",
+          "text": "B.-1",
+          "latex": "-1"
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.3",
+          "latex": "3"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}"
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Evaluate the limit:",
+      "question_latex": "Evaluate the limit:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": ""
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": ""
+        },
+        {
+          "option": "C",
+          "text": "C.0",
+          "latex": "0"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": ""
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}"
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "",
+      "question_latex": "",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.f(x) is continuous but not differentiable.",
+          "latex": "\\textit{f}(\\textit{x}) is continuous but not differentiable."
+        },
+        {
+          "option": "B",
+          "text": "B.f(x) andf′(x) both are continuous.",
+          "latex": "\\textit{f}(\\textit{x}) and \\textit{f} ′(\\textit{x}) both are continuous."
+        },
+        {
+          "option": "C",
+          "text": "C.f′(x) is continuous but not differentiable.",
+          "latex": "\\textit{f} ′(\\textit{x}) is continuous but not differentiable."
+        },
+        {
+          "option": "D",
+          "text": "D.f(x) is continuous butf′(x) is not continuous.",
+          "latex": "\\textit{f} (\\textit{x}) is continuous but \\textit{f} ′(\\textit{x}) is not continuous."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)"
+    },
+    {
+      "qnum": "10",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Find the number of points of new-differentiability of",
+      "question_latex": "Find the number of points of new-differentiability of",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.6",
+          "latex": "6"
+        },
+        {
+          "option": "B",
+          "text": "B.7",
+          "latex": "7"
+        },
+        {
+          "option": "C",
+          "text": "C.5",
+          "latex": "5"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Letis continuous and differentiable over (a, b), ∀a, b ∈ R – {0}.Then number of possible values ofkis",
+      "question_latex": "Let  is continuous and differentiable over (a, b), ∀a, b $\\in$ R -- \\{0\\}.\n\n\n\n\n\n\n\n\nThen number of possible values of \\textit{k} is",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.3",
+          "latex": "3"
+        },
+        {
+          "option": "B",
+          "text": "B.2",
+          "latex": "2"
+        },
+        {
+          "option": "C",
+          "text": "C.1",
+          "latex": "1"
+        },
+        {
+          "option": "D",
+          "text": "D.4",
+          "latex": "4"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "NAT",
+      "marks_right": "1.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0",
+      "question_text": "Letf(x) be a real-valued function defined in an open internal aroundx= a (except possibly atx= a).Consider the following statements:",
+      "question_latex": "Let \\textit{f}(\\textit{x}) be a real-valued function defined in an open internal around \\textit{x} = a (except possibly at \\textit{x} = a).\n\\newline\n\nConsider the following statements:",
+      "options": [],
+      "answer": "2",
+      "solution_text": "2",
+      "solution_latex": "2\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    },
+    {
+      "qnum": "13",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Leton the internal [–1, 1], is Rolle’s theorem applicable?",
+      "question_latex": "Let  on the internal [--1, 1], is Rolle's theorem applicable?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Yes andf′(c) = 0, c ∈ (–1, 1)",
+          "latex": "Yes and \\textit{f} ′(\\textit{c}) = 0, c $\\in$ (--1, 1)"
+        },
+        {
+          "option": "B",
+          "text": "B.No, becausef(–1) ≠f(1)",
+          "latex": "No, because \\textit{f} (--1) $\\ne$ \\textit{f} (1)"
+        },
+        {
+          "option": "C",
+          "text": "C.No, becausef(x) is not differentiable atx= 0",
+          "latex": "No, because \\textit{f}(\\textit{x}) is not differentiable at \\textit{x} = 0"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": ""
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0013.png}\\end{center}"
+    },
+    {
+      "qnum": "14",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Evaluate the limit:",
+      "question_latex": "Evaluate the limit:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.f(t) is continuous and limit exist att= –1.",
+          "latex": "\\textit{f}(\\textit{t}) is continuous and limit exist at \\textit{t} = --1."
+        },
+        {
+          "option": "B",
+          "text": "B.Left hand limit is 1 and right hand limit is –1.",
+          "latex": "Left hand limit is 1 and right hand limit is --1."
+        },
+        {
+          "option": "C",
+          "text": "C.The function is undefined att= –1, so limit does not exist.",
+          "latex": "The function is undefined at \\textit{t} = --1, so limit does not exist."
+        },
+        {
+          "option": "D",
+          "text": "D.f(t) is defined but limit does not exist att= –1.",
+          "latex": "\\textit{f}(\\textit{t}) is defined but limit does not exist at \\textit{t} = --1."
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0014.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0",
+      "question_text": "Let [x] be the greatest integer less than or equal tox.Then at which of the following points functionf(x) =xcos (π(x+ [x])) is discontinuous?",
+      "question_latex": "Let [\\textit{x}] be the greatest integer less than or equal to \\textit{x}.\n\\newline\n\nThen at which of the following points function \\textit{f}(\\textit{x}) = \\textit{x} cos ($\\pi$(\\textit{x} + [\\textit{x}])) is discontinuous?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.x= 1",
+          "latex": "\\textit{x} = 1"
+        },
+        {
+          "option": "B",
+          "text": "B.x= –1",
+          "latex": "\\textit{x} = --1"
+        },
+        {
+          "option": "C",
+          "text": "C.x= 0",
+          "latex": "\\textit{x} = 0"
+        },
+        {
+          "option": "D",
+          "text": "D.x= 2",
+          "latex": "\\textit{x} = 2"
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • Data Science & Artificial Intelligence • +2 / -0.66",
+      "question_text": "Consider a strictly increasing differentiable function f whose domain is real numbers, i.e. for anyx,y∈Rwith x < y thenf(x) <f(y). Consider any three numbersa,b,c, such thata<c<banda≠b≠c, following are two statements for this consideration:S1: There can be the situation wheref′(c) < 0.S2:f′(b) >f′(a) satisfied always.Which of the above statements are correct?",
+      "question_latex": "Consider a strictly increasing differentiable function f whose domain is real numbers, i.e. for any\n\\newline\n\n\\textit{x}, \\textit{y} $\\in$ \\textit{R} with x < y then \\textit{f}(\\textit{x}) < \\textit{f}(\\textit{y}). Consider any three numbers \\textit{a}, \\textit{b}, \\textit{c}, such that \\textit{a} < \\textit{c} < \\textit{b} and\n\\newline\n\n\\textit{a} $\\ne$ \\textit{b} $\\ne$ \\textit{c}, following are two statements for this consideration:\n\\newline\n\n\\textit{S}\\textsubscript{1} : There can be the situation where \\textit{f} ′(\\textit{c}) < 0.\n\\newline\n\n\\textit{S}\\textsubscript{2} : \\textit{f} ′(\\textit{b}) > \\textit{f} ′(\\textit{a}) satisfied always.\n\\newline\n\nWhich of the above statements are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.S1only",
+          "latex": "\\textit{S}\\textsubscript{1} only"
+        },
+        {
+          "option": "B",
+          "text": "B.S2only",
+          "latex": "\\textit{S}\\textsubscript{2} only"
+        },
+        {
+          "option": "C",
+          "text": "C.S1andS2both",
+          "latex": "\\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2} both"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0015.png}\\end{center}"
+    },
+    {
+      "qnum": "17",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the functionf(x) =x+ lnxand f is differentiable on (1,e) andf(x) is continuous on [1, e].Determine the c value using mean value theorem.",
+      "question_latex": "Consider the function \\textit{f}(\\textit{x}) = \\textit{x} + ln \\textit{x} and f is differentiable on (1, \\textit{e}) and \\textit{f}(\\textit{x}) is continuous on [1, e].\n\\newline\n\nDetermine the c value using mean value theorem.",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.e",
+          "latex": "\\textit{e}"
+        },
+        {
+          "option": "B",
+          "text": "B.e– 1",
+          "latex": "\\textit{e} -- 1"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": ""
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": ""
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0016.png}\\end{center}"
+    }
+  ]
+}

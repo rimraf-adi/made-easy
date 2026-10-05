@@ -1,0 +1,566 @@
+{
+  "num": 37,
+  "title": "Topicwise Test-16 Part Syllabus GATE 2026 DA Machine Learning (Part-3)",
+  "path": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE/MADE EASY/GATE_2026_+_GATE_2025_Online_Test_Series_Data_Science_and_AI/057_Topicwise Test-16 Part Syllabus GATE 2026 DA Machine Learning (Part-3).html",
+  "question_count": 17,
+  "image_count": 12,
+  "questions": [
+    {
+      "qnum": "1",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Multilayer Perceptron (MLP) is commonly used for:",
+      "question_latex": "Multilayer Perceptron (MLP) is commonly used for:",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Predicting continuous numerical outputs.",
+          "latex": "Predicting continuous numerical outputs."
+        },
+        {
+          "option": "B",
+          "text": "B.Classifying inputs into distinct categories.",
+          "latex": "Classifying inputs into distinct categories."
+        },
+        {
+          "option": "C",
+          "text": "C.Both predicting continuous values and classifying inputs, depending on the network design.",
+          "latex": "Both predicting continuous values and classifying inputs, depending on the network design."
+        },
+        {
+          "option": "D",
+          "text": "D.Neither predicting continuous values nor classifying inputs.",
+          "latex": "Neither predicting continuous values nor classifying inputs."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Multilayer Perceptrons can be designed to handle both regression and classification by adjustingthe output layer and activation functions. For regression, the output layer typically has a singleneuron with a linear activation, while for classification, it uses multiple neurons with nonlinearactivations like softmax.",
+      "solution_latex": "(c)\n\\newline\n\nMultilayer Perceptrons can be designed to handle both regression and classification by adjusting\n\\newline\n\nthe output layer and activation functions. For regression, the output layer typically has a single\n\\newline\n\nneuron with a linear activation, while for classification, it uses multiple neurons with nonlinear\n\\newline\n\nactivations like softmax."
+    },
+    {
+      "qnum": "2",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • Data Science & Artificial Intelligence • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: The feature selection method is more efficient than the feature extraction method.S2: The feature extraction method reduces the number of features compared to the original dataset.Which of the following is/are true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : The feature selection method is more efficient than the feature extraction method.\n\\newline\n\n\\textit{S}\\textsubscript{2} : The feature extraction method reduces the number of features compared to the original dataset.\n\\newline\n\nWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)• Feature selection is not always more efficient. Feature extraction (e.g., PCA) often performsbetter in high-dimensional data by capturing variance through new features. So,S1is incorrect.• Feature extraction reduces the number of features by transforming original features into fewermeaningful components. So,S2is correct.",
+      "solution_latex": "(b)\n\\newline\n\n$\\bullet$ Feature selection is not always more efficient. Feature extraction (e.g., PCA) often performs\n\\newline\n\nbetter in high-dimensional data by capturing variance through new features. So, \\textit{S}\\textsubscript{1} is incorrect.\n\\newline\n\n$\\bullet$ Feature extraction reduces the number of features by transforming original features into fewer\n\\newline\n\nmeaningful components. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "3",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +1 / -0.33",
+      "question_text": "Consider the following statements:S1: A multilayer perceptron uses a nonlinear activation function.S2: A single-layer perceptron uses a threshold function.Which of the following is/are true?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : A multilayer perceptron uses a nonlinear activation function.\n\\newline\n\n\\textit{S}\\textsubscript{2} : A single-layer perceptron uses a threshold function.\n\\newline\n\nWhich of the following is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)• Multilayer perceptrons (MLPs) must use nonlinear activation functions (like ReLU, sigmoid, or tanh) in their hidden layers. Without non-linearity, the entire network would collapse into a linear function, regardless of the number of layers. So,S1is incorrect.• The original single-layer perceptron (as introduced by Rosenblatt) uses a threshold activation function, often implemented as a step function (outputting 1 if weighted sum ≥ threshold, otherwise 0). This allows it to solve linearly separable problems. So,S2is correct.",
+      "solution_latex": "(c)\n\\newline\n\n$\\bullet$ Multilayer perceptrons (MLPs) must use nonlinear activation functions (like ReLU, sigmoid, or tanh) in their hidden layers. Without non-linearity, the entire network would collapse into a linear function, regardless of the number of layers. So, \\textit{S}\\textsubscript{1} is incorrect.\n\\newline\n\n$\\bullet$ The original single-layer perceptron (as introduced by Rosenblatt) uses a threshold activation function, often implemented as a step function (outputting 1 if weighted sum $\\ge$ threshold, otherwise 0). This allows it to solve linearly separable problems. So, \\textit{S}\\textsubscript{2} is correct."
+    },
+    {
+      "qnum": "4",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +1 / -0.33",
+      "question_text": "Which of the following methods is used for feature extraction in dimensionality reduction?",
+      "question_latex": "Which of the following methods is used for feature extraction in dimensionality reduction?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Principal Component Analysis (PCA)",
+          "latex": "Principal Component Analysis (PCA)"
+        },
+        {
+          "option": "B",
+          "text": "B.Forward Selection",
+          "latex": "Forward Selection"
+        },
+        {
+          "option": "C",
+          "text": "C.Backward Elimination",
+          "latex": "Backward Elimination"
+        },
+        {
+          "option": "D",
+          "text": "D.Lasso Regression",
+          "latex": "Lasso Regression"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Principal Component Analysis (PCA) is a feature extraction technique. It reduces the dimensionalityof the data by transforming original features into a new set of uncorrelated variables (principalcomponents), which retain most of the data variance.",
+      "solution_latex": "(a)\n\\newline\n\nPrincipal Component Analysis (PCA) is a feature extraction technique. It reduces the dimensionality\n\\newline\n\nof the data by transforming original features into a new set of uncorrelated variables (principal\n\\newline\n\ncomponents), which retain most of the data variance."
+    },
+    {
+      "qnum": "5",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +2 / -0.66",
+      "question_text": "Consider the following distance matrix below:Using agglomerative hierarchical clustering with single linkage.Which of the following is correct?",
+      "question_latex": "Consider the following distance matrix below:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0001.png}\\end{center}\n\n\n\n\nUsing agglomerative hierarchical clustering with single linkage.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0002.png}\\end{center}"
+        },
+        {
+          "option": "B",
+          "text": "B.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0003.png}\\end{center}"
+        },
+        {
+          "option": "C",
+          "text": "C.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0004.png}\\end{center}"
+        },
+        {
+          "option": "D",
+          "text": "D.",
+          "latex": "\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0005.png}\\end{center}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)",
+      "solution_latex": "(a)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0006.png}\\end{center}\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0007.png}\\end{center}"
+    },
+    {
+      "qnum": "6",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +1 / -0.33",
+      "question_text": "MatchList-IwithList-IIand select the correct answer using the codes given below the lists:",
+      "question_latex": "Match \\textbf{List-I} with \\textbf{List-II} and select the correct answer using the codes given below the lists:\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0008.png}\\end{center}",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.a",
+          "latex": "a"
+        },
+        {
+          "option": "B",
+          "text": "B.b",
+          "latex": "b"
+        },
+        {
+          "option": "C",
+          "text": "C.c",
+          "latex": "c"
+        },
+        {
+          "option": "D",
+          "text": "D.d",
+          "latex": "d"
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)",
+      "solution_latex": "(c)"
+    },
+    {
+      "qnum": "7",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +1 / -0.33",
+      "question_text": "Which of the following statements is true regarding the elbow method in K-means clustering?",
+      "question_latex": "Which of the following statements is true regarding the elbow method in K-means clustering?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.SSE always increases with increasing K.",
+          "latex": "SSE always increases with increasing K."
+        },
+        {
+          "option": "B",
+          "text": "B.SSE may fluctuate with increasing K depending on initial centroids.",
+          "latex": "SSE may fluctuate with increasing K depending on initial centroids."
+        },
+        {
+          "option": "C",
+          "text": "C.SSE always decreases with increasing K.",
+          "latex": "SSE always decreases with increasing K."
+        },
+        {
+          "option": "D",
+          "text": "D.The elbow point gives the highest value of SSE.",
+          "latex": "The elbow point gives the highest value of SSE."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)When the number of clusters K increases in K-means clustering, each cluster contains fewer points,making the points closer to their respective centroids. As a result, the Sum of Squared Errors(SSE) decreases because the overall distance between points and centroids reduces. Therefore,SSE never increases with higher values of K.",
+      "solution_latex": "(c)\n\\newline\n\nWhen the number of clusters K increases in K-means clustering, each cluster contains fewer points,\n\\newline\n\nmaking the points closer to their respective centroids. As a result, the Sum of Squared Errors\n\\newline\n\n(SSE) decreases because the overall distance between points and centroids reduces. Therefore,\n\\newline\n\nSSE never increases with higher values of K."
+    },
+    {
+      "qnum": "8",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +2 / -0.66",
+      "question_text": "Consider the following statements:S1: In neural networks, the learning rate controls the size of weight updates during training.S2: Backpropagation algorithm can work without an activation function.Which of the following is correct?",
+      "question_latex": "Consider the following statements:\n\\newline\n\n\\textit{S}\\textsubscript{1} : In neural networks, the learning rate controls the size of weight updates during training.\n\\newline\n\n\\textit{S}\\textsubscript{2} : Backpropagation algorithm can work without an activation function.\n\\newline\n\nWhich of the following is correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.OnlyS1",
+          "latex": "Only \\textit{S}\\textsubscript{1}"
+        },
+        {
+          "option": "B",
+          "text": "B.OnlyS2",
+          "latex": "Only \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "C",
+          "text": "C.BothS1andS2",
+          "latex": "Both \\textit{S}\\textsubscript{1} and \\textit{S}\\textsubscript{2}"
+        },
+        {
+          "option": "D",
+          "text": "D.NeitherS1norS2",
+          "latex": "Neither \\textit{S}\\textsubscript{1} nor \\textit{S}\\textsubscript{2}"
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)• In neural networks, the learning rate determines how large each step of weight adjustment is during training using gradient descent. A suitable learning rate helps the model converge effectively. So,S1is correct.• Without an activation function, a neural network becomes a linear model, and backpropagation cannot learn non-linear patterns. So,S2is incorrect.",
+      "solution_latex": "(a)\n\\newline\n\n$\\bullet$ In neural networks, the learning rate determines how large each step of weight adjustment is during training using gradient descent. A suitable learning rate helps the model converge effectively. So, \\textit{S}\\textsubscript{1} is correct.\n\\newline\n\n$\\bullet$ Without an activation function, a neural network becomes a linear model, and backpropagation cannot learn non-linear patterns. So, \\textit{S}\\textsubscript{2} is incorrect."
+    },
+    {
+      "qnum": "9",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +1 / -0.33",
+      "question_text": "Which of the following is true?",
+      "question_latex": "Which of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Agglomerative clustering does not require a distance measure.",
+          "latex": "Agglomerative clustering does not require a distance measure."
+        },
+        {
+          "option": "B",
+          "text": "B.Agglomerative clustering requires recursive splitting of clusters.",
+          "latex": "Agglomerative clustering requires recursive splitting of clusters."
+        },
+        {
+          "option": "C",
+          "text": "C.Agglomerative clustering is generally faster than divisive clustering for large datasets.",
+          "latex": "Agglomerative clustering is generally faster than divisive clustering for large datasets."
+        },
+        {
+          "option": "D",
+          "text": "D.Agglomerative clustering starts with one cluster and ends with many clusters.",
+          "latex": "Agglomerative clustering starts with one cluster and ends with many clusters."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)Agglomerative clustering is often faster than divisive clustering because it starts with many smallclusters and merges them step-by-step, while divisive starts with one big cluster and splitsrecursively, which can be more computationally expensive.",
+      "solution_latex": "(c)\n\\newline\n\nAgglomerative clustering is often faster than divisive clustering because it starts with many small\n\\newline\n\nclusters and merges them step-by-step, while divisive starts with one big cluster and splits\n\\newline\n\nrecursively, which can be more computationally expensive."
+    },
+    {
+      "qnum": "10",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +2 / -0",
+      "question_text": "Which of the following is/are true about agglomerative clustering?",
+      "question_latex": "Which of the following is/are true about agglomerative clustering?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.It requires the number of clusters to be specified before the algorithm starts.",
+          "latex": "It requires the number of clusters to be specified before the algorithm starts."
+        },
+        {
+          "option": "B",
+          "text": "B.It can be visualized using a dendrogram.",
+          "latex": "It can be visualized using a dendrogram."
+        },
+        {
+          "option": "C",
+          "text": "C.It merges the two most similar clusters at each step.",
+          "latex": "It merges the two most similar clusters at each step."
+        },
+        {
+          "option": "D",
+          "text": "D.It guarantees optimal clustering for all datasets.",
+          "latex": "It guarantees optimal clustering for all datasets."
+        }
+      ],
+      "answer": "B,C",
+      "solution_text": "(b, c)• Agglomerative clustering does NOT require the number of clusters to be specified beforestarting. It starts with all points as individual clusters and merges step by step; you can cutthe dendrogram at any level to get the desired number of clusters. So, option (a) is false.• Agglomerative clustering can be visualized using a dendrogram, which shows the hierarchyof cluster merges. So, option (b) is true.• At each step, it merges the two most similar (closest) clusters based on the chosen linkage/distance metric. So, option (c) is correct.• It is a greedy, hierarchical method and does NOT guarantee optimal clustering for all datasets.So, option (d) is correct.",
+      "solution_latex": "(b, c)\n\\newline\n\n$\\bullet$ Agglomerative clustering does NOT require the number of clusters to be specified before\n\\newline\n\nstarting. It starts with all points as individual clusters and merges step by step; you can cut\n\\newline\n\nthe dendrogram at any level to get the desired number of clusters. So, option (a) is false.\n\\newline\n\n$\\bullet$ Agglomerative clustering can be visualized using a dendrogram, which shows the hierarchy\n\\newline\n\nof cluster merges. So, option (b) is true.\n\\newline\n\n$\\bullet$ At each step, it merges the two most similar (closest) clusters based on the chosen linkage/\n\\newline\n\ndistance metric. So, option (c) is correct.\n\\newline\n\n$\\bullet$ It is a greedy, hierarchical method and does NOT guarantee optimal clustering for all datasets.\n\\newline\n\nSo, option (d) is correct."
+    },
+    {
+      "qnum": "11",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +2 / -0.66",
+      "question_text": "Consider the following dataset divided into 2 clusters by using initial centroidk1= 10 andk2= 25.Data points: [3, 12, 15, 22, 28, 30, 8, 17, 20]After the 2nditeration of k-means clustering.Which of the following is the correct assignment of data points to cluster?",
+      "question_latex": "Consider the following dataset divided into 2 clusters by using initial centroid \\textit{k}\\textsubscript{1} = 10 and \\textit{k}\\textsubscript{2} = 25.\n\\newline\n\nData points: [3, 12, 15, 22, 28, 30, 8, 17, 20]\n\\newline\n\nAfter the 2\\textsuperscript{nd} iteration of k-means clustering.\n\\newline\n\nWhich of the following is the correct assignment of data points to cluster?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.k1: [3, 12, 15, 8],k2: [17, 22, 28, 30]",
+          "latex": "\\textit{k}\\textsubscript{1} : [3, 12, 15, 8], \\textit{k}\\textsubscript{2} : [17, 22, 28, 30]"
+        },
+        {
+          "option": "B",
+          "text": "B.k1: [3, 12, 15, 8, 17],k2: [22, 28, 30, 20]",
+          "latex": "\\textit{k}\\textsubscript{1} : [3, 12, 15, 8, 17], \\textit{k}\\textsubscript{2} : [22, 28, 30, 20]"
+        },
+        {
+          "option": "C",
+          "text": "C.k1: [3, 12, 15, 22, 8],k2: [17, 28, 30, 20]",
+          "latex": "\\textit{k}\\textsubscript{1} : [3, 12, 15, 22, 8], \\textit{k}\\textsubscript{2} : [17, 28, 30, 20]"
+        },
+        {
+          "option": "D",
+          "text": "D.None of these",
+          "latex": "None of these"
+        }
+      ],
+      "answer": "B",
+      "solution_text": "(b)",
+      "solution_latex": "(b)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0009.png}\\end{center}"
+    },
+    {
+      "qnum": "12",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +1 / -0.33",
+      "question_text": "Which of the following is true?",
+      "question_latex": "Which of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.In a feedforward neural network, information can flow in both directions between layers.",
+          "latex": "In a feedforward neural network, information can flow in both directions between layers."
+        },
+        {
+          "option": "B",
+          "text": "B.A feedforward neural network may contain feedback connections and cycles.",
+          "latex": "A feedforward neural network may contain feedback connections and cycles."
+        },
+        {
+          "option": "C",
+          "text": "C.A feedforward neural network processes inputs in one direction and does not contain cycles.",
+          "latex": "A feedforward neural network processes inputs in one direction and does not contain cycles."
+        },
+        {
+          "option": "D",
+          "text": "D.Feedforward networks always use the sigmoid activation function.",
+          "latex": "Feedforward networks always use the sigmoid activation function."
+        }
+      ],
+      "answer": "C",
+      "solution_text": "(c)A feedforward neural network passes data from input to output in one direction only, withoutany loops or cycles. It differs from recurrent networks, which allow feedback connections.",
+      "solution_latex": "(c)\n\\newline\n\nA feedforward neural network passes data from input to output in one direction only, without\n\\newline\n\nany loops or cycles. It differs from recurrent networks, which allow feedback connections."
+    },
+    {
+      "qnum": "13",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +2 / -0",
+      "question_text": "Which of the following statements is/are true?",
+      "question_latex": "Which of the following statements is/are true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Single linkage clustering focuses on the shortest distance.",
+          "latex": "Single linkage clustering focuses on the shortest distance."
+        },
+        {
+          "option": "B",
+          "text": "B.Single linkage clustering focuses on the longest distance.",
+          "latex": "Single linkage clustering focuses on the longest distance."
+        },
+        {
+          "option": "C",
+          "text": "C.Complete linkage clustering focuses on the shortest distance.",
+          "latex": "Complete linkage clustering focuses on the shortest distance."
+        },
+        {
+          "option": "D",
+          "text": "D.Complete linkage clustering focuses on the longest distance.",
+          "latex": "Complete linkage clustering focuses on the longest distance."
+        }
+      ],
+      "answer": "A,D",
+      "solution_text": "(a, d)",
+      "solution_latex": "(a, d)"
+    },
+    {
+      "qnum": "14",
+      "qtype": "NAT",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +2 / -0",
+      "question_text": "Consider an MLP model with two hidden layers and one output layer. The first hidden layer has 10 neurons, the second hidden layer has 6 neurons, and the output layer has 2 neurons. The input to the MLP is a 5-dimensional vector. Each neuron is fully connected to every neuron in the previous layer, and a bias term is included for each neuron.Calculate the total number of trainable parameters in this MLP model.",
+      "question_latex": "Consider an MLP model with two hidden layers and one output layer. The first hidden layer has 10 neurons, the second hidden layer has 6 neurons, and the output layer has 2 neurons. The input to the MLP is a 5-dimensional vector. Each neuron is fully connected to every neuron in the previous layer, and a bias term is included for each neuron.\n\\newline\n\nCalculate the total number of trainable parameters in this MLP model.",
+      "options": [],
+      "answer": "140",
+      "solution_text": "140",
+      "solution_latex": "140\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0010.png}\\end{center}"
+    },
+    {
+      "qnum": "15",
+      "qtype": "MCQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.66",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +2 / -0.66",
+      "question_text": "Consider the following dataset:{20, 3, 17, 8, 25, 1, 10, 12}The initial centroid fork-mean clustering are chosen ask1= 3 andk2= 20.After one iteration of thek-means algorithm.What are the centroid values?",
+      "question_latex": "Consider the following dataset:\n\\newline\n\n\\{20, 3, 17, 8, 25, 1, 10, 12\\}\n\\newline\n\nThe initial centroid for \\textit{k}-mean clustering are chosen as \\textit{k}\\textsubscript{1} = 3 and \\textit{k}\\textsubscript{2} = 20.\n\\newline\n\nAfter one iteration of the \\textit{k}-means algorithm.\n\\newline\n\nWhat are the centroid values?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.(5.5, 20.5)",
+          "latex": "(5.5, 20.5)"
+        },
+        {
+          "option": "B",
+          "text": "B.(6, 21)",
+          "latex": "(6, 21)"
+        },
+        {
+          "option": "C",
+          "text": "C.(7, 20)",
+          "latex": "(7, 20)"
+        },
+        {
+          "option": "D",
+          "text": "D.(5.5, 18.5)",
+          "latex": "(5.5, 18.5)"
+        }
+      ],
+      "answer": "D",
+      "solution_text": "(d)",
+      "solution_latex": "(d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0011.png}\\end{center}"
+    },
+    {
+      "qnum": "16",
+      "qtype": "MCQ",
+      "marks_right": "1.0",
+      "marks_wrong": "0.33",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +1 / -0.33",
+      "question_text": "Which of the following is true?",
+      "question_latex": "Which of the following is true?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.Divisive clustering requires a linkage criterion to decide splits.",
+          "latex": "Divisive clustering requires a linkage criterion to decide splits."
+        },
+        {
+          "option": "B",
+          "text": "B.Divisive clustering is faster than agglomerative clustering in all cases.",
+          "latex": "Divisive clustering is faster than agglomerative clustering in all cases."
+        },
+        {
+          "option": "C",
+          "text": "C.Divisive clustering builds clusters by merging nearest points.",
+          "latex": "Divisive clustering builds clusters by merging nearest points."
+        },
+        {
+          "option": "D",
+          "text": "D.Divisive clustering cannot handle large datasets.",
+          "latex": "Divisive clustering cannot handle large datasets."
+        }
+      ],
+      "answer": "A",
+      "solution_text": "(a)Divisive clustering needs a clear criterion to decide how to split clusters at each step. This couldbe based on distance measures or other dissimilarity metrics, similar to how linkage criteriaguide agglomerative clustering.",
+      "solution_latex": "(a)\n\\newline\n\nDivisive clustering needs a clear criterion to decide how to split clusters at each step. This could\n\\newline\n\nbe based on distance measures or other dissimilarity metrics, similar to how linkage criteria\n\\newline\n\nguide agglomerative clustering."
+    },
+    {
+      "qnum": "17",
+      "qtype": "MSQ",
+      "marks_right": "2.0",
+      "marks_wrong": "0.0",
+      "tags": "Technical • COMPUTER SCIENCE & IT • +2 / -0",
+      "question_text": "Which of the following is/are correct?",
+      "question_latex": "Which of the following is/are correct?",
+      "options": [
+        {
+          "option": "A",
+          "text": "A.The K-means clustering algorithm is more efficient than the Hierarchical clustering algorithm.",
+          "latex": "The K-means clustering algorithm is more efficient than the Hierarchical clustering algorithm."
+        },
+        {
+          "option": "B",
+          "text": "B.The optimal value ofkin the K-means clustering algorithm lies in the range 1 <k< N.",
+          "latex": "The optimal value of \\textit{k} in the K-means clustering algorithm lies in the range 1 < \\textit{k} < N."
+        },
+        {
+          "option": "C",
+          "text": "C.The K-means clustering algorithm is based on minimizing the dissimilarity between data points using Manhattan distance.",
+          "latex": "The K-means clustering algorithm is based on minimizing the dissimilarity between data points using Manhattan distance."
+        },
+        {
+          "option": "D",
+          "text": "D.In the K-means algorithm, as the value of k increases, the sum of squared errors tends to decrease significantly.",
+          "latex": "In the K-means algorithm, as the value of k increases, the sum of squared errors tends to decrease significantly."
+        }
+      ],
+      "answer": "A,B,D",
+      "solution_text": "(a, b, d)",
+      "solution_latex": "(a, b, d)\n\n\n\n\n\n\n\\begin{center}\\includegraphics[max width=0.85\\linewidth,max height=7.5cm]{images/img_0012.png}\\end{center}"
+    }
+  ]
+}

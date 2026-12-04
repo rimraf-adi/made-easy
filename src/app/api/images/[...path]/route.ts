@@ -22,13 +22,21 @@ export async function GET(
     return new NextResponse("Forbidden", { status: 403 });
   }
 
-  const resolved = path.resolve(ROOT_DIR, ...segments);
-  const branchRoot = path.resolve(ROOT_DIR, branch);
+  if (process.env.VERCEL) {
+    const encoded = segments.map((s) => encodeURIComponent(s)).join("/");
+    return NextResponse.redirect(`${GITHUB_RAW_BASE}/${encoded}`, 302);
+  }
+
+  const resolved = path.resolve(/*turbopackIgnore: true*/ ROOT_DIR, ...segments);
+  const branchRoot = path.resolve(/*turbopackIgnore: true*/ ROOT_DIR, branch);
   if (!resolved.startsWith(branchRoot + path.sep)) {
     return new NextResponse("Forbidden", { status: 403 });
   }
 
-  if (!fs.existsSync(resolved) || !fs.statSync(resolved).isFile()) {
+  if (
+    !fs.existsSync(/*turbopackIgnore: true*/ resolved) ||
+    !fs.statSync(/*turbopackIgnore: true*/ resolved).isFile()
+  ) {
     const encoded = segments.map((s) => encodeURIComponent(s)).join("/");
     return NextResponse.redirect(`${GITHUB_RAW_BASE}/${encoded}`, 302);
   }
@@ -45,7 +53,7 @@ export async function GET(
             ? "image/webp"
             : "application/octet-stream";
 
-  const buffer = fs.readFileSync(resolved);
+  const buffer = fs.readFileSync(/*turbopackIgnore: true*/ resolved);
   return new NextResponse(buffer, {
     status: 200,
     headers: {

@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import catalogData from "@/data/catalog.json";
 import {
   computeClientAnalytics,
   getAttemptStatsByTest,
@@ -40,10 +41,10 @@ const CATEGORIES: ("All" | TestCategory)[] = [
 ];
 
 export default function CatalogPage() {
-  const [tests, setTests] = useState<TestSummary[]>([]);
+  const [tests] = useState<TestSummary[]>(catalogData as TestSummary[]);
   const [attemptStats, setAttemptStats] = useState<Record<string, AttemptStat>>({});
   const [analytics, setAnalytics] = useState<AnalyticsSummary | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [loading] = useState(false);
 
   const [branch, setBranch] = useState<"ALL" | Branch>("ALL");
   const [year, setYear] = useState<"ALL" | Year>("ALL");
@@ -55,13 +56,6 @@ export default function CatalogPage() {
     const localAttempts = getClientAttempts();
     setAttemptStats(getAttemptStatsByTest(localAttempts));
     setAnalytics(computeClientAnalytics(localAttempts));
-
-    fetch("/api/tests")
-      .then((r) => r.json())
-      .then((testsData) => {
-        setTests(testsData.tests || []);
-      })
-      .finally(() => setLoading(false));
   }, []);
 
   const filtered = useMemo(() => {

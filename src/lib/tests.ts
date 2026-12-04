@@ -37,79 +37,8 @@ function estimateDurationMinutes(questionCount: number, category: TestCategory):
   return Math.max(30, Math.round(questionCount * 2.7));
 }
 
-const globalForCatalog = globalThis as unknown as {
-  __testCatalog?: TestSummary[];
-};
-
 export function getTestCatalog(): TestSummary[] {
-  if (globalForCatalog.__testCatalog) {
-    return globalForCatalog.__testCatalog;
-  }
-
-  const hasLocalData =
-    fs.existsSync(path.join(ROOT_DIR, "DA")) || fs.existsSync(path.join(ROOT_DIR, "EC"));
-
-  if (!hasLocalData) {
-    globalForCatalog.__testCatalog = staticCatalog as TestSummary[];
-    return globalForCatalog.__testCatalog;
-  }
-
-  const catalog: TestSummary[] = [];
-
-  for (const branch of BRANCHES) {
-    for (const year of YEARS) {
-      const yearDir = path.join(ROOT_DIR, branch, year);
-      if (!fs.existsSync(yearDir)) continue;
-
-      const folders = fs
-        .readdirSync(yearDir, { withFileTypes: true })
-        .filter((d) => d.isDirectory())
-        .map((d) => d.name)
-        .sort();
-
-      for (const folder of folders) {
-        const testJsonPath = path.join(yearDir, folder, "test.json");
-        if (!fs.existsSync(testJsonPath)) continue;
-
-        try {
-          const raw = JSON.parse(fs.readFileSync(testJsonPath, "utf-8")) as RawTestJson;
-          const title = raw.title || folder.replace(/_/g, " ");
-          const category = detectCategory(title);
-          const questions = raw.questions || [];
-          const totalMarks = questions.reduce(
-            (sum, q) => sum + (parseFloat(q.marks_right) || 1),
-            0
-          );
-          const subjectsSet = new Set<string>();
-          for (const q of questions) {
-            const { subject } = parseTags(q.tags, title);
-            subjectsSet.add(subject);
-          }
-
-          catalog.push({
-            id: `${branch}/${year}/${folder}`,
-            branch,
-            year,
-            folder,
-            num: raw.num || 0,
-            title,
-            category,
-            questionCount: raw.question_count || questions.length,
-            imageCount: raw.image_count || 0,
-            totalMarks: Math.round(totalMarks * 100) / 100,
-            durationMinutes: estimateDurationMinutes(questions.length, category),
-            subjects: Array.from(subjectsSet),
-          });
-        } catch {
-          // Skip malformed test.json
-        }
-      }
-    }
-  }
-
-  globalForCatalog.__testCatalog =
-    catalog.length > 0 ? catalog : (staticCatalog as TestSummary[]);
-  return globalForCatalog.__testCatalog;
+  return staticCatalog as TestSummary[];
 }
 
 export async function getTestById(
@@ -130,11 +59,17 @@ export async function getTestById(
   }
 
   let raw: RawTestJson | null = null;
-  const testJsonPath = path.join(ROOT_DIR, branch, year, folder, "test.json");
 
-  if (fs.existsSync(testJsonPath)) {
-    raw = JSON.parse(fs.readFileSync(testJsonPath, "utf-8")) as RawTestJson;
-  } else {
+  if (!process.env.VERCEL) {
+    const testJsonPath = path.join(/*turbopackIgnore: true*/ ROOT_DIR, branch, year, folder, "test.json");
+    if (fs.existsSync(/*turbopackIgnore: true*/ testJsonPath)) {
+      raw = JSON.parse(
+        fs.readFileSync(/*turbopackIgnore: true*/ testJsonPath, "utf-8")
+      ) as RawTestJson;
+    }
+  }
+
+  if (!raw) {
     const rawUrl = `${GITHUB_RAW_BASE}/${branch}/${year}/${encodeURIComponent(folder)}/test.json`;
     const res = await fetch(rawUrl, { next: { revalidate: 3600 } });
     if (!res.ok) return null;

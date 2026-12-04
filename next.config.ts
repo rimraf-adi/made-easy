@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   outputFileTracingExcludes: {
-    "*": ["./DA/**", "./EC/**"],
+    "/**": ["./DA/**", "./EC/**"],
   },
 };
 

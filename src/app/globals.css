@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+:root {
+  --bg-canvas: #f5f7fa;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --gate-blue: #2b78e4;
+  --gate-blue-dark: #1d5fc2;
+  --gate-header: #2d343e;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Rendered LaTeX & inline/block images */
+.latex-content {
+  line-height: 1.65;
+  word-break: break-word;
+}
+
+.latex-content .inline-math-img {
+  display: inline-block;
+  vertical-align: middle;
+  max-height: 2.2em;
+  width: auto;
+  margin: 0 2px;
+}
+
+.latex-content .block-img-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 12px 0;
+}
+
+.latex-content .block-img {
+  max-width: min(100%, 560px);
+  max-height: 360px;
+  height: auto;
+  width: auto;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  padding: 4px;
+}
+
+.latex-content .katex-display-wrap {
+  margin: 10px 0;
+  overflow-x: auto;
+}
+
+/* GATE TCS iON Question Palette Shapes */
+.gate-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 13px;
+  user-select: none;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.gate-badge:hover {
+  transform: translateY(-1px);
+}
+
+.gate-badge-not-visited {
+  background: #e5e7eb;
+  color: #1f2937;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+.gate-badge-not-answered {
+  background: #e14d2a;
+  color: #ffffff;
+  clip-path: polygon(0 0, 100% 0, 100% 72%, 50% 100%, 0 72%);
+}
+
+.gate-badge-answered {
+  background: #38a13c;
+  color: #ffffff;
+  clip-path: polygon(0 28%, 50% 0, 100% 28%, 100% 100%, 0 100%);
+}
+
+.gate-badge-marked {
+  background: #6b4fbb;
+  color: #ffffff;
+  border-radius: 9999px;
+}
+
+.gate-badge-answered-marked {
+  background: #6b4fbb;
+  color: #ffffff;
+  border-radius: 9999px;
+}
+
+.gate-badge-answered-marked::after {
+  content: "";
+  position: absolute;
+  bottom: 1px;
+  right: 1px;
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: #38a13c;
+  border: 1.5px solid #ffffff;
+}

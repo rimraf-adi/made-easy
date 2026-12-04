@@ -10,7 +10,7 @@ export async function GET(
   const mode = req.nextUrl.searchParams.get("mode");
   const includeSolutions = mode === "practice" || req.nextUrl.searchParams.get("solutions") === "1";
 
-  const test = getTestById(id, includeSolutions);
+  const test = await getTestById(id, includeSolutions);
   if (!test) {
     return NextResponse.json({ error: "Test not found" }, { status: 404 });
   }

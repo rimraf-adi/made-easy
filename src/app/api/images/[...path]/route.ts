@@ -4,6 +4,9 @@ import path from "path";
 
 const ROOT_DIR = process.cwd();
 const ALLOWED_BRANCHES = new Set(["DA", "EC"]);
+const GITHUB_RAW_BASE =
+  process.env.GITHUB_RAW_BASE ||
+  "https://raw.githubusercontent.com/rimraf-adi/made-easy/main";
 
 export async function GET(
   _req: NextRequest,
@@ -26,7 +29,8 @@ export async function GET(
   }
 
   if (!fs.existsSync(resolved) || !fs.statSync(resolved).isFile()) {
-    return new NextResponse("Not found", { status: 404 });
+    const encoded = segments.map((s) => encodeURIComponent(s)).join("/");
+    return NextResponse.redirect(`${GITHUB_RAW_BASE}/${encoded}`, 302);
   }
 
   const ext = path.extname(resolved).toLowerCase();

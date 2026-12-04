@@ -5,6 +5,7 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import LatexRenderer from "@/components/LatexRenderer";
+import { getClientAttemptById } from "@/lib/clientStorage";
 import { ClientQuestion, QuestionResult, TestAttempt } from "@/lib/types";
 import {
   ArrowLeft,
@@ -36,11 +37,16 @@ export default function ResultPage() {
 
   useEffect(() => {
     if (!attemptId) return;
-    fetch(`/api/attempts/${attemptId}`)
+    const localAttempt = getClientAttemptById(attemptId);
+    if (!localAttempt) {
+      setLoading(false);
+      return;
+    }
+    setAttempt(localAttempt);
+    fetch(`/api/tests/${localAttempt.testId}?solutions=1`)
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (data) {
-          setAttempt(data.attempt);
           setQuestions(data.questions || []);
         }
       })

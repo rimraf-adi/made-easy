@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import staticCatalog from "@/data/catalog.json";
 import {
   Branch,
   ClientQuestion,
@@ -13,6 +14,9 @@ import { parseTags } from "./evaluator";
 const ROOT_DIR = process.cwd();
 const BRANCHES: Branch[] = ["DA", "EC"];
 const YEARS: Year[] = ["gate_2026", "gate_2025"];
+const GITHUB_RAW_BASE =
+  process.env.GITHUB_RAW_BASE ||
+  "https://raw.githubusercontent.com/rimraf-adi/made-easy/main";
 
 function detectCategory(title: string): TestCategory {
   const lower = title.toLowerCase();
@@ -39,6 +43,14 @@ const globalForCatalog = globalThis as unknown as {
 
 export function getTestCatalog(): TestSummary[] {
   if (globalForCatalog.__testCatalog) {
+    return globalForCatalog.__testCatalog;
+  }
+
+  const hasLocalData =
+    fs.existsSync(path.join(ROOT_DIR, "DA")) || fs.existsSync(path.join(ROOT_DIR, "EC"));
+
+  if (!hasLocalData) {
+    globalForCatalog.__testCatalog = staticCatalog as TestSummary[];
     return globalForCatalog.__testCatalog;
   }
 
@@ -95,14 +107,15 @@ export function getTestCatalog(): TestSummary[] {
     }
   }
 
-  globalForCatalog.__testCatalog = catalog;
-  return catalog;
+  globalForCatalog.__testCatalog =
+    catalog.length > 0 ? catalog : (staticCatalog as TestSummary[]);
+  return globalForCatalog.__testCatalog;
 }
 
-export function getTestById(
+export async function getTestById(
   id: string,
   includeSolutions = false
-): { summary: TestSummary; questions: ClientQuestion[] } | null {
+): Promise<{ summary: TestSummary; questions: ClientQuestion[] } | null> {
   const parts = id.split("/").filter(Boolean);
   if (parts.length !== 3) return null;
 
@@ -116,10 +129,18 @@ export function getTestById(
     return null;
   }
 
+  let raw: RawTestJson | null = null;
   const testJsonPath = path.join(ROOT_DIR, branch, year, folder, "test.json");
-  if (!fs.existsSync(testJsonPath)) return null;
 
-  const raw = JSON.parse(fs.readFileSync(testJsonPath, "utf-8")) as RawTestJson;
+  if (fs.existsSync(testJsonPath)) {
+    raw = JSON.parse(fs.readFileSync(testJsonPath, "utf-8")) as RawTestJson;
+  } else {
+    const rawUrl = `${GITHUB_RAW_BASE}/${branch}/${year}/${encodeURIComponent(folder)}/test.json`;
+    const res = await fetch(rawUrl, { next: { revalidate: 3600 } });
+    if (!res.ok) return null;
+    raw = (await res.json()) as RawTestJson;
+  }
+
   const title = raw.title || folder.replace(/_/g, " ");
   const category = detectCategory(title);
   const rawQuestions = raw.questions || [];

@@ -1,29 +1,23 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getTestById } from "@/lib/tests";
 import { evaluateAnswer } from "@/lib/evaluator";
-import { getAllAttempts, saveAttempt } from "@/lib/storage";
 import { QuestionResult, TestAttempt } from "@/lib/types";
 import crypto from "crypto";
-
-export async function GET() {
-  const attempts = getAllAttempts().map(({ questionResults: _qr, ...rest }) => rest);
-  return NextResponse.json({ attempts });
-}
 
 interface SubmitPayload {
   testId: string;
   mode: "exam" | "practice";
   startedAt: string;
   timeTakenSec: number;
-  answers: Record<string, string>; // qnum -> answer
-  timeSpent: Record<string, number>; // qnum -> seconds
-  marked: Record<string, boolean>; // qnum -> markedForReview
+  answers: Record<string, string>;
+  timeSpent: Record<string, number>;
+  marked: Record<string, boolean>;
 }
 
 export async function POST(req: NextRequest) {
   try {
     const body = (await req.json()) as SubmitPayload;
-    const test = getTestById(body.testId, true);
+    const test = await getTestById(body.testId, true);
     if (!test) {
       return NextResponse.json({ error: "Test not found" }, { status: 404 });
     }
@@ -109,10 +103,9 @@ export async function POST(req: NextRequest) {
       questionResults,
     };
 
-    saveAttempt(attempt);
     return NextResponse.json({ attempt }, { status: 201 });
   } catch (err) {
-    console.error("Error submitting attempt:", err);
-    return NextResponse.json({ error: "Failed to submit test attempt" }, { status: 500 });
+    console.error("Error grading attempt:", err);
+    return NextResponse.json({ error: "Failed to grade test attempt" }, { status: 500 });
   }
 }

@@ -3,6 +3,11 @@
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import {
+  computeClientAnalytics,
+  getAttemptStatsByTest,
+  getClientAttempts,
+} from "@/lib/clientStorage";
 import { AnalyticsSummary, Branch, TestCategory, TestSummary, Year } from "@/lib/types";
 import {
   Award,
@@ -47,14 +52,14 @@ export default function CatalogPage() {
   const [search, setSearch] = useState("");
 
   useEffect(() => {
-    Promise.all([
-      fetch("/api/tests").then((r) => r.json()),
-      fetch("/api/analytics").then((r) => r.json()),
-    ])
-      .then(([testsData, analyticsData]) => {
+    const localAttempts = getClientAttempts();
+    setAttemptStats(getAttemptStatsByTest(localAttempts));
+    setAnalytics(computeClientAnalytics(localAttempts));
+
+    fetch("/api/tests")
+      .then((r) => r.json())
+      .then((testsData) => {
         setTests(testsData.tests || []);
-        setAttemptStats(testsData.attemptStats || {});
-        setAnalytics(analyticsData || null);
       })
       .finally(() => setLoading(false));
   }, []);

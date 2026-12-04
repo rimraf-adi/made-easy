@@ -5,6 +5,12 @@ import { useParams, useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import LatexRenderer from "@/components/LatexRenderer";
 import ScientificCalculator from "@/components/ScientificCalculator";
+import {
+  clearDraft,
+  loadDraft,
+  saveClientAttempt,
+  saveDraft,
+} from "@/lib/clientStorage";
 import { ClientQuestion, QuestionPaletteStatus, TestSummary } from "@/lib/types";
 import { evaluateAnswer } from "@/lib/evaluator";
 import {
@@ -71,9 +77,23 @@ export default function TestSimulatorPage() {
       .then((data) => {
         setSummary(data.summary);
         setQuestions(data.questions || []);
-        setSecondsLeft((data.summary?.durationMinutes || 180) * 60);
-        if (data.questions?.[0]) {
-          setVisited({ [data.questions[0].qnum]: true });
+        const defaultSec = (data.summary?.durationMinutes || 180) * 60;
+        const draft = data.summary?.id ? loadDraft(data.summary.id, mode) : null;
+        if (draft) {
+          setAnswers(draft.answers || {});
+          setVisited(draft.visited || {});
+          setMarked(draft.marked || {});
+          setTimeSpent(draft.timeSpent || {});
+          setCurrentIdx(draft.currentIdx || 0);
+          setSecondsLeft(
+            typeof draft.secondsLeft === "number" ? draft.secondsLeft : defaultSec
+          );
+          setElapsedSec(draft.elapsedSec || 0);
+        } else {
+          setSecondsLeft(defaultSec);
+          if (data.questions?.[0]) {
+            setVisited({ [data.questions[0].qnum]: true });
+          }
         }
       })
       .catch((err) => setError(err.message || "Error loading test"))
@@ -108,6 +128,8 @@ export default function TestSimulatorPage() {
       });
       const data = await res.json();
       if (res.ok && data.attempt?.id) {
+        saveClientAttempt(data.attempt);
+        clearDraft(summary.id, mode);
         router.push(`/results/${data.attempt.id}`);
       } else {
         setSubmitting(false);
@@ -118,6 +140,21 @@ export default function TestSimulatorPage() {
       alert("Network error while submitting.");
     }
   }, [summary, submitting, mode, startedAt, elapsedSec, answers, timeSpent, marked, router]);
+
+  // Auto-save exam draft to localStorage
+  useEffect(() => {
+    if (loading || !summary || submitting) return;
+    saveDraft(summary.id, mode, {
+      answers,
+      visited,
+      marked,
+      timeSpent,
+      currentIdx,
+      secondsLeft,
+      elapsedSec,
+      updatedAt: new Date().toISOString(),
+    });
+  }, [loading, summary, submitting, mode, answers, visited, marked, currentIdx, secondsLeft, elapsedSec, timeSpent]);
 
   // Countdown + per-question time tracking
   useEffect(() => {

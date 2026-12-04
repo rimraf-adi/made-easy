@@ -1,17 +1,26 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import {
+  computeClientAnalytics,
+  deleteClientAttempt,
+  exportAttemptsJson,
+  getClientAttempts,
+  importAttemptsJson,
+} from "@/lib/clientStorage";
 import { AnalyticsSummary } from "@/lib/types";
 import {
   Award,
   BarChart3,
   Clock,
+  Download,
   Flame,
   Target,
   Trash2,
   TrendingUp,
+  Upload,
 } from "lucide-react";
 
 function formatStudyTime(sec: number): string {
@@ -25,24 +34,50 @@ export default function AnalyticsPage() {
   const [branch, setBranch] = useState<"ALL" | "DA" | "EC">("ALL");
   const [data, setData] = useState<AnalyticsSummary | null>(null);
   const [loading, setLoading] = useState(true);
+  const [importMsg, setImportMsg] = useState<string | null>(null);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   const loadAnalytics = (b: "ALL" | "DA" | "EC") => {
     setLoading(true);
-    const qs = b === "ALL" ? "" : `?branch=${b}`;
-    fetch(`/api/analytics${qs}`)
-      .then((r) => r.json())
-      .then((d) => setData(d))
-      .finally(() => setLoading(false));
+    const attempts = getClientAttempts();
+    setData(computeClientAnalytics(attempts, b === "ALL" ? undefined : b));
+    setLoading(false);
   };
 
   useEffect(() => {
     loadAnalytics(branch);
   }, [branch]);
 
-  const handleDeleteAttempt = async (id: string) => {
+  const handleDeleteAttempt = (id: string) => {
     if (!confirm("Delete this test attempt from your analytics?")) return;
-    await fetch(`/api/attempts/${id}`, { method: "DELETE" });
+    deleteClientAttempt(id);
     loadAnalytics(branch);
+  };
+
+  const handleExport = () => {
+    const json = exportAttemptsJson();
+    const blob = new Blob([json], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `made-easy-gate-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const handleImport = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const { added, total } = importAttemptsJson(text);
+      setImportMsg(`Imported ${added} new attempt(s). Total saved: ${total}.`);
+      loadAnalytics(branch);
+    } catch {
+      setImportMsg("Invalid backup JSON file.");
+    } finally {
+      e.target.value = "";
+    }
   };
 
   return (
@@ -58,23 +93,62 @@ export default function AnalyticsPage() {
             </p>
           </div>
 
-          <div className="flex items-center rounded-lg border border-slate-200 bg-white p-0.5 text-xs font-medium">
-            {(["ALL", "DA", "EC"] as const).map((b) => (
-              <button
-                key={b}
-                type="button"
-                onClick={() => setBranch(b)}
-                className={`rounded-md px-3 py-1.5 transition-colors ${
-                  branch === b
-                    ? "bg-[#2b78e4] text-white"
-                    : "text-slate-600 hover:text-slate-900"
-                }`}
-              >
-                {b === "ALL" ? "All Branches" : b}
-              </button>
-            ))}
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={handleExport}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+            >
+              <Download className="h-3.5 w-3.5" />
+              Export JSON
+            </button>
+            <button
+              type="button"
+              onClick={() => fileInputRef.current?.click()}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+            >
+              <Upload className="h-3.5 w-3.5" />
+              Import JSON
+            </button>
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept=".json,application/json"
+              onChange={handleImport}
+              className="hidden"
+            />
+
+            <div className="flex items-center rounded-lg border border-slate-200 bg-white p-0.5 text-xs font-medium">
+              {(["ALL", "DA", "EC"] as const).map((b) => (
+                <button
+                  key={b}
+                  type="button"
+                  onClick={() => setBranch(b)}
+                  className={`rounded-md px-3 py-1.5 transition-colors ${
+                    branch === b
+                      ? "bg-[#2b78e4] text-white"
+                      : "text-slate-600 hover:text-slate-900"
+                  }`}
+                >
+                  {b === "ALL" ? "All Branches" : b}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
+
+        {importMsg && (
+          <div className="rounded-lg border border-blue-200 bg-blue-50 px-4 py-2 text-xs font-medium text-[#1d5fc2] flex items-center justify-between">
+            <span>{importMsg}</span>
+            <button
+              type="button"
+              onClick={() => setImportMsg(null)}
+              className="text-[11px] underline"
+            >
+              Dismiss
+            </button>
+          </div>
+        )}
 
         {loading ? (
           <div className="rounded-xl border border-slate-200 bg-white p-12 text-center text-sm text-slate-500">

@@ -12,7 +12,7 @@ export async function GET(
     return NextResponse.json({ error: "Attempt not found" }, { status: 404 });
   }
 
-  const test = getTestById(attempt.testId, true);
+  const test = await getTestById(attempt.testId, true);
   return NextResponse.json({
     attempt,
     questions: test?.questions || [],
